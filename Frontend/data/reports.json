@@ -1,0 +1,63 @@
+{
+  "templates": [
+    {
+      "slug": "mental-health-report",
+      "title": "心理健康综合报告",
+      "sections": [
+        {
+          "type": "hero",
+          "title": "心理健康评估报告",
+          "subtitle": "基于SCL-90量表的专业评估",
+          "date": "2024年3月15日"
+        },
+        {
+          "type": "metric-cards",
+          "metrics": [
+            { "label": "总分", "value": "145", "status": "normal", "description": "处于正常范围" },
+            { "label": "阳性项目数", "value": "23", "status": "warning", "description": "轻度偏高" },
+            { "label": "阳性症状均分", "value": "2.1", "status": "normal", "description": "处于正常范围" }
+          ]
+        },
+        {
+          "type": "radar-chart",
+          "title": "各维度得分分布",
+          "data": [
+            { "dimension": "躯体化", "score": 1.5, "fullMark": 5 },
+            { "dimension": "强迫症状", "score": 2.1, "fullMark": 5 },
+            { "dimension": "人际敏感", "score": 1.8, "fullMark": 5 },
+            { "dimension": "抑郁", "score": 1.6, "fullMark": 5 },
+            { "dimension": "焦虑", "score": 2.3, "fullMark": 5 },
+            { "dimension": "敌对", "score": 1.2, "fullMark": 5 },
+            { "dimension": "恐怖", "score": 1.1, "fullMark": 5 },
+            { "dimension": "偏执", "score": 1.4, "fullMark": 5 },
+            { "dimension": "精神病性", "score": 1.3, "fullMark": 5 }
+          ]
+        },
+        {
+          "type": "tabs",
+          "title": "详细分析",
+          "tabs": [
+            {
+              "label": "症状分析",
+              "content": "根据您的测评结果，您在焦虑和强迫症状维度上的得分略高于平均水平。这可能表明您近期面临一定的压力，建议关注自身情绪变化，适当进行放松训练。"
+            },
+            {
+              "label": "建议措施",
+              "content": "1. 保持规律的作息时间\n2. 进行适度的体育锻炼\n3. 学习放松技巧如深呼吸、冥想\n4. 与亲友保持良好的社交联系\n5. 如症状持续，建议寻求专业帮助"
+            },
+            {
+              "label": "注意事项",
+              "content": "本报告仅供参考，不能作为临床诊断依据。如您有持续的心理困扰，请及时咨询专业心理咨询师或精神科医生。"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "温馨提示",
+          "content": "心理健康是整体健康的重要组成部分。定期进行心理评估，有助于及早发现问题并采取措施。"
+        }
+      ]
+    }
+  ]
+}

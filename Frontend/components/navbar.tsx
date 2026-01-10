@@ -1,0 +1,34 @@
+"use client"
+
+import Link from "next/link"
+import { usePathname } from "next/navigation"
+import { Brain } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import { ThemeToggle } from "@/components/theme-toggle"
+
+export function Navbar() {
+  const pathname = usePathname()
+
+  const showAboutLink = pathname === "/"
+
+  return (
+    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/60">
+      <div className="container mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
+        <Link href="/" className="flex items-center gap-2">
+          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-primary">
+            <Brain className="h-5 w-5 text-primary-foreground" />
+          </div>
+          <span className="text-lg font-medium text-foreground">心理测验平台</span>
+        </Link>
+        <nav className="flex items-center gap-2">
+          {showAboutLink && (
+            <Button variant="ghost" size="sm" asChild className="btn-hover-effect">
+              <Link href="/about">关于我们</Link>
+            </Button>
+          )}
+          <ThemeToggle />
+        </nav>
+      </div>
+    </header>
+  )
+}

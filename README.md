@@ -225,7 +225,7 @@ npx shadcn@latest add [component-name]
 
 ## 许可证
 
-© 2025 心理测验平台. All rights reserved.
+© 2026 心理测验平台. All rights reserved.
 
 ## 技术支持
 

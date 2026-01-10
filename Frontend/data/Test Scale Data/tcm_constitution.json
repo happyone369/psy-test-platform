@@ -1,0 +1,493 @@
+{
+  "id": "tcm_constitution",
+  "title": "中医体质量表（9种体质）",
+  "description": "根据近一年体验选择1-5分，按各体质维度计算转化分并判定体质类型。",
+  "scaleType": "likert_1_5",
+  "options": [
+    {
+      "label": "没有（根本不）",
+      "score": 1
+    },
+    {
+      "label": "很少（有一点）",
+      "score": 2
+    },
+    {
+      "label": "有时（有些）",
+      "score": 3
+    },
+    {
+      "label": "经常（相当）",
+      "score": 4
+    },
+    {
+      "label": "总是（非常）",
+      "score": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "yangxu_1",
+      "type": "阳虚质",
+      "text": "您手脚发凉吗？"
+    },
+    {
+      "id": "yangxu_2",
+      "type": "阳虚质",
+      "text": "您胃脘部、背部或腰膝部怕冷吗？"
+    },
+    {
+      "id": "yangxu_3",
+      "type": "阳虚质",
+      "text": "您感到怕冷、衣服比别人穿得多吗？"
+    },
+    {
+      "id": "yangxu_4",
+      "type": "阳虚质",
+      "text": "您比一般人不了寒冷（冬天的寒冷，夏天的冷空调、电扇等。"
+    },
+    {
+      "id": "yangxu_5",
+      "type": "阳虚质",
+      "text": "您比别人容易患感冒吗？"
+    },
+    {
+      "id": "yangxu_6",
+      "type": "阳虚质",
+      "text": "您吃（喝）凉的东西会感到不舒服或者怕吃（喝）凉东西吗？"
+    },
+    {
+      "id": "yangxu_7",
+      "type": "阳虚质",
+      "text": "你受凉或吃（喝）凉的东西后，容易腹泻（拉肚子）吗？"
+    },
+    {
+      "id": "yinxu_1",
+      "type": "阴虚质",
+      "text": "您感到手脚心发热吗？"
+    },
+    {
+      "id": "yinxu_2",
+      "type": "阴虚质",
+      "text": "您感觉身体、脸上发热吗？"
+    },
+    {
+      "id": "yinxu_3",
+      "type": "阴虚质",
+      "text": "您皮肤或口唇干吗？"
+    },
+    {
+      "id": "yinxu_4",
+      "type": "阴虚质",
+      "text": "您口唇的颜色比一般人红吗？"
+    },
+    {
+      "id": "yinxu_5",
+      "type": "阴虚质",
+      "text": "您容易便秘或大便干燥吗？"
+    },
+    {
+      "id": "yinxu_6",
+      "type": "阴虚质",
+      "text": "您面部两潮红或偏红吗？"
+    },
+    {
+      "id": "yinxu_7",
+      "type": "阴虚质",
+      "text": "您感到眼睛干涩吗？"
+    },
+    {
+      "id": "yinxu_8",
+      "type": "阴虚质",
+      "text": "您活动量稍大就容易出虚汗吗？"
+    },
+    {
+      "id": "qixu_1",
+      "type": "气虚质",
+      "text": "你容易疲乏吗？"
+    },
+    {
+      "id": "qixu_2",
+      "type": "气虚质",
+      "text": "您容易气短（呼吸短促，接不上气吗？"
+    },
+    {
+      "id": "qixu_3",
+      "type": "气虚质",
+      "text": "您容易心慌吗？"
+    },
+    {
+      "id": "qixu_4",
+      "type": "气虚质",
+      "text": "您容易头晕或站起时晕眩吗？"
+    },
+    {
+      "id": "qixu_5",
+      "type": "气虚质",
+      "text": "您比别人容易患感冒吗？"
+    },
+    {
+      "id": "qixu_6",
+      "type": "气虚质",
+      "text": "您喜欢安静、懒得说话吗？"
+    },
+    {
+      "id": "qixu_7",
+      "type": "气虚质",
+      "text": "您说话声音无力吗？"
+    },
+    {
+      "id": "qixu_8",
+      "type": "气虚质",
+      "text": "您活动量就容易出虚汗吗？"
+    },
+    {
+      "id": "tanshi_1",
+      "type": "痰湿质",
+      "text": "您感到胸闷或腹部胀满吗？"
+    },
+    {
+      "id": "tanshi_2",
+      "type": "痰湿质",
+      "text": "您感到身体学生不轻松或不爽快吗？"
+    },
+    {
+      "id": "tanshi_3",
+      "type": "痰湿质",
+      "text": "您腹部肥满松软吗？"
+    },
+    {
+      "id": "tanshi_4",
+      "type": "痰湿质",
+      "text": "您有额部油脂分泌多的现象吗？"
+    },
+    {
+      "id": "tanshi_5",
+      "type": "痰湿质",
+      "text": "您上眼睑比别人肿（仍轻微隆起的现象）吗？"
+    },
+    {
+      "id": "tanshi_6",
+      "type": "痰湿质",
+      "text": "您嘴里有黏黏的感觉吗？"
+    },
+    {
+      "id": "tanshi_7",
+      "type": "痰湿质",
+      "text": "您平时痰多，特别是咽喉部总感到有痰堵着吗？"
+    },
+    {
+      "id": "tanshi_8",
+      "type": "痰湿质",
+      "text": "您舌苔厚腻或有舌苔厚厚的感觉吗？"
+    },
+    {
+      "id": "shire_1",
+      "type": "湿热质",
+      "text": "您面部或鼻部有油腻感或者油亮发光吗？"
+    },
+    {
+      "id": "shire_2",
+      "type": "湿热质",
+      "text": "你容易生痤疮或疮疖吗？"
+    },
+    {
+      "id": "shire_3",
+      "type": "湿热质",
+      "text": "您感到口苦或嘴里有异味吗？"
+    },
+    {
+      "id": "shire_4",
+      "type": "湿热质",
+      "text": "您大使黏滞不爽、有解不尽的感觉吗？"
+    },
+    {
+      "id": "shire_5",
+      "type": "湿热质",
+      "text": "您小便时尿道有发热感、尿色浓（深）吗？"
+    },
+    {
+      "id": "shire_6",
+      "type": "湿热质",
+      "text": "您带下色黄（白带颜色发黄）吗？（限女性回答）"
+    },
+    {
+      "id": "shire_7",
+      "type": "湿热质",
+      "text": "您的阴囊部位潮湿吗？"
+    },
+    {
+      "id": "xueyu_1",
+      "type": "血瘀质",
+      "text": "您的皮肤在不知不觉中会出现青紫瘀斑（皮下出血）吗？"
+    },
+    {
+      "id": "xueyu_2",
+      "type": "血瘀质",
+      "text": "您两颧部有细微红丝吗？"
+    },
+    {
+      "id": "xueyu_3",
+      "type": "血瘀质",
+      "text": "您身体上有哪里疼痛吗？"
+    },
+    {
+      "id": "xueyu_4",
+      "type": "血瘀质",
+      "text": "您面色晦黯或容易出现褐斑吗？"
+    },
+    {
+      "id": "xueyu_5",
+      "type": "血瘀质",
+      "text": "您容易有黑眼圈吗？"
+    },
+    {
+      "id": "xueyu_6",
+      "type": "血瘀质",
+      "text": "您容易忘事（健忘）吗"
+    },
+    {
+      "id": "xueyu_7",
+      "type": "血瘀质",
+      "text": "您口唇颜色偏黯吗？"
+    },
+    {
+      "id": "tebing_1",
+      "type": "特禀质",
+      "text": "您没有感冒时也会打喷嚏吗？"
+    },
+    {
+      "id": "tebing_2",
+      "type": "特禀质",
+      "text": "您没有感冒时也会鼻塞、流鼻涕吗？"
+    },
+    {
+      "id": "tebing_3",
+      "type": "特禀质",
+      "text": "您有因季节变化、温度变化或异味等原因而咳喘的现象吗？"
+    },
+    {
+      "id": "tebing_4",
+      "type": "特禀质",
+      "text": "您容易过敏（对药物、食物、气味、花粉或在季节交替、气候变化时）吗？"
+    },
+    {
+      "id": "tebing_5",
+      "type": "特禀质",
+      "text": "您的皮肤容易起荨麻疹（风团、风疹块、风疙瘩）吗？"
+    },
+    {
+      "id": "tebing_6",
+      "type": "特禀质",
+      "text": "您的因过敏出现过紫癜（紫红色瘀点、瘀斑）吗？"
+    },
+    {
+      "id": "tebing_7",
+      "type": "特禀质",
+      "text": "您的皮肤一抓就红，并出现抓痕吗？"
+    },
+    {
+      "id": "qiyu_1",
+      "type": "气郁质",
+      "text": "您感到闷闷不乐吗？"
+    },
+    {
+      "id": "qiyu_2",
+      "type": "气郁质",
+      "text": "您容易精神紧张、焦虑不安吗？"
+    },
+    {
+      "id": "qiyu_3",
+      "type": "气郁质",
+      "text": "您多愁善感、感情脆弱吗？"
+    },
+    {
+      "id": "qiyu_4",
+      "type": "气郁质",
+      "text": "您容易感到害怕或受到惊吓吗？"
+    },
+    {
+      "id": "qiyu_5",
+      "type": "气郁质",
+      "text": "您胁肋部或乳房腹痛吗？"
+    },
+    {
+      "id": "qiyu_6",
+      "type": "气郁质",
+      "text": "您无缘无故叹气吗？"
+    },
+    {
+      "id": "qiyu_7",
+      "type": "气郁质",
+      "text": "您咽喉部有异物感，且吐之不出、咽之不下吗？"
+    },
+    {
+      "id": "pinghe_1",
+      "type": "平和质",
+      "text": "您精力充沛吗？"
+    },
+    {
+      "id": "pinghe_2",
+      "type": "平和质",
+      "text": "您容易疲乏吗？*"
+    },
+    {
+      "id": "pinghe_3",
+      "type": "平和质",
+      "text": "您说话声音无力吗？*"
+    },
+    {
+      "id": "pinghe_4",
+      "type": "平和质",
+      "text": "您感到闷闷不乐吗？*"
+    },
+    {
+      "id": "pinghe_5",
+      "type": "平和质",
+      "text": "您比一般 人耐受不了寒冷（冬天的寒冷，夏天的冷空调、电扇）吗？*"
+    },
+    {
+      "id": "pinghe_6",
+      "type": "平和质",
+      "text": "您能适应外界自然和社会环境的变化吗？"
+    },
+    {
+      "id": "pinghe_7",
+      "type": "平和质",
+      "text": "您容易失眠吗？*"
+    },
+    {
+      "id": "pinghe_8",
+      "type": "平和质",
+      "text": "您容易忘事（健忘）吗？*"
+    }
+  ],
+  "scoring": {
+    "method": "subscale",
+    "subscales": {
+      "阳虚质": {
+        "slug": "yangxu",
+        "itemIds": [
+          "yangxu_1",
+          "yangxu_2",
+          "yangxu_3",
+          "yangxu_4",
+          "yangxu_5",
+          "yangxu_6",
+          "yangxu_7"
+        ]
+      },
+      "阴虚质": {
+        "slug": "yinxu",
+        "itemIds": [
+          "yinxu_1",
+          "yinxu_2",
+          "yinxu_3",
+          "yinxu_4",
+          "yinxu_5",
+          "yinxu_6",
+          "yinxu_7",
+          "yinxu_8"
+        ]
+      },
+      "气虚质": {
+        "slug": "qixu",
+        "itemIds": [
+          "qixu_1",
+          "qixu_2",
+          "qixu_3",
+          "qixu_4",
+          "qixu_5",
+          "qixu_6",
+          "qixu_7",
+          "qixu_8"
+        ]
+      },
+      "痰湿质": {
+        "slug": "tanshi",
+        "itemIds": [
+          "tanshi_1",
+          "tanshi_2",
+          "tanshi_3",
+          "tanshi_4",
+          "tanshi_5",
+          "tanshi_6",
+          "tanshi_7",
+          "tanshi_8"
+        ]
+      },
+      "湿热质": {
+        "slug": "shire",
+        "itemIds": [
+          "shire_1",
+          "shire_2",
+          "shire_3",
+          "shire_4",
+          "shire_5",
+          "shire_6",
+          "shire_7"
+        ]
+      },
+      "血瘀质": {
+        "slug": "xueyu",
+        "itemIds": [
+          "xueyu_1",
+          "xueyu_2",
+          "xueyu_3",
+          "xueyu_4",
+          "xueyu_5",
+          "xueyu_6",
+          "xueyu_7"
+        ]
+      },
+      "特禀质": {
+        "slug": "tebing",
+        "itemIds": [
+          "tebing_1",
+          "tebing_2",
+          "tebing_3",
+          "tebing_4",
+          "tebing_5",
+          "tebing_6",
+          "tebing_7"
+        ]
+      },
+      "气郁质": {
+        "slug": "qiyu",
+        "itemIds": [
+          "qiyu_1",
+          "qiyu_2",
+          "qiyu_3",
+          "qiyu_4",
+          "qiyu_5",
+          "qiyu_6",
+          "qiyu_7"
+        ]
+      },
+      "平和质": {
+        "slug": "pinghe",
+        "itemIds": [
+          "pinghe_1",
+          "pinghe_2",
+          "pinghe_3",
+          "pinghe_4",
+          "pinghe_5",
+          "pinghe_6",
+          "pinghe_7",
+          "pinghe_8"
+        ]
+      }
+    },
+    "transformFormula": "transform = ((raw - itemCount) / (itemCount * 4)) * 100",
+    "classification": {
+      "balanced": {
+        "rule": "平和质转化分>=60 且 其他8种体质转化分均<40",
+        "label": "基本是平和质"
+      },
+      "biased": {
+        "rule": "任一偏颇体质转化分>=40 为是；30-39 为倾向；<30 为否",
+        "label": "偏颇体质判定"
+      }
+    }
+  }
+}

@@ -1,0 +1,2091 @@
+{
+  "id": "mssmhs",
+  "title": "中学生心理健康量表（MSSMHS）",
+  "scaleType": "likert_1_5",
+  "items": [
+    {
+      "id": 1,
+      "text": "我不喜欢参加学校的课外活动。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "我心情时好时坏。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "做作业必须反复检查。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "感到人们对我不友好,不喜欢我。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "我感到苦恼。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "我感到紧张或容易紧张。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "我学习劲头时高时低。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "我对现在的学校生活感到不适应。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "我看不惯现在的社会风气。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "为保证正确,做事必须做的很慢。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "我的想法总与别人不一样。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "总担心自己的衣服是否整齐。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "容易哭泣。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "我感到前途没有希望。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "我感到坐立不安,心神不定。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "经常责怪自己。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "当别人看着我或谈论我时,感到不自在。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "18 感到别人不理解我,不同情我。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "19 我常发脾气,想控制但控制不住。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "20 觉得别人想占我的便宜。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "21 大叫或摔东西。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "22 总在想一些不必要的事情。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "23 必须反复洗手或反复数数。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "24 总感到有人在背后议论我。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "25 时常与人争论,抬杠。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "26 我觉得对大多数人都不可信任。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "27 我对做作业的热情忽高忽低。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "28 同学考试成绩比我高,我感到难过。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "29 我不适应老师的教学方法。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "30 老师对我不公平。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "31 我感到学习负担很重。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "32 我对同学忽冷忽热。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "33 上课时,总担心老师会提问我。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "34 我无缘无故地突然感到害怕。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "35 我对老师时而亲近,时而疏远。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "36 一听说要考试,心里就感到紧张。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "37 别的同学穿戴比我好,有钱,我感到不舒服。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "38 我讨厌做作业。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "39 家里环境干扰我做作业。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "40 我讨厌上学。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "41 我不喜欢班里的风气。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "42 父母对我不公平。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "43 感到心里烦躁。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "44 我常常无精打采,提不起劲来。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "45 我感情容易受到别人的伤害。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "46 觉得心里不踏实。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "47 别人对我的表现评价不恰当。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "48 明知担心没有用,但总害怕考不好。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "49 总觉得别人在和我作对。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "50 我容易激动和烦恼。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "51 同异性在一起时,感到害羞不自在。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "52 有想伤害他人或打人的冲动。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "53 我对父母时而亲热,时而冷淡。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "54 我对比我强的同学并不服气。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "55 我讨厌考试。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "56 心里总觉得有事。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "57 经常有自杀的念头。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "58 有想摔东西的念头。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "59 要求别人十全十美。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "60 同学考试成绩比我高,但能力并不比我强。",
+      "options": [
+        {
+          "label": "A",
+          "text": "无",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "轻度",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "中度",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "偏重",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "严重",
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "subscales": {
+      "强迫症状": [
+        3,
+        10,
+        12,
+        22,
+        23,
+        48
+      ],
+      "偏执": [
+        11,
+        20,
+        24,
+        26,
+        47,
+        49
+      ],
+      "敌对": [
+        19,
+        21,
+        25,
+        50,
+        52,
+        58
+      ],
+      "人际关系紧张与敏感": [
+        4,
+        17,
+        18,
+        45,
+        51,
+        59
+      ],
+      "抑郁": [
+        5,
+        13,
+        14,
+        16,
+        44,
+        57
+      ],
+      "焦虑": [
+        6,
+        15,
+        34,
+        43,
+        46,
+        56
+      ],
+      "学习压力": [
+        31,
+        33,
+        36,
+        38,
+        40,
+        55
+      ],
+      "适应不良": [
+        1,
+        8,
+        9,
+        29,
+        39,
+        41
+      ],
+      "情绪不平衡": [
+        2,
+        7,
+        27,
+        32,
+        35,
+        53
+      ],
+      "心理不平衡": [
+        28,
+        30,
+        37,
+        42,
+        54,
+        60
+      ]
+    },
+    "totalAverage": "sum(items)/60",
+    "severityRanges": [
+      {
+        "min": 2.0,
+        "max": 2.99,
+        "label": "轻度"
+      },
+      {
+        "min": 3.0,
+        "max": 3.99,
+        "label": "中度"
+      },
+      {
+        "min": 4.0,
+        "max": 4.99,
+        "label": "较重"
+      },
+      {
+        "min": 5.0,
+        "max": 5.0,
+        "label": "严重"
+      }
+    ]
+  },
+  "notes": [
+    "中科院心理研究所王极盛于1997年编制《中学生心理健康量表》(MSSMHS)，该量表共有60个项目组成，包括10个分量表。它们分别为强迫症状、偏执、敌对、人际关系敏感、抑郁、焦虑、学习压力感、适应不良、情绪不稳定、心理不平衡，采用5级评分制。分量表与总量表的相关在0.7652～0.8726之间，内容效度比较理想[1]。。[ HYPERLINK \"http://blog.sohu.com/manage/entry.do?m=add\" \\l \"_ftn1\" \\o \"\" [1]]除以上介绍的量表常用量表外，通常还采用“家庭环境量表中文版”、“儿童十四种人格问题中国修订版”(CPQ)、“儿童行为问卷”等工具进行测评。",
+    "根据填完量表后10个因子的因子分评定分数值，即可初步判断哪些因子存在心理健康问题的症状。",
+    "2分——2.99分，表示该因子存在轻度问题。",
+    "3分——3.99分，表示该因子存在中等程度的症状。",
+    "4分——4.99分，表示该因子存在较重的症状。",
+    "如果5分，表示该因子存在严重的心理症状。",
+    "某因子分超过3分，但不超过4分，也可以通过自我心理调适，逐步症状减轻和消失。如果自己心理调适已经超过一个月尚没有缓解，最好找心理医生咨询。",
+    "如果某因子分超过4分，可自己心理调适。一周后再用中国中学生心理健康量表再测试一次，如果该因子分仍为4分以上，请找心理医生咨询。",
+    "中国中学生健康量表，测试中学生心理健康状况，除用10个因子的分数进行判断外，还用总均分进行总体的评定。总均分的计算方法：把该量表60项各自的分数加在一起之和被60除，得出的分数便是受试者心理健康总均分。",
+    "使用总均分评定中学生心理健康状况：",
+    "2分——2.99分，表示存在轻度的心理健康问题。",
+    "3分——3.99分，表示存在中等程度心理健康问题。",
+    "4分——4.99分，表示存在较严重心理健康问题。",
+    "如果5分，表示存在非常严重的心理健康问题。建议，受试者的心理健康总均分在2分以上，应找心理医生咨询。"
+  ],
+  "scoringReference": {
+    "subscales": {
+      "强迫症状": [
+        3,
+        10,
+        12,
+        22,
+        23,
+        48
+      ],
+      "偏执": [
+        11,
+        20,
+        24,
+        26,
+        47,
+        49
+      ],
+      "敌对": [
+        19,
+        21,
+        25,
+        50,
+        52,
+        58
+      ],
+      "人际关系紧张与敏感": [
+        4,
+        17,
+        18,
+        45,
+        51,
+        59
+      ],
+      "抑郁": [
+        5,
+        13,
+        14,
+        16,
+        44,
+        57
+      ],
+      "焦虑": [
+        6,
+        15,
+        34,
+        43,
+        46,
+        56
+      ],
+      "学习压力": [
+        31,
+        33,
+        36,
+        38,
+        40,
+        55
+      ],
+      "适应不良": [
+        1,
+        8,
+        9,
+        29,
+        39,
+        41
+      ],
+      "情绪不平衡": [
+        2,
+        7,
+        27,
+        32,
+        35,
+        53
+      ],
+      "心理不平衡": [
+        28,
+        30,
+        37,
+        42,
+        54,
+        60
+      ]
+    },
+    "notes": [
+      "中科院心理研究所王极盛于1997年编制《中学生心理健康量表》(MSSMHS)，该量表共有60个项目组成，包括10个分量表。它们分别为强迫症状、偏执、敌对、人际关系敏感、抑郁、焦虑、学习压力感、适应不良、情绪不稳定、心理不平衡，采用5级评分制。分量表与总量表的相关在0.7652～0.8726之间，内容效度比较理想[1]。。[ HYPERLINK \"http://blog.sohu.com/manage/entry.do?m=add\" \\l \"_ftn1\" \\o \"\" [1]]除以上介绍的量表常用量表外，通常还采用“家庭环境量表中文版”、“儿童十四种人格问题中国修订版”(CPQ)、“儿童行为问卷”等工具进行测评。",
+      "根据填完量表后10个因子的因子分评定分数值，即可初步判断哪些因子存在心理健康问题的症状。",
+      "2分——2.99分，表示该因子存在轻度问题。",
+      "3分——3.99分，表示该因子存在中等程度的症状。",
+      "4分——4.99分，表示该因子存在较重的症状。",
+      "如果5分，表示该因子存在严重的心理症状。",
+      "某因子分超过3分，但不超过4分，也可以通过自我心理调适，逐步症状减轻和消失。如果自己心理调适已经超过一个月尚没有缓解，最好找心理医生咨询。",
+      "如果某因子分超过4分，可自己心理调适。一周后再用中国中学生心理健康量表再测试一次，如果该因子分仍为4分以上，请找心理医生咨询。",
+      "中国中学生健康量表，测试中学生心理健康状况，除用10个因子的分数进行判断外，还用总均分进行总体的评定。总均分的计算方法：把该量表60项各自的分数加在一起之和被60除，得出的分数便是受试者心理健康总均分。",
+      "使用总均分评定中学生心理健康状况：",
+      "2分——2.99分，表示存在轻度的心理健康问题。",
+      "3分——3.99分，表示存在中等程度心理健康问题。",
+      "4分——4.99分，表示存在较严重心理健康问题。",
+      "如果5分，表示存在非常严重的心理健康问题。建议，受试者的心理健康总均分在2分以上，应找心理医生咨询。"
+    ],
+    "source": "中国中学生心理健康量表评分标准（无题目）"
+  }
+}
