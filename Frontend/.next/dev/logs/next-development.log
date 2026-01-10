@@ -1,18 +1,99 @@
-[00:00:01.232] Server  LOG     
-[00:00:01.232] Server  LOG        We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
-[00:00:01.232] Server  LOG        The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+[00:00:00.346] Server  LOG      ✓ Ready in 241ms
+[00:00:06.252] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:06.473] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.482] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:06.827] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:06.827] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:06.827] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768037422801}
+[00:00:07.451] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:07.451] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
+[00:00:07.451] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=mbti color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=mbti","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768037422718}
+[00:00:07.451] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:07.451] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:18.649] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:18.861] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:19.067] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:19.068] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:19.068] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
 
-[00:00:01.232] Server  LOG        	- include was updated to add '.next/dev/types/**/*.ts'
-[00:00:01.232] Server  LOG     
-[00:00:01.232] Server  LOG        The following mandatory changes were made to your tsconfig.json:
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
 
-[00:00:01.232] Server  LOG        	- jsx was set to react-jsx (next.js uses the React automatic runtime)
-[00:00:01.232] Server  LOG     
-[00:00:01.293] Server  LOG      ✓ Ready in 1156ms
-[00:00:10.484] Server  WARN     ⚠ Cross origin request detected from 192.168.1.14 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
-Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
-[00:00:10.570] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
-[00:00:13.942] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
-[00:00:13.942] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
-[00:00:13.942] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://192.168.1.14:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://192.168.1.14:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768031623146}
-[00:25:47.285] Server  LOG      ✓ Compiled in 45ms
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <SegmentViewNode type="page" pagePath="/psycholog...">
+      <SegmentTrieNode>
+      <SubjectPage>
+        <div className="flex min-h...">
+          <Navbar>
+          <main className="flex-1 ani...">
+            <div className="container ...">
+              <ScaleInfo scale={{id:"sds-2", ...}}>
+                <section className="mb-8">
+                  <Card className="card-shado...">
+                    <div data-slot="card" className="text-card-...">
+                      <div>
+                      <CardContent className="p-6 md:p-8">
+                        <div data-slot="card-content" className="p-6 md:p-8">
+                          <div className="grid gap-4...">
+                            <div>
+                            <div>
+                            <div className="flex items...">
+                              <div>
+                              <div>
+                                <p>
+                                <p className="text-lg fo...">
++                                 1,600
+-                                 652
+                                  ...
+              ...
+          ...
+    ...
+
+[00:00:19.068] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:19.068] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:19.175] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:19.176] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/sds-2","route":"/subjects/[subjectId]"}
+[00:00:19.176] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/sds-2","route":"/subjects/[subjectId]"}
+[00:00:19.176] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/sds-2 color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/[subjectId]","o":"http://localhost:3000/subjects/sds-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768037435149}
+[00:00:19.176] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/sds-2 color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/[subjectId]","o":"http://localhost:3000/subjects/sds-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768037435149}
+[00:00:19.978] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/test/sds-2 color: rgb(120, 120, 120) color: inherit {"dp":"/test/[scaleId]","o":"http://localhost:3000/test/sds-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768037435950}
+[00:00:44.130] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=sds-2 color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=sds-2","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768037460059}
+[00:00:44.130] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:00:44.130] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.

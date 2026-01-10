@@ -40,6 +40,7 @@ import {
   Cell,
 } from "recharts"
 import scalesData from "@/data/subjects-data.json"
+import questionsData from "@/data/questions-data.json"
 
 interface TestResultProps {
   scaleId: string
@@ -51,6 +52,25 @@ interface DimensionResult {
   maxScore: number
   level: "low" | "normal" | "mild" | "moderate" | "severe"
   description: string
+}
+
+const mbtiTypeDescriptions: Record<string, { title: string; summary: string }> = {
+  ISTJ: { title: "检查员型", summary: "务实、可靠，重视秩序与规则，擅长系统化推进任务。" },
+  ISFJ: { title: "照顾者型", summary: "温和细致，注重责任与承诺，乐于守护他人需求。" },
+  INFJ: { title: "博爱型", summary: "理想主义且有洞察力，重视价值与意义，富有使命感。" },
+  INTJ: { title: "专家型", summary: "独立且有战略眼光，偏好规划与优化，追求高效与系统。" },
+  ISTP: { title: "冒险家型", summary: "冷静务实，喜欢动手解决问题，擅长即时应对与修复。" },
+  ISFP: { title: "艺术家型", summary: "温和敏感，重视当下体验与美感，追求自由与和谐。" },
+  INFP: { title: "哲学家型", summary: "内省理想，重视价值与真实感受，具强烈同理心。" },
+  INTP: { title: "学者型", summary: "逻辑严谨，喜欢探索原理与系统，偏好独立思考。" },
+  ESTP: { title: "挑战者型", summary: "行动导向，善于掌握现场节奏，敢于尝试与冒险。" },
+  ESFP: { title: "表演者型", summary: "热情开朗，重视人际互动与体验，享受即刻反馈。" },
+  ENFP: { title: "公关型", summary: "富有想象力与感染力，善于激励他人，追求可能性。" },
+  ENTP: { title: "智多星型", summary: "点子多、反应快，喜欢辩证与创新，擅长解决难题。" },
+  ESTJ: { title: "管家型", summary: "组织力强，重视效率与规则，擅长推动执行。" },
+  ESFJ: { title: "主人型", summary: "热心体贴，重视关系与秩序，善于照顾群体需要。" },
+  ENFJ: { title: "教导型", summary: "善于引导与激励他人，重视价值与共识。" },
+  ENTJ: { title: "统帅型", summary: "目标明确，擅长组织与决策，追求成果与影响力。" },
 }
 
 function convertModernColorsToRgb(element: HTMLElement) {
@@ -78,6 +98,16 @@ function convertModernColorsToRgb(element: HTMLElement) {
 export function TestResult({ scaleId }: TestResultProps) {
   const scale = scalesData.scales.find((s) => s.id === scaleId) || scalesData.scales[0]
   const [showContent, setShowContent] = useState(false)
+  const [dimensionResults, setDimensionResults] = useState<DimensionResult[]>([])
+  const [resultSource, setResultSource] = useState<"computed" | "sample">("sample")
+  const [mbtiType, setMbtiType] = useState<string | null>(null)
+  const [sdsSummary, setSdsSummary] = useState<{
+    rawScore: number
+    standardScore: number
+    level: string
+    description: string
+    riskNote?: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -119,24 +149,359 @@ export function TestResult({ scaleId }: TestResultProps) {
     })
   }
 
-  const [dimensionResults] = useState<DimensionResult[]>(generateResults)
+  const getLevelInfo = (score: number) => {
+    if (score < 1.5) {
+      return { level: "low" as const, description: "正常范围，状态良好" }
+    }
+    if (score < 2) {
+      return { level: "normal" as const, description: "处于正常水平" }
+    }
+    if (score < 2.5) {
+      return { level: "mild" as const, description: "轻度偏高，建议关注" }
+    }
+    if (score < 3.5) {
+      return { level: "moderate" as const, description: "中度偏高，建议调整" }
+    }
+    return { level: "severe" as const, description: "明显偏高，建议咨询" }
+  }
+
+  const computeResultsFromAnswers = (answers: Record<string, string | number>) => {
+    const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+    if (!scaleQuestions) {
+      return null
+    }
+
+    if (scaleId === "sds-2") {
+      const numericOptions = (scaleQuestions.options || [])
+        .map((opt) => Number(opt.value))
+        .filter((value) => Number.isFinite(value))
+      if (numericOptions.length === 0) {
+        return null
+      }
+
+      const minValue = Math.min(...numericOptions)
+      const maxValue = Math.max(...numericOptions)
+      let rawScore = 0
+      let answeredCount = 0
+      let riskNote = ""
+      const dimensionMap = new Map<string, number[]>()
+
+      scaleQuestions.questions.forEach((question) => {
+        const key = String(question.id)
+        const rawValue = answers[key]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+
+        if (question.id === 18 && numericValue >= 3) {
+          riskNote = "第18题选择了较高频率选项，提示需要重点关注自杀意念风险。"
+        }
+
+        const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
+        rawScore += adjustedValue
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(adjustedValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const standardScore = Math.round(rawScore * 1.25)
+      let level = "无抑郁倾向"
+      let description =
+        "近一周抑郁症状不明显，情绪总体稳定，建议保持规律作息与健康生活方式。"
+      if (standardScore >= 53 && standardScore <= 62) {
+        level = "轻度抑郁"
+        description =
+          "可能出现轻度抑郁症状（如情绪波动、兴趣下降），建议关注情绪变化并进行自我调节。"
+      } else if (standardScore >= 63 && standardScore <= 72) {
+        level = "中度抑郁"
+        description =
+          "抑郁症状较明显，可能影响日常效率与睡眠，建议尽快寻求专业心理支持。"
+      } else if (standardScore > 72) {
+        level = "重度抑郁"
+        description =
+          "抑郁症状严重，可能伴随明显功能受损，建议立即进行专业评估与干预。"
+      }
+
+      setSdsSummary({ rawScore, standardScore, level, description, riskNote: riskNote || undefined })
+
+      return scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        if (values.length === 0) {
+          return {
+            name: dim.name,
+            score: 0,
+            maxScore: maxValue,
+            level: "low" as const,
+            description: "未检测到该维度作答",
+          }
+        }
+
+        const avgScore = values.reduce((sum, value) => sum + value, 0) / values.length
+        return {
+          name: dim.name,
+          score: Number(avgScore.toFixed(2)),
+          maxScore: maxValue,
+          level: "normal" as const,
+          description: `平均分 ${avgScore.toFixed(2)} / ${maxValue}`,
+        }
+      })
+    }
+
+    if (scaleId === "挫折能力测试") {
+      const questions = scaleQuestions.questions || []
+      let totalScore = 0
+      let answeredCount = 0
+      const firstPart = new Map([
+        ["A", 2],
+        ["B", 1],
+        ["C", 0],
+      ])
+      const secondPart = new Map([
+        ["A", 0],
+        ["B", 2],
+        ["C", 1],
+      ])
+
+      questions.forEach((question) => {
+        const raw = answers[String(question.id)]
+        if (!raw) return
+        const value = String(raw).trim().toUpperCase()
+        const scoreMap = question.id <= 4 ? firstPart : secondPart
+        const score = scoreMap.get(value)
+        if (score === undefined) return
+        totalScore += score
+        answeredCount += 1
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const maxScore = questions.length * 2
+      let level: DimensionResult["level"] = "normal"
+      let description = "抗挫折能力一般"
+
+      if (totalScore >= 19) {
+        level = "low"
+        description = "抗挫折能力很强"
+      } else if (totalScore >= 9) {
+        level = "mild"
+        description = "有一定抗挫折能力，但对某些挫折抵抗力偏弱"
+      } else {
+        level = "severe"
+        description = "抗挫折能力较弱，建议加强"
+      }
+
+      const dimensionName = scale.dimensions[0]?.name || "综合评估"
+      return [
+        {
+          name: dimensionName,
+          score: totalScore,
+          maxScore,
+          level,
+          description,
+        },
+      ]
+    }
+
+    const numericOptions = (scaleQuestions.options || [])
+      .map((opt) => Number(opt.value))
+      .filter((value) => Number.isFinite(value))
+    if (numericOptions.length === 0) {
+      return null
+    }
+
+    const minValue = Math.min(...numericOptions)
+    const maxValue = Math.max(...numericOptions)
+    const dimensionMap = new Map<string, number[]>()
+
+    scaleQuestions.questions.forEach((question) => {
+      const key = String(question.id)
+      const rawValue = answers[key]
+      const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+      if (!Number.isFinite(numericValue)) {
+        return
+      }
+
+      const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
+      if (!dimensionMap.has(question.dimension)) {
+        dimensionMap.set(question.dimension, [])
+      }
+      dimensionMap.get(question.dimension)?.push(adjustedValue)
+    })
+
+    return scale.dimensions.map((dim) => {
+      const values = dimensionMap.get(dim.name) || []
+      if (values.length === 0) {
+        return {
+          name: dim.name,
+          score: 0,
+          maxScore: maxValue,
+          level: "low" as const,
+          description: "未检测到该维度作答",
+        }
+      }
+
+      const rawScore = values.reduce((sum, value) => sum + value, 0) / values.length
+      const { level, description } = getLevelInfo(rawScore)
+      return {
+        name: dim.name,
+        score: Number(rawScore.toFixed(2)),
+        maxScore: maxValue,
+        level,
+        description,
+      }
+    })
+  }
+
+  const computeMbtiResults = (answers: Record<string, string | number>) => {
+    const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+    if (!scaleQuestions) {
+      return null
+    }
+
+    const counts: Record<string, number> = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 }
+    let answeredCount = 0
+
+    scaleQuestions.questions.forEach((question) => {
+      const raw = answers[String(question.id)]
+      if (!raw) return
+      const value = String(raw).trim().toUpperCase()
+      const dimension =
+        value === "A" ? (question as { dimensionA?: string }).dimensionA : (question as { dimensionB?: string }).dimensionB
+      if (dimension && counts[dimension] !== undefined) {
+        counts[dimension] += 1
+        answeredCount += 1
+      }
+    })
+
+    if (answeredCount === 0) {
+      return null
+    }
+
+    const pick = (a: string, b: string, tieTo: string) => {
+      if (counts[a] > counts[b]) return a
+      if (counts[a] < counts[b]) return b
+      return tieTo
+    }
+
+    const type = [
+      pick("E", "I", "I"),
+      pick("S", "N", "N"),
+      pick("T", "F", "F"),
+      pick("J", "P", "P"),
+    ].join("")
+
+    const makeResult = (label: string, a: string, b: string, tieTo: string) => {
+      const total = counts[a] + counts[b]
+      const dominant = pick(a, b, tieTo)
+      return {
+        name: label,
+        score: counts[dominant],
+        maxScore: total,
+        level: "normal" as const,
+        description: `倾向 ${dominant}（${counts[a]}:${counts[b]}）`,
+      }
+    }
+
+    return {
+      type,
+      results: [
+        makeResult("外向(E)-内向(I)", "E", "I", "I"),
+        makeResult("感觉(S)-直觉(N)", "S", "N", "N"),
+        makeResult("思考(T)-情感(F)", "T", "F", "F"),
+        makeResult("判断(J)-认知(P)", "J", "P", "P"),
+      ],
+    }
+  }
+
+  useEffect(() => {
+    const storageKey = `test-result:${scaleId}`
+    const raw = typeof window !== "undefined" ? localStorage.getItem(storageKey) : null
+    if (!raw) {
+      setDimensionResults(generateResults())
+      setResultSource("sample")
+      setMbtiType(null)
+      setSdsSummary(null)
+      return
+    }
+
+    try {
+      const parsed = JSON.parse(raw) as { answers?: Record<string, string | number> }
+      if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
+        const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed.results)
+          setMbtiType(computed.type)
+          setResultSource("computed")
+          setSdsSummary(null)
+        } else {
+          setDimensionResults(generateResults())
+          setMbtiType(null)
+          setResultSource("sample")
+          setSdsSummary(null)
+        }
+      } else if (scaleId === "sds-2") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setSdsSummary(null)
+        }
+        setMbtiType(null)
+      } else {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+      }
+    } catch (error) {
+      console.error("读取作答结果失败:", error)
+      setDimensionResults(generateResults())
+      setResultSource("sample")
+      setMbtiType(null)
+      setSdsSummary(null)
+    }
+  }, [scaleId, scale])
 
   // 计算总体统计
   const totalScore = dimensionResults.reduce((sum, d) => sum + d.score, 0)
-  const averageScore = totalScore / dimensionResults.length
+  const averageScore = dimensionResults.length > 0 ? totalScore / dimensionResults.length : 0
+  const maxScoreDisplay =
+    dimensionResults.length > 0 ? Math.max(...dimensionResults.map((d) => d.maxScore || 0)) : 5
+  const normalizedAverageScore = maxScoreDisplay > 0 ? (averageScore / maxScoreDisplay) * 5 : averageScore
   const positiveCount = dimensionResults.filter((d) => d.score >= 2).length
   const severeCount = dimensionResults.filter((d) => d.level === "severe" || d.level === "moderate").length
 
   // 获取整体评级
   const getOverallRating = () => {
-    if (averageScore < 1.5)
+    if (dimensionResults.length === 0) {
+      return { label: "暂无", color: "text-muted-foreground", bg: "bg-muted/50" }
+    }
+    if (normalizedAverageScore < 1.5)
       return {
         label: "优秀",
         color: "text-emerald-600 dark:text-emerald-400",
         bg: "bg-emerald-100 dark:bg-emerald-900/30",
       }
-    if (averageScore < 2) return { label: "良好", color: "text-[var(--primary-text)]", bg: "bg-primary" }
-    if (averageScore < 2.5)
+    if (normalizedAverageScore < 2) return { label: "良好", color: "text-[var(--primary-text)]", bg: "bg-primary" }
+    if (normalizedAverageScore < 2.5)
       return { label: "一般", color: "text-amber-600 dark:text-amber-400", bg: "bg-amber-100 dark:bg-amber-900/30" }
     return { label: "需关注", color: "text-rose-600 dark:text-rose-400", bg: "bg-rose-100 dark:bg-rose-900/30" }
   }
@@ -153,9 +518,11 @@ export function TestResult({ scaleId }: TestResultProps) {
 
   const radarChartData = dimensionResults.map((d) => ({
     dimension: d.name.length > 4 ? d.name.slice(0, 4) : d.name,
-    score: (d.score / 5) * 100,
+    score: d.maxScore ? (d.score / d.maxScore) * 100 : 0,
     fullMark: 100,
   }))
+
+  const mbtiProfile = mbtiType ? mbtiTypeDescriptions[mbtiType] : null
 
   const getLevelColor = (level: string) => {
     switch (level) {
@@ -252,8 +619,60 @@ export function TestResult({ scaleId }: TestResultProps) {
               <Target className="h-4 w-4" />
               {scale.total_items} 题
             </span>
+            <Badge variant="secondary" className="rounded-md bg-secondary/70 text-foreground">
+              {resultSource === "computed" ? "根据作答计算" : "示例结果"}
+            </Badge>
+            {mbtiType && (
+              <Badge variant="secondary" className="rounded-md bg-primary text-[var(--primary-text)]">
+                MBTI 类型：{mbtiType}
+              </Badge>
+            )}
           </div>
         </div>
+
+        {mbtiProfile && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                MBTI 类型解读
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <div className="text-xl font-semibold text-foreground">
+                  {mbtiType} · {mbtiProfile.title}
+                </div>
+                <p className="text-sm leading-relaxed text-muted-foreground">{mbtiProfile.summary}</p>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {sdsSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Heart className="h-5 w-5 text-[var(--primary-text)]" />
+                SDS 报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <div className="text-xl font-semibold text-foreground">
+                  {sdsSummary.level}（标准分 {sdsSummary.standardScore}）
+                </div>
+                <p className="text-sm leading-relaxed text-muted-foreground">{sdsSummary.description}</p>
+                <p className="text-sm text-muted-foreground">总粗分 {sdsSummary.rawScore}（满分 80）</p>
+                {sdsSummary.riskNote && (
+                  <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
+                    {sdsSummary.riskNote} 如有持续困扰或强烈冲动，请立即寻求专业帮助。
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
 
         {/* 核心指标卡片 */}
         <div
@@ -277,7 +696,7 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <TrendingUp className="h-4 w-4 text-[var(--primary-text)]" />
               </div>
               <p className="text-2xl font-bold text-foreground">{averageScore.toFixed(2)}</p>
-              <p className="mt-1 text-xs text-muted-foreground">满分 5.00</p>
+              <p className="mt-1 text-xs text-muted-foreground">满分 {maxScoreDisplay.toFixed(2)}</p>
             </CardContent>
           </Card>
 

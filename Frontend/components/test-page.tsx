@@ -84,6 +84,14 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
 
   const handleSubmit = () => {
     setIsSubmitting(true)
+    if (typeof window !== "undefined") {
+      const payload = {
+        scaleId: scale.id,
+        answers,
+        submittedAt: Date.now(),
+      }
+      localStorage.setItem(`test-result:${scale.id}`, JSON.stringify(payload))
+    }
     // 模拟提交延迟
     setTimeout(() => {
       router.push(`/result?scale=${scale.id}`)
