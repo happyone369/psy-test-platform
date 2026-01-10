@@ -330,15 +330,6 @@
       ]
     },
     {
-      "id": "gallup_strengths_combined",
-      "name": "盖洛普优势测试（合并）",
-      "description": "盖洛普优势测试（合并）",
-      "total_items": 0,
-      "expect_finish_time": 5,
-      "category": "其他量表",
-      "dimensions": []
-    },
-    {
       "id": "gallup_strengths_test",
       "name": "盖洛普优势测试（含测验标准、评分标准及报告解析）",
       "description": "盖洛普优势测试（含测验标准、评分标准及报告解析） 一、测验说明 盖洛普优势测试（Gallup StrengthsFinder）是由美国盖洛普公司基于积极心理学理论研发的人才特质评估工具，核心目的是帮助个体发现自身天生的优势潜能，而非关注短板...",
