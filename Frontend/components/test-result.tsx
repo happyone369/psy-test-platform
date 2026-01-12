@@ -202,6 +202,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     highlights: { name: string; score: number }[]
   } | null>(null)
+  const [kolbSummary, setKolbSummary] = useState<{
+    ce: number
+    ro: number
+    ac: number
+    ae: number
+    style: string
+    note: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -1503,6 +1511,60 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "scale-11") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let ce = 0
+      let ro = 0
+      let ac = 0
+      let ae = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        if (!rawValue) return
+        const value = String(rawValue).toUpperCase()
+        answeredCount += 1
+        if (value === "A") ce += 1
+        else if (value === "B") ro += 1
+        else if (value === "C") ac += 1
+        else if (value === "D") ae += 1
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const x = ac - ce
+      const y = ae - ro
+
+      let style = "分散型"
+      let note = "偏好具体经验与省思观察，富有想象力，善于从不同角度看问题。"
+
+      if (x >= 0 && y >= 0) {
+        style = "聚合型"
+        note = "偏好抽象概念与主动实验，擅长解决问题并将理论应用于实践。"
+      } else if (x >= 0 && y < 0) {
+        style = "同化型"
+        note = "偏好抽象概念与省思观察，善于建立理论框架与系统思考。"
+      } else if (x < 0 && y >= 0) {
+        style = "适应型"
+        note = "偏好具体经验与主动实验，喜欢行动与实践，适应力强。"
+      }
+
+      setKolbSummary({ ce, ro, ac, ae, style, note })
+
+      return [
+        { name: "具体经验", score: ce, maxScore: 12, level: "normal", description: "选项次数" },
+        { name: "省思观察", score: ro, maxScore: 12, level: "normal", description: "选项次数" },
+        { name: "抽象概念", score: ac, maxScore: 12, level: "normal", description: "选项次数" },
+        { name: "主动实验", score: ae, maxScore: 12, level: "normal", description: "选项次数" },
+      ]
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1726,6 +1788,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setLpasSummary(null)
       setHamdSummary(null)
       setWangSummary(null)
+      setKolbSummary(null)
       return
     }
 
@@ -1737,6 +1800,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setLpasSummary(null)
       setHamdSummary(null)
       setWangSummary(null)
+      setKolbSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1986,6 +2050,32 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhrspSummary(null)
         setLpasSummary(null)
         setHamdSummary(null)
+        setKolbSummary(null)
+      } else if (scaleId === "scale-11") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setKolbSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+        setMhsSummary(null)
+        setAqSummary(null)
+        setMhrspSummary(null)
+        setLpasSummary(null)
+        setHamdSummary(null)
+        setWangSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -2024,6 +2114,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setLpasSummary(null)
       setHamdSummary(null)
       setWangSummary(null)
+      setKolbSummary(null)
     }
   }, [scaleId, scale])
 
@@ -2595,6 +2686,27 @@ export function TestResult({ scaleId }: TestResultProps) {
                     ))}
                   </div>
                 )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {kolbSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                学习风格报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  具体经验 {kolbSummary.ce} · 省思观察 {kolbSummary.ro} · 抽象概念 {kolbSummary.ac} · 主动实验 {kolbSummary.ae}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {kolbSummary.style}：{kolbSummary.note}
+                </div>
               </div>
             </CardContent>
           </Card>
