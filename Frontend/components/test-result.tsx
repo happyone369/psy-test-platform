@@ -118,6 +118,15 @@ export function TestResult({ scaleId }: TestResultProps) {
     levels: { e: string; n: string; p: string }
     validityNote?: string
   } | null>(null)
+  const [bsriSummary, setBsriSummary] = useState<{
+    masculinity: number
+    femininity: number
+    neutralPositive: number
+    neutralNegative: number
+    type: string
+    typeDescription: string
+    validityNote?: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -371,6 +380,94 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "60") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const numericOptions = (scaleQuestions.options || [])
+        .map((opt) => Number(opt.value))
+        .filter((value) => Number.isFinite(value))
+      if (numericOptions.length === 0) {
+        return null
+      }
+
+      let masculinity = 0
+      let femininity = 0
+      let neutralPositive = 0
+      let neutralNegative = 0
+      let maleCount = 0
+      let femaleCount = 0
+      let neutralPosCount = 0
+      let neutralNegCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+
+        if (question.dimension === "男性化特质") {
+          masculinity += numericValue
+          maleCount += 1
+        } else if (question.dimension === "女性化特质") {
+          femininity += numericValue
+          femaleCount += 1
+        } else if (question.dimension === "社会期望") {
+          if (question.id % 2 === 1) {
+            neutralPositive += numericValue
+            neutralPosCount += 1
+          } else {
+            neutralNegative += numericValue
+            neutralNegCount += 1
+          }
+        }
+      })
+
+      if (maleCount === 0 || femaleCount === 0) {
+        return null
+      }
+
+      const mAvg = masculinity / maleCount
+      const fAvg = femininity / femaleCount
+
+      let type = "未分化型"
+      if (mAvg >= 4 && fAvg >= 4) type = "双性化型"
+      else if (mAvg >= 4 && fAvg < 4) type = "性别刻板型"
+      else if (mAvg < 4 && fAvg >= 4) type = "交叉性别型"
+
+      const typeDescriptions: Record<string, string> = {
+        双性化型: "兼具理性与共情特质，能在任务与关系间取得平衡，适应性通常较强。",
+        性别刻板型: "一类特质显著强于另一类，优势突出但可能在弱项维度受限。",
+        交叉性别型: "特质组合与社会刻板印象相反，具有独特优势但可能遇到外界误读。",
+        未分化型: "两类特质均偏低，建议通过练习决策与共情能力来提升适应性。",
+      }
+
+      let validityNote = ""
+      if (neutralPosCount > 0 && neutralNegative > 0) {
+        if (neutralPositive < 35 || neutralNegative > 45) {
+          validityNote = "社会期望效验提示作答可能存在不真实倾向，结果参考性有限。"
+        }
+      }
+
+      setBsriSummary({
+        masculinity: Number(mAvg.toFixed(2)),
+        femininity: Number(fAvg.toFixed(2)),
+        neutralPositive,
+        neutralNegative,
+        type,
+        typeDescription: typeDescriptions[type] || "",
+        validityNote: validityNote || undefined,
+      })
+
+      return [
+        { name: "男性化特质", score: Number(mAvg.toFixed(2)), maxScore: 7, level: "normal", description: `平均分 ${mAvg.toFixed(2)}` },
+        { name: "女性化特质", score: Number(fAvg.toFixed(2)), maxScore: 7, level: "normal", description: `平均分 ${fAvg.toFixed(2)}` },
+      ]
+    }
+
     if (scaleId === "挫折能力测试") {
       const questions = scaleQuestions.questions || []
       let totalScore = 0
@@ -548,6 +645,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMbtiType(null)
       setSdsSummary(null)
       setEpqSummary(null)
+      setBsriSummary(null)
       return
     }
 
@@ -592,6 +690,20 @@ export function TestResult({ scaleId }: TestResultProps) {
         }
         setMbtiType(null)
         setSdsSummary(null)
+        setBsriSummary(null)
+      } else if (scaleId === "60") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setBsriSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -604,6 +716,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMbtiType(null)
         setSdsSummary(null)
         setEpqSummary(null)
+        setBsriSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -612,6 +725,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMbtiType(null)
       setSdsSummary(null)
       setEpqSummary(null)
+      setBsriSummary(null)
     }
   }, [scaleId, scale])
 
@@ -842,6 +956,32 @@ export function TestResult({ scaleId }: TestResultProps) {
                 {epqSummary.validityNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
                     {epqSummary.validityNote}
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {bsriSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
+                贝姆心理性别报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  男性化 {bsriSummary.masculinity}｜女性化 {bsriSummary.femininity}｜类型：{bsriSummary.type}
+                </p>
+                {bsriSummary.typeDescription && (
+                  <p className="text-sm leading-relaxed text-muted-foreground">{bsriSummary.typeDescription}</p>
+                )}
+                {bsriSummary.validityNote && (
+                  <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
+                    {bsriSummary.validityNote}
                   </div>
                 )}
               </div>
