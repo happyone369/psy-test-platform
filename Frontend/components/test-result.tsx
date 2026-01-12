@@ -184,6 +184,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     totalAvg: number
     note: string
   } | null>(null)
+  const [temperamentSummary, setTemperamentSummary] = useState<{
+    dominant: string
+    secondary?: string
+    scores: { name: string; score: number }[]
+    note: string
+    norms: { name: string; male: string; female: string }[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -2107,6 +2114,96 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-15") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const scores = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        return { name: dim.name, score: sum }
+      })
+      const sorted = [...scores].sort((a, b) => b.score - a.score)
+      const dominant = sorted[0]?.name || "多血质"
+      const secondary = sorted[1]?.name
+      const notes: Record<string, string> = {
+        胆汁质: "行动力强、反应快，但情绪易急躁，建议学会情绪调节。",
+        多血质: "活泼外向、适应力强，但注意提升持续专注与自律。",
+        粘液质: "沉稳可靠、耐性强，但可尝试更灵活与主动表达。",
+        抑郁质: "细腻敏感、思考深入，但需关注情绪压力与自我支持。",
+      }
+      const normTable: Record<string, { male: number[][]; female: number[][] }> = {
+        胆汁质: {
+          male: [[15, 40], [41, 47], [48, 54], [55, 61], [62, 75]],
+          female: [[15, 41], [42, 47], [48, 54], [55, 60], [61, 75]],
+        },
+        多血质: {
+          male: [[15, 37], [38, 44], [45, 52], [53, 59], [60, 75]],
+          female: [[15, 37], [38, 44], [45, 52], [53, 59], [60, 75]],
+        },
+        粘液质: {
+          male: [[15, 42], [43, 48], [49, 55], [56, 61], [62, 75]],
+          female: [[15, 41], [42, 47], [48, 54], [55, 60], [61, 75]],
+        },
+        抑郁质: {
+          male: [[15, 43], [44, 49], [50, 56], [57, 62], [63, 75]],
+          female: [[15, 44], [45, 50], [51, 56], [57, 62], [63, 75]],
+        },
+      }
+      const normLabels = ["很不明显", "比较不明显", "中等", "比较明显", "很明显"]
+      const getLevel = (type: string, score: number, gender: "male" | "female") => {
+        const ranges = normTable[type]?.[gender] || []
+        for (let i = 0; i < ranges.length; i += 1) {
+          const [min, max] = ranges[i]
+          if (score >= min && score <= max) {
+            return normLabels[i]
+          }
+        }
+        return "未知"
+      }
+      const norms = scores.map((item) => ({
+        name: item.name,
+        male: getLevel(item.name, item.score, "male"),
+        female: getLevel(item.name, item.score, "female"),
+      }))
+
+      setTemperamentSummary({
+        dominant,
+        secondary,
+        scores,
+        note: notes[dominant] || "气质类型分布较均衡，可结合日常体验理解优势。",
+        norms,
+      })
+
+      return scores.map((item) => ({
+        name: item.name,
+        score: item.score,
+        maxScore: 75,
+        level: "normal" as const,
+        description: `得分 ${item.score}/75`,
+      }))
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2541,6 +2638,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setLoveStyleSummary(null)
       setPartnerSummary(null)
       setTimeMgmtSummary(null)
+      setTemperamentSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2574,6 +2672,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setLoveStyleSummary(null)
       setPartnerSummary(null)
       setTimeMgmtSummary(null)
+      setTemperamentSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2956,6 +3055,32 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "scale-15") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setTemperamentSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setTimeMgmtSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -3094,6 +3219,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setLoveStyleSummary(null)
       setPartnerSummary(null)
       setTimeMgmtSummary(null)
+      setTemperamentSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -3476,6 +3602,42 @@ export function TestResult({ scaleId }: TestResultProps) {
                 )}
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {timeMgmtSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {temperamentSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
+                气质类型摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  主导类型：{temperamentSummary.dominant}
+                  {temperamentSummary.secondary ? `｜次高：${temperamentSummary.secondary}` : ""}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {temperamentSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {temperamentSummary.scores.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/75
+                    </p>
+                  ))}
+                </div>
+                <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
+                  {temperamentSummary.norms.map((item) => (
+                    <p key={item.name}>
+                      {item.name} 常模：男 {item.male}｜女 {item.female}
+                    </p>
+                  ))}
                 </div>
               </div>
             </CardContent>

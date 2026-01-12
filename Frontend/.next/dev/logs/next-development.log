@@ -1865,3 +1865,29 @@ https://react.dev/link/hydration-mismatch
 [02:51:05.350] Server  LOG      ✓ Compiled in 55ms
 [02:51:29.379] Server  LOG      ✓ Compiled in 80ms
 [02:51:48.142] Server  LOG      ✓ Compiled in 80ms
+[02:53:37.552] Server  LOG      ✓ Compiled in 54ms
+[02:53:56.828] Server  LOG      ✓ Compiled in 80ms
+[02:53:56.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:53:56.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:54:31.531] Server  LOG      ✓ Compiled in 86ms
+[02:54:42.370] Server  LOG      ✓ Compiled in 79ms
+[02:55:00.600] Server  LOG      ✓ Compiled in 62ms
+[02:55:14.526] Server  LOG      ✓ Compiled in 58ms
+[02:55:35.242] Server  LOG      ✓ Compiled in 81ms
+[02:55:35.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:55:35.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:56:24.259] Server  LOG      ✓ Compiled in 58ms
+[02:56:55.832] Server  LOG      ✓ Compiled in 78ms
+[02:57:11.152] Server  LOG      ✓ Compiled in 78ms
