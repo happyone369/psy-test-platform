@@ -136,7 +136,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
           </div>
           <CardContent className="p-6 md:p-8">
             <h2 className="mb-6 text-lg font-medium text-foreground md:text-xl">
-              {currentQuestion.id}. {currentQuestion.text}
+              第 {currentIndex + 1} 题：{currentQuestion.text}
             </h2>
 
             {/* MBTI 特殊选项格式 */}
@@ -292,7 +292,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                         : "bg-secondary text-muted-foreground hover:bg-secondary/80"
                   }`}
                 >
-                  {q.id}
+                  {index + 1}
                 </button>
               ))}
             </div>

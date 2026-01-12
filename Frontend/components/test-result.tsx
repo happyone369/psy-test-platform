@@ -140,6 +140,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     counts: Record<string, number>
     description: string
   } | null>(null)
+  const [tcmSummary, setTcmSummary] = useState<{
+    mainType: string
+    mainNote: string
+    strong: string[]
+    tendencies: string[]
+    scores: { name: string; score: number }[]
+    advice: string[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -567,6 +575,191 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "tcm_constitution") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const numericOptions = (scaleQuestions.options || [])
+        .map((opt) => Number(opt.value))
+        .filter((value) => Number.isFinite(value))
+      if (numericOptions.length === 0) {
+        return null
+      }
+
+      const minValue = Math.min(...numericOptions)
+      const maxValue = Math.max(...numericOptions)
+      const dimensionMap = new Map<string, number[]>()
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+
+        const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(adjustedValue)
+      })
+
+      const transformScores = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        if (values.length === 0) {
+          return { name: dim.name, score: 0 }
+        }
+        const raw = values.reduce((sum, value) => sum + value, 0)
+        const transform = ((raw - values.length) / (values.length * 4)) * 100
+        return { name: dim.name, score: Number(transform.toFixed(1)) }
+      })
+
+      const scoreMap = new Map(transformScores.map((item) => [item.name, item.score]))
+      const pingheScore = scoreMap.get("平和质") || 0
+      const biasedScores = transformScores.filter((item) => item.name !== "平和质")
+      const strong = biasedScores.filter((item) => item.score >= 40).map((item) => item.name)
+      const tendencies = biasedScores.filter((item) => item.score >= 30 && item.score < 40).map((item) => item.name)
+
+      let mainType = "平和质"
+      let mainNote = "整体体质较均衡，适应力较好，建议保持规律作息与适度运动。"
+
+      if (pingheScore >= 60 && strong.length === 0 && tendencies.length === 0) {
+        mainType = "平和质"
+        mainNote = "整体体质较均衡，适应力较好，建议保持规律作息与适度运动。"
+      } else if (pingheScore >= 60 && strong.length === 0) {
+        mainType = "基本是平和质"
+        mainNote = "整体偏平和，但仍存在轻度偏颇倾向，建议关注相关体质调养。"
+      } else if (strong.length > 0) {
+        const top = strong
+          .map((name) => ({ name, score: scoreMap.get(name) || 0 }))
+          .sort((a, b) => b.score - a.score)[0]
+        if (top) {
+          mainType = top.name
+        }
+      } else {
+        const top = biasedScores.sort((a, b) => b.score - a.score)[0]
+        if (top) {
+          mainType = top.name
+        }
+      }
+
+      const typeNotes: Record<string, string> = {
+        平和质: "整体较为均衡，适应力较好，建议保持规律作息与适度运动。",
+        气虚质: "易疲乏、气短或免疫力偏弱，建议规律作息与温和锻炼。",
+        阳虚质: "畏寒、四肢发凉倾向明显，注意保暖与温阳饮食。",
+        阴虚质: "内热、口干或便秘倾向，建议养阴润燥、避免熬夜。",
+        痰湿质: "体内湿痰偏重，易困乏或体形偏胖，建议清淡饮食。",
+        湿热质: "易口苦、油腻感或痘痘，建议清淡少辛、适度排汗。",
+        血瘀质: "面色晦暗或易疼痛，建议促进血液循环与适量运动。",
+        气郁质: "情绪易郁结、焦虑或叹气，建议情绪疏导与放松。",
+        特禀质: "过敏或先天敏感倾向，注意规避过敏原与增强体质。",
+        基本是平和质: "整体偏平和，但仍存在轻度偏颇倾向，建议关注相关体质调养。",
+      }
+
+      const typeAdvice: Record<string, string[]> = {
+        平和质: [
+          "保持规律作息，避免长期熬夜或过度劳累。",
+          "维持均衡饮食与适度运动，避免大起大落的生活节奏。",
+        ],
+        气虚质: [
+          "作息规律、保证睡眠，避免过劳与情绪内耗。",
+          "饮食以温补健脾为主，少食生冷。",
+          "运动以慢走、太极、瑜伽等温和活动为主。",
+        ],
+        阳虚质: [
+          "注意保暖，避免久处空调或湿冷环境。",
+          "饮食偏温阳（如姜、葱、羊肉等），少食寒凉。",
+          "适度运动出微汗，有助于阳气升发。",
+        ],
+        阴虚质: [
+          "减少熬夜与高强度消耗，保证充足睡眠。",
+          "饮食以滋阴润燥为主，少辛辣油炸。",
+          "保持情绪平稳，避免过度焦虑和烦躁。",
+        ],
+        痰湿质: [
+          "饮食清淡少甜腻，控制精制糖与油炸。",
+          "规律运动促进代谢，避免久坐不动。",
+          "保持环境通风干燥，减少潮湿刺激。",
+        ],
+        湿热质: [
+          "少辛辣油腻，减少烧烤与重口味。",
+          "多补水并适度出汗，帮助湿热代谢。",
+          "规律作息，避免长期熬夜导致内热。",
+        ],
+        血瘀质: [
+          "避免久坐久站，适度运动促进循环。",
+          "注意保暖，避免寒凉导致血行不畅。",
+          "饮食可适量加入活血食材（如山楂、黑木耳）。",
+        ],
+        气郁质: [
+          "保持规律作息与情绪疏导，适当倾诉与放松。",
+          "增加户外活动或呼吸放松练习。",
+          "饮食清淡，避免长期情绪压抑。",
+        ],
+        特禀质: [
+          "尽量避开已知过敏原与刺激环境。",
+          "增强体质与免疫力，避免过度劳累。",
+          "饮食清淡，少食易诱发过敏的食物。",
+        ],
+        基本是平和质: [
+          "维持规律作息与适度运动。",
+          "关注倾向体质的饮食与生活细节。",
+        ],
+      }
+
+      if (typeNotes[mainType]) {
+        mainNote = typeNotes[mainType]
+      }
+
+      const adviceTargets = strong.length > 0 ? strong : tendencies
+      const advice = (adviceTargets.length > 0 ? adviceTargets : [mainType])
+        .flatMap((name) => typeAdvice[name] || [])
+        .filter(Boolean)
+      const uniqueAdvice = Array.from(new Set(advice)).slice(0, 4)
+
+      setTcmSummary({
+        mainType,
+        mainNote,
+        strong,
+        tendencies,
+        scores: transformScores,
+        advice: uniqueAdvice,
+      })
+
+      return transformScores.map((item) => {
+        if (item.name === "平和质") {
+          return {
+            name: item.name,
+            score: item.score,
+            maxScore: 100,
+            level: "normal" as const,
+            description: `转化分 ${item.score}`,
+          }
+        }
+        let level: DimensionResult["level"] = "low"
+        let label = "未偏颇"
+        if (item.score >= 60) {
+          level = "severe"
+          label = "明显偏颇"
+        } else if (item.score >= 40) {
+          level = "moderate"
+          label = "偏颇"
+        } else if (item.score >= 30) {
+          level = "mild"
+          label = "倾向"
+        }
+        return {
+          name: item.name,
+          score: item.score,
+          maxScore: 100,
+          level,
+          description: `${label}（转化分 ${item.score}）`,
+        }
+      })
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -781,6 +974,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setBsriSummary(null)
       setDarkTriadSummary(null)
       setAnimalSummary(null)
+      setTcmSummary(null)
       return
     }
 
@@ -801,6 +995,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           setSdsSummary(null)
           setEpqSummary(null)
         }
+        setTcmSummary(null)
       } else if (scaleId === "sds-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -813,6 +1008,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         }
         setMbtiType(null)
         setEpqSummary(null)
+        setTcmSummary(null)
       } else if (scaleId === "word-_-_epq") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -826,6 +1022,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMbtiType(null)
         setSdsSummary(null)
         setBsriSummary(null)
+        setTcmSummary(null)
       } else if (scaleId === "60") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -840,6 +1037,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setSdsSummary(null)
         setEpqSummary(null)
         setDarkTriadSummary(null)
+        setTcmSummary(null)
       } else if (scaleId === "60-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -855,6 +1053,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setBsriSummary(null)
         setAnimalSummary(null)
+        setTcmSummary(null)
       } else if (scaleId === "animal_plasticity_fun") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -870,6 +1069,23 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setBsriSummary(null)
         setDarkTriadSummary(null)
+        setTcmSummary(null)
+      } else if (scaleId === "tcm_constitution") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setTcmSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -885,6 +1101,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setBsriSummary(null)
         setDarkTriadSummary(null)
         setAnimalSummary(null)
+        setTcmSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -896,6 +1113,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setBsriSummary(null)
       setDarkTriadSummary(null)
       setAnimalSummary(null)
+      setTcmSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1196,6 +1414,40 @@ export function TestResult({ scaleId }: TestResultProps) {
                   你的风格倾向：{animalSummary.type}
                 </p>
                 <p className="text-sm leading-relaxed text-muted-foreground">{animalSummary.description}</p>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {tcmSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                中医体质报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">主导体质：{tcmSummary.mainType}</p>
+                <p className="text-sm leading-relaxed text-muted-foreground">{tcmSummary.mainNote}</p>
+                {tcmSummary.strong.length > 0 && (
+                  <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                    偏颇体质：{tcmSummary.strong.join("、")}
+                  </div>
+                )}
+                {tcmSummary.tendencies.length > 0 && (
+                  <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                    倾向体质：{tcmSummary.tendencies.join("、")}
+                  </div>
+                )}
+                {tcmSummary.advice.length > 0 && (
+                  <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">
+                    {tcmSummary.advice.map((item, index) => (
+                      <p key={`${item}-${index}`}>{item}</p>
+                    ))}
+                  </div>
+                )}
               </div>
             </CardContent>
           </Card>

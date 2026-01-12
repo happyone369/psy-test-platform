@@ -736,8 +736,9 @@ function TestPage({ scale, questionsData }) {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                                     className: "mb-6 text-lg font-medium text-foreground md:text-xl",
                                     children: [
-                                        currentQuestion.id,
-                                        ". ",
+                                        "第 ",
+                                        currentIndex + 1,
+                                        " 题：",
                                         currentQuestion.text
                                     ]
                                 }, void 0, true, {
@@ -1044,7 +1045,7 @@ function TestPage({ scale, questionsData }) {
                                 children: questions.map((q, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                         onClick: ()=>setCurrentIndex(index),
                                         className: `flex h-9 w-9 items-center justify-center rounded-lg text-sm font-medium transition-all ${currentIndex === index ? "bg-primary text-primary-foreground" : answers[q.id] !== undefined ? "bg-accent text-accent-foreground" : "bg-secondary text-muted-foreground hover:bg-secondary/80"}`,
-                                        children: q.id
+                                        children: index + 1
                                     }, q.id, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-page.tsx",
                                         lineNumber: 284,

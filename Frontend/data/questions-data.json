@@ -4913,364 +4913,370 @@
     ]
   },
   "tcm_constitution": {
-    "instruction": "根据近一年体验选择1-5分，按各体质维度计算转化分并判定体质类型。",
+    "instruction": "如果你常怕冷、疲乏或情绪起伏，这份测验能帮你识别体质倾向。\n测验目的：评估九种中医体质分型，定位失衡方向。\n行动指引：请以近一年整体状态作答，凭第一反应选择。",
     "options": [
       {
         "value": 1,
-        "label": "完全不符合"
+        "label": "没有（根本不）"
       },
       {
         "value": 2,
-        "label": "比较不符合"
+        "label": "很少（有一点）"
       },
       {
         "value": 3,
-        "label": "一般"
+        "label": "有时（有些）"
       },
       {
         "value": 4,
-        "label": "比较符合"
+        "label": "经常（相当）"
       },
       {
         "value": 5,
-        "label": "非常符合"
+        "label": "总是（非常）"
       }
     ],
     "questions": [
       {
         "id": "yangxu_1",
         "text": "您手脚发凉吗？",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yangxu_2",
         "text": "您胃脘部、背部或腰膝部怕冷吗？",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yangxu_3",
         "text": "您感到怕冷、衣服比别人穿得多吗？",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yangxu_4",
         "text": "您比一般人不了寒冷（冬天的寒冷，夏天的冷空调、电扇等。",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yangxu_5",
         "text": "您比别人容易患感冒吗？",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yangxu_6",
         "text": "您吃（喝）凉的东西会感到不舒服或者怕吃（喝）凉东西吗？",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yangxu_7",
         "text": "你受凉或吃（喝）凉的东西后，容易腹泻（拉肚子）吗？",
-        "dimension": "综合评估"
+        "dimension": "阳虚质"
       },
       {
         "id": "yinxu_1",
         "text": "您感到手脚心发热吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_2",
         "text": "您感觉身体、脸上发热吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_3",
         "text": "您皮肤或口唇干吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_4",
         "text": "您口唇的颜色比一般人红吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_5",
         "text": "您容易便秘或大便干燥吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_6",
         "text": "您面部两潮红或偏红吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_7",
         "text": "您感到眼睛干涩吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "yinxu_8",
         "text": "您活动量稍大就容易出虚汗吗？",
-        "dimension": "综合评估"
+        "dimension": "阴虚质"
       },
       {
         "id": "qixu_1",
         "text": "你容易疲乏吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_2",
         "text": "您容易气短（呼吸短促，接不上气吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_3",
         "text": "您容易心慌吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_4",
         "text": "您容易头晕或站起时晕眩吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_5",
         "text": "您比别人容易患感冒吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_6",
         "text": "您喜欢安静、懒得说话吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_7",
         "text": "您说话声音无力吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "qixu_8",
         "text": "您活动量就容易出虚汗吗？",
-        "dimension": "综合评估"
+        "dimension": "气虚质"
       },
       {
         "id": "tanshi_1",
         "text": "您感到胸闷或腹部胀满吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_2",
         "text": "您感到身体学生不轻松或不爽快吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_3",
         "text": "您腹部肥满松软吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_4",
         "text": "您有额部油脂分泌多的现象吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_5",
         "text": "您上眼睑比别人肿（仍轻微隆起的现象）吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_6",
         "text": "您嘴里有黏黏的感觉吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_7",
         "text": "您平时痰多，特别是咽喉部总感到有痰堵着吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "tanshi_8",
         "text": "您舌苔厚腻或有舌苔厚厚的感觉吗？",
-        "dimension": "综合评估"
+        "dimension": "痰湿质"
       },
       {
         "id": "shire_1",
         "text": "您面部或鼻部有油腻感或者油亮发光吗？",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "shire_2",
         "text": "你容易生痤疮或疮疖吗？",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "shire_3",
         "text": "您感到口苦或嘴里有异味吗？",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "shire_4",
         "text": "您大使黏滞不爽、有解不尽的感觉吗？",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "shire_5",
         "text": "您小便时尿道有发热感、尿色浓（深）吗？",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "shire_6",
         "text": "您带下色黄（白带颜色发黄）吗？（限女性回答）",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "shire_7",
         "text": "您的阴囊部位潮湿吗？",
-        "dimension": "综合评估"
+        "dimension": "湿热质"
       },
       {
         "id": "xueyu_1",
         "text": "您的皮肤在不知不觉中会出现青紫瘀斑（皮下出血）吗？",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "xueyu_2",
         "text": "您两颧部有细微红丝吗？",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "xueyu_3",
         "text": "您身体上有哪里疼痛吗？",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "xueyu_4",
         "text": "您面色晦黯或容易出现褐斑吗？",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "xueyu_5",
         "text": "您容易有黑眼圈吗？",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "xueyu_6",
         "text": "您容易忘事（健忘）吗",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "xueyu_7",
         "text": "您口唇颜色偏黯吗？",
-        "dimension": "综合评估"
+        "dimension": "血瘀质"
       },
       {
         "id": "tebing_1",
         "text": "您没有感冒时也会打喷嚏吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "tebing_2",
         "text": "您没有感冒时也会鼻塞、流鼻涕吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "tebing_3",
         "text": "您有因季节变化、温度变化或异味等原因而咳喘的现象吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "tebing_4",
         "text": "您容易过敏（对药物、食物、气味、花粉或在季节交替、气候变化时）吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "tebing_5",
         "text": "您的皮肤容易起荨麻疹（风团、风疹块、风疙瘩）吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "tebing_6",
         "text": "您的因过敏出现过紫癜（紫红色瘀点、瘀斑）吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "tebing_7",
         "text": "您的皮肤一抓就红，并出现抓痕吗？",
-        "dimension": "综合评估"
+        "dimension": "特禀质"
       },
       {
         "id": "qiyu_1",
         "text": "您感到闷闷不乐吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "qiyu_2",
         "text": "您容易精神紧张、焦虑不安吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "qiyu_3",
         "text": "您多愁善感、感情脆弱吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "qiyu_4",
         "text": "您容易感到害怕或受到惊吓吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "qiyu_5",
         "text": "您胁肋部或乳房腹痛吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "qiyu_6",
         "text": "您无缘无故叹气吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "qiyu_7",
         "text": "您咽喉部有异物感，且吐之不出、咽之不下吗？",
-        "dimension": "综合评估"
+        "dimension": "气郁质"
       },
       {
         "id": "pinghe_1",
         "text": "您精力充沛吗？",
-        "dimension": "综合评估"
+        "dimension": "平和质"
       },
       {
         "id": "pinghe_2",
-        "text": "您容易疲乏吗？*",
-        "dimension": "综合评估"
+        "text": "您容易疲乏吗？",
+        "dimension": "平和质",
+        "reverse": true
       },
       {
         "id": "pinghe_3",
-        "text": "您说话声音无力吗？*",
-        "dimension": "综合评估"
+        "text": "您说话声音无力吗？",
+        "dimension": "平和质",
+        "reverse": true
       },
       {
         "id": "pinghe_4",
-        "text": "您感到闷闷不乐吗？*",
-        "dimension": "综合评估"
+        "text": "您感到闷闷不乐吗？",
+        "dimension": "平和质",
+        "reverse": true
       },
       {
         "id": "pinghe_5",
-        "text": "您比一般 人耐受不了寒冷（冬天的寒冷，夏天的冷空调、电扇）吗？*",
-        "dimension": "综合评估"
+        "text": "您比一般 人耐受不了寒冷（冬天的寒冷，夏天的冷空调、电扇）吗？",
+        "dimension": "平和质",
+        "reverse": true
       },
       {
         "id": "pinghe_6",
         "text": "您能适应外界自然和社会环境的变化吗？",
-        "dimension": "综合评估"
+        "dimension": "平和质"
       },
       {
         "id": "pinghe_7",
-        "text": "您容易失眠吗？*",
-        "dimension": "综合评估"
+        "text": "您容易失眠吗？",
+        "dimension": "平和质",
+        "reverse": true
       },
       {
         "id": "pinghe_8",
-        "text": "您容易忘事（健忘）吗？*",
-        "dimension": "综合评估"
+        "text": "您容易忘事（健忘）吗？",
+        "dimension": "平和质",
+        "reverse": true
       }
     ]
   },
