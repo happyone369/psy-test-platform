@@ -4323,6 +4323,47 @@ export function TestResult({ scaleId }: TestResultProps) {
   const normalizedAverageScore = maxScoreDisplay > 0 ? (averageScore / maxScoreDisplay) * 5 : averageScore
   const positiveCount = dimensionResults.filter((d) => d.score >= 2).length
   const severeCount = dimensionResults.filter((d) => d.level === "severe" || d.level === "moderate").length
+  const dimensionAnnotationMap: Record<string, string> = {
+    家庭氛围与父母关系: "反映家庭互动氛围与亲密度，对情绪安全感有直接影响。",
+    父母教养方式与言语对待: "反映教养方式与语言对待对自我评价与压力感的影响。",
+    身体与行为对待: "反映身体层面的对待方式及其对安全感与防御的影响。",
+    隐私与边界侵犯: "反映边界感与隐私被尊重的程度，影响自我保护与信任感。",
+    情感忽视与责任强加: "反映情感支持缺失与责任过度，易带来内疚与过度承担。",
+    个人成长与人际影响: "反映原生经验对自我成长、人际信任与关系模式的影响。",
+    原生家庭烙印: "反映早期家庭经验对关系模式与信任感的持续影响。",
+    自我价值感: "反映自我评价与自我肯定程度，对自信与行动力有影响。",
+    边界建立与维护: "反映设定界限与表达需求的能力，影响关系质量。",
+    情绪调节与表达: "反映情绪觉察与表达能力，影响压力应对与冲突处理。",
+    社会支持与求助: "反映向外寻求支持的意愿与能力，影响恢复速度。",
+    情绪感知: "反映对自身情绪的识别与觉察能力。",
+    自我情绪管理: "反映对情绪的调节与稳定能力。",
+    他人情绪管理: "反映理解他人情绪与给予支持的能力。",
+    情绪运用与表达: "反映将情绪转化为行动与有效表达的能力。",
+  }
+  const getDimensionAnnotation = (result: DimensionResult) => {
+    if (dimensionAnnotationMap[result.name]) {
+      return dimensionAnnotationMap[result.name]
+    }
+    const name = result.name
+    const keywordRules: Array<{ match: RegExp; note: string }> = [
+      { match: /综合评估|总评|总体|整体/i, note: "反映整体状态水平，用于判断当前总体趋势与风险。" },
+      { match: /情绪|情感/i, note: "反映情绪体验与稳定性，影响压力应对与日常功能。" },
+      { match: /认知|思维|注意|记忆|学习/i, note: "反映认知加工与学习效率，影响专注与任务完成质量。" },
+      { match: /人际|社交|沟通|关系/i, note: "反映人际互动与沟通质量，影响支持系统与关系稳定性。" },
+      { match: /睡眠|作息/i, note: "反映睡眠与作息质量，影响恢复力与情绪稳定。" },
+      { match: /焦虑|压力|紧张/i, note: "反映焦虑与压力水平，影响身心反应与表现。" },
+      { match: /抑郁|低落|悲观/i, note: "反映低落情绪与动力水平，影响兴趣与行动力。" },
+      { match: /行为|行动|执行|习惯/i, note: "反映行为执行与习惯强度，影响目标达成与自控。" },
+      { match: /自我|价值|自尊/i, note: "反映自我评价与价值感，影响自信与决策能力。" },
+      { match: /动机|兴趣|目标/i, note: "反映动机与兴趣取向，影响学习与选择方向。" },
+      { match: /身体|生理|躯体/i, note: "反映躯体反应强度，可能与压力或情绪相关。" },
+    ]
+    const matched = keywordRules.find((rule) => rule.match.test(name))
+    if (matched) {
+      return matched.note
+    }
+    return `该维度用于观察「${name}」相关表现，帮助理解当前状态差异与调整方向。`
+  }
   const hasHighRisk =
     severeCount > 0 ||
     (examAnxietySummary && /(中度|重度)/.test(examAnxietySummary.level)) ||
@@ -5757,6 +5798,7 @@ export function TestResult({ scaleId }: TestResultProps) {
                     }
                   />
                   <p className="text-sm text-muted-foreground">{result.description}</p>
+                  <p className="mt-1 text-xs text-muted-foreground">{getDimensionAnnotation(result)}</p>
                 </div>
               )
             })}
