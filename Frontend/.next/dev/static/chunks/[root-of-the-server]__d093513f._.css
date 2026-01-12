@@ -3041,6 +3041,10 @@
     transition-delay: .4s;
   }
 
+  .delay-450 {
+    transition-delay: .45s;
+  }
+
   .delay-600 {
     transition-delay: .6s;
   }
@@ -3107,6 +3111,11 @@
   .delay-400 {
     --tw-animation-delay: calc(400 * 1ms);
     animation-delay: .4s;
+  }
+
+  .delay-450 {
+    --tw-animation-delay: calc(450 * 1ms);
+    animation-delay: .45s;
   }
 
   .delay-600 {

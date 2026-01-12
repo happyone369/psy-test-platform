@@ -4980,6 +4980,57 @@ function TestResult({ scaleId }) {
     const normalizedAverageScore = maxScoreDisplay > 0 ? averageScore / maxScoreDisplay * 5 : averageScore;
     const positiveCount = dimensionResults.filter((d)=>d.score >= 2).length;
     const severeCount = dimensionResults.filter((d)=>d.level === "severe" || d.level === "moderate").length;
+    const clinicalAdviceSections = [
+        {
+            title: "即时风险提示",
+            items: [
+                severeCount > 0 ? "当前存在需要重点关注的维度，若影响到学习、工作或日常功能，请尽快寻求专业支持。" : "若出现持续痛苦、睡眠明显受损或功能下降，建议尽早寻求专业支持。",
+                "如出现自伤意念、极端绝望或无法自控情绪，请立即联系身边可信任的人或专业机构。"
+            ]
+        },
+        {
+            title: "生活作息与身心调节",
+            items: [
+                "保持规律作息，固定睡眠与起床时间，减少熬夜。",
+                "每周进行 3-5 次中等强度运动，帮助释放压力。"
+            ]
+        },
+        {
+            title: "情绪调节与压力管理",
+            items: [
+                "使用深呼吸、正念或渐进性肌肉放松减轻紧张。",
+                "记录触发压力的情境，找到可控的应对方式。"
+            ]
+        },
+        {
+            title: "认知与行为调整",
+            items: [
+                "将目标拆分成可执行的小步骤，降低挫败感。",
+                "练习用更客观的视角看待结果，减少灾难化想法。"
+            ]
+        },
+        {
+            title: "人际与支持系统",
+            items: [
+                "与家人、朋友或老师保持沟通，避免长期独自承受压力。",
+                "建立稳定支持名单，必要时及时求助。"
+            ]
+        },
+        {
+            title: "追踪与再测",
+            items: [
+                "建议每 4-8 周进行一次复测，观察变化趋势。",
+                "可记录睡眠、情绪波动与压力事件作为对照。"
+            ]
+        },
+        {
+            title: "专业咨询指引",
+            items: [
+                "如果困扰持续 2-4 周仍未改善，可考虑心理咨询或医学评估。",
+                "本测评不替代临床诊断，建议结合专业意见综合判断。"
+            ]
+        }
+    ];
     // 获取整体评级
     const getOverallRating = ()=>{
         if (dimensionResults.length === 0) {
@@ -5137,7 +5188,7 @@ function TestResult({ scaleId }) {
                                     }
                                 }, void 0, false, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 4455,
+                                    lineNumber: 4502,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5146,18 +5197,18 @@ function TestResult({ scaleId }) {
                                         className: "h-12 w-12 text-accent-foreground"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4460,
+                                        lineNumber: 4507,
                                         columnNumber: 15
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 4459,
+                                    lineNumber: 4506,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4454,
+                            lineNumber: 4501,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -5165,7 +5216,7 @@ function TestResult({ scaleId }) {
                             children: "测评完成"
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4463,
+                            lineNumber: 4510,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5177,7 +5228,7 @@ function TestResult({ scaleId }) {
                             ]
                         }, void 0, true, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4464,
+                            lineNumber: 4511,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5190,14 +5241,14 @@ function TestResult({ scaleId }) {
                                             className: "h-4 w-4"
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 4467,
+                                            lineNumber: 4514,
                                             columnNumber: 15
                                         }, this),
                                         new Date().toLocaleDateString("zh-CN")
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 4466,
+                                    lineNumber: 4513,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -5207,7 +5258,7 @@ function TestResult({ scaleId }) {
                                             className: "h-4 w-4"
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 4471,
+                                            lineNumber: 4518,
                                             columnNumber: 15
                                         }, this),
                                         scale.total_items,
@@ -5215,7 +5266,7 @@ function TestResult({ scaleId }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 4470,
+                                    lineNumber: 4517,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$badge$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Badge"], {
@@ -5224,7 +5275,7 @@ function TestResult({ scaleId }) {
                                     children: resultSource === "computed" ? "根据作答计算" : "示例结果"
                                 }, void 0, false, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 4474,
+                                    lineNumber: 4521,
                                     columnNumber: 13
                                 }, this),
                                 mbtiType && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$badge$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Badge"], {
@@ -5236,19 +5287,19 @@ function TestResult({ scaleId }) {
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 4478,
+                                    lineNumber: 4525,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4465,
+                            lineNumber: 4512,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4451,
+                    lineNumber: 4498,
                     columnNumber: 9
                 }, this),
                 mbtiProfile && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5262,19 +5313,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4489,
+                                        lineNumber: 4536,
                                         columnNumber: 17
                                     }, this),
                                     "MBTI 类型解读"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4488,
+                                lineNumber: 4535,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4487,
+                            lineNumber: 4534,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5290,7 +5341,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4495,
+                                        lineNumber: 4542,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5298,24 +5349,24 @@ function TestResult({ scaleId }) {
                                         children: mbtiProfile.summary
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4498,
+                                        lineNumber: 4545,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4494,
+                                lineNumber: 4541,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4493,
+                            lineNumber: 4540,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4486,
+                    lineNumber: 4533,
                     columnNumber: 11
                 }, this),
                 discSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5329,19 +5380,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4508,
+                                        lineNumber: 4555,
                                         columnNumber: 17
                                     }, this),
                                     "DISC 报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4507,
+                                lineNumber: 4554,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4506,
+                            lineNumber: 4553,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5357,7 +5408,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4514,
+                                        lineNumber: 4561,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5374,7 +5425,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4518,
+                                        lineNumber: 4565,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5382,24 +5433,24 @@ function TestResult({ scaleId }) {
                                         children: discSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4521,
+                                        lineNumber: 4568,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4513,
+                                lineNumber: 4560,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4512,
+                            lineNumber: 4559,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4505,
+                    lineNumber: 4552,
                     columnNumber: 11
                 }, this),
                 neixaoSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5413,19 +5464,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4533,
+                                        lineNumber: 4580,
                                         columnNumber: 17
                                     }, this),
                                     "内耗量表摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4532,
+                                lineNumber: 4579,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4531,
+                            lineNumber: 4578,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5442,7 +5493,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4539,
+                                        lineNumber: 4586,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5450,7 +5501,7 @@ function TestResult({ scaleId }) {
                                         children: neixaoSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4542,
+                                        lineNumber: 4589,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5465,29 +5516,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4547,
+                                                lineNumber: 4594,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4545,
+                                        lineNumber: 4592,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4538,
+                                lineNumber: 4585,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4537,
+                            lineNumber: 4584,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4530,
+                    lineNumber: 4577,
                     columnNumber: 11
                 }, this),
                 studyHabitSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5501,19 +5552,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4561,
+                                        lineNumber: 4608,
                                         columnNumber: 17
                                     }, this),
                                     "学习习惯摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4560,
+                                lineNumber: 4607,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4559,
+                            lineNumber: 4606,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5530,7 +5581,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4567,
+                                        lineNumber: 4614,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5538,7 +5589,7 @@ function TestResult({ scaleId }) {
                                         children: "分级区间：≥27 非常好，22–26 较好，16–21 一般，≤15 需改进"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4570,
+                                        lineNumber: 4617,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5546,24 +5597,24 @@ function TestResult({ scaleId }) {
                                         children: studyHabitSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4571,
+                                        lineNumber: 4618,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4566,
+                                lineNumber: 4613,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4565,
+                            lineNumber: 4612,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4558,
+                    lineNumber: 4605,
                     columnNumber: 11
                 }, this),
                 resilienceSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5577,19 +5628,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4583,
+                                        lineNumber: 4630,
                                         columnNumber: 17
                                     }, this),
                                     "抗挫能力摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4582,
+                                lineNumber: 4629,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4581,
+                            lineNumber: 4628,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5606,7 +5657,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4589,
+                                        lineNumber: 4636,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5614,7 +5665,7 @@ function TestResult({ scaleId }) {
                                         children: "分级区间：≥19 强，9–18 一般，≤8 弱"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4592,
+                                        lineNumber: 4639,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5622,24 +5673,24 @@ function TestResult({ scaleId }) {
                                         children: resilienceSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4593,
+                                        lineNumber: 4640,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4588,
+                                lineNumber: 4635,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4587,
+                            lineNumber: 4634,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4580,
+                    lineNumber: 4627,
                     columnNumber: 11
                 }, this),
                 examAnxietySummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5653,19 +5704,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4605,
+                                        lineNumber: 4652,
                                         columnNumber: 17
                                     }, this),
                                     "考试焦虑摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4604,
+                                lineNumber: 4651,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4603,
+                            lineNumber: 4650,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5682,7 +5733,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4611,
+                                        lineNumber: 4658,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5690,7 +5741,7 @@ function TestResult({ scaleId }) {
                                         children: "分级区间：0–12 镇定，25–49 轻度，50–74 中度，75–99 重度"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4614,
+                                        lineNumber: 4661,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5698,24 +5749,24 @@ function TestResult({ scaleId }) {
                                         children: examAnxietySummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4615,
+                                        lineNumber: 4662,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4610,
+                                lineNumber: 4657,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4609,
+                            lineNumber: 4656,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4602,
+                    lineNumber: 4649,
                     columnNumber: 11
                 }, this),
                 eqSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5729,19 +5780,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4627,
+                                        lineNumber: 4674,
                                         columnNumber: 17
                                     }, this),
                                     "情商量表摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4626,
+                                lineNumber: 4673,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4625,
+                            lineNumber: 4672,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5758,7 +5809,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4633,
+                                        lineNumber: 4680,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5766,7 +5817,7 @@ function TestResult({ scaleId }) {
                                         children: "分级区间：0–89 低，90–124 一般，125–144 高，145+ 极高"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4636,
+                                        lineNumber: 4683,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -5774,7 +5825,7 @@ function TestResult({ scaleId }) {
                                         children: "反向题：第5、28、33题（反向计分）"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4637,
+                                        lineNumber: 4684,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5782,7 +5833,7 @@ function TestResult({ scaleId }) {
                                         children: eqSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4638,
+                                        lineNumber: 4685,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5799,29 +5850,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4643,
+                                                lineNumber: 4690,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4641,
+                                        lineNumber: 4688,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4632,
+                                lineNumber: 4679,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4631,
+                            lineNumber: 4678,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4624,
+                    lineNumber: 4671,
                     columnNumber: 11
                 }, this),
                 mentalSelfSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5835,19 +5886,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4657,
+                                        lineNumber: 4704,
                                         columnNumber: 17
                                     }, this),
                                     "心理健康自测摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4656,
+                                lineNumber: 4703,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4655,
+                            lineNumber: 4702,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5866,7 +5917,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4663,
+                                        lineNumber: 4710,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5875,29 +5926,29 @@ function TestResult({ scaleId }) {
                                                 children: note
                                             }, `${note}-${index}`, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4668,
+                                                lineNumber: 4715,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4666,
+                                        lineNumber: 4713,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4662,
+                                lineNumber: 4709,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4661,
+                            lineNumber: 4708,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4654,
+                    lineNumber: 4701,
                     columnNumber: 11
                 }, this),
                 loveStyleSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5911,19 +5962,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4680,
+                                        lineNumber: 4727,
                                         columnNumber: 17
                                     }, this),
                                     "爱情类型摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4679,
+                                lineNumber: 4726,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4678,
+                            lineNumber: 4725,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -5939,7 +5990,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4686,
+                                        lineNumber: 4733,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5947,7 +5998,7 @@ function TestResult({ scaleId }) {
                                         children: loveStyleSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4690,
+                                        lineNumber: 4737,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -5961,29 +6012,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4695,
+                                                lineNumber: 4742,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4693,
+                                        lineNumber: 4740,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4685,
+                                lineNumber: 4732,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4684,
+                            lineNumber: 4731,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4677,
+                    lineNumber: 4724,
                     columnNumber: 11
                 }, this),
                 partnerSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -5997,19 +6048,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4709,
+                                        lineNumber: 4756,
                                         columnNumber: 17
                                     }, this),
                                     "恋爱伴侣画像摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4708,
+                                lineNumber: 4755,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4707,
+                            lineNumber: 4754,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6029,7 +6080,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4715,
+                                        lineNumber: 4762,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6042,7 +6093,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4718,
+                                        lineNumber: 4765,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6050,7 +6101,7 @@ function TestResult({ scaleId }) {
                                         children: partnerSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4721,
+                                        lineNumber: 4768,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6063,7 +6114,7 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4725,
+                                                lineNumber: 4772,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6073,30 +6124,30 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4726,
+                                                lineNumber: 4773,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4724,
+                                        lineNumber: 4771,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4714,
+                                lineNumber: 4761,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4713,
+                            lineNumber: 4760,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4706,
+                    lineNumber: 4753,
                     columnNumber: 11
                 }, this),
                 timeMgmtSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6110,19 +6161,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4737,
+                                        lineNumber: 4784,
                                         columnNumber: 17
                                     }, this),
                                     "时间管理倾向摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4736,
+                                lineNumber: 4783,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4735,
+                            lineNumber: 4782,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6137,7 +6188,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4743,
+                                        lineNumber: 4790,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6152,7 +6203,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4746,
+                                        lineNumber: 4793,
                                         columnNumber: 17
                                     }, this),
                                     timeMgmtSummary.subScores.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6165,12 +6216,12 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4752,
+                                                lineNumber: 4799,
                                                 columnNumber: 23
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4750,
+                                        lineNumber: 4797,
                                         columnNumber: 19
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6178,24 +6229,24 @@ function TestResult({ scaleId }) {
                                         children: timeMgmtSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4758,
+                                        lineNumber: 4805,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4742,
+                                lineNumber: 4789,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4741,
+                            lineNumber: 4788,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4734,
+                    lineNumber: 4781,
                     columnNumber: 11
                 }, this),
                 temperamentSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6209,19 +6260,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4770,
+                                        lineNumber: 4817,
                                         columnNumber: 17
                                     }, this),
                                     "气质类型摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4769,
+                                lineNumber: 4816,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4768,
+                            lineNumber: 4815,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6237,7 +6288,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4776,
+                                        lineNumber: 4823,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6245,7 +6296,7 @@ function TestResult({ scaleId }) {
                                         children: temperamentSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4780,
+                                        lineNumber: 4827,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6259,12 +6310,12 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4785,
+                                                lineNumber: 4832,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4783,
+                                        lineNumber: 4830,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6279,29 +6330,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4792,
+                                                lineNumber: 4839,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4790,
+                                        lineNumber: 4837,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4775,
+                                lineNumber: 4822,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4774,
+                            lineNumber: 4821,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4767,
+                    lineNumber: 4814,
                     columnNumber: 11
                 }, this),
                 hollandSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6315,19 +6366,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4806,
+                                        lineNumber: 4853,
                                         columnNumber: 17
                                     }, this),
                                     "霍兰德兴趣摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4805,
+                                lineNumber: 4852,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4804,
+                            lineNumber: 4851,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6342,7 +6393,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4812,
+                                        lineNumber: 4859,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6354,7 +6405,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4815,
+                                        lineNumber: 4862,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6362,7 +6413,7 @@ function TestResult({ scaleId }) {
                                         children: hollandSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4819,
+                                        lineNumber: 4866,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6376,12 +6427,12 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4824,
+                                                lineNumber: 4871,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4822,
+                                        lineNumber: 4869,
                                         columnNumber: 17
                                     }, this),
                                     hollandSummary.majors.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6393,29 +6444,29 @@ function TestResult({ scaleId }) {
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 4831,
+                                            lineNumber: 4878,
                                             columnNumber: 21
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4830,
+                                        lineNumber: 4877,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4811,
+                                lineNumber: 4858,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4810,
+                            lineNumber: 4857,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4803,
+                    lineNumber: 4850,
                     columnNumber: 11
                 }, this),
                 subjectInterestSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6429,19 +6480,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4843,
+                                        lineNumber: 4890,
                                         columnNumber: 17
                                     }, this),
                                     "学科兴趣摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4842,
+                                lineNumber: 4889,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4841,
+                            lineNumber: 4888,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6453,7 +6504,7 @@ function TestResult({ scaleId }) {
                                         children: subjectInterestSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4849,
+                                        lineNumber: 4896,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6464,7 +6515,7 @@ function TestResult({ scaleId }) {
                                                 children: "兴趣较高学科"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4853,
+                                                lineNumber: 4900,
                                                 columnNumber: 19
                                             }, this),
                                             subjectInterestSummary.top.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6478,13 +6529,13 @@ function TestResult({ scaleId }) {
                                                     ]
                                                 }, item.name, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 4855,
+                                                    lineNumber: 4902,
                                                     columnNumber: 21
                                                 }, this))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4852,
+                                        lineNumber: 4899,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6495,7 +6546,7 @@ function TestResult({ scaleId }) {
                                                 children: "兴趣较低学科"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4861,
+                                                lineNumber: 4908,
                                                 columnNumber: 19
                                             }, this),
                                             subjectInterestSummary.bottom.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6509,30 +6560,30 @@ function TestResult({ scaleId }) {
                                                     ]
                                                 }, item.name, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 4863,
+                                                    lineNumber: 4910,
                                                     columnNumber: 21
                                                 }, this))
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4860,
+                                        lineNumber: 4907,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4848,
+                                lineNumber: 4895,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4847,
+                            lineNumber: 4894,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4840,
+                    lineNumber: 4887,
                     columnNumber: 11
                 }, this),
                 familyOriginSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6546,19 +6597,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4877,
+                                        lineNumber: 4924,
                                         columnNumber: 17
                                     }, this),
                                     "原生家庭影响摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4876,
+                                lineNumber: 4923,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4875,
+                            lineNumber: 4922,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6578,7 +6629,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4883,
+                                        lineNumber: 4930,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6586,7 +6637,7 @@ function TestResult({ scaleId }) {
                                         children: familyOriginSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4886,
+                                        lineNumber: 4933,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6602,29 +6653,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4891,
+                                                lineNumber: 4938,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4889,
+                                        lineNumber: 4936,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4882,
+                                lineNumber: 4929,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4881,
+                            lineNumber: 4928,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4874,
+                    lineNumber: 4921,
                     columnNumber: 11
                 }, this),
                 srlSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6638,19 +6689,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4905,
+                                        lineNumber: 4952,
                                         columnNumber: 17
                                     }, this),
                                     "性压抑测评摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4904,
+                                lineNumber: 4951,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4903,
+                            lineNumber: 4950,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6672,7 +6723,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4911,
+                                        lineNumber: 4958,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6680,7 +6731,7 @@ function TestResult({ scaleId }) {
                                         children: srlSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4914,
+                                        lineNumber: 4961,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6698,29 +6749,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4919,
+                                                lineNumber: 4966,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4917,
+                                        lineNumber: 4964,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4910,
+                                lineNumber: 4957,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4909,
+                            lineNumber: 4956,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4902,
+                    lineNumber: 4949,
                     columnNumber: 11
                 }, this),
                 vulnerabilitySummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6734,19 +6785,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4933,
+                                        lineNumber: 4980,
                                         columnNumber: 17
                                     }, this),
                                     "人际脆弱性摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4932,
+                                lineNumber: 4979,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4931,
+                            lineNumber: 4978,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6767,7 +6818,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4939,
+                                        lineNumber: 4986,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6775,7 +6826,7 @@ function TestResult({ scaleId }) {
                                         children: vulnerabilitySummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4943,
+                                        lineNumber: 4990,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6793,29 +6844,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4948,
+                                                lineNumber: 4995,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4946,
+                                        lineNumber: 4993,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4938,
+                                lineNumber: 4985,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4937,
+                            lineNumber: 4984,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4930,
+                    lineNumber: 4977,
                     columnNumber: 11
                 }, this),
                 sdsSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6829,19 +6880,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4962,
+                                        lineNumber: 5009,
                                         columnNumber: 17
                                     }, this),
                                     "SDS 报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4961,
+                                lineNumber: 5008,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4960,
+                            lineNumber: 5007,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6858,7 +6909,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4968,
+                                        lineNumber: 5015,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6866,7 +6917,7 @@ function TestResult({ scaleId }) {
                                         children: sdsSummary.description
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4971,
+                                        lineNumber: 5018,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6878,7 +6929,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4972,
+                                        lineNumber: 5019,
                                         columnNumber: 17
                                     }, this),
                                     sdsSummary.riskNote && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6889,7 +6940,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4974,
+                                        lineNumber: 5021,
                                         columnNumber: 19
                                     }, this),
                                     sdsSummary.dimensionNotes && sdsSummary.dimensionNotes.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6902,29 +6953,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 4981,
+                                                lineNumber: 5028,
                                                 columnNumber: 23
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4979,
+                                        lineNumber: 5026,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4967,
+                                lineNumber: 5014,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4966,
+                            lineNumber: 5013,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4959,
+                    lineNumber: 5006,
                     columnNumber: 11
                 }, this),
                 epqSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -6938,19 +6989,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 4994,
+                                        lineNumber: 5041,
                                         columnNumber: 17
                                     }, this),
                                     "EPQ 报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4993,
+                                lineNumber: 5040,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4992,
+                            lineNumber: 5039,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -6971,7 +7022,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5000,
+                                        lineNumber: 5047,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -6986,7 +7037,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5003,
+                                        lineNumber: 5050,
                                         columnNumber: 17
                                     }, this),
                                     epqSummary.notes.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -6995,12 +7046,12 @@ function TestResult({ scaleId }) {
                                                 children: note
                                             }, `${note}-${index}`, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5009,
+                                                lineNumber: 5056,
                                                 columnNumber: 23
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5007,
+                                        lineNumber: 5054,
                                         columnNumber: 19
                                     }, this),
                                     epqSummary.validityNote && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7008,24 +7059,24 @@ function TestResult({ scaleId }) {
                                         children: epqSummary.validityNote
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5014,
+                                        lineNumber: 5061,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 4999,
+                                lineNumber: 5046,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 4998,
+                            lineNumber: 5045,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 4991,
+                    lineNumber: 5038,
                     columnNumber: 11
                 }, this),
                 bsriSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7039,19 +7090,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5027,
+                                        lineNumber: 5074,
                                         columnNumber: 17
                                     }, this),
                                     "贝姆心理性别报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5026,
+                                lineNumber: 5073,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5025,
+                            lineNumber: 5072,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7070,7 +7121,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5033,
+                                        lineNumber: 5080,
                                         columnNumber: 17
                                     }, this),
                                     bsriSummary.typeDescription && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7078,7 +7129,7 @@ function TestResult({ scaleId }) {
                                         children: bsriSummary.typeDescription
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5037,
+                                        lineNumber: 5084,
                                         columnNumber: 19
                                     }, this),
                                     bsriSummary.validityNote && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7086,24 +7137,24 @@ function TestResult({ scaleId }) {
                                         children: bsriSummary.validityNote
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5040,
+                                        lineNumber: 5087,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5032,
+                                lineNumber: 5079,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5031,
+                            lineNumber: 5078,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5024,
+                    lineNumber: 5071,
                     columnNumber: 11
                 }, this),
                 darkTriadSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7117,19 +7168,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5053,
+                                        lineNumber: 5100,
                                         columnNumber: 17
                                     }, this),
                                     "黑暗三角报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5052,
+                                lineNumber: 5099,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5051,
+                            lineNumber: 5098,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7146,7 +7197,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5059,
+                                        lineNumber: 5106,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7155,29 +7206,29 @@ function TestResult({ scaleId }) {
                                                 children: note
                                             }, `${note}-${index}`, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5064,
+                                                lineNumber: 5111,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5062,
+                                        lineNumber: 5109,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5058,
+                                lineNumber: 5105,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5057,
+                            lineNumber: 5104,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5050,
+                    lineNumber: 5097,
                     columnNumber: 11
                 }, this),
                 animalSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7191,19 +7242,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5076,
+                                        lineNumber: 5123,
                                         columnNumber: 17
                                     }, this),
                                     "动物塑性测评摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5075,
+                                lineNumber: 5122,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5074,
+                            lineNumber: 5121,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7218,7 +7269,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5082,
+                                        lineNumber: 5129,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7226,24 +7277,24 @@ function TestResult({ scaleId }) {
                                         children: animalSummary.description
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5085,
+                                        lineNumber: 5132,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5081,
+                                lineNumber: 5128,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5080,
+                            lineNumber: 5127,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5073,
+                    lineNumber: 5120,
                     columnNumber: 11
                 }, this),
                 tcmSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7257,19 +7308,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5095,
+                                        lineNumber: 5142,
                                         columnNumber: 17
                                     }, this),
                                     "中医体质报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5094,
+                                lineNumber: 5141,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5093,
+                            lineNumber: 5140,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7284,7 +7335,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5101,
+                                        lineNumber: 5148,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7292,7 +7343,7 @@ function TestResult({ scaleId }) {
                                         children: tcmSummary.mainNote
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5102,
+                                        lineNumber: 5149,
                                         columnNumber: 17
                                     }, this),
                                     tcmSummary.strong.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7303,7 +7354,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5104,
+                                        lineNumber: 5151,
                                         columnNumber: 19
                                     }, this),
                                     tcmSummary.tendencies.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7314,7 +7365,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5109,
+                                        lineNumber: 5156,
                                         columnNumber: 19
                                     }, this),
                                     tcmSummary.advice.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7323,29 +7374,29 @@ function TestResult({ scaleId }) {
                                                 children: item
                                             }, `${item}-${index}`, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5116,
+                                                lineNumber: 5163,
                                                 columnNumber: 23
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5114,
+                                        lineNumber: 5161,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5100,
+                                lineNumber: 5147,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5099,
+                            lineNumber: 5146,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5092,
+                    lineNumber: 5139,
                     columnNumber: 11
                 }, this),
                 yaleSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7359,19 +7410,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5129,
+                                        lineNumber: 5176,
                                         columnNumber: 17
                                     }, this),
                                     "Y-BOCS 报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5128,
+                                lineNumber: 5175,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5127,
+                            lineNumber: 5174,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7390,7 +7441,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5135,
+                                        lineNumber: 5182,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7403,7 +7454,7 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5139,
+                                                lineNumber: 5186,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7413,13 +7464,13 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5140,
+                                                lineNumber: 5187,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5138,
+                                        lineNumber: 5185,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7431,24 +7482,24 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5142,
+                                        lineNumber: 5189,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5134,
+                                lineNumber: 5181,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5133,
+                            lineNumber: 5180,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5126,
+                    lineNumber: 5173,
                     columnNumber: 11
                 }, this),
                 msmtSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7462,19 +7513,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5154,
+                                        lineNumber: 5201,
                                         columnNumber: 17
                                     }, this),
                                     "MSMT 报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5153,
+                                lineNumber: 5200,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5152,
+                            lineNumber: 5199,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7491,7 +7542,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5160,
+                                        lineNumber: 5207,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7499,7 +7550,7 @@ function TestResult({ scaleId }) {
                                         children: msmtSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5163,
+                                        lineNumber: 5210,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7514,29 +7565,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5168,
+                                                lineNumber: 5215,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5166,
+                                        lineNumber: 5213,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5159,
+                                lineNumber: 5206,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5158,
+                            lineNumber: 5205,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5151,
+                    lineNumber: 5198,
                     columnNumber: 11
                 }, this),
                 mhsSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7550,19 +7601,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5182,
+                                        lineNumber: 5229,
                                         columnNumber: 17
                                     }, this),
                                     "儿少心理健康报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5181,
+                                lineNumber: 5228,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5180,
+                            lineNumber: 5227,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7577,7 +7628,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5188,
+                                        lineNumber: 5235,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7585,7 +7636,7 @@ function TestResult({ scaleId }) {
                                         children: mhsSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5191,
+                                        lineNumber: 5238,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7600,29 +7651,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5196,
+                                                lineNumber: 5243,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5194,
+                                        lineNumber: 5241,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5187,
+                                lineNumber: 5234,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5186,
+                            lineNumber: 5233,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5179,
+                    lineNumber: 5226,
                     columnNumber: 11
                 }, this),
                 collegeMhsSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7636,19 +7687,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5210,
+                                        lineNumber: 5257,
                                         columnNumber: 17
                                     }, this),
                                     "大学生心理健康报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5209,
+                                lineNumber: 5256,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5208,
+                            lineNumber: 5255,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -7667,7 +7718,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5216,
+                                        lineNumber: 5263,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -7675,7 +7726,7 @@ function TestResult({ scaleId }) {
                                         children: "分级依据：心理症状指数（3X）"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5219,
+                                        lineNumber: 5266,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7683,7 +7734,7 @@ function TestResult({ scaleId }) {
                                         children: collegeMhsSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5220,
+                                        lineNumber: 5267,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -7697,29 +7748,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5225,
+                                                lineNumber: 5272,
                                                 columnNumber: 21
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5223,
+                                        lineNumber: 5270,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5215,
+                                lineNumber: 5262,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5214,
+                            lineNumber: 5261,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5207,
+                    lineNumber: 5254,
                     columnNumber: 11
                 }, this),
                 aqSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -7733,157 +7784,10 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5240,
-                                        columnNumber: 17
-                                    }, this),
-                                    "逆商（AQ）报告摘要"
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5239,
-                                columnNumber: 15
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5238,
-                            columnNumber: 13
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex flex-col gap-2",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-sm text-muted-foreground",
-                                        children: [
-                                            "总分 ",
-                                            aqSummary.total,
-                                            " · ",
-                                            aqSummary.level
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5246,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800",
-                                        children: aqSummary.note
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5249,
-                                        columnNumber: 17
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5245,
-                                columnNumber: 15
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5244,
-                            columnNumber: 13
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5237,
-                    columnNumber: 11
-                }, this),
-                mhrspSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
-                    className: "card-shadow border-0 bg-card",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardHeader"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardTitle"], {
-                                className: "flex items-center gap-2 text-lg font-medium text-foreground",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$brain$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Brain$3e$__["Brain"], {
-                                        className: "h-5 w-5 text-[var(--primary-text)]"
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5261,
-                                        columnNumber: 17
-                                    }, this),
-                                    "小学生心理健康评定报告摘要"
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5260,
-                                columnNumber: 15
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5259,
-                            columnNumber: 13
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex flex-col gap-2",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-sm text-muted-foreground",
-                                        children: [
-                                            "总分 ",
-                                            mhrspSummary.total,
-                                            " · 高分维度 ",
-                                            mhrspSummary.issues.length
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5267,
-                                        columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800",
-                                        children: mhrspSummary.note
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5270,
-                                        columnNumber: 17
-                                    }, this),
-                                    mhrspSummary.issues.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700",
-                                        children: [
-                                            "需要关注：",
-                                            mhrspSummary.issues.join("、")
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5274,
-                                        columnNumber: 19
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5266,
-                                columnNumber: 15
-                            }, this)
-                        }, void 0, false, {
-                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5265,
-                            columnNumber: 13
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5258,
-                    columnNumber: 11
-                }, this),
-                lpasSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
-                    className: "card-shadow border-0 bg-card",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardHeader"], {
-                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardTitle"], {
-                                className: "flex items-center gap-2 text-lg font-medium text-foreground",
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$heart$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Heart$3e$__["Heart"], {
-                                        className: "h-5 w-5 text-[var(--primary-text)]"
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
                                         lineNumber: 5287,
                                         columnNumber: 17
                                     }, this),
-                                    "恋爱占有欲报告摘要"
+                                    "逆商（AQ）报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
@@ -7903,63 +7807,22 @@ function TestResult({ scaleId }) {
                                         className: "text-sm text-muted-foreground",
                                         children: [
                                             "总分 ",
-                                            lpasSummary.total,
+                                            aqSummary.total,
                                             " · ",
-                                            lpasSummary.level,
-                                            " · ",
-                                            lpasSummary.type
+                                            aqSummary.level
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
                                         lineNumber: 5293,
                                         columnNumber: 17
                                     }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "text-sm text-muted-foreground",
-                                        children: [
-                                            "C ",
-                                            lpasSummary.control,
-                                            " · J ",
-                                            lpasSummary.jealousy,
-                                            " · D ",
-                                            lpasSummary.dependency,
-                                            " · I ",
-                                            lpasSummary.insecurity
-                                        ]
-                                    }, void 0, true, {
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800",
+                                        children: aqSummary.note
+                                    }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
                                         lineNumber: 5296,
                                         columnNumber: 17
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800",
-                                        children: lpasSummary.note
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5299,
-                                        columnNumber: 17
-                                    }, this),
-                                    lpasSummary.advice && lpasSummary.advice.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700",
-                                        children: lpasSummary.advice.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                children: item
-                                            }, `${item}-${index}`, false, {
-                                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5305,
-                                                columnNumber: 23
-                                            }, this))
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5303,
-                                        columnNumber: 19
-                                    }, this),
-                                    lpasSummary.validityNote && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700",
-                                        children: lpasSummary.validityNote
-                                    }, void 0, false, {
-                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5310,
-                                        columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
@@ -7978,6 +7841,194 @@ function TestResult({ scaleId }) {
                     lineNumber: 5284,
                     columnNumber: 11
                 }, this),
+                mhrspSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
+                    className: "card-shadow border-0 bg-card",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardHeader"], {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardTitle"], {
+                                className: "flex items-center gap-2 text-lg font-medium text-foreground",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$brain$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Brain$3e$__["Brain"], {
+                                        className: "h-5 w-5 text-[var(--primary-text)]"
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5308,
+                                        columnNumber: 17
+                                    }, this),
+                                    "小学生心理健康评定报告摘要"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                lineNumber: 5307,
+                                columnNumber: 15
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                            lineNumber: 5306,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-col gap-2",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "text-sm text-muted-foreground",
+                                        children: [
+                                            "总分 ",
+                                            mhrspSummary.total,
+                                            " · 高分维度 ",
+                                            mhrspSummary.issues.length
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5314,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800",
+                                        children: mhrspSummary.note
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5317,
+                                        columnNumber: 17
+                                    }, this),
+                                    mhrspSummary.issues.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700",
+                                        children: [
+                                            "需要关注：",
+                                            mhrspSummary.issues.join("、")
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5321,
+                                        columnNumber: 19
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                lineNumber: 5313,
+                                columnNumber: 15
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                            lineNumber: 5312,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                    lineNumber: 5305,
+                    columnNumber: 11
+                }, this),
+                lpasSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
+                    className: "card-shadow border-0 bg-card",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardHeader"], {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardTitle"], {
+                                className: "flex items-center gap-2 text-lg font-medium text-foreground",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$heart$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Heart$3e$__["Heart"], {
+                                        className: "h-5 w-5 text-[var(--primary-text)]"
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5334,
+                                        columnNumber: 17
+                                    }, this),
+                                    "恋爱占有欲报告摘要"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                lineNumber: 5333,
+                                columnNumber: 15
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                            lineNumber: 5332,
+                            columnNumber: 13
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "flex flex-col gap-2",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "text-sm text-muted-foreground",
+                                        children: [
+                                            "总分 ",
+                                            lpasSummary.total,
+                                            " · ",
+                                            lpasSummary.level,
+                                            " · ",
+                                            lpasSummary.type
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5340,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                        className: "text-sm text-muted-foreground",
+                                        children: [
+                                            "C ",
+                                            lpasSummary.control,
+                                            " · J ",
+                                            lpasSummary.jealousy,
+                                            " · D ",
+                                            lpasSummary.dependency,
+                                            " · I ",
+                                            lpasSummary.insecurity
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5343,
+                                        columnNumber: 17
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800",
+                                        children: lpasSummary.note
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5346,
+                                        columnNumber: 17
+                                    }, this),
+                                    lpasSummary.advice && lpasSummary.advice.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700",
+                                        children: lpasSummary.advice.map((item, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                children: item
+                                            }, `${item}-${index}`, false, {
+                                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                                lineNumber: 5352,
+                                                columnNumber: 23
+                                            }, this))
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5350,
+                                        columnNumber: 19
+                                    }, this),
+                                    lpasSummary.validityNote && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700",
+                                        children: lpasSummary.validityNote
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5357,
+                                        columnNumber: 19
+                                    }, this)
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                lineNumber: 5339,
+                                columnNumber: 15
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                            lineNumber: 5338,
+                            columnNumber: 13
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                    lineNumber: 5331,
+                    columnNumber: 11
+                }, this),
                 hamdSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
                     className: "card-shadow border-0 bg-card",
                     children: [
@@ -7989,19 +8040,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5323,
+                                        lineNumber: 5370,
                                         columnNumber: 17
                                     }, this),
                                     "汉密尔顿抑郁量表摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5322,
+                                lineNumber: 5369,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5321,
+                            lineNumber: 5368,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8018,7 +8069,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5329,
+                                        lineNumber: 5376,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8026,7 +8077,7 @@ function TestResult({ scaleId }) {
                                         children: hamdSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5332,
+                                        lineNumber: 5379,
                                         columnNumber: 17
                                     }, this),
                                     hamdSummary.naNote && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8034,24 +8085,24 @@ function TestResult({ scaleId }) {
                                         children: hamdSummary.naNote
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5336,
+                                        lineNumber: 5383,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5328,
+                                lineNumber: 5375,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5327,
+                            lineNumber: 5374,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5320,
+                    lineNumber: 5367,
                     columnNumber: 11
                 }, this),
                 hamaSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8065,19 +8116,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5349,
+                                        lineNumber: 5396,
                                         columnNumber: 17
                                     }, this),
                                     "汉密尔顿焦虑量表摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5348,
+                                lineNumber: 5395,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5347,
+                            lineNumber: 5394,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8094,7 +8145,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5355,
+                                        lineNumber: 5402,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8107,7 +8158,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5358,
+                                        lineNumber: 5405,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8115,24 +8166,24 @@ function TestResult({ scaleId }) {
                                         children: hamaSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5361,
+                                        lineNumber: 5408,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5354,
+                                lineNumber: 5401,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5353,
+                            lineNumber: 5400,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5346,
+                    lineNumber: 5393,
                     columnNumber: 11
                 }, this),
                 wangSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8146,19 +8197,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5373,
+                                        lineNumber: 5420,
                                         columnNumber: 17
                                     }, this),
                                     "王极盛心理健康量表摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5372,
+                                lineNumber: 5419,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5371,
+                            lineNumber: 5418,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8175,7 +8226,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5379,
+                                        lineNumber: 5426,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8183,7 +8234,7 @@ function TestResult({ scaleId }) {
                                         children: wangSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5382,
+                                        lineNumber: 5429,
                                         columnNumber: 17
                                     }, this),
                                     wangSummary.highlights.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8197,29 +8248,29 @@ function TestResult({ scaleId }) {
                                                 ]
                                             }, item.name, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5388,
+                                                lineNumber: 5435,
                                                 columnNumber: 23
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5386,
+                                        lineNumber: 5433,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5378,
+                                lineNumber: 5425,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5377,
+                            lineNumber: 5424,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5370,
+                    lineNumber: 5417,
                     columnNumber: 11
                 }, this),
                 kolbSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8233,19 +8284,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5403,
+                                        lineNumber: 5450,
                                         columnNumber: 17
                                     }, this),
                                     "学习风格报告摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5402,
+                                lineNumber: 5449,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5401,
+                            lineNumber: 5448,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8266,7 +8317,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5409,
+                                        lineNumber: 5456,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8278,24 +8329,24 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5412,
+                                        lineNumber: 5459,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5408,
+                                lineNumber: 5455,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5407,
+                            lineNumber: 5454,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5400,
+                    lineNumber: 5447,
                     columnNumber: 11
                 }, this),
                 aisSummary && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8309,19 +8360,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5424,
+                                        lineNumber: 5471,
                                         columnNumber: 17
                                     }, this),
                                     "阿森斯失眠量表摘要"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5423,
+                                lineNumber: 5470,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5422,
+                            lineNumber: 5469,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8338,7 +8389,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5430,
+                                        lineNumber: 5477,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8351,7 +8402,7 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5433,
+                                        lineNumber: 5480,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8359,24 +8410,24 @@ function TestResult({ scaleId }) {
                                         children: aisSummary.note
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5436,
+                                        lineNumber: 5483,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5429,
+                                lineNumber: 5476,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5428,
+                            lineNumber: 5475,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5421,
+                    lineNumber: 5468,
                     columnNumber: 11
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -8395,20 +8446,20 @@ function TestResult({ scaleId }) {
                                                 children: "综合评级"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5451,
+                                                lineNumber: 5498,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$award$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Award$3e$__["Award"], {
                                                 className: `h-4 w-4 ${overallRating.color}`
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5452,
+                                                lineNumber: 5499,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5450,
+                                        lineNumber: 5497,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8416,7 +8467,7 @@ function TestResult({ scaleId }) {
                                         children: overallRating.label
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5454,
+                                        lineNumber: 5501,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8424,18 +8475,18 @@ function TestResult({ scaleId }) {
                                         children: "整体心理状态"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5455,
+                                        lineNumber: 5502,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5449,
+                                lineNumber: 5496,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5448,
+                            lineNumber: 5495,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8451,20 +8502,20 @@ function TestResult({ scaleId }) {
                                                 children: "平均分"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5462,
+                                                lineNumber: 5509,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$trending$2d$up$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__TrendingUp$3e$__["TrendingUp"], {
                                                 className: "h-4 w-4 text-[var(--primary-text)]"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5463,
+                                                lineNumber: 5510,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5461,
+                                        lineNumber: 5508,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8472,7 +8523,7 @@ function TestResult({ scaleId }) {
                                         children: averageScore.toFixed(2)
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5465,
+                                        lineNumber: 5512,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8483,18 +8534,18 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5466,
+                                        lineNumber: 5513,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5460,
+                                lineNumber: 5507,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5459,
+                            lineNumber: 5506,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8510,20 +8561,20 @@ function TestResult({ scaleId }) {
                                                 children: "阳性因子"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5473,
+                                                lineNumber: 5520,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$alert$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__AlertCircle$3e$__["AlertCircle"], {
                                                 className: "h-4 w-4 text-amber-500"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5474,
+                                                lineNumber: 5521,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5472,
+                                        lineNumber: 5519,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8531,7 +8582,7 @@ function TestResult({ scaleId }) {
                                         children: positiveCount
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5476,
+                                        lineNumber: 5523,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8543,18 +8594,18 @@ function TestResult({ scaleId }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5477,
+                                        lineNumber: 5524,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5471,
+                                lineNumber: 5518,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5470,
+                            lineNumber: 5517,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8570,20 +8621,20 @@ function TestResult({ scaleId }) {
                                                 children: "需关注"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5484,
+                                                lineNumber: 5531,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$shield$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Shield$3e$__["Shield"], {
                                                 className: "h-4 w-4 text-rose-500"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5485,
+                                                lineNumber: 5532,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5483,
+                                        lineNumber: 5530,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8591,7 +8642,7 @@ function TestResult({ scaleId }) {
                                         children: severeCount
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5487,
+                                        lineNumber: 5534,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8599,24 +8650,24 @@ function TestResult({ scaleId }) {
                                         children: "建议重点关注"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5488,
+                                        lineNumber: 5535,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5482,
+                                lineNumber: 5529,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5481,
+                            lineNumber: 5528,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5445,
+                    lineNumber: 5492,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8630,19 +8681,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5499,
+                                        lineNumber: 5546,
                                         columnNumber: 15
                                     }, this),
                                     "各维度评估结果"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5498,
+                                lineNumber: 5545,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5497,
+                            lineNumber: 5544,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8666,7 +8717,7 @@ function TestResult({ scaleId }) {
                                                             children: result.name
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5514,
+                                                            lineNumber: 5561,
                                                             columnNumber: 23
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$badge$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Badge"], {
@@ -8675,13 +8726,13 @@ function TestResult({ scaleId }) {
                                                             children: badgeConfig.label
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5515,
+                                                            lineNumber: 5562,
                                                             columnNumber: 23
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5513,
+                                                    lineNumber: 5560,
                                                     columnNumber: 21
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -8693,13 +8744,13 @@ function TestResult({ scaleId }) {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5519,
+                                                    lineNumber: 5566,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5512,
+                                            lineNumber: 5559,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$progress$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Progress"], {
@@ -8710,7 +8761,7 @@ function TestResult({ scaleId }) {
                                             }
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5523,
+                                            lineNumber: 5570,
                                             columnNumber: 19
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -8718,25 +8769,25 @@ function TestResult({ scaleId }) {
                                             children: result.description
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5532,
+                                            lineNumber: 5579,
                                             columnNumber: 19
                                         }, this)
                                     ]
                                 }, result.name, true, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 5507,
+                                    lineNumber: 5554,
                                     columnNumber: 17
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5503,
+                            lineNumber: 5550,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5494,
+                    lineNumber: 5541,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -8750,19 +8801,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5545,
+                                        lineNumber: 5592,
                                         columnNumber: 15
                                     }, this),
                                     "可视化分析"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5544,
+                                lineNumber: 5591,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5543,
+                            lineNumber: 5590,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -8772,7 +8823,7 @@ function TestResult({ scaleId }) {
                                     children: "当前结果全部为 0 分，图表会显示为零轴状态。"
                                 }, void 0, false, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 5551,
+                                    lineNumber: 5598,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Tabs"], {
@@ -8790,14 +8841,14 @@ function TestResult({ scaleId }) {
                                                             className: "mr-2 h-4 w-4"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5558,
+                                                            lineNumber: 5605,
                                                             columnNumber: 19
                                                         }, this),
                                                         "柱状图"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5557,
+                                                    lineNumber: 5604,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsTrigger"], {
@@ -8808,20 +8859,20 @@ function TestResult({ scaleId }) {
                                                             className: "mr-2 h-4 w-4"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5562,
+                                                            lineNumber: 5609,
                                                             columnNumber: 19
                                                         }, this),
                                                         "雷达图"
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5561,
+                                                    lineNumber: 5608,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5556,
+                                            lineNumber: 5603,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsContent"], {
@@ -8850,7 +8901,7 @@ function TestResult({ scaleId }) {
                                                                 height: 60
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5571,
+                                                                lineNumber: 5618,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$cartesian$2f$YAxis$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["YAxis"], {
@@ -8863,7 +8914,7 @@ function TestResult({ scaleId }) {
                                                                 }
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5572,
+                                                                lineNumber: 5619,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$component$2f$Tooltip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Tooltip"], {
@@ -8879,7 +8930,7 @@ function TestResult({ scaleId }) {
                                                                 labelFormatter: (label, payload)=>payload[0]?.payload?.fullName || label
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5573,
+                                                                lineNumber: 5620,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$cartesian$2f$Bar$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Bar"], {
@@ -8894,33 +8945,33 @@ function TestResult({ scaleId }) {
                                                                         fill: getLevelColor(entry.level)
                                                                     }, `cell-${index}`, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5584,
+                                                                        lineNumber: 5631,
                                                                         columnNumber: 27
                                                                     }, this))
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5582,
+                                                                lineNumber: 5629,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5570,
+                                                        lineNumber: 5617,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5569,
+                                                    lineNumber: 5616,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5568,
+                                                lineNumber: 5615,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5567,
+                                            lineNumber: 5614,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsContent"], {
@@ -8937,7 +8988,7 @@ function TestResult({ scaleId }) {
                                                                 stroke: "var(--border)"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5596,
+                                                                lineNumber: 5643,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$polar$2f$PolarAngleAxis$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PolarAngleAxis"], {
@@ -8947,7 +8998,7 @@ function TestResult({ scaleId }) {
                                                                 }
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5597,
+                                                                lineNumber: 5644,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$polar$2f$PolarRadiusAxis$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PolarRadiusAxis"], {
@@ -8961,7 +9012,7 @@ function TestResult({ scaleId }) {
                                                                 }
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5598,
+                                                                lineNumber: 5645,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$polar$2f$Radar$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Radar"], {
@@ -8972,7 +9023,7 @@ function TestResult({ scaleId }) {
                                                                 fillOpacity: 0.6
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5599,
+                                                                lineNumber: 5646,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$recharts$40$3$2e$6$2e$0_$40$types$2b$react$40$19$2e$2$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$2d$is$40$19$2e$2$2e$3_react$40$19$2e$2$2e$0_redux$40$5$2e$0$2e$1$2f$node_modules$2f$recharts$2f$es6$2f$component$2f$Tooltip$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Tooltip"], {
@@ -8987,46 +9038,46 @@ function TestResult({ scaleId }) {
                                                                     ]
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5606,
+                                                                lineNumber: 5653,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5595,
+                                                        lineNumber: 5642,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5594,
+                                                    lineNumber: 5641,
                                                     columnNumber: 19
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5593,
+                                                lineNumber: 5640,
                                                 columnNumber: 17
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5592,
+                                            lineNumber: 5639,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                    lineNumber: 5555,
+                                    lineNumber: 5602,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5549,
+                            lineNumber: 5596,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5540,
+                    lineNumber: 5587,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
@@ -9040,19 +9091,19 @@ function TestResult({ scaleId }) {
                                         className: "h-5 w-5 text-[var(--primary-text)]"
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5628,
+                                        lineNumber: 5675,
                                         columnNumber: 15
                                     }, this),
                                     "专业分析与建议"
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5627,
+                                lineNumber: 5674,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5626,
+                            lineNumber: 5673,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
@@ -9071,14 +9122,14 @@ function TestResult({ scaleId }) {
                                                         className: "mr-2 h-4 w-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5636,
+                                                        lineNumber: 5683,
                                                         columnNumber: 19
                                                     }, this),
                                                     "结果分析"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5635,
+                                                lineNumber: 5682,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsTrigger"], {
@@ -9089,14 +9140,14 @@ function TestResult({ scaleId }) {
                                                         className: "mr-2 h-4 w-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5640,
+                                                        lineNumber: 5687,
                                                         columnNumber: 19
                                                     }, this),
                                                     "调整建议"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5639,
+                                                lineNumber: 5686,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsTrigger"], {
@@ -9107,20 +9158,20 @@ function TestResult({ scaleId }) {
                                                         className: "mr-2 h-4 w-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5644,
+                                                        lineNumber: 5691,
                                                         columnNumber: 19
                                                     }, this),
                                                     "注意事项"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5643,
+                                                lineNumber: 5690,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5634,
+                                        lineNumber: 5681,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsContent"], {
@@ -9136,7 +9187,7 @@ function TestResult({ scaleId }) {
                                                             children: "整体评估"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5652,
+                                                            lineNumber: 5699,
                                                             columnNumber: 21
                                                         }, this),
                                                         scaleId === "40" && vulnerabilitySummary ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9154,7 +9205,7 @@ function TestResult({ scaleId }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5654,
+                                                            lineNumber: 5701,
                                                             columnNumber: 23
                                                         }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                             className: "text-muted-foreground leading-relaxed",
@@ -9177,13 +9228,13 @@ function TestResult({ scaleId }) {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5660,
+                                                            lineNumber: 5707,
                                                             columnNumber: 23
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5651,
+                                                    lineNumber: 5698,
                                                     columnNumber: 19
                                                 }, this),
                                                 severeCount > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9194,7 +9245,7 @@ function TestResult({ scaleId }) {
                                                             children: "重点关注维度"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5669,
+                                                            lineNumber: 5716,
                                                             columnNumber: 23
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -9206,7 +9257,7 @@ function TestResult({ scaleId }) {
                                                                             className: "h-4 w-4 shrink-0"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                            lineNumber: 5675,
+                                                                            lineNumber: 5722,
                                                                             columnNumber: 31
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -9219,35 +9270,35 @@ function TestResult({ scaleId }) {
                                                                             ]
                                                                         }, void 0, true, {
                                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                            lineNumber: 5676,
+                                                                            lineNumber: 5723,
                                                                             columnNumber: 31
                                                                         }, this)
                                                                     ]
                                                                 }, d.name, true, {
                                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                    lineNumber: 5674,
+                                                                    lineNumber: 5721,
                                                                     columnNumber: 29
                                                                 }, this))
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5670,
+                                                            lineNumber: 5717,
                                                             columnNumber: 23
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5668,
+                                                    lineNumber: 5715,
                                                     columnNumber: 21
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5650,
+                                            lineNumber: 5697,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5649,
+                                        lineNumber: 5696,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsContent"], {
@@ -9264,7 +9315,7 @@ function TestResult({ scaleId }) {
                                                                 className: "mt-0.5 h-5 w-5 shrink-0 text-accent-foreground"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5691,
+                                                                lineNumber: 5738,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9274,7 +9325,7 @@ function TestResult({ scaleId }) {
                                                                         children: "保持规律作息"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5693,
+                                                                        lineNumber: 5740,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9282,19 +9333,19 @@ function TestResult({ scaleId }) {
                                                                         children: "建立稳定的睡眠和饮食规律，为身心健康打下基础"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5694,
+                                                                        lineNumber: 5741,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5692,
+                                                                lineNumber: 5739,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5690,
+                                                        lineNumber: 5737,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -9304,7 +9355,7 @@ function TestResult({ scaleId }) {
                                                                 className: "mt-0.5 h-5 w-5 shrink-0 text-accent-foreground"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5698,
+                                                                lineNumber: 5745,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9314,7 +9365,7 @@ function TestResult({ scaleId }) {
                                                                         children: "适度运动锻炼"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5700,
+                                                                        lineNumber: 5747,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9322,19 +9373,19 @@ function TestResult({ scaleId }) {
                                                                         children: "每周进行 3-5 次中等强度运动，如快走、游泳或瑜伽"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5701,
+                                                                        lineNumber: 5748,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5699,
+                                                                lineNumber: 5746,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5697,
+                                                        lineNumber: 5744,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -9344,7 +9395,7 @@ function TestResult({ scaleId }) {
                                                                 className: "mt-0.5 h-5 w-5 shrink-0 text-accent-foreground"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5705,
+                                                                lineNumber: 5752,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9354,7 +9405,7 @@ function TestResult({ scaleId }) {
                                                                         children: "学习放松技巧"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5707,
+                                                                        lineNumber: 5754,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9362,19 +9413,19 @@ function TestResult({ scaleId }) {
                                                                         children: "尝试深呼吸、渐进性肌肉放松或正念冥想来缓解压力"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5708,
+                                                                        lineNumber: 5755,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5706,
+                                                                lineNumber: 5753,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5704,
+                                                        lineNumber: 5751,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -9384,7 +9435,7 @@ function TestResult({ scaleId }) {
                                                                 className: "mt-0.5 h-5 w-5 shrink-0 text-accent-foreground"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5712,
+                                                                lineNumber: 5759,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9394,7 +9445,7 @@ function TestResult({ scaleId }) {
                                                                         children: "维护社交关系"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5714,
+                                                                        lineNumber: 5761,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9402,19 +9453,19 @@ function TestResult({ scaleId }) {
                                                                         children: "保持与家人朋友的联系，适当参加社交活动"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5715,
+                                                                        lineNumber: 5762,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5713,
+                                                                lineNumber: 5760,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5711,
+                                                        lineNumber: 5758,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -9424,7 +9475,7 @@ function TestResult({ scaleId }) {
                                                                 className: "mt-0.5 h-5 w-5 shrink-0 text-accent-foreground"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5719,
+                                                                lineNumber: 5766,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9434,7 +9485,7 @@ function TestResult({ scaleId }) {
                                                                         children: "定期自我关注"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5721,
+                                                                        lineNumber: 5768,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9442,35 +9493,35 @@ function TestResult({ scaleId }) {
                                                                         children: "建议每 1-3 个月进行一次自我评估，持续关注心理健康状态"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5722,
+                                                                        lineNumber: 5769,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5720,
+                                                                lineNumber: 5767,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5718,
+                                                        lineNumber: 5765,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5689,
+                                                lineNumber: 5736,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5688,
+                                            lineNumber: 5735,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5687,
+                                        lineNumber: 5734,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$tabs$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TabsContent"], {
@@ -9487,7 +9538,7 @@ function TestResult({ scaleId }) {
                                                                 className: "mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-400"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5735,
+                                                                lineNumber: 5782,
                                                                 columnNumber: 23
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9497,7 +9548,7 @@ function TestResult({ scaleId }) {
                                                                         children: "免责声明"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5737,
+                                                                        lineNumber: 5784,
                                                                         columnNumber: 25
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9505,24 +9556,24 @@ function TestResult({ scaleId }) {
                                                                         children: "本测评结果仅供参考，不能替代专业的心理咨询或医学诊断。如您有持续的心理困扰或症状明显，请及时咨询专业的心理咨询师或精神科医生。"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                        lineNumber: 5738,
+                                                                        lineNumber: 5785,
                                                                         columnNumber: 25
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5736,
+                                                                lineNumber: 5783,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5734,
+                                                        lineNumber: 5781,
                                                         columnNumber: 21
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5733,
+                                                    lineNumber: 5780,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9533,7 +9584,7 @@ function TestResult({ scaleId }) {
                                                             children: "量表说明"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5745,
+                                                            lineNumber: 5792,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9541,13 +9592,13 @@ function TestResult({ scaleId }) {
                                                             children: scale.description
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5746,
+                                                            lineNumber: 5793,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5744,
+                                                    lineNumber: 5791,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9558,7 +9609,7 @@ function TestResult({ scaleId }) {
                                                             children: "沟通建议"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5749,
+                                                            lineNumber: 5796,
                                                             columnNumber: 21
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9566,41 +9617,133 @@ function TestResult({ scaleId }) {
                                                             children: "如为在校生，建议与老师或辅导员进行更深层的沟通，结合学业与兴趣倾向做进一步规划。"
                                                         }, void 0, false, {
                                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                            lineNumber: 5750,
+                                                            lineNumber: 5797,
                                                             columnNumber: 21
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5748,
+                                                    lineNumber: 5795,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                            lineNumber: 5732,
+                                            lineNumber: 5779,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5731,
+                                        lineNumber: 5778,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5633,
+                                lineNumber: 5680,
                                 columnNumber: 13
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5632,
+                            lineNumber: 5679,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5623,
+                    lineNumber: 5670,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Card"], {
+                    className: `card-shadow border-0 mb-8 transition-all duration-700 delay-450 ${showContent ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`,
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardHeader"], {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardTitle"], {
+                                className: "flex items-center gap-2 text-lg font-medium",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$brain$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Brain$3e$__["Brain"], {
+                                        className: "h-5 w-5 text-[var(--primary-text)]"
+                                    }, void 0, false, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5813,
+                                        columnNumber: 15
+                                    }, this),
+                                    "临床建议"
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                lineNumber: 5812,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                            lineNumber: 5811,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$ui$2f$card$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["CardContent"], {
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "grid gap-4 md:grid-cols-2",
+                                children: clinicalAdviceSections.map((section)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                        className: "rounded-xl bg-secondary/50 p-4",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                className: "font-medium text-foreground mb-2",
+                                                children: section.title
+                                            }, void 0, false, {
+                                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                                lineNumber: 5821,
+                                                columnNumber: 19
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
+                                                className: "space-y-2",
+                                                children: section.items.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                                                        className: "flex items-start gap-2 text-sm text-muted-foreground",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$lucide$2d$react$40$0$2e$454$2e$0_react$40$19$2e$2$2e$0$2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$circle$2d$check$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__CheckCircle2$3e$__["CheckCircle2"], {
+                                                                className: "mt-0.5 h-4 w-4 shrink-0 text-[var(--primary-text)]"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                                                lineNumber: 5825,
+                                                                columnNumber: 25
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                children: item
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                                                lineNumber: 5826,
+                                                                columnNumber: 25
+                                                            }, this)
+                                                        ]
+                                                    }, item, true, {
+                                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                                        lineNumber: 5824,
+                                                        columnNumber: 23
+                                                    }, this))
+                                            }, void 0, false, {
+                                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                                lineNumber: 5822,
+                                                columnNumber: 19
+                                            }, this)
+                                        ]
+                                    }, section.title, true, {
+                                        fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                        lineNumber: 5820,
+                                        columnNumber: 17
+                                    }, this))
+                            }, void 0, false, {
+                                fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                                lineNumber: 5818,
+                                columnNumber: 13
+                            }, this)
+                        }, void 0, false, {
+                            fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                            lineNumber: 5817,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
+                    lineNumber: 5808,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9622,14 +9765,14 @@ function TestResult({ scaleId }) {
                                                         className: "h-4 w-4"
                                                     }, void 0, false, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5770,
+                                                        lineNumber: 5846,
                                                         columnNumber: 21
                                                     }, this),
                                                     "解锁更多专属服务"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5769,
+                                                lineNumber: 5845,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
@@ -9637,7 +9780,7 @@ function TestResult({ scaleId }) {
                                                 children: "添加微信【FYW3986】"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5773,
+                                                lineNumber: 5849,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9650,7 +9793,7 @@ function TestResult({ scaleId }) {
                                                         children: "AI 深度解读"
                                                     }, void 0, false, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5776,
+                                                        lineNumber: 5852,
                                                         columnNumber: 21
                                                     }, this),
                                                     " +",
@@ -9660,13 +9803,13 @@ function TestResult({ scaleId }) {
                                                         children: "专属成长计划"
                                                     }, void 0, false, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5777,
+                                                        lineNumber: 5853,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5774,
+                                                lineNumber: 5850,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9679,14 +9822,14 @@ function TestResult({ scaleId }) {
                                                                 className: "h-3 w-3 text-[var(--secondary-text)]"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5781,
+                                                                lineNumber: 5857,
                                                                 columnNumber: 23
                                                             }, this),
                                                             "1v1 私人咨询"
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5780,
+                                                        lineNumber: 5856,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -9696,14 +9839,14 @@ function TestResult({ scaleId }) {
                                                                 className: "h-3 w-3 text-[var(--secondary-text)]"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5785,
+                                                                lineNumber: 5861,
                                                                 columnNumber: 23
                                                             }, this),
                                                             "心理知识库"
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5784,
+                                                        lineNumber: 5860,
                                                         columnNumber: 21
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -9713,20 +9856,20 @@ function TestResult({ scaleId }) {
                                                                 className: "h-3 w-3 text-[var(--secondary-text)]"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                                lineNumber: 5789,
+                                                                lineNumber: 5865,
                                                                 columnNumber: 23
                                                             }, this),
                                                             "社群福利"
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                        lineNumber: 5788,
+                                                        lineNumber: 5864,
                                                         columnNumber: 21
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5779,
+                                                lineNumber: 5855,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9734,13 +9877,13 @@ function TestResult({ scaleId }) {
                                                 children: "帮你精准实现精神成长！"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5793,
+                                                lineNumber: 5869,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5768,
+                                        lineNumber: 5844,
                                         columnNumber: 17
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9754,12 +9897,12 @@ function TestResult({ scaleId }) {
                                                     className: "w-36 h-36 sm:w-40 sm:h-40 rounded-lg"
                                                 }, void 0, false, {
                                                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                    lineNumber: 5799,
+                                                    lineNumber: 5875,
                                                     columnNumber: 21
                                                 }, this)
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5798,
+                                                lineNumber: 5874,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -9767,34 +9910,34 @@ function TestResult({ scaleId }) {
                                                 children: "扫码添加微信"
                                             }, void 0, false, {
                                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                                lineNumber: 5801,
+                                                lineNumber: 5877,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                        lineNumber: 5797,
+                                        lineNumber: 5873,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5766,
+                                lineNumber: 5842,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                            lineNumber: 5765,
+                            lineNumber: 5841,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                        lineNumber: 5764,
+                        lineNumber: 5840,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5761,
+                    lineNumber: 5837,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -9807,30 +9950,30 @@ function TestResult({ scaleId }) {
                                 className: "h-4 w-4"
                             }, void 0, false, {
                                 fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                                lineNumber: 5816,
+                                lineNumber: 5892,
                                 columnNumber: 13
                             }, this),
                             "下载报告 JPG"
                         ]
                     }, void 0, true, {
                         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                        lineNumber: 5812,
+                        lineNumber: 5888,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-                    lineNumber: 5809,
+                    lineNumber: 5885,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-            lineNumber: 4449,
+            lineNumber: 4496,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/psychological test web/Frontend/components/test-result.tsx",
-        lineNumber: 4448,
+        lineNumber: 4495,
         columnNumber: 5
     }, this);
 }

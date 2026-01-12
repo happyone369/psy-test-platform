@@ -4323,6 +4323,53 @@ export function TestResult({ scaleId }: TestResultProps) {
   const normalizedAverageScore = maxScoreDisplay > 0 ? (averageScore / maxScoreDisplay) * 5 : averageScore
   const positiveCount = dimensionResults.filter((d) => d.score >= 2).length
   const severeCount = dimensionResults.filter((d) => d.level === "severe" || d.level === "moderate").length
+  const clinicalAdviceSections = [
+    {
+      title: "即时风险提示",
+      items: [
+        severeCount > 0
+          ? "当前存在需要重点关注的维度，若影响到学习、工作或日常功能，请尽快寻求专业支持。"
+          : "若出现持续痛苦、睡眠明显受损或功能下降，建议尽早寻求专业支持。",
+        "如出现自伤意念、极端绝望或无法自控情绪，请立即联系身边可信任的人或专业机构。",
+      ],
+    },
+    {
+      title: "生活作息与身心调节",
+      items: [
+        "保持规律作息，固定睡眠与起床时间，减少熬夜。",
+        "每周进行 3-5 次中等强度运动，帮助释放压力。",
+      ],
+    },
+    {
+      title: "情绪调节与压力管理",
+      items: [
+        "使用深呼吸、正念或渐进性肌肉放松减轻紧张。",
+        "记录触发压力的情境，找到可控的应对方式。",
+      ],
+    },
+    {
+      title: "认知与行为调整",
+      items: [
+        "将目标拆分成可执行的小步骤，降低挫败感。",
+        "练习用更客观的视角看待结果，减少灾难化想法。",
+      ],
+    },
+    {
+      title: "人际与支持系统",
+      items: ["与家人、朋友或老师保持沟通，避免长期独自承受压力。", "建立稳定支持名单，必要时及时求助。"],
+    },
+    {
+      title: "追踪与再测",
+      items: ["建议每 4-8 周进行一次复测，观察变化趋势。", "可记录睡眠、情绪波动与压力事件作为对照。"],
+    },
+    {
+      title: "专业咨询指引",
+      items: [
+        "如果困扰持续 2-4 周仍未改善，可考虑心理咨询或医学评估。",
+        "本测评不替代临床诊断，建议结合专业意见综合判断。",
+      ],
+    },
+  ]
 
   // 获取整体评级
   const getOverallRating = () => {
@@ -5754,6 +5801,35 @@ export function TestResult({ scaleId }: TestResultProps) {
                 </div>
               </TabsContent>
             </Tabs>
+          </CardContent>
+        </Card>
+
+        {/* 临床建议 */}
+        <Card
+          className={`card-shadow border-0 mb-8 transition-all duration-700 delay-450 ${showContent ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
+        >
+          <CardHeader>
+            <CardTitle className="flex items-center gap-2 text-lg font-medium">
+              <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+              临床建议
+            </CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="grid gap-4 md:grid-cols-2">
+              {clinicalAdviceSections.map((section) => (
+                <div key={section.title} className="rounded-xl bg-secondary/50 p-4">
+                  <h4 className="font-medium text-foreground mb-2">{section.title}</h4>
+                  <ul className="space-y-2">
+                    {section.items.map((item) => (
+                      <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--primary-text)]" />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
           </CardContent>
         </Card>
 
