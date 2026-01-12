@@ -4528,6 +4528,10 @@ export function TestResult({ scaleId }: TestResultProps) {
         title: "支持系统",
         description: "保持与家人朋友的联系，必要时寻求专业支持。",
       },
+      {
+        title: "复测与自我追踪",
+        description: "建议每 4-8 周进行一次复测，记录情绪、睡眠与压力变化，观察调整效果。",
+      },
     ]
   })()
 
