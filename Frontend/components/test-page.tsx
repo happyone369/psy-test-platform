@@ -27,6 +27,8 @@ interface Question {
   reverse?: boolean
   optionA?: string
   optionB?: string
+  answerType?: string
+  options?: { value: number | string; label: string }[]
 }
 
 interface QuestionsData {
@@ -171,6 +173,39 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                   </Label>
                 </div>
               </RadioGroup>
+            ) : currentQuestion.answerType === "time" ? (
+              <div className="rounded-xl border-2 border-border p-4">
+                <Label className="mb-2 block text-sm text-muted-foreground">请输入时间（24小时制）</Label>
+                <input
+                  type="time"
+                  className="w-full rounded-lg border border-border bg-background px-3 py-2 text-base"
+                  value={answers[currentQuestion.id]?.toString() || ""}
+                  onChange={(event) => handleAnswer(event.target.value)}
+                />
+              </div>
+            ) : currentQuestion.answerType === "number_minutes" ? (
+              <div className="rounded-xl border-2 border-border p-4">
+                <Label className="mb-2 block text-sm text-muted-foreground">请输入分钟数</Label>
+                <input
+                  type="number"
+                  min={0}
+                  className="w-full rounded-lg border border-border bg-background px-3 py-2 text-base"
+                  value={answers[currentQuestion.id]?.toString() || ""}
+                  onChange={(event) => handleAnswer(event.target.value)}
+                />
+              </div>
+            ) : currentQuestion.answerType === "number_hours" ? (
+              <div className="rounded-xl border-2 border-border p-4">
+                <Label className="mb-2 block text-sm text-muted-foreground">请输入小时数</Label>
+                <input
+                  type="number"
+                  min={0}
+                  step={0.5}
+                  className="w-full rounded-lg border border-border bg-background px-3 py-2 text-base"
+                  value={answers[currentQuestion.id]?.toString() || ""}
+                  onChange={(event) => handleAnswer(event.target.value)}
+                />
+              </div>
             ) : (
               /* 普通选项格式 */
               <RadioGroup
@@ -178,7 +213,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                 onValueChange={(value) => handleAnswer(Number(value))}
                 className="space-y-3"
               >
-                {options.map((option) => (
+                {(currentQuestion.options || options).map((option) => (
                   <div
                     key={option.value}
                     className={`flex items-center space-x-3 rounded-xl border-2 p-4 transition-all cursor-pointer ${
