@@ -1,7 +1,7 @@
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { Card, CardContent } from "@/components/ui/card"
-import { Brain, Target, Users, Shield, Heart, Lightbulb } from "lucide-react"
+import { Brain, Target, Users, Shield, Heart, Lightbulb, Sparkles, CheckCircle2 } from "lucide-react"
 
 export default function AboutPage() {
   const values = [
@@ -99,11 +99,43 @@ export default function AboutPage() {
           </div>
 
           {/* 联系方式 */}
-          <Card className="mt-8 card-shadow border-0 bg-accent/50 rounded-xl">
-            <CardContent className="p-6 text-center">
-              <h2 className="mb-2 text-lg font-medium text-foreground">联系我们</h2>
-              <p className="text-muted-foreground">如有任何问题或建议，欢迎通过以下方式联系我们的客服团队</p>
-              <p className="mt-2 text-[var(--primary-text)]">support@psychology-test.com</p>
+          <Card className="mt-8 card-shadow border border-[var(--primary-border)] bg-white rounded-2xl">
+            <CardContent className="p-6 sm:p-8">
+              <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+                <div className="space-y-4">
+                  <div className="inline-flex items-center gap-2 rounded-full bg-[var(--primary-text)]/10 px-3 py-1 text-sm font-medium text-[var(--primary-text)]">
+                    <Sparkles className="h-4 w-4" />
+                    解锁更多专属服务
+                  </div>
+                  <h2 className="text-xl font-bold text-foreground">添加微信【FYW3986】</h2>
+                  <p className="text-sm text-muted-foreground">
+                    备注「测验报告」，即可解锁{" "}
+                    <span className="text-[var(--primary-text)] font-medium">AI 深度解读</span> +{" "}
+                    <span className="text-[var(--primary-text)] font-medium">专属成长计划</span>
+                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    <span className="inline-flex items-center gap-1 rounded-full bg-secondary px-3 py-1.5 text-xs text-muted-foreground">
+                      <CheckCircle2 className="h-3 w-3 text-[var(--secondary-text)]" />
+                      1v1 私人咨询
+                    </span>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-secondary px-3 py-1.5 text-xs text-muted-foreground">
+                      <CheckCircle2 className="h-3 w-3 text-[var(--secondary-text)]" />
+                      心理知识库
+                    </span>
+                    <span className="inline-flex items-center gap-1 rounded-full bg-secondary px-3 py-1.5 text-xs text-muted-foreground">
+                      <CheckCircle2 className="h-3 w-3 text-[var(--secondary-text)]" />
+                      社群福利
+                    </span>
+                  </div>
+                  <p className="text-xs text-muted-foreground/80">帮你精准实现精神成长！</p>
+                </div>
+                <div className="flex-shrink-0">
+                  <div className="rounded-2xl bg-white p-3 shadow-lg">
+                    <img src="/wechat-qr-code.png" alt="微信二维码" className="h-36 w-36 rounded-lg sm:h-40 sm:w-40" />
+                  </div>
+                  <p className="mt-2 text-center text-xs text-muted-foreground">扫码添加微信</p>
+                </div>
+              </div>
             </CardContent>
           </Card>
         </div>
