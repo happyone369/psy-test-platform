@@ -3,13 +3,7 @@
     "[project]/psychological test web/Frontend/app/page": [
       "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
     ],
-    "[project]/psychological test web/Frontend/app/result/page": [
-      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
-    ],
     "[project]/psychological test web/Frontend/app/subjects/[subjectId]/page": [
-      "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
-    ],
-    "[project]/psychological test web/Frontend/app/test/[scaleId]/page": [
       "static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
     ]
   },

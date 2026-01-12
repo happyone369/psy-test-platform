@@ -107,6 +107,7 @@ export function TestResult({ scaleId }: TestResultProps) {
     level: string
     description: string
     riskNote?: string
+    dimensionNotes?: { name: string; note: string }[]
   } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
@@ -229,7 +230,36 @@ export function TestResult({ scaleId }: TestResultProps) {
           "抑郁症状严重，可能伴随明显功能受损，建议立即进行专业评估与干预。"
       }
 
-      setSdsSummary({ rawScore, standardScore, level, description, riskNote: riskNote || undefined })
+      const dimensionNotes = scale.dimensions
+        .map((dim) => {
+          const values = dimensionMap.get(dim.name) || []
+          if (values.length === 0) return null
+          const avgScore = values.reduce((sum, value) => sum + value, 0) / values.length
+          const percent = (avgScore / maxValue) * 100
+          let note = ""
+          if (percent >= 60) {
+            if (dim.name === "情绪维度") {
+              note = "情绪低落、易怒或焦虑感较明显，建议练习情绪调节。"
+            } else if (dim.name === "认知维度") {
+              note = "自我否定或悲观想法偏多，建议进行认知重构或寻求支持。"
+            } else if (dim.name === "躯体维度") {
+              note = "睡眠、体重或躯体不适较突出，建议关注作息与身体状况。"
+            } else if (dim.name === "动力维度") {
+              note = "行动力与兴趣减退明显，建议从小目标逐步恢复动力。"
+            }
+          }
+          return note ? { name: dim.name, note } : null
+        })
+        .filter(Boolean) as { name: string; note: string }[]
+
+      setSdsSummary({
+        rawScore,
+        standardScore,
+        level,
+        description,
+        riskNote: riskNote || undefined,
+        dimensionNotes,
+      })
 
       return scale.dimensions.map((dim) => {
         const values = dimensionMap.get(dim.name) || []
@@ -667,6 +697,13 @@ export function TestResult({ scaleId }: TestResultProps) {
                 {sdsSummary.riskNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
                     {sdsSummary.riskNote} 如有持续困扰或强烈冲动，请立即寻求专业帮助。
+                  </div>
+                )}
+                {sdsSummary.dimensionNotes && sdsSummary.dimensionNotes.length > 0 && (
+                  <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                    {sdsSummary.dimensionNotes.map((item) => (
+                      <p key={item.name}>{item.name}：{item.note}</p>
+                    ))}
                   </div>
                 )}
               </div>
