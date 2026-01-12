@@ -127,6 +127,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     typeDescription: string
     validityNote?: string
   } | null>(null)
+  const [darkTriadSummary, setDarkTriadSummary] = useState<{
+    mach: number
+    narcissism: number
+    psychopathy: number
+    total: number
+    riskLevel: string
+    notes: string[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -468,6 +476,92 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "60-2") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let mach = 0
+      let narcissism = 0
+      let psychopathy = 0
+      let machCount = 0
+      let narCount = 0
+      let psyCount = 0
+      let answeredCount = 0
+      const psychopathyRiskIds = new Set([37, 39, 45, 53])
+      let psychopathyRiskHits = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+
+        answeredCount += 1
+        if (question.dimension === "马基雅维利主义") {
+          mach += numericValue
+          machCount += 1
+        } else if (question.dimension === "自恋") {
+          narcissism += numericValue
+          narCount += 1
+        } else if (question.dimension === "精神病态") {
+          psychopathy += numericValue
+          psyCount += 1
+          if (psychopathyRiskIds.has(question.id) && numericValue >= 5) {
+            psychopathyRiskHits += 1
+          }
+        }
+      })
+
+      if (answeredCount === 0 || machCount === 0 || narCount === 0 || psyCount === 0) {
+        return null
+      }
+
+      const machPercent = (mach / (machCount * 7)) * 100
+      const narPercent = (narcissism / (narCount * 7)) * 100
+      const psyPercent = (psychopathy / (psyCount * 7)) * 100
+      const total = mach + narcissism + psychopathy
+      const totalPercent = (total / 420) * 100
+
+      const levelOf = (percent: number) => {
+        if (percent >= 71) return "高"
+        if (percent >= 41) return "中"
+        return "低"
+      }
+
+      let riskLevel = "低风险"
+      if (totalPercent >= 71) riskLevel = "高风险"
+      else if (totalPercent >= 41) riskLevel = "中风险"
+
+      const notes: string[] = [
+        `马基雅维利主义：${levelOf(machPercent)}强度（${mach}分）`,
+        `自恋：${levelOf(narPercent)}强度（${narcissism}分）`,
+        `精神病态：${levelOf(psyPercent)}强度（${psychopathy}分）`,
+        `整体风险：${riskLevel}（${total}分）`,
+      ]
+
+      if (psychopathyRiskHits >= 3) {
+        notes.push("精神病态维度关键题高分较多，提示情感淡漠风险显著。")
+      }
+
+      setDarkTriadSummary({
+        mach,
+        narcissism,
+        psychopathy,
+        total,
+        riskLevel,
+        notes,
+      })
+
+      return [
+        { name: "马基雅维利主义", score: mach, maxScore: machCount * 7, level: "normal", description: `得分 ${mach}` },
+        { name: "自恋", score: narcissism, maxScore: narCount * 7, level: "normal", description: `得分 ${narcissism}` },
+        { name: "精神病态", score: psychopathy, maxScore: psyCount * 7, level: "normal", description: `得分 ${psychopathy}` },
+      ]
+    }
+
     if (scaleId === "挫折能力测试") {
       const questions = scaleQuestions.questions || []
       let totalScore = 0
@@ -646,6 +740,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setSdsSummary(null)
       setEpqSummary(null)
       setBsriSummary(null)
+      setDarkTriadSummary(null)
       return
     }
 
@@ -704,6 +799,21 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMbtiType(null)
         setSdsSummary(null)
         setEpqSummary(null)
+        setDarkTriadSummary(null)
+      } else if (scaleId === "60-2") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setDarkTriadSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -717,6 +827,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setSdsSummary(null)
         setEpqSummary(null)
         setBsriSummary(null)
+        setDarkTriadSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -726,6 +837,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setSdsSummary(null)
       setEpqSummary(null)
       setBsriSummary(null)
+      setDarkTriadSummary(null)
     }
   }, [scaleId, scale])
 
@@ -984,6 +1096,29 @@ export function TestResult({ scaleId }: TestResultProps) {
                     {bsriSummary.validityNote}
                   </div>
                 )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {darkTriadSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                黑暗三角报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {darkTriadSummary.total} · 风险等级：{darkTriadSummary.riskLevel}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {darkTriadSummary.notes.map((note, index) => (
+                    <p key={`${note}-${index}`}>{note}</p>
+                  ))}
+                </div>
               </div>
             </CardContent>
           </Card>
