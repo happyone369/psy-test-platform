@@ -152,6 +152,17 @@ export function TestResult({ scaleId }: TestResultProps) {
     level: string
     note: string
   } | null>(null)
+  const [resilienceSummary, setResilienceSummary] = useState<{
+    total: number
+    level: string
+    note: string
+  } | null>(null)
+  const [eqSummary, setEqSummary] = useState<{
+    total: number
+    level: string
+    note: string
+    dimensionNotes: { name: string; score: number; level: string; note: string }[]
+  } | null>(null)
   const [mentalSelfSummary, setMentalSelfSummary] = useState<{
     aScore: number
     bScore: number
@@ -2929,6 +2940,176 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-7") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let totalScore = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        if (!rawValue) return
+        const value = String(rawValue).trim().toUpperCase()
+        const isFirstGroup = question.id >= 1 && question.id <= 4
+        let score = 0
+        if (isFirstGroup) {
+          if (value === "A") score = 2
+          else if (value === "B") score = 1
+        } else {
+          if (value === "B") score = 2
+          else if (value === "C") score = 1
+        }
+        totalScore += score
+        answeredCount += 1
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      let level = "抗挫能力较弱"
+      let note = "面对挫折时容易受影响，建议加强自我调节与支持系统。"
+      if (totalScore >= 19) {
+        level = "抗挫能力很强"
+        note = "面对挫折保持稳定与行动力，能将挑战转化为成长机会。"
+      } else if (totalScore >= 9) {
+        level = "抗挫能力一般"
+        note = "具备一定恢复力，但在部分情境中仍需加强应对策略。"
+      }
+
+      setResilienceSummary({
+        total: totalScore,
+        level,
+        note,
+      })
+
+      return [
+        {
+          name: "综合评估",
+          score: totalScore,
+          maxScore: 28,
+          level: level === "抗挫能力很强" ? "low" : level === "抗挫能力一般" ? "normal" : "severe",
+          description: `总分 ${totalScore}/28 · ${level}`,
+        },
+      ]
+    }
+
+    if (scaleId === "scale-6") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const reverseItems = new Set([5, 28, 33])
+      const dimensionScores = new Map<string, number>()
+      let totalScore = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+
+        const score = reverseItems.has(question.id) ? 6 - numericValue : numericValue
+        totalScore += score
+        answeredCount += 1
+        dimensionScores.set(question.dimension, (dimensionScores.get(question.dimension) || 0) + score)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const ranges = new Map([
+        ["情绪感知", { low: [0, 30], mid: [30, 45], high: [45, 60] }],
+        ["自我情绪管理", { low: [0, 20], mid: [20, 30], high: [30, 40] }],
+        ["他人情绪管理", { low: [0, 10], mid: [10, 20], high: [20, 30] }],
+        ["情绪运用与表达", { low: [0, 15], mid: [15, 25], high: [25, 35] }],
+      ])
+
+      const getDimLevel = (name: string, score: number) => {
+        const range = ranges.get(name)
+        if (!range) return "未分级"
+        if (score < range.mid[0]) return "低"
+        if (score < range.high[0]) return "中"
+        return "高"
+      }
+
+      const getDimNote = (name: string, levelLabel: string) => {
+        const notes: Record<string, Record<string, string>> = {
+          情绪感知: {
+            低: "建议加强情绪识别与命名练习，提升对自我情绪的觉察。",
+            中: "已能基本识别情绪，可增加对细微情绪变化的敏感度。",
+            高: "情绪觉察能力强，能清晰分辨自身情绪波动。",
+          },
+          自我情绪管理: {
+            低: "建议练习情绪调节策略，如放松训练与认知重评。",
+            中: "具备一定调节能力，可在压力情境中加强稳定性。",
+            高: "调节能力成熟，能在高压情境保持稳定。",
+          },
+          他人情绪管理: {
+            低: "可多练习同理倾听与情绪共情，提高人际理解力。",
+            中: "能理解他人情绪，适合继续强化支持性沟通。",
+            高: "人际情绪理解力强，能有效支持他人。",
+          },
+          情绪运用与表达: {
+            低: "建议练习积极表达与情绪转化，提升行动驱动力。",
+            中: "能较好运用情绪促进任务，可加强表达清晰度。",
+            高: "情绪运用与表达成熟，能有效转化为行动。",
+          },
+        }
+        return notes[name]?.[levelLabel] || "建议结合实际情境进行解读。"
+      }
+
+      const dimensionNotes = scale.dimensions.map((dim) => {
+        const score = dimensionScores.get(dim.name) || 0
+        const levelLabel = getDimLevel(dim.name, score)
+        return {
+          name: dim.name,
+          score,
+          level: levelLabel,
+          note: getDimNote(dim.name, levelLabel),
+        }
+      })
+
+      let level = "低"
+      let note = "情绪识别与管理能力偏弱，建议循序提升自我觉察与情绪调节策略。"
+      if (totalScore >= 145) {
+        level = "极高"
+        note = "情绪觉察清晰，调节与人际应对能力强，能稳定处理压力与关系。"
+      } else if (totalScore >= 125) {
+        level = "高"
+        note = "整体情商水平较高，情绪管理与人际互动表现稳健。"
+      } else if (totalScore >= 90) {
+        level = "一般"
+        note = "情商处于一般水平，容易受情境影响，建议持续训练情绪调节能力。"
+      }
+
+      setEqSummary({
+        total: totalScore,
+        level,
+        note,
+        dimensionNotes,
+      })
+
+      return scale.dimensions.map((dim) => {
+        const score = dimensionScores.get(dim.name) || 0
+        const maxScore = dim.items * 5
+        const avg = dim.items > 0 ? score / dim.items : 0
+        const levelInfo = getLevelInfo(avg)
+        return {
+          name: dim.name,
+          score: Number(avg.toFixed(2)),
+          maxScore: 5,
+          level: levelInfo.level,
+          description: `均分 ${avg.toFixed(2)}（${score}/${maxScore}）`,
+        }
+      })
+    }
+
     if (scaleId === "1") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -3268,6 +3449,8 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
@@ -3316,6 +3499,8 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
@@ -3595,6 +3780,8 @@ export function TestResult({ scaleId }: TestResultProps) {
           setDimensionResults(generateResults())
           setResultSource("sample")
           setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         }
         setMbtiType(null)
         setSdsSummary(null)
@@ -3628,6 +3815,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDiscSummary(null)
         setNeixaoSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setLoveStyleSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
@@ -3651,6 +3840,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDiscSummary(null)
         setNeixaoSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
@@ -3673,6 +3864,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setNeixaoSummary(null)
@@ -3697,6 +3890,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3722,6 +3917,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3748,6 +3945,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3775,6 +3974,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3802,6 +4003,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3829,6 +4032,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3856,6 +4061,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3963,6 +4170,8 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setDiscSummary(null)
         setStudyHabitSummary(null)
+        setEqSummary(null)
+      setResilienceSummary(null)
         setNeixaoSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
@@ -3998,6 +4207,8 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAnimalSummary(null)
       setDiscSummary(null)
       setStudyHabitSummary(null)
+      setEqSummary(null)
+      setResilienceSummary(null)
       setNeixaoSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
@@ -4279,6 +4490,58 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <p className="text-sm text-muted-foreground">分级区间：≥27 非常好，22–26 较好，16–21 一般，≤15 需改进</p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {studyHabitSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {resilienceSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                抗挫能力摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {resilienceSummary.total}/28 · {resilienceSummary.level}
+                </p>
+                <p className="text-sm text-muted-foreground">分级区间：≥19 强，9–18 一般，≤8 弱</p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {resilienceSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {eqSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
+                情商量表摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {eqSummary.total}/165 · {eqSummary.level}
+                </p>
+                <p className="text-sm text-muted-foreground">分级区间：0–89 低，90–124 一般，125–144 高，145+ 极高</p>
+                <p className="text-sm text-muted-foreground">反向题：第5、28、33题（反向计分）</p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {eqSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {eqSummary.dimensionNotes.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score} · {item.level} · {item.note}
+                    </p>
+                  ))}
                 </div>
               </div>
             </CardContent>

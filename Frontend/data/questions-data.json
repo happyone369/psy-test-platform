@@ -726,7 +726,7 @@
     ]
   },
   "60": {
-    "instruction": "请根据你的实际情况选择最符合的选项。",
+    "instruction": "本测评用于了解情绪识别、调节与人际应对倾向。\n共33题，含不同题型，请按实际感受作答。\n每题仅选一个选项。\n1-25题为A/B/C三选项；26-29题为是/否；30-33题为1-5频率题。\n1-9题A=6分、B=3分、C=0分；10-16题A=5分、B=2分、C=0分。\n17-25题A=5分、B=2分、C=0分；26-29题“是”=0分，“否”=5分。\n30-33题按1-5分计分，总分为各题得分相加。\n分数越高代表情商水平越高。\n结果仅供参考，不替代专业诊断。\n建议结合真实情境与日常表现综合解读。",
     "options": [
       {
         "value": 1,
@@ -10940,194 +10940,227 @@
     ]
   },
   "scale-6": {
-    "instruction": "请根据你的实际情况选择最符合的选项。",
+    "instruction": "本测评用于了解个人在情绪识别、调节与人际互动中的表现。\n共33题，请根据真实感受作答。\n每题仅选一个选项。\n选项对应：1分-非常不符合，2分-比较不符合，3分-一般，4分-比较符合，5分-非常符合。\n其中第5、28、33题为反向计分题。\n各维度得分为该维度题目得分之和。\n总分为全部题目得分之和。\n总分区间：0–89 低，90–124 一般，125–144 高，145 及以上 极高。\n分数越高代表情商水平越高。\n结果仅供参考，请结合实际情况解读。",
     "options": [
       {
         "value": 1,
-        "label": "从不"
+        "label": "非常不符合"
       },
       {
         "value": 2,
-        "label": "几乎不"
+        "label": "比较不符合"
       },
       {
         "value": 3,
-        "label": "一半时间"
+        "label": "一般"
       },
       {
         "value": 4,
-        "label": "多数时间"
+        "label": "比较符合"
       },
       {
         "value": 5,
-        "label": "总是"
+        "label": "非常符合"
       }
     ],
     "questions": [
       {
         "id": 1,
-        "text": "我有能力克服各种困难",
-        "dimension": "综合评估"
+        "text": "我知道什么时候该和别人谈论我的私人问题才是恰当的时机",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 2,
-        "text": "如果我能到一个新的环境，我要把生活安排得",
-        "dimension": "综合评估"
+        "text": "当我面对某种困难时，我能回忆起面对同样困难并克服它们的时候",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 3,
-        "text": "一生中，我觉得自已能达到我所预想的目标",
-        "dimension": "综合评估"
+        "text": "我期望我能够做好我想做的大多数的事情",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 4,
-        "text": "不知为什么，有些人总是回避或冷淡我",
-        "dimension": "综合评估"
+        "text": "别人很容易信任我",
+        "dimension": "他人情绪管理",
+        "reverse": false
       },
       {
         "id": 5,
-        "text": "在大街上，我常常避开我不愿打招呼的人",
-        "dimension": "综合评估"
+        "text": "我觉得我很难理解别人的身体语言",
+        "dimension": "情绪感知",
+        "reverse": true
       },
       {
         "id": 6,
-        "text": "当我集中精力工作时，假使有人在旁边高谈阔论",
-        "dimension": "综合评估"
+        "text": "我生命中的一些重大事件让我重新评估了什么是重要的、什么是不重要的",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 7,
-        "text": "我不论到什么地方，都能清楚地辨别方向",
-        "dimension": "综合评估"
+        "text": "心境好的时候，我就能看到新的希望",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 8,
-        "text": "我热爱所学的专业和所从事的工作",
-        "dimension": "综合评估"
+        "text": "我的生活是否有意义，情绪是影响因素之一",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 9,
-        "text": "气候的变化并不会影响我的情绪",
-        "dimension": "综合评估"
+        "text": "我能清楚意识到自己体验的情绪",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 10,
-        "text": "我从不因流言蜚语而生气",
-        "dimension": "综合评估"
+        "text": "我希望能够有好的事情发生",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 11,
-        "text": "我善于控制自己的面部表情",
-        "dimension": "综合评估"
+        "text": "我喜欢和别人分享自己的情感",
+        "dimension": "他人情绪管理",
+        "reverse": false
       },
       {
         "id": 12,
-        "text": "在就寝时，我常常",
-        "dimension": "综合评估"
+        "text": "情绪好的时候，我知道如何把它延长",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 13,
-        "text": "有人侵扰我时， 我会",
-        "dimension": "综合评估"
+        "text": "安排有关事情，我尽可能使别人感到满意",
+        "dimension": "他人情绪管理",
+        "reverse": false
       },
       {
         "id": 14,
-        "text": "在和人争辨或工作出现失误后，我常常感到震颤，精疲力竭，而不能继续安心工作",
-        "dimension": "综合评估"
+        "text": "我会去找一些让我感到开心的活动",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 15,
-        "text": "我常常被一些无谓的小事困扰",
-        "dimension": "综合评估"
+        "text": "我很清楚我传递给别人的非言语信息",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 16,
-        "text": "我宁愿住在僻静的郊区，也不愿住在嘈杂市区",
-        "dimension": "综合评估"
+        "text": "我尽量做的好一些，以给别人留下好的印象",
+        "dimension": "他人情绪管理",
+        "reverse": false
       },
       {
         "id": 17,
-        "text": "我被朋友、同事起过绰号、挖苦过",
-        "dimension": "综合评估"
+        "text": "当我心情好的时候，解决问题对我来说很容易",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 18,
-        "text": "有一种食物使我吃后呕吐",
-        "dimension": "综合评估"
+        "text": "通过观察面部表情，我可以辨别别人的情绪",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 19,
-        "text": "除去看见的世界外，我的心中没有另外的世界",
-        "dimension": "综合评估"
+        "text": "我知道自己情绪变化的原因",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 20,
-        "text": "我会想到若干年后有什么使自己极为不安的事",
-        "dimension": "综合评估"
+        "text": "心情好的时候，新奇的想法就会多一些",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 21,
-        "text": "我常常觉得自己的家人对自己不好，但是我又确切地知道他们的确对我好",
-        "dimension": "综合评估"
+        "text": "我能够控制自己的情绪",
+        "dimension": "自我情绪管理",
+        "reverse": false
       },
       {
         "id": 22,
-        "text": "每天我一回家就立刻把门关上",
-        "dimension": "综合评估"
+        "text": "我很清楚自己在某一刻的情绪",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 23,
-        "text": "我坐在房间里把门关上，但我仍觉得心里不安",
-        "dimension": "综合评估"
+        "text": "学习时我会想象自己即将取的好成绩，以激励自己",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 24,
-        "text": "当一件事需要我作决定时，我常觉得很难",
-        "dimension": "综合评估"
+        "text": "当别人在某个方面做得很好的时候，我会称赞他们",
+        "dimension": "他人情绪管理",
+        "reverse": false
       },
       {
         "id": 25,
-        "text": "我常常用抛硬币、翻纸、抽签之类的游戏来预测凶吉",
-        "dimension": "综合评估"
+        "text": "我能够了解别人传递给我的非言语信息",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 26,
-        "text": "为了工作我早出晚归，早晨起床我常常感到疲惫不堪",
-        "dimension": "综合评估"
+        "text": "当别人告诉我他人生中的某件重大事件时，我几乎感觉到好像发生在自己身上一样",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 27,
-        "text": "在某种心境下,我会因为困惑陷入空想,将工作搁置下来",
-        "dimension": "综合评估"
+        "text": "当我感觉到情绪变化时，就会涌现一些新颖的想法",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 28,
-        "text": "我的神经脆弱，稍有刺激就会使我战栗",
-        "dimension": "综合评估"
+        "text": "遇到困难时，一想到可能会失败，我就会退却",
+        "dimension": "自我情绪管理",
+        "reverse": true
       },
       {
         "id": 29,
-        "text": "睡梦中,我常常被噩梦惊醒",
-        "dimension": "综合评估"
+        "text": "只要看一眼，我就知道别人的情绪怎样",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 30,
-        "text": "工作中我愿意挑战艰巨的任务",
-        "dimension": "综合评估"
+        "text": "当别人消沉时我能够帮助对方，使他感觉好一点",
+        "dimension": "他人情绪管理",
+        "reverse": false
       },
       {
         "id": 31,
-        "text": "我经常发现别人的好意愿",
-        "dimension": "综合评估"
+        "text": "在挫折面前，我烫自己保持良好的情绪以应对挑战",
+        "dimension": "情绪运用与表达",
+        "reverse": false
       },
       {
         "id": 32,
-        "text": "我能够听取不同的意见，包括对我的批评",
-        "dimension": "综合评估"
+        "text": "我能够通过别人讲话的语调判断他当时的情绪",
+        "dimension": "情绪感知",
+        "reverse": false
       },
       {
         "id": 33,
-        "text": "我时常勉励自己，对未来充满希望",
-        "dimension": "综合评估"
+        "text": "我很难理解别人的想法和感受",
+        "dimension": "情绪感知",
+        "reverse": true
       }
     ]
   },
@@ -11263,7 +11296,7 @@
     ]
   },
   "scale-7": {
-    "instruction": "请根据你的实际情况选择最符合的选项。",
+    "instruction": "本测评用于了解你对挫折的应对能力与恢复速度。\n共14题，请根据真实情况作答。\n每题仅选一个选项。\n选项为A/B/C，不同题目分值规则不同。\n1–4题：A=2分，B=1分，C=0分。\n5–14题：A=0分，B=2分，C=1分。\n总分为各题得分之和。\n19分以上：抗挫能力很强。\n9–18分：抗挫能力一般。\n8分及以下：抗挫能力较弱。\n提示：测后会按以上区间显示等级。",
     "options": [
       {
         "value": "A",
@@ -11282,71 +11315,267 @@
       {
         "id": 1,
         "text": "在过去的一年中，你自认为遭受挫折的次数",
+        "options": [
+          {
+            "value": "A",
+            "label": "0～2次"
+          },
+          {
+            "value": "B",
+            "label": "3～4次"
+          },
+          {
+            "value": "C",
+            "label": "5次以上"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 2,
         "text": "你每次遇到挫折",
+        "options": [
+          {
+            "value": "A",
+            "label": "大部分都能自己解决"
+          },
+          {
+            "value": "B",
+            "label": "有一部分能解决"
+          },
+          {
+            "value": "C",
+            "label": "大部分解决不了"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 3,
         "text": "你对自己才华和能力的自信程度如何",
+        "options": [
+          {
+            "value": "A",
+            "label": "十分自信"
+          },
+          {
+            "value": "B",
+            "label": "比较自信"
+          },
+          {
+            "value": "C",
+            "label": "不太自信"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 4,
         "text": "你对问题经常采用的方法是",
+        "options": [
+          {
+            "value": "A",
+            "label": "知难而进"
+          },
+          {
+            "value": "B",
+            "label": "找人帮助"
+          },
+          {
+            "value": "C",
+            "label": "放弃目标"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 5,
         "text": "有非常令人担心的事时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "无法工作"
+          },
+          {
+            "value": "B",
+            "label": "工作照样不误"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 6,
         "text": "碰到讨厌的对手时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "无法应付"
+          },
+          {
+            "value": "B",
+            "label": "应付自如"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 7,
         "text": "面临失败时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "破罐破摔"
+          },
+          {
+            "value": "B",
+            "label": "使失败转化为成功"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 8,
         "text": "学习进展不快时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "焦躁万分"
+          },
+          {
+            "value": "B",
+            "label": "冷静地想办法"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
         "id": 9,
         "text": "碰到难题时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "失去自信"
+          },
+          {
+            "value": "B",
+            "label": "为解决问题而动脑筋"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
-        "id": 0,
+        "id": 10,
         "text": "学习中感到疲劳时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "总是想着疲劳，脑子不好使了"
+          },
+          {
+            "value": "B",
+            "label": "休息一段时间，就忘了疲劳"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
-        "id": 1,
+        "id": 11,
         "text": "学习条件恶劣时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "无法学习"
+          },
+          {
+            "value": "B",
+            "label": "能克服困难"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
-        "id": 2,
+        "id": 12,
         "text": "产生自卑感时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "不想再学习"
+          },
+          {
+            "value": "B",
+            "label": "立即振奋精神去学习"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
-        "id": 3,
+        "id": 13,
         "text": "老师布置了你很难完成的任务时，你会",
+        "options": [
+          {
+            "value": "A",
+            "label": "顶回去了事"
+          },
+          {
+            "value": "B",
+            "label": "千方百计干好"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       },
       {
-        "id": 4,
+        "id": 14,
         "text": "困难落到自己头上时，你",
+        "options": [
+          {
+            "value": "A",
+            "label": "厌恶之极"
+          },
+          {
+            "value": "B",
+            "label": "认为是个锻炼"
+          },
+          {
+            "value": "C",
+            "label": "介于A、B之间"
+          }
+        ],
         "dimension": "综合评估"
       }
     ]

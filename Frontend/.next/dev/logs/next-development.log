@@ -413,3 +413,63 @@ https://react.dev/link/hydration-mismatch
 [02:00:45.750] Server  LOG      ✓ Compiled in 0ms
 [02:01:56.189] Server  LOG      ✓ Compiled in 102ms
 [02:02:21.910] Server  LOG      ✓ Compiled in 63ms
+[02:04:04.797] Server  LOG      ✓ Compiled in 51ms
+[02:06:44.919] Server  LOG      ✓ Compiled in 52ms
+[02:07:02.074] Server  LOG      ✓ Compiled in 43ms
+[02:07:09.597] Server  LOG      ✓ Compiled in 97ms
+[02:07:10.474] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:07:10.474] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:07:35.071] Server  LOG      ✓ Compiled in 89ms
+[02:07:44.743] Server  LOG      ✓ Compiled in 89ms
+[02:08:02.199] Server  LOG      ✓ Compiled in 62ms
+[02:08:24.522] Server  LOG      ✓ Compiled in 94ms
+[02:08:25.474] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:08:25.474] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:10:01.067] Server  LOG      ✓ Compiled in 45ms
+[02:23:01.304] Server  LOG      ✓ Compiled in 66ms
+[02:23:01.496] Server  LOG      ✓ Compiled in 0ms
+[02:23:18.104] Server  LOG      ✓ Compiled in 73ms
+[02:23:50.354] Server  LOG      ✓ Compiled in 96ms
+[02:23:59.695] Server  LOG      ✓ Compiled in 141ms
+[02:24:33.888] Server  LOG      ✓ Compiled in 85ms
+[02:25:02.534] Server  LOG      ✓ Compiled in 66ms
+[02:27:16.030] Server  LOG      ✓ Compiled in 93ms
+[02:27:28.196] Server  LOG      ✓ Compiled in 98ms
+[02:30:28.999] Server  LOG      ✓ Compiled in 60ms
+[02:32:41.079] Server  LOG      ✓ Compiled in 50ms
+[02:32:51.837] Server  LOG      ✓ Compiled in 47ms
+[02:33:03.380] Server  LOG      ✓ Compiled in 107ms
+[02:33:04.474] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:33:04.474] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:33:21.019] Server  LOG      ✓ Compiled in 94ms
+[02:33:28.334] Server  LOG      ✓ Compiled in 88ms
+[02:33:36.608] Server  LOG      ✓ Compiled in 66ms
+[02:34:04.355] Server  LOG      ✓ Compiled in 93ms
+[02:34:04.472] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:34:04.472] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:38:12.640] Server  LOG      ✓ Compiled in 54ms
+[02:39:14.684] Server  LOG      ✓ Compiled in 46ms
