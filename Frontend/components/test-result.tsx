@@ -147,6 +147,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     counts: { D: number; I: number; S: number; C: number }
     note: string
   } | null>(null)
+  const [neixaoSummary, setNeixaoSummary] = useState<{
+    total: number
+    level: string
+    note: string
+    dimensionNotes: { name: string; score: number; level: string }[]
+  } | null>(null)
   const [tcmSummary, setTcmSummary] = useState<{
     mainType: string
     mainNote: string
@@ -1630,6 +1636,84 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "1") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const numericOptions = (scaleQuestions.options || [])
+        .map((opt) => Number(opt.value))
+        .filter((value) => Number.isFinite(value))
+      if (numericOptions.length === 0) {
+        return null
+      }
+
+      const minValue = Math.min(...numericOptions)
+      const maxValue = Math.max(...numericOptions)
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(adjustedValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const getBand = (score: number) => {
+        if (score <= 23) {
+          return { level: "良好", note: "内耗水平较低，状态相对稳定。" }
+        }
+        if (score <= 35) {
+          return { level: "中等", note: "存在一定内耗迹象，可关注压力来源并适当调整。" }
+        }
+        return { level: "偏高", note: "内耗较明显，建议重点关注情绪与压力调节。" }
+      }
+
+      const dimensionResults = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        const avg = values.length > 0 ? sum / values.length : 0
+        const band = getBand(sum)
+        return {
+          name: dim.name,
+          score: Number(avg.toFixed(2)),
+          maxScore: maxValue,
+          level: sum <= 23 ? "normal" : sum <= 35 ? "mild" : "severe",
+          description: `总分 ${sum}/50 · ${band.level}`,
+        }
+      })
+
+      const total = Array.from(dimensionMap.values()).reduce(
+        (sum, values) => sum + values.reduce((sub, value) => sub + value, 0),
+        0
+      )
+      const overallBand = getBand(total / 5)
+
+      setNeixaoSummary({
+        total,
+        level: overallBand.level,
+        note: overallBand.note,
+        dimensionNotes: dimensionResults.map((result) => ({
+          name: result.name,
+          score: Number((result.score * 10).toFixed(0)),
+          level: result.description.split("·")[1]?.trim() || "",
+        })),
+      })
+
+      return dimensionResults
+    }
+
     if (scaleId === "disc") {
       const counts = { D: 0, I: 0, S: 0, C: 0 }
       let answeredCount = 0
@@ -1923,6 +2007,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDarkTriadSummary(null)
       setAnimalSummary(null)
       setDiscSummary(null)
+      setNeixaoSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -1948,6 +2033,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setKolbSummary(null)
       setAisSummary(null)
       setDiscSummary(null)
+      setNeixaoSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2047,6 +2133,26 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setBsriSummary(null)
         setDarkTriadSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+      } else if (scaleId === "1") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setNeixaoSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
@@ -2299,6 +2405,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDarkTriadSummary(null)
       setAnimalSummary(null)
       setDiscSummary(null)
+      setNeixaoSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2518,6 +2625,34 @@ export function TestResult({ scaleId }: TestResultProps) {
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {discSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {neixaoSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                内耗量表摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {neixaoSummary.total} · {neixaoSummary.level}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {neixaoSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {neixaoSummary.dimensionNotes.map((item) => (
+                    <p key={item.name}>
+                      {item.name}（{item.score}/50）：{item.level}
+                    </p>
+                  ))}
                 </div>
               </div>
             </CardContent>
