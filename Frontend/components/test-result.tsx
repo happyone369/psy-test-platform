@@ -196,6 +196,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     naNote?: string
   } | null>(null)
+  const [wangSummary, setWangSummary] = useState<{
+    totalAvg: number
+    level: string
+    note: string
+    highlights: { name: string; score: number }[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -1423,6 +1429,80 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "scale-10") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionScores = new Map<string, number[]>()
+      let totalScore = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        totalScore += numericValue
+        if (!dimensionScores.has(question.dimension)) {
+          dimensionScores.set(question.dimension, [])
+        }
+        dimensionScores.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const totalAvg = totalScore / answeredCount
+      let level = "良好"
+      let note = "总体心理健康状况较稳定。"
+      if (totalAvg >= 4) {
+        level = "较重"
+        note = "总体心理问题较明显，建议尽快寻求专业支持。"
+      } else if (totalAvg >= 3) {
+        level = "中等"
+        note = "心理问题较为突出，建议尽快调整与获得支持。"
+      } else if (totalAvg >= 2) {
+        level = "轻度"
+        note = "存在轻度心理困扰，可通过自我调节与支持改善。"
+      }
+
+      const highlights = scale.dimensions
+        .map((dim) => {
+          const values = dimensionScores.get(dim.name) || []
+          const avg = values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0
+          return { name: dim.name, score: Number(avg.toFixed(2)) }
+        })
+        .filter((item) => item.score >= 3)
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 3)
+
+      setWangSummary({
+        totalAvg: Number(totalAvg.toFixed(2)),
+        level,
+        note,
+        highlights,
+      })
+
+      return scale.dimensions.map((dim) => {
+        const values = dimensionScores.get(dim.name) || []
+        const avg = values.length ? values.reduce((sum, value) => sum + value, 0) / values.length : 0
+        let level: DimensionResult["level"] = "low"
+        if (avg >= 4) level = "severe"
+        else if (avg >= 3) level = "moderate"
+        else if (avg >= 2) level = "mild"
+        return {
+          name: dim.name,
+          score: Number(avg.toFixed(2)),
+          maxScore: 5,
+          level,
+          description: `均分 ${avg.toFixed(2)}`,
+        }
+      })
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1645,6 +1725,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhrspSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
+      setWangSummary(null)
       return
     }
 
@@ -1655,6 +1736,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhrspSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
+      setWangSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1856,6 +1938,54 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAqSummary(null)
         setMhrspSummary(null)
         setHamdSummary(null)
+      } else if (scaleId === "scale-8") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setHamdSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+        setMhsSummary(null)
+        setAqSummary(null)
+        setMhrspSummary(null)
+        setLpasSummary(null)
+        setWangSummary(null)
+      } else if (scaleId === "scale-10") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setWangSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+        setMhsSummary(null)
+        setAqSummary(null)
+        setMhrspSummary(null)
+        setLpasSummary(null)
+        setHamdSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1893,6 +2023,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhrspSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
+      setWangSummary(null)
     }
   }, [scaleId, scale])
 
@@ -2432,6 +2563,36 @@ export function TestResult({ scaleId }: TestResultProps) {
                 {hamdSummary.naNote && (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
                     {hamdSummary.naNote}
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {wangSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                王极盛心理健康量表摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总均分 {wangSummary.totalAvg} · {wangSummary.level}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {wangSummary.note}
+                </div>
+                {wangSummary.highlights.length > 0 && (
+                  <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                    {wangSummary.highlights.map((item) => (
+                      <p key={item.name}>
+                        {item.name}（均分 {item.score}）：需要重点关注
+                      </p>
+                    ))}
                   </div>
                 )}
               </div>
