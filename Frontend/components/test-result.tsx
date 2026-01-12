@@ -157,6 +157,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     obsessionNote: string
     compulsionNote: string
   } | null>(null)
+  const [msmtSummary, setMsmtSummary] = useState<{
+    total: number
+    level: string
+    note: string
+    dimensionNotes: { name: string; score: number; note: string }[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -840,6 +846,81 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "msmt") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionScores = new Map<string, number>()
+      let total = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+        answeredCount += 1
+        total += numericValue
+        dimensionScores.set(question.dimension, (dimensionScores.get(question.dimension) || 0) + numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const dimensionAdvice: Record<string, string> = {
+        动机太弱: "学习主动性偏低，建议设定短期目标并建立外部督促机制。",
+        动机太强: "学习压力偏高，建议放缓节奏并关注身心平衡。",
+        学习兴趣: "兴趣动机不足，建议找到与兴趣相关的学习连接点。",
+        学习目标: "目标管理困难，建议拆分目标并设置可达的阶段任务。",
+      }
+
+      const dimensionNotes = scale.dimensions.map((dim) => {
+        const score = dimensionScores.get(dim.name) || 0
+        const note = score >= 3 ? dimensionAdvice[dim.name] || "该维度存在一定困扰。" : "该维度整体稳定。"
+        return { name: dim.name, score, note }
+      })
+
+      const issuesCount = dimensionNotes.filter((item) => item.score >= 3).length
+      let level = "无明显困扰"
+      let note = "四个维度均较稳定，可保持当前学习节奏。"
+      if (issuesCount === 1) {
+        level = "轻度困扰"
+        note = "有一个维度需要关注，建议针对薄弱项做小调整。"
+      } else if (issuesCount === 2) {
+        level = "中度困扰"
+        note = "有两个维度存在困扰，建议适度调整学习方式与节奏。"
+      } else if (issuesCount >= 3) {
+        level = "较高困扰"
+        note = "多个维度存在困扰，建议系统优化目标、习惯与支持环境。"
+      }
+
+      setMsmtSummary({
+        total,
+        level,
+        note,
+        dimensionNotes,
+      })
+
+      return scale.dimensions.map((dim) => {
+        const score = dimensionScores.get(dim.name) || 0
+        let level: DimensionResult["level"] = "low"
+        if (score >= 4) level = "severe"
+        else if (score >= 3) level = "moderate"
+        else if (score >= 1) level = "mild"
+        return {
+          name: dim.name,
+          score,
+          maxScore: 5,
+          level,
+          description: `得分 ${score}/5`,
+        }
+      })
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1056,6 +1137,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAnimalSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
+      setMsmtSummary(null)
       return
     }
 
@@ -1078,6 +1160,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         }
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "sds-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1092,6 +1175,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "word-_-_epq") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1107,6 +1191,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setBsriSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "60") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1123,6 +1208,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDarkTriadSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "60-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1140,6 +1226,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "animal_plasticity_fun") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1157,6 +1244,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDarkTriadSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "tcm_constitution") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1174,6 +1262,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDarkTriadSummary(null)
         setAnimalSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "yale_brown_ocd") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1191,6 +1280,25 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDarkTriadSummary(null)
         setAnimalSummary(null)
         setTcmSummary(null)
+        setMsmtSummary(null)
+      } else if (scaleId === "msmt") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setMsmtSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1208,6 +1316,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+        setMsmtSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -1221,6 +1330,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAnimalSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
+      setMsmtSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1585,6 +1695,34 @@ export function TestResult({ scaleId }: TestResultProps) {
           </Card>
         )}
 
+        {msmtSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Target className="h-5 w-5 text-[var(--primary-text)]" />
+                MSMT 报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {msmtSummary.total} · {msmtSummary.level}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {msmtSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {msmtSummary.dimensionNotes.map((item) => (
+                    <p key={item.name}>
+                      {item.name}（{item.score}/5）：{item.note}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
         {/* 核心指标卡片 */}
         <div
           className={`mb-8 grid gap-4 sm:grid-cols-4 transition-all duration-700 delay-100 ${showContent ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
@@ -1691,6 +1829,11 @@ export function TestResult({ scaleId }: TestResultProps) {
             </CardTitle>
           </CardHeader>
           <CardContent>
+            {dimensionResults.length > 0 && dimensionResults.every((item) => item.score === 0) && (
+              <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                当前结果全部为 0 分，图表会显示为零轴状态。
+              </div>
+            )}
             <Tabs defaultValue="bar" className="w-full">
               <TabsList className="grid w-full grid-cols-2 rounded-lg bg-secondary mb-4">
                 <TabsTrigger value="bar" className="rounded-md">
