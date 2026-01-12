@@ -158,6 +158,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     cScore: number
     notes: string[]
   } | null>(null)
+  const [loveStyleSummary, setLoveStyleSummary] = useState<{
+    dominant: string
+    secondary?: string
+    scores: { name: string; score: number }[]
+    note: string
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -1793,6 +1799,64 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-9") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const scores = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        return { name: dim.name, score: sum }
+      })
+
+      const sorted = [...scores].sort((a, b) => b.score - a.score)
+      const dominant = sorted[0]?.name || "奉献之爱"
+      const secondary = sorted[1]?.name
+      const notes: Record<string, string> = {
+        情欲之爱: "重视外在吸引与浪漫体验，容易快速投入关系。",
+        游戏之爱: "偏轻松自由的相处模式，享受过程但不愿被束缚。",
+        友情之爱: "关系建立在信任与陪伴上，重视稳定与互相理解。",
+        现实之爱: "择偶更讲现实条件与长期规划，强调实际匹配度。",
+        激情之爱: "投入度高、占有欲强，情绪起伏易受关系影响。",
+        奉献之爱: "倾向无私付出，重视对方幸福与关系责任。",
+      }
+
+      setLoveStyleSummary({
+        dominant,
+        secondary,
+        scores,
+        note: notes[dominant] || "主要爱情倾向清晰，可结合实际情况理解关系需求。",
+      })
+
+      return scores.map((item) => ({
+        name: item.name,
+        score: item.score,
+        maxScore: 35,
+        level: "normal",
+        description: `得分 ${item.score}/35`,
+      }))
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2224,6 +2288,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
       setMentalSelfSummary(null)
+      setLoveStyleSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2254,6 +2319,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
       setMentalSelfSummary(null)
+      setLoveStyleSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2518,6 +2584,75 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhrspSummary(null)
         setLpasSummary(null)
         setWangSummary(null)
+      } else if (scaleId === "scale-2") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setStudyHabitSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setNeixaoSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+      } else if (scaleId === "scale-5") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setMentalSelfSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setNeixaoSummary(null)
+        setStudyHabitSummary(null)
+        setLoveStyleSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+      } else if (scaleId === "scale-9") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setLoveStyleSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setNeixaoSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -2653,6 +2788,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setStudyHabitSummary(null)
       setNeixaoSummary(null)
       setMentalSelfSummary(null)
+      setLoveStyleSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2944,6 +3080,35 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {mentalSelfSummary.notes.map((note, index) => (
                     <p key={`${note}-${index}`}>{note}</p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {loveStyleSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Heart className="h-5 w-5 text-[var(--primary-text)]" />
+                爱情类型摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  主导类型：{loveStyleSummary.dominant}
+                  {loveStyleSummary.secondary ? `｜次高类型：${loveStyleSummary.secondary}` : ""}
+                </p>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {loveStyleSummary.note}
+                </div>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {loveStyleSummary.scores.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/35
+                    </p>
                   ))}
                 </div>
               </div>
