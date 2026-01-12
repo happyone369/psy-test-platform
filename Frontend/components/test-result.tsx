@@ -199,6 +199,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     majors: string[]
   } | null>(null)
+  const [subjectInterestSummary, setSubjectInterestSummary] = useState<{
+    note: string
+    top: { name: string; score: number; level: string }[]
+    bottom: { name: string; score: number; level: string }[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -2413,6 +2418,85 @@ export function TestResult({ scaleId }: TestResultProps) {
       }))
     }
 
+    if (scaleId === "scale-4") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const scores = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        return { name: dim.name, score: sum }
+      })
+
+      const getInterestLevel = (score: number) => {
+        if (score >= 37) return "很感兴趣"
+        if (score >= 28) return "较感兴趣"
+        if (score >= 19) return "兴趣一般"
+        return "不太感兴趣"
+      }
+
+      const scoreValues = scores.map((item) => item.score)
+      const maxScore = Math.max(...scoreValues)
+      const minScore = Math.min(...scoreValues)
+      const note =
+        maxScore - minScore >= 12
+          ? "学科兴趣差异较明显，可优先关注优势学科并结合实际体验确认方向。"
+          : "学科兴趣分布较均衡，可结合学习体验与长期目标进一步聚焦。"
+
+      const sorted = [...scores].sort((a, b) => b.score - a.score)
+      const top = sorted.slice(0, 3).map((item) => ({
+        name: item.name,
+        score: item.score,
+        level: getInterestLevel(item.score),
+      }))
+      const bottom = sorted.slice(-3).reverse().map((item) => ({
+        name: item.name,
+        score: item.score,
+        level: getInterestLevel(item.score),
+      }))
+
+      setSubjectInterestSummary({ note, top, bottom })
+
+      return scores.map((item) => {
+        const levelLabel = getInterestLevel(item.score)
+        const level: DimensionResult["level"] =
+          levelLabel === "很感兴趣"
+            ? "low"
+            : levelLabel === "较感兴趣"
+              ? "normal"
+              : levelLabel === "兴趣一般"
+                ? "mild"
+                : "severe"
+        return {
+          name: item.name,
+          score: item.score,
+          maxScore: 45,
+          level,
+          description: `${levelLabel}（${item.score}/45）`,
+        }
+      })
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2827,6 +2911,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
+      setSubjectInterestSummary(null)
       return
     }
 
@@ -2841,6 +2926,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
+      setSubjectInterestSummary(null)
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
@@ -3285,6 +3371,33 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "scale-4") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setSubjectInterestSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setTimeMgmtSummary(null)
+        setTemperamentSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -3437,6 +3550,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
+      setSubjectInterestSummary(null)
     }
   }, [scaleId, scale])
 
@@ -3881,6 +3995,40 @@ export function TestResult({ scaleId }: TestResultProps) {
                     <p>对应专业建议：{hollandSummary.majors.join("、")}</p>
                   </div>
                 )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {subjectInterestSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Target className="h-5 w-5 text-[var(--primary-text)]" />
+                学科兴趣摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-3">
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {subjectInterestSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  <p className="font-medium text-foreground">兴趣较高学科</p>
+                  {subjectInterestSummary.top.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/45（{item.level}）
+                    </p>
+                  ))}
+                </div>
+                <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
+                  <p className="font-medium text-foreground">兴趣较低学科</p>
+                  {subjectInterestSummary.bottom.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/45（{item.level}）
+                    </p>
+                  ))}
+                </div>
               </div>
             </CardContent>
           </Card>
