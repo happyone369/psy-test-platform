@@ -141,6 +141,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     counts: Record<string, number>
     description: string
   } | null>(null)
+  const [discSummary, setDiscSummary] = useState<{
+    dominant: string
+    secondary?: string
+    counts: { D: number; I: number; S: number; C: number }
+    note: string
+  } | null>(null)
   const [tcmSummary, setTcmSummary] = useState<{
     mainType: string
     mainNote: string
@@ -1624,6 +1630,84 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "disc") {
+      const counts = { D: 0, I: 0, S: 0, C: 0 }
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        if (!rawValue) return
+        const value = String(rawValue).trim().toUpperCase()
+        if (value === "D" || value === "I" || value === "S" || value === "C") {
+          counts[value] += 1
+          answeredCount += 1
+        }
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const totalQuestions = scaleQuestions.questions.length || answeredCount
+      const typeNames: Record<string, string> = {
+        D: "支配型",
+        I: "影响型",
+        S: "稳健型",
+        C: "谨慎型",
+      }
+      const descriptions: Record<string, string> = {
+        D: "目标导向、果断直接，偏好掌控节奏并快速推动结果。",
+        I: "外向热情、善于感染他人，喜欢互动与表达观点。",
+        S: "温和稳定、重视关系与支持，倾向稳步推进。",
+        C: "理性谨慎、注重细节与规范，强调准确与质量。",
+      }
+      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1])
+      const dominantKey = (sorted[0]?.[0] || "D") as keyof typeof counts
+      const secondaryKey = sorted[1]?.[0] as keyof typeof counts | undefined
+      const dominantLabel = `${typeNames[dominantKey]}（${dominantKey}）`
+      const secondaryLabel = secondaryKey ? `${typeNames[secondaryKey]}（${secondaryKey}）` : undefined
+
+      setDiscSummary({
+        dominant: dominantLabel,
+        secondary: secondaryLabel,
+        counts,
+        note: descriptions[dominantKey],
+      })
+
+      const toScore = (count: number) => Number(((count / totalQuestions) * 5).toFixed(2))
+
+      return [
+        {
+          name: "支配(D)",
+          score: toScore(counts.D),
+          maxScore: 5,
+          level: "normal",
+          description: `选择 ${counts.D}/${totalQuestions}`,
+        },
+        {
+          name: "影响(I)",
+          score: toScore(counts.I),
+          maxScore: 5,
+          level: "normal",
+          description: `选择 ${counts.I}/${totalQuestions}`,
+        },
+        {
+          name: "稳健(S)",
+          score: toScore(counts.S),
+          maxScore: 5,
+          level: "normal",
+          description: `选择 ${counts.S}/${totalQuestions}`,
+        },
+        {
+          name: "谨慎(C)",
+          score: toScore(counts.C),
+          maxScore: 5,
+          level: "normal",
+          description: `选择 ${counts.C}/${totalQuestions}`,
+        },
+      ]
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1838,6 +1922,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setBsriSummary(null)
       setDarkTriadSummary(null)
       setAnimalSummary(null)
+      setDiscSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -1862,6 +1947,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
+      setDiscSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1961,6 +2047,25 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setBsriSummary(null)
         setDarkTriadSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+      } else if (scaleId === "disc") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setDiscSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
@@ -2193,6 +2298,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setBsriSummary(null)
       setDarkTriadSummary(null)
       setAnimalSummary(null)
+      setDiscSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2388,6 +2494,31 @@ export function TestResult({ scaleId }: TestResultProps) {
                   {mbtiType} · {mbtiProfile.title}
                 </div>
                 <p className="text-sm leading-relaxed text-muted-foreground">{mbtiProfile.summary}</p>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {discSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <BarChart3 className="h-5 w-5 text-[var(--primary-text)]" />
+                DISC 报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  主导风格：{discSummary.dominant}
+                  {discSummary.secondary ? `｜次高倾向：${discSummary.secondary}` : ""}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  D {discSummary.counts.D} · I {discSummary.counts.I} · S {discSummary.counts.S} · C {discSummary.counts.C}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {discSummary.note}
+                </div>
               </div>
             </CardContent>
           </Card>
