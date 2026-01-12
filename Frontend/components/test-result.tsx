@@ -173,6 +173,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     level: string
     note: string
   } | null>(null)
+  const [mhrspSummary, setMhrspSummary] = useState<{
+    total: number
+    issues: string[]
+    note: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -1107,6 +1112,63 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "mhrsp") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionScores = new Map<string, number>()
+      let total = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+        answeredCount += 1
+        total += numericValue
+        dimensionScores.set(question.dimension, (dimensionScores.get(question.dimension) || 0) + numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const issues = scale.dimensions
+        .map((dim) => ({ name: dim.name, score: dimensionScores.get(dim.name) || 0 }))
+        .filter((item) => item.score >= 10)
+        .map((item) => item.name)
+
+      let note = "各维度未见明显异常表现，建议继续观察与支持。"
+      if (issues.length === 1) {
+        note = "存在一个维度需要关注，建议针对性了解成因并给予支持。"
+      } else if (issues.length >= 2) {
+        note = "多个维度分数偏高，建议尽快进一步评估并制定干预计划。"
+      }
+
+      setMhrspSummary({
+        total,
+        issues,
+        note,
+      })
+
+      return scale.dimensions.map((dim) => {
+        const score = dimensionScores.get(dim.name) || 0
+        const level: DimensionResult["level"] = score >= 10 ? "moderate" : "low"
+        const description = score >= 10 ? "存在一定问题" : "未见明显问题"
+        return {
+          name: dim.name,
+          score,
+          maxScore: 20,
+          level,
+          description: `${description}（得分 ${score}/20）`,
+        }
+      })
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1326,6 +1388,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMsmtSummary(null)
       setMhsSummary(null)
       setAqSummary(null)
+      setMhrspSummary(null)
       return
     }
 
@@ -1333,6 +1396,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       const parsed = JSON.parse(raw) as { answers?: Record<string, string | number> }
       setMhsSummary(null)
       setAqSummary(null)
+      setMhrspSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1489,6 +1553,27 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAnimalSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
+      } else if (scaleId === "mhrsp") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setMhrspSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+        setMhsSummary(null)
+        setAqSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1523,6 +1608,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMsmtSummary(null)
       setMhsSummary(null)
       setAqSummary(null)
+      setMhrspSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1976,6 +2062,32 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {aqSummary.note}
                 </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {mhrspSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                小学生心理健康评定报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {mhrspSummary.total} · 高分维度 {mhrspSummary.issues.length}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {mhrspSummary.note}
+                </div>
+                {mhrspSummary.issues.length > 0 && (
+                  <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                    需要关注：{mhrspSummary.issues.join("、")}
+                  </div>
+                )}
               </div>
             </CardContent>
           </Card>
