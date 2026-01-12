@@ -152,6 +152,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     level: string
     note: string
   } | null>(null)
+  const [mentalSelfSummary, setMentalSelfSummary] = useState<{
+    aScore: number
+    bScore: number
+    cScore: number
+    notes: string[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -1702,6 +1708,91 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-5") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let aScore = 0
+      let bScore = 0
+      let cScore = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        if (!rawValue) return
+        const value = String(rawValue).trim().toUpperCase()
+        let score = 0
+        if (value === "A") score = 2
+        else if (value === "B") score = 1
+        else if (value === "C") score = 0
+        else return
+        answeredCount += 1
+        if (question.dimension === "A类") aScore += score
+        else if (question.dimension === "B类") bScore += score
+        else if (question.dimension === "C类") cScore += score
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const notes: string[] = []
+      if (aScore <= 4 && bScore <= 4) {
+        notes.push("心理非常健康，神经也非常正常。")
+      } else if (aScore <= 7 && bScore <= 7) {
+        notes.push("心理健康情况一般，可算是比较正常。")
+      } else if (aScore <= 10 || bScore <= 10) {
+        notes.push("神经有些疲倦，建议减轻压力并进行放松。")
+      }
+      if (aScore >= 11) {
+        notes.push("A类得分偏高，可能有神经衰弱倾向，请关注自身状态。")
+      }
+      if (bScore >= 11) {
+        notes.push("B类得分偏高，建议尽早进行心理咨询或辅导。")
+      }
+      if (cScore >= 4) {
+        notes.push("C类得分偏高，可能存在较强妄想倾向，建议及时寻求专业帮助。")
+      }
+      if (notes.length === 0) {
+        notes.push("结果介于正常范围与轻度压力之间，建议保持规律作息。")
+      }
+
+      setMentalSelfSummary({ aScore, bScore, cScore, notes })
+
+      const avgA = aScore / 11
+      const avgB = bScore / 6
+      const avgC = cScore / 3
+      const aInfo = getLevelInfo(avgA)
+      const bInfo = getLevelInfo(avgB)
+      const cInfo = getLevelInfo(avgC)
+
+      return [
+        {
+          name: "A类",
+          score: Number(avgA.toFixed(2)),
+          maxScore: 2,
+          level: aInfo.level,
+          description: `得分 ${aScore}/22`,
+        },
+        {
+          name: "B类",
+          score: Number(avgB.toFixed(2)),
+          maxScore: 2,
+          level: bInfo.level,
+          description: `得分 ${bScore}/12`,
+        },
+        {
+          name: "C类",
+          score: Number(avgC.toFixed(2)),
+          maxScore: 2,
+          level: cInfo.level,
+          description: `得分 ${cScore}/6`,
+        },
+      ]
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2132,6 +2223,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
+      setMentalSelfSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2161,6 +2253,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
+      setMentalSelfSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2559,6 +2652,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDiscSummary(null)
       setStudyHabitSummary(null)
       setNeixaoSummary(null)
+      setMentalSelfSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2828,6 +2922,29 @@ export function TestResult({ scaleId }: TestResultProps) {
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {studyHabitSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {mentalSelfSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <FileText className="h-5 w-5 text-[var(--primary-text)]" />
+                心理健康自测摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  A类 {mentalSelfSummary.aScore} · B类 {mentalSelfSummary.bScore} · C类 {mentalSelfSummary.cScore}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {mentalSelfSummary.notes.map((note, index) => (
+                    <p key={`${note}-${index}`}>{note}</p>
+                  ))}
                 </div>
               </div>
             </CardContent>

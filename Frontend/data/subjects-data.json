@@ -702,11 +702,24 @@
     {
       "id": "scale-5",
       "name": "心理健康自测表",
-      "description": "评分标准 是：2分 无法确定：1分 不是：0分 结果统计",
-      "total_items": 0,
+      "description": "痛点：当情绪波动或压力困扰时，用本表快速了解心理健康状态。\n目的：评估一般心理健康、疑虑与妄想倾向。\n时间：约5分钟，共20题。\n结果：获得A/B/C三类得分与风险提示。\n隐私：结果仅在本机生成，不会上传或保存。\n来源：心理健康自测表。\n指引：按近期真实感受作答。",
+      "total_items": 20,
       "expect_finish_time": 5,
       "category": "其他量表",
-      "dimensions": []
+      "dimensions": [
+        {
+          "name": "A类",
+          "items": 11
+        },
+        {
+          "name": "B类",
+          "items": 6
+        },
+        {
+          "name": "C类",
+          "items": 3
+        }
+      ]
     },
     {
       "id": "37",
