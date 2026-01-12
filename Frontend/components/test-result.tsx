@@ -168,6 +168,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     domains: { name: string; score: number; note: string }[]
   } | null>(null)
+  const [aqSummary, setAqSummary] = useState<{
+    total: number
+    level: string
+    note: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -1036,6 +1041,72 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "scale-3") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const numericOptions = (scaleQuestions.options || [])
+        .map((opt) => Number(opt.value))
+        .filter((value) => Number.isFinite(value))
+      if (numericOptions.length === 0) {
+        return null
+      }
+
+      const minValue = Math.min(...numericOptions)
+      const maxValue = Math.max(...numericOptions)
+      let total = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+        answeredCount += 1
+        const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
+        total += adjustedValue
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      let level = "心理适应能力很差"
+      let note = "逆境适应能力较弱，遇到压力时更容易失衡，建议提升恢复节奏。"
+      if (total >= 81) {
+        level = "心理适应能力很强"
+        note = "面对挫折有很强的恢复力与弹性，能保持积极行动。"
+      } else if (total >= 61) {
+        level = "心理适应能力较强"
+        note = "多数压力情境下恢复力较好，仍可保持稳定发挥。"
+      } else if (total >= 41) {
+        level = "心理适应能力一般"
+        note = "在压力情境下偶有波动，建议加强应对策略与支持系统。"
+      } else if (total >= 21) {
+        level = "心理适应能力较差"
+        note = "压力下容易受影响，建议降低负荷并练习恢复方法。"
+      }
+
+      setAqSummary({
+        total,
+        level,
+        note,
+      })
+
+      return [
+        {
+          name: "逆境适应能力",
+          score: total,
+          maxScore: 100,
+          level: "normal",
+          description: `总分 ${total}/100`,
+        },
+      ]
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1254,12 +1325,14 @@ export function TestResult({ scaleId }: TestResultProps) {
       setYaleSummary(null)
       setMsmtSummary(null)
       setMhsSummary(null)
+      setAqSummary(null)
       return
     }
 
     try {
       const parsed = JSON.parse(raw) as { answers?: Record<string, string | number> }
       setMhsSummary(null)
+      setAqSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1449,6 +1522,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setYaleSummary(null)
       setMsmtSummary(null)
       setMhsSummary(null)
+      setAqSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1880,6 +1954,27 @@ export function TestResult({ scaleId }: TestResultProps) {
                       {item.name}（平均 {item.score}）：{item.note}
                     </p>
                   ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {aqSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                逆商（AQ）报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {aqSummary.total} · {aqSummary.level}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {aqSummary.note}
                 </div>
               </div>
             </CardContent>
