@@ -218,20 +218,6 @@
       ]
     },
     {
-      "id": "gallup_strengths_test",
-      "name": "盖洛普优势测试（含测验标准、评分标准及报告解析）",
-      "description": "盖洛普优势测试（含测验标准、评分标准及报告解析） 一、测验说明 盖洛普优势测试（Gallup StrengthsFinder）是由美国盖洛普公司基于积极心理学理论研发的人才特质评估工具，核心目的是帮助个体发现自身天生的优势潜能，而非关注短板...",
-      "total_items": 212,
-      "expect_finish_time": 53,
-      "category": "其他量表",
-      "dimensions": [
-        {
-          "name": "综合评估",
-          "items": 212
-        }
-      ]
-    },
-    {
       "id": "mssmhs",
       "name": "中学生心理健康量表（MSSMHS）",
       "description": "中学生心理健康量表（MSSMHS）",
@@ -514,14 +500,26 @@
     {
       "id": "80",
       "name": "成人心理年龄专业深度版80题测评量表",
-      "description": "量表简介：本量表基于心理成熟度 SAFE 模型（Self-awareness 自我觉察、Autonomy 自主性、Flexibility 灵活性、Ego resilience 心理韧性），整合《韦氏智力量表（WAIS-IV）》核心认知维度与...",
+      "description": "痛点：若你对自己的成熟度、人际适应或情绪掌控感到困惑，可用本测验快速厘清。\n目的：评估自我认知、情绪调节、社会适应与未来规划四维度。\n时间：约30-40分钟，80题。\n结果：获得模块分数、整体成熟度与改进建议。\n隐私：结果仅在本机生成，不会上传或保存。\n来源：基于SAFE模型并参考心理成熟度相关研究。\n指引：请依据最近一段时间真实感受，凭第一反应作答。",
       "total_items": 80,
-      "expect_finish_time": 20,
+      "expect_finish_time": 35,
       "category": "其他量表",
       "dimensions": [
         {
-          "name": "综合评估",
-          "items": 80
+          "name": "自我认知",
+          "items": 15
+        },
+        {
+          "name": "情绪调节",
+          "items": 20
+        },
+        {
+          "name": "社会适应",
+          "items": 25
+        },
+        {
+          "name": "未来规划",
+          "items": 20
         }
       ]
     },

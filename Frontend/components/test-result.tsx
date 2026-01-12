@@ -115,6 +115,8 @@ export function TestResult({ scaleId }: TestResultProps) {
     p: number
     l: number
     notes: string[]
+    levels: { e: string; n: string; p: string }
+    validityNote?: string
   } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
@@ -339,7 +341,27 @@ export function TestResult({ scaleId }: TestResultProps) {
       if (p > 8) notes.push("精神质偏高，可能更独立或不受常规约束。")
       if (l > 18) notes.push("掩饰分偏高，作答可能存在社会期许偏差。")
 
-      setEpqSummary({ e, n, p, l, notes })
+      const level = (value: number, high: number, low?: number) => {
+        if (value > high) return "偏高"
+        if (typeof low === "number" && value < low) return "偏低"
+        return "一般"
+      }
+
+      const validityNote = l > 18 ? "L分高于18，结果可能受社会期许影响，请谨慎解读。" : undefined
+
+      setEpqSummary({
+        e,
+        n,
+        p,
+        l,
+        notes,
+        levels: {
+          e: level(e, 15, 8),
+          n: level(n, 14, 9),
+          p: level(p, 8),
+        },
+        validityNote,
+      })
 
       return [
         { name: "外向(E)", score: e, maxScore: 21, level: "normal", description: `E 分 ${e}/21` },
@@ -807,11 +829,19 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <p className="text-sm text-muted-foreground">
                   E={epqSummary.e} · N={epqSummary.n} · P={epqSummary.p} · L={epqSummary.l}
                 </p>
+                <p className="text-sm text-muted-foreground">
+                  外向(E)：{epqSummary.levels.e}｜神经质(N)：{epqSummary.levels.n}｜精神质(P)：{epqSummary.levels.p}
+                </p>
                 {epqSummary.notes.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                     {epqSummary.notes.map((note, index) => (
                       <p key={`${note}-${index}`}>{note}</p>
                     ))}
+                  </div>
+                )}
+                {epqSummary.validityNote && (
+                  <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
+                    {epqSummary.validityNote}
                   </div>
                 )}
               </div>

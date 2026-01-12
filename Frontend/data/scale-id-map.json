@@ -65,11 +65,6 @@
     "name": "儿童个性问卷（EPQ）"
   },
   {
-    "oldId": "gallup_strengths_test",
-    "newId": "gallup_strengths_test",
-    "name": "盖洛普优势测试（含测验标准、评分标准及报告解析）"
-  },
-  {
     "oldId": "mssmhs",
     "newId": "mssmhs",
     "name": "中学生心理健康量表（MSSMHS）"
