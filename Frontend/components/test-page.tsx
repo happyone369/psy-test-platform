@@ -55,6 +55,8 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
   const progress = ((currentIndex + 1) / questions.length) * 100
   const answeredCount = Object.keys(answers).length
   const allAnswered = answeredCount === questions.length
+  const isMatrixOptions =
+    scale.id === "scale" && (currentQuestion?.options || options)?.length === 7
 
   const handleVerifySuccess = () => {
     setIsVerified(true)
@@ -211,12 +213,12 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               <RadioGroup
                 value={answers[currentQuestion.id]?.toString() || ""}
                 onValueChange={(value) => handleAnswer(Number(value))}
-                className="space-y-3"
+                className={isMatrixOptions ? "grid gap-3 sm:grid-cols-2" : "space-y-3"}
               >
                 {(currentQuestion.options || options).map((option) => (
                   <div
                     key={option.value}
-                    className={`flex items-center space-x-3 rounded-xl border-2 p-4 transition-all cursor-pointer ${
+                    className={`flex ${isMatrixOptions ? "items-start" : "items-center"} space-x-3 rounded-xl border-2 ${isMatrixOptions ? "p-3" : "p-4"} transition-all cursor-pointer ${
                       answers[currentQuestion.id] === option.value
                         ? "border-primary bg-primary/10"
                         : "border-border hover:border-primary/50 hover:bg-secondary/50"
@@ -224,7 +226,10 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                     onClick={() => handleAnswer(option.value)}
                   >
                     <RadioGroupItem value={option.value.toString()} id={`option-${option.value}`} />
-                    <Label htmlFor={`option-${option.value}`} className="flex-1 cursor-pointer text-base">
+                    <Label
+                      htmlFor={`option-${option.value}`}
+                      className={`flex-1 cursor-pointer ${isMatrixOptions ? "text-sm" : "text-base"}`}
+                    >
                       {option.label}
                     </Label>
                   </div>

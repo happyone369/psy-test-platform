@@ -914,3 +914,312 @@ https://react.dev/link/hydration-mismatch
 [00:33:43.101] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
 [00:33:43.101] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
 [00:33:43.101] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=msmt color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=msmt","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768204953858}
+[00:38:47.439] Server  LOG      ✓ Compiled in 51ms
+[00:39:35.711] Server  LOG      ✓ Compiled in 58ms
+[00:40:08.744] Server  LOG      ✓ Compiled in 54ms
+[00:41:43.424] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:43.600] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:44.978] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:44.978] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:44.978] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <SegmentViewNode type="page" pagePath="/psycholog...">
+      <SegmentTrieNode>
+      <SubjectPage>
+        <div className="flex min-h...">
+          <Navbar>
+          <main className="flex-1 ani...">
+            <div className="container ...">
+              <ScaleInfo scale={{id:"scale", ...}}>
+                <section className="mb-8">
+                  <Card className="card-shado...">
+                    <div data-slot="card" className="text-card-...">
+                      <div>
+                      <CardContent className="p-6 md:p-8">
+                        <div data-slot="card-content" className="p-6 md:p-8">
+                          <div className="grid gap-4...">
+                            <div>
+                            <div>
+                            <div className="flex items...">
+                              <div>
+                              <div>
+                                <p>
+                                <p className="text-lg fo...">
++                                 2,245
+-                                 1,801
+                                  ...
+              ...
+          ...
+    ...
+
+[00:41:44.978] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:44.978] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:44.978] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:41:44.978] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/scale","route":"/subjects/[subjectId]"}
+[00:41:44.978] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/scale","route":"/subjects/[subjectId]"}
+[00:41:44.978] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/scale color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/[subjectId]","o":"http://localhost:3000/subjects/scale","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768205434791}
+[00:41:44.978] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/scale color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/[subjectId]","o":"http://localhost:3000/subjects/scale","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768205434791}
+[00:41:45.567] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:45.762] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:46.984] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:46.984] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:46.984] Browser ERROR   uncaughtError: Error: Hydration failed because the server rendered text didn't match the client. As a result this tree will be regenerated on the client. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <SegmentViewNode type="page" pagePath="/psycholog...">
+      <SegmentTrieNode>
+      <SubjectPage>
+        <div className="flex min-h...">
+          <Navbar>
+          <main className="flex-1 ani...">
+            <div className="container ...">
+              <ScaleInfo scale={{id:"scale", ...}}>
+                <section className="mb-8">
+                  <Card className="card-shado...">
+                    <div data-slot="card" className="text-card-...">
+                      <div>
+                      <CardContent className="p-6 md:p-8">
+                        <div data-slot="card-content" className="p-6 md:p-8">
+                          <div className="grid gap-4...">
+                            <div>
+                            <div>
+                            <div className="flex items...">
+                              <div>
+                              <div>
+                                <p>
+                                <p className="text-lg fo...">
++                                 2,207
+-                                 2,364
+                                  ...
+              ...
+          ...
+    ...
+
+[00:41:46.984] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:46.984] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:41:46.984] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:41:46.984] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/scale","route":"/subjects/[subjectId]"}
+[00:41:46.985] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/scale","route":"/subjects/[subjectId]"}
+[00:41:46.985] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/scale color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/[subjectId]","o":"http://localhost:3000/subjects/scale","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768205436933}
+[00:41:46.985] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/scale color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/[subjectId]","o":"http://localhost:3000/subjects/scale","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768205436933}
+[00:41:50.533] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/test/scale color: rgb(120, 120, 120) color: inherit {"dp":"/test/[scaleId]","o":"http://localhost:3000/test/scale","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768205441295}
+[00:42:10.141] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=scale color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=scale","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768205460845}
+[00:42:10.141] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:10.141] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:16.277] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:42:16.277] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:45:51.496] Server  LOG      ✓ Compiled in 48ms
+[00:46:01.478] Server  LOG      ✓ Compiled in 59ms
+[00:46:01.978] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:46:01.978] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:46:01.982] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:46:01.982] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:46:28.195] Server  LOG      ✓ Compiled in 56ms
+[00:46:28.981] Browser ERROR   ./psychological test web/Frontend/components/test-result.tsx:996:76
+Parsing ecmascript source code failed
+  994 |
+  995 |       const domains = domainGroups.map((group) => {
+> 996 |         const values = group.items.map((name) => dimensionScores.get(name) or 0)
+      |                                                                            ^^
+  997 |         const sum = sum(values)
+  998 |         const avg = sum / (len(values) if values else 1)
+  999 |         return {
+
+Expected ',', got 'or'
+
+Import traces:
+  Client Component Browser:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+[00:46:28.981] Browser ERROR   ./psychological test web/Frontend/components/test-result.tsx:996:76
+Parsing ecmascript source code failed
+  994 |
+  995 |       const domains = domainGroups.map((group) => {
+> 996 |         const values = group.items.map((name) => dimensionScores.get(name) or 0)
+      |                                                                            ^^
+  997 |         const sum = sum(values)
+  998 |         const avg = sum / (len(values) if values else 1)
+  999 |         return {
+
+Expected ',', got 'or'
+
+Import traces:
+  Client Component Browser:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+[00:46:28.981] Browser ERROR   ./psychological test web/Frontend/components/test-result.tsx:996:76
+Parsing ecmascript source code failed
+  994 |
+  995 |       const domains = domainGroups.map((group) => {
+> 996 |         const values = group.items.map((name) => dimensionScores.get(name) or 0)
+      |                                                                            ^^
+  997 |         const sum = sum(values)
+  998 |         const avg = sum / (len(values) if values else 1)
+  999 |         return {
+
+Expected ',', got 'or'
+
+Import traces:
+  Client Component Browser:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+[00:46:28.981] Browser ERROR   ./psychological test web/Frontend/components/test-result.tsx:996:76
+Parsing ecmascript source code failed
+  994 |
+  995 |       const domains = domainGroups.map((group) => {
+> 996 |         const values = group.items.map((name) => dimensionScores.get(name) or 0)
+      |                                                                            ^^
+  997 |         const sum = sum(values)
+  998 |         const avg = sum / (len(values) if values else 1)
+  999 |         return {
+
+Expected ',', got 'or'
+
+Import traces:
+  Client Component Browser:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+[00:46:28.981] Browser ERROR   ./psychological test web/Frontend/components/test-result.tsx:996:76
+Parsing ecmascript source code failed
+  994 |
+  995 |       const domains = domainGroups.map((group) => {
+> 996 |         const values = group.items.map((name) => dimensionScores.get(name) or 0)
+      |                                                                            ^^
+  997 |         const sum = sum(values)
+  998 |         const avg = sum / (len(values) if values else 1)
+  999 |         return {
+
+Expected ',', got 'or'
+
+Import traces:
+  Client Component Browser:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component Browser]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./psychological test web/Frontend/components/test-result.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Client Component SSR]
+    ./psychological test web/Frontend/app/result/page.tsx [Server Component]
+[00:47:12.449] Server  LOG      ✓ Compiled in 57ms
+[00:48:18.159] Server  LOG      ✓ Compiled in 59ms
+[00:48:27.863] Server  LOG      ✓ Compiled in 48ms
+[00:49:06.800] Server  LOG      ✓ Compiled in 56ms
+[00:49:06.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:49:06.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:49:06.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:49:06.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:49:37.346] Server  LOG      ✓ Compiled in 42ms
+[00:49:56.600] Server  LOG      ✓ Compiled in 37ms
+[00:50:05.997] Server  LOG      ✓ Compiled in 37ms

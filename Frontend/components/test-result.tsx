@@ -163,6 +163,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     dimensionNotes: { name: string; score: number; note: string }[]
   } | null>(null)
+  const [mhsSummary, setMhsSummary] = useState<{
+    overall: string
+    note: string
+    domains: { name: string; score: number; note: string }[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -921,6 +926,116 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "scale") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const scoreMap: Record<number, number> = {
+        1: 1,
+        2: 2,
+        3: 3,
+        4: 4,
+        5: 5,
+        6: 2,
+        7: 1,
+      }
+
+      const dimensionScores = new Map<string, number>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+        answeredCount += 1
+        const converted = scoreMap[numericValue] ?? 0
+        dimensionScores.set(question.dimension, converted)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const healthLabel = (score: number) => {
+        if (score >= 5) return "高健康"
+        if (score >= 4) return "较好健康"
+        if (score >= 3) return "一般健康"
+        if (score >= 2) return "亚健康"
+        return "疾病"
+      }
+
+      const healthNote = (score: number) => {
+        if (score >= 5) return "状态稳定，功能良好"
+        if (score >= 4) return "整体较稳，偶有波动"
+        if (score >= 3) return "需要适度关注"
+        if (score >= 2) return "存在一定困扰"
+        return "需重点关注"
+      }
+
+      const levelOf = (score: number): DimensionResult["level"] => {
+        if (score >= 5) return "low"
+        if (score >= 4) return "normal"
+        if (score >= 3) return "mild"
+        if (score >= 2) return "moderate"
+        return "severe"
+      }
+
+      const domainGroups = [
+        { name: "认知领域", items: ["感知觉", "注意", "记忆", "智力", "学习和工作"] },
+        { name: "思维与语言", items: ["思维过程", "思维内容", "思维的自主性", "语言表达", "语言理解"] },
+        { name: "情绪领域", items: ["焦虑体验", "愉快体验", "情绪反应"] },
+        { name: "意志行为", items: ["行为", "活动", "兴趣", "人际交往", "健康关注"] },
+        { name: "个性特征", items: ["自信与自尊", "安全与信任", "责任感", "活泼性", "仁慈心", "需要满足"] },
+      ]
+
+      const domains = domainGroups.map((group) => {
+        const values = group.items.map((name) => dimensionScores.get(name) || 0)
+        const sum = values.reduce((acc, value) => acc + value, 0)
+        const avg = values.length > 0 ? sum / values.length : 0
+        return {
+          name: group.name,
+          score: Number(avg.toFixed(2)),
+          note: healthNote(avg),
+        }
+      })
+
+      let overall = "整体稳定"
+      let note = "多项维度保持在健康范围，可继续保持规律作息与支持性环境。"
+      const lowDomains = domains.filter((item) => item.score < 2.5)
+      const midDomains = domains.filter((item) => item.score >= 2.5 && item.score < 3.5)
+      if (lowDomains.length >= 2) {
+        overall = "需要重点关注"
+        note = "多个领域出现明显困扰，建议尽快评估并建立支持与干预计划。"
+      } else if (lowDomains.length === 1) {
+        overall = "需要关注"
+        note = "存在一个重点薄弱领域，建议针对性调整与支持。"
+      } else if (midDomains.length >= 2) {
+        overall = "需适度关注"
+        note = "部分领域有波动，建议关注情绪与行为习惯的优化。"
+      }
+
+      setMhsSummary({
+        overall,
+        note,
+        domains,
+      })
+
+      return scale.dimensions.map((dim) => {
+        const score = dimensionScores.get(dim.name) || 0
+        return {
+          name: dim.name,
+          score,
+          maxScore: 5,
+          level: levelOf(score),
+          description: `${healthLabel(score)}：${healthNote(score)}（得分 ${score}）`,
+        }
+      })
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1138,11 +1253,13 @@ export function TestResult({ scaleId }: TestResultProps) {
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
+      setMhsSummary(null)
       return
     }
 
     try {
       const parsed = JSON.parse(raw) as { answers?: Record<string, string | number> }
+      setMhsSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1331,6 +1448,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
+      setMhsSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1347,6 +1465,23 @@ export function TestResult({ scaleId }: TestResultProps) {
   const getOverallRating = () => {
     if (dimensionResults.length === 0) {
       return { label: "暂无", color: "text-muted-foreground", bg: "bg-muted/50" }
+    }
+    if (scaleId === "scale") {
+      if (normalizedAverageScore >= 4.2)
+        return {
+          label: "优秀",
+          color: "text-emerald-600 dark:text-emerald-400",
+          bg: "bg-emerald-100 dark:bg-emerald-900/30",
+        }
+      if (normalizedAverageScore >= 3.5)
+        return { label: "良好", color: "text-[var(--primary-text)]", bg: "bg-primary" }
+      if (normalizedAverageScore >= 2.5)
+        return {
+          label: "一般",
+          color: "text-amber-600 dark:text-amber-400",
+          bg: "bg-amber-100 dark:bg-amber-900/30",
+        }
+      return { label: "需关注", color: "text-rose-600 dark:text-rose-400", bg: "bg-rose-100 dark:bg-rose-900/30" }
     }
     if (normalizedAverageScore < 1.5)
       return {
@@ -1715,6 +1850,34 @@ export function TestResult({ scaleId }: TestResultProps) {
                   {msmtSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
                       {item.name}（{item.score}/5）：{item.note}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {mhsSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <FileText className="h-5 w-5 text-[var(--primary-text)]" />
+                儿少心理健康报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总评：{mhsSummary.overall}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {mhsSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {mhsSummary.domains.map((item) => (
+                    <p key={item.name}>
+                      {item.name}（平均 {item.score}）：{item.note}
                     </p>
                   ))}
                 </div>
