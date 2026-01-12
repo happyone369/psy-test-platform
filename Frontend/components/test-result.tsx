@@ -147,6 +147,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     counts: { D: number; I: number; S: number; C: number }
     note: string
   } | null>(null)
+  const [studyHabitSummary, setStudyHabitSummary] = useState<{
+    total: number
+    level: string
+    note: string
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -1636,6 +1641,63 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-2") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let totalScore = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        if (!rawValue) return
+        const value = String(rawValue).trim().toUpperCase()
+        const isOdd = Number(question.id) % 2 === 1
+        let score = 0
+        if (value === "A") score = isOdd ? 2 : 0
+        else if (value === "B") score = 1
+        else if (value === "C") score = isOdd ? 0 : 2
+        totalScore += score
+        answeredCount += 1
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      let level = "需改进"
+      let note = "学习习惯问题较多，建议从作息、计划与复盘开始系统调整。"
+      if (totalScore >= 27) {
+        level = "非常好"
+        note = "学习习惯稳定高效，可继续保持并巩固优势。"
+      } else if (totalScore >= 22) {
+        level = "较好"
+        note = "学习习惯整体良好，保持节奏即可进一步提升。"
+      } else if (totalScore >= 16) {
+        level = "一般"
+        note = "学习习惯有一定波动，建议优化时间管理与专注策略。"
+      }
+
+      setStudyHabitSummary({
+        total: totalScore,
+        level,
+        note,
+      })
+
+      const normalizedScore = Number(((totalScore / 32) * 5).toFixed(2))
+      return [
+        {
+          name: "综合评估",
+          score: normalizedScore,
+          maxScore: 5,
+          level: level === "非常好" ? "low" : level === "较好" ? "normal" : level === "一般" ? "mild" : "severe",
+          description: `总分 ${totalScore}/32 · ${level}`,
+        },
+      ]
+    }
+
     if (scaleId === "1") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2008,6 +2070,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAnimalSummary(null)
       setDiscSummary(null)
       setNeixaoSummary(null)
+      setStudyHabitSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2034,6 +2097,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAisSummary(null)
       setDiscSummary(null)
       setNeixaoSummary(null)
+      setStudyHabitSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2405,6 +2469,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDarkTriadSummary(null)
       setAnimalSummary(null)
       setDiscSummary(null)
+      setStudyHabitSummary(null)
       setNeixaoSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
@@ -2653,6 +2718,27 @@ export function TestResult({ scaleId }: TestResultProps) {
                       {item.name}（{item.score}/50）：{item.level}
                     </p>
                   ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {studyHabitSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Target className="h-5 w-5 text-[var(--primary-text)]" />
+                学习习惯摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {studyHabitSummary.total} · {studyHabitSummary.level}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {studyHabitSummary.note}
                 </div>
               </div>
             </CardContent>

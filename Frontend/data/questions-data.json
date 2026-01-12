@@ -7344,27 +7344,19 @@
     ]
   },
   "scale-2": {
-    "instruction": "请根据你的实际情况选择最符合的选项。",
+    "instruction": "如果你想了解自己的学习习惯是否稳定，这份测验能快速帮你定位问题。\n测验目的：评估学习计划、专注、复盘与自我管理习惯。\n行动指引：请依据最近学习情况作答。",
     "options": [
       {
-        "value": 1,
-        "label": "完全不符合"
+        "value": "A",
+        "label": "是"
       },
       {
-        "value": 2,
-        "label": "比较不符合"
+        "value": "B",
+        "label": "有时如此"
       },
       {
-        "value": 3,
-        "label": "一般"
-      },
-      {
-        "value": 4,
-        "label": "比较符合"
-      },
-      {
-        "value": 5,
-        "label": "非常符合"
+        "value": "C",
+        "label": "否"
       }
     ],
     "questions": [
