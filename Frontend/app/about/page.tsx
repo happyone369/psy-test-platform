@@ -45,8 +45,8 @@ export default function AboutPage() {
           {/* 页面标题 */}
           <div className="mb-12 text-center">
             <div className="mb-6 flex justify-center">
-              <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-primary">
-                <Brain className="h-10 w-10 text-primary-foreground" />
+              <div className="flex h-20 w-20 items-center justify-center rounded-2xl bg-white shadow-sm">
+                <img src="/logo.jpg" alt="平台标志" className="h-12 w-12 rounded-lg object-contain" />
               </div>
             </div>
             <h1 className="mb-4 text-2xl font-medium text-foreground md:text-3xl">关于我们</h1>
