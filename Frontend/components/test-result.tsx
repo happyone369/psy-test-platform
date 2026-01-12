@@ -4274,8 +4274,9 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {studyHabitSummary.total} · {studyHabitSummary.level}
+                  总分 {studyHabitSummary.total}/32 · {studyHabitSummary.level}
                 </p>
+                <p className="text-sm text-muted-foreground">分级区间：≥27 非常好，22–26 较好，16–21 一般，≤15 需改进</p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {studyHabitSummary.note}
                 </div>
