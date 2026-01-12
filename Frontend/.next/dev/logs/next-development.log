@@ -516,3 +516,24 @@ https://react.dev/link/hydration-mismatch
 [02:51:43.007] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
 [02:51:43.007] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
 [02:51:43.007] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=115 color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=115","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768229956254}
+[02:55:09.272] Server  LOG      ✓ Compiled in 111ms
+[02:55:32.447] Server  LOG      ✓ Compiled in 98ms
+[02:58:17.204] Server  LOG      ✓ Compiled in 98ms
+[02:58:38.631] Server  LOG      ✓ Compiled in 160ms
+[02:59:37.257] Server  WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:59:37.422] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:59:37.638] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[02:59:37.638] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
+[02:59:37.638] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=115 color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=115","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768230430780}
+[02:59:37.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[02:59:37.638] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[03:01:29.680] Server  LOG      ✓ Compiled in 141ms

@@ -4323,53 +4323,233 @@ export function TestResult({ scaleId }: TestResultProps) {
   const normalizedAverageScore = maxScoreDisplay > 0 ? (averageScore / maxScoreDisplay) * 5 : averageScore
   const positiveCount = dimensionResults.filter((d) => d.score >= 2).length
   const severeCount = dimensionResults.filter((d) => d.level === "severe" || d.level === "moderate").length
-  const clinicalAdviceSections = [
+  const hasHighRisk =
+    severeCount > 0 ||
+    (examAnxietySummary && /(中度|重度)/.test(examAnxietySummary.level)) ||
+    (familyOriginSummary && /(三级|四级)/.test(familyOriginSummary.level)) ||
+    (vulnerabilitySummary && /(较高|明显)/.test(vulnerabilitySummary.level)) ||
+    (srlSummary && /高/.test(srlSummary.level))
+  const focusDimensions = [...dimensionResults]
+    .sort((a, b) => {
+      const weight = (level: DimensionResult["level"]) =>
+        level === "severe" ? 4 : level === "moderate" ? 3 : level === "mild" ? 2 : level === "normal" ? 1 : 0
+      return weight(b.level) - weight(a.level)
+    })
+    .filter((item) => item.level !== "low" && item.level !== "normal")
+    .slice(0, 2)
+  const focusHint =
+    focusDimensions.length > 0 ? `建议优先关注：${focusDimensions.map((item) => item.name).join("、")}。` : ""
+
+  const adjustmentSuggestions = (() => {
+    if (scaleId === "scale-12" && examAnxietySummary) {
+      const base = [
+        {
+          title: "考前节奏管理",
+          description: "将复习任务拆分为小段，配合固定作息与休息间隔。",
+        },
+        {
+          title: "模拟训练",
+          description: "通过小测或模拟考试降低不确定性，提高熟悉度。",
+        },
+      ]
+      if (examAnxietySummary.level.includes("中度") || examAnxietySummary.level.includes("重度")) {
+        base.push({
+          title: "重点减压",
+          description: "优先安排放松训练或短期咨询，避免焦虑累积影响发挥。",
+        })
+      }
+      return base
+    }
+
+    if (scaleId === "scale-7" && resilienceSummary) {
+      return [
+        {
+          title: "挫折复盘",
+          description: "用“事实-感受-下一步”结构记录挫折经历，建立可复用策略。",
+        },
+        {
+          title: "行动恢复",
+          description: resilienceSummary.level.includes("较弱")
+            ? "从小目标开始恢复行动力，逐步增加挑战强度。"
+            : "保持现有抗压方式，并定期自我复盘巩固优势。",
+        },
+      ]
+    }
+
+    if (scaleId === "scale-6" && eqSummary) {
+      const topDims = eqSummary.dimensionNotes.filter((item) => item.level !== "高").slice(0, 2)
+      return [
+        {
+          title: "情绪觉察训练",
+          description: "每日记录 1-2 次情绪变化与触发因素，提升自我识别能力。",
+        },
+        ...(topDims.length > 0
+          ? topDims.map((item) => ({
+              title: `${item.name}强化`,
+              description: item.note,
+            }))
+          : [
+              {
+                title: "优势保持",
+                description: "整体情绪能力较稳，可继续保持稳定节奏并强化人际互动。",
+              },
+            ]),
+      ]
+    }
+
+    if (scaleId === "scale-2" && studyHabitSummary) {
+      return [
+        {
+          title: "学习计划",
+          description: "为每日任务设定固定时段与优先级，避免临时突击。",
+        },
+        {
+          title: "复盘与修正",
+          description: "每周进行一次学习复盘，整理错题与薄弱环节。",
+        },
+        {
+          title: "专注环境",
+          description: studyHabitSummary.level.includes("一般") || studyHabitSummary.level.includes("需改进")
+            ? "减少干扰源，设定番茄钟或短时深度学习段。"
+            : "保持现有节奏，并尝试稳定作息与轻度运动。",
+        },
+      ]
+    }
+
+    if (scaleId === "scale-4" && subjectInterestSummary) {
+      return [
+        {
+          title: "兴趣验证",
+          description: "通过课程体验、社团或项目实践验证兴趣是否稳定。",
+        },
+        {
+          title: "优势对齐",
+          description: "结合高分学科维度设定下一阶段学习方向。",
+        },
+      ]
+    }
+
+    if (scaleId === "115" && familyOriginSummary) {
+      return [
+        {
+          title: "情绪界限",
+          description: "明确个人边界与情绪责任，减少自我压抑与过度承担。",
+        },
+        {
+          title: "支持系统",
+          description: familyOriginSummary.level.includes("三级") || familyOriginSummary.level.includes("四级")
+            ? "建议寻求专业支持，系统梳理原生家庭影响。"
+            : "与可信任的人沟通，建立稳定支持网络。",
+        },
+      ]
+    }
+
+    if (scaleId === "40" && vulnerabilitySummary) {
+      return [
+        {
+          title: "关系边界",
+          description: "练习清晰表达需求与拒绝，减少讨好与自我否定。",
+        },
+        {
+          title: "自我价值",
+          description: vulnerabilitySummary.level.includes("较高") ? "建议优先修复自我价值感与安全感。" : "持续巩固自我价值感与支持系统。",
+        },
+      ]
+    }
+
+    if (scaleId === "srl-58-126" && srlSummary) {
+      return [
+        {
+          title: "情绪支持",
+          description: srlSummary.level.includes("高") ? "建议尽快寻求专业支持并建立稳定沟通环境。" : "关注情绪反应与关系体验，建立安全沟通。",
+        },
+        {
+          title: "自我调节",
+          description: "通过日常记录与触发点识别，减少回避与压抑行为。",
+        },
+      ]
+    }
+
+    return [
+      {
+        title: "保持规律作息",
+        description: "建立稳定的睡眠和饮食规律，为身心健康打下基础。",
+      },
+      {
+        title: "适度运动锻炼",
+        description: "每周进行 3-5 次中等强度运动，如快走、游泳或瑜伽。",
+      },
+      {
+        title: "情绪与压力记录",
+        description: `${focusHint || "记录触发压力的情境，找到可控的应对方式。"}`,
+      },
+      {
+        title: "支持系统",
+        description: "保持与家人朋友的联系，必要时寻求专业支持。",
+      },
+    ]
+  })()
+
+  const clinicalAdviceSections = (() => [
     {
       title: "即时风险提示",
       items: [
-        severeCount > 0
-          ? "当前存在需要重点关注的维度，若影响到学习、工作或日常功能，请尽快寻求专业支持。"
-          : "若出现持续痛苦、睡眠明显受损或功能下降，建议尽早寻求专业支持。",
-        "如出现自伤意念、极端绝望或无法自控情绪，请立即联系身边可信任的人或专业机构。",
+        hasHighRisk
+          ? "当前存在需要重点关注的维度或分级偏高，若已影响学习/工作/睡眠/人际功能，请尽快寻求专业支持。"
+          : "若出现持续痛苦、情绪失控、睡眠明显受损或功能下降，建议尽早寻求专业支持。",
+        "如出现自伤意念、持续绝望或强烈冲动，请立即联系身边可信任的人或专业机构，避免独自承担。",
+        "若症状突然加重或伴随明显躯体反应（心悸、胸闷、惊恐等），请优先就医评估。",
       ],
     },
     {
       title: "生活作息与身心调节",
       items: [
-        "保持规律作息，固定睡眠与起床时间，减少熬夜。",
-        "每周进行 3-5 次中等强度运动，帮助释放压力。",
+        "保持固定睡眠与起床时间，优先保证 7-9 小时睡眠，避免连续熬夜。",
+        "每周安排 3-5 次中等强度运动（快走/慢跑/游泳），帮助释放压力与改善情绪。",
+        "饮食尽量规律，减少高咖啡因与高糖摄入，保证水分补充。",
       ],
     },
     {
       title: "情绪调节与压力管理",
       items: [
-        "使用深呼吸、正念或渐进性肌肉放松减轻紧张。",
-        "记录触发压力的情境，找到可控的应对方式。",
+        "使用深呼吸、正念或渐进性肌肉放松，尤其在紧张或焦虑升高时。",
+        `${focusHint || "记录触发压力的情境与想法，找到可控的应对方式。"}可在 1-2 周内观察变化。`,
+        "将压力源拆分为可处理的小块，并为每一块设定时间窗口。",
       ],
     },
     {
       title: "认知与行为调整",
       items: [
-        "将目标拆分成可执行的小步骤，降低挫败感。",
-        "练习用更客观的视角看待结果，减少灾难化想法。",
+        "将目标拆成可执行的小步骤，完成后给予正向反馈，降低挫败感。",
+        "练习用更客观的视角看待结果，减少“非黑即白”与灾难化想法。",
+        "在重要任务前进行 5-10 分钟预演，提高掌控感与信心。",
       ],
     },
     {
       title: "人际与支持系统",
-      items: ["与家人、朋友或老师保持沟通，避免长期独自承受压力。", "建立稳定支持名单，必要时及时求助。"],
+      items: [
+        "与家人、朋友或老师保持沟通，明确自己需要的支持方式（倾听/建议/陪伴）。",
+        "建立稳定支持名单（至少 2-3 人），出现压力时有可联系对象。",
+        "避免长期独自承受压力，必要时与专业人士建立定期沟通机制。",
+      ],
     },
     {
       title: "追踪与再测",
-      items: ["建议每 4-8 周进行一次复测，观察变化趋势。", "可记录睡眠、情绪波动与压力事件作为对照。"],
+      items: [
+        "建议每 4-8 周复测一次，观察分数变化与症状趋势。",
+        "记录睡眠、情绪波动与压力事件，形成“变化日志”以便对照。",
+        "若分数持续升高或症状恶化，应优先考虑专业支持。",
+      ],
     },
     {
       title: "专业咨询指引",
       items: [
         "如果困扰持续 2-4 周仍未改善，可考虑心理咨询或医学评估。",
+        "出现明显功能受损（学习/工作下降、人际严重退缩）时，建议尽快咨询。",
         "本测评不替代临床诊断，建议结合专业意见综合判断。",
       ],
     },
-  ]
+  ])()
 
   // 获取整体评级
   const getOverallRating = () => {
@@ -5734,43 +5914,15 @@ export function TestResult({ scaleId }: TestResultProps) {
               <TabsContent value="suggestions">
                 <div className="rounded-xl bg-accent/50 p-4">
                   <ul className="space-y-3">
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" />
-                      <div>
-                        <p className="font-medium text-foreground">保持规律作息</p>
-                        <p className="text-sm text-muted-foreground">建立稳定的睡眠和饮食规律，为身心健康打下基础</p>
-                      </div>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" />
-                      <div>
-                        <p className="font-medium text-foreground">适度运动锻炼</p>
-                        <p className="text-sm text-muted-foreground">每周进行 3-5 次中等强度运动，如快走、游泳或瑜伽</p>
-                      </div>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" />
-                      <div>
-                        <p className="font-medium text-foreground">学习放松技巧</p>
-                        <p className="text-sm text-muted-foreground">尝试深呼吸、渐进性肌肉放松或正念冥想来缓解压力</p>
-                      </div>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" />
-                      <div>
-                        <p className="font-medium text-foreground">维护社交关系</p>
-                        <p className="text-sm text-muted-foreground">保持与家人朋友的联系，适当参加社交活动</p>
-                      </div>
-                    </li>
-                    <li className="flex items-start gap-3">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" />
-                      <div>
-                        <p className="font-medium text-foreground">定期自我关注</p>
-                        <p className="text-sm text-muted-foreground">
-                          建议每 1-3 个月进行一次自我评估，持续关注心理健康状态
-                        </p>
-                      </div>
-                    </li>
+                    {adjustmentSuggestions.map((item) => (
+                      <li key={item.title} className="flex items-start gap-3">
+                        <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-accent-foreground" />
+                        <div>
+                          <p className="font-medium text-foreground">{item.title}</p>
+                          <p className="text-sm text-muted-foreground">{item.description}</p>
+                        </div>
+                      </li>
+                    ))}
                   </ul>
                 </div>
               </TabsContent>
@@ -5815,14 +5967,17 @@ export function TestResult({ scaleId }: TestResultProps) {
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="grid gap-4 md:grid-cols-2">
+            <div className="space-y-4">
               {clinicalAdviceSections.map((section) => (
                 <div key={section.title} className="rounded-xl bg-secondary/50 p-4">
-                  <h4 className="font-medium text-foreground mb-2">{section.title}</h4>
+                  <div className="mb-2 flex items-center gap-2">
+                    <CheckCircle2 className="h-4 w-4 text-[var(--primary-text)]" />
+                    <span className="font-medium text-foreground">{section.title}</span>
+                  </div>
                   <ul className="space-y-2">
                     {section.items.map((item) => (
                       <li key={item} className="flex items-start gap-2 text-sm text-muted-foreground">
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--primary-text)]" />
+                        <span className="mt-1 h-1.5 w-1.5 rounded-full bg-[var(--primary-text)]" />
                         <span>{item}</span>
                       </li>
                     ))}
