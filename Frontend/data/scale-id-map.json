@@ -5,11 +5,6 @@
     "name": "焦虑自评量表（SAS）"
   },
   {
-    "oldId": "epq",
-    "newId": "epq",
-    "name": "艾森克人格问卷（EPQ）"
-  },
-  {
     "oldId": "phq-9",
     "newId": "phq-9",
     "name": "患者健康问卷（PHQ-9）"

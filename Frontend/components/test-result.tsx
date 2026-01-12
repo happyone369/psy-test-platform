@@ -109,6 +109,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     riskNote?: string
     dimensionNotes?: { name: string; note: string }[]
   } | null>(null)
+  const [epqSummary, setEpqSummary] = useState<{
+    e: number
+    n: number
+    p: number
+    l: number
+    notes: string[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -282,6 +289,64 @@ export function TestResult({ scaleId }: TestResultProps) {
           description: `平均分 ${avgScore.toFixed(2)} / ${maxValue}`,
         }
       })
+    }
+
+    if (scaleId === "word-_-_epq") {
+      const yesSet = (nums: number[]) => new Set(nums)
+      const noSet = (nums: number[]) => new Set(nums)
+
+      const eYes = yesSet([1, 5, 9, 13, 16, 22, 29, 32, 35, 40, 43, 46, 49, 53, 56, 61, 72, 76, 85])
+      const eNo = noSet([26, 37])
+      const nYes = yesSet([3, 6, 11, 14, 18, 20, 24, 28, 30, 34, 36, 42, 47, 51, 54, 59, 63, 66, 67, 70, 74, 78, 82, 84])
+      const pYes = yesSet([19, 23, 27, 38, 41, 44, 57, 58, 65, 69, 73, 77])
+      const pNo = noSet([2, 8, 10, 17, 33, 50, 62, 80])
+      const lYes = yesSet([12, 31, 48, 68, 79, 81])
+      const lNo = noSet([4, 7, 15, 21, 25, 39, 45, 52, 55, 60, 64, 71, 75, 83])
+
+      let e = 0
+      let n = 0
+      let p = 0
+      let l = 0
+      let answeredCount = 0
+
+      const scoreYesNo = (id: number, value: number, yesSet: Set<number>, noSet: Set<number>) => {
+        if (yesSet.has(id) && value === 1) return 1
+        if (noSet.has(id) && value === 0) return 1
+        return 0
+      }
+
+      const questions = questionsData[scaleId as keyof typeof questionsData]?.questions || []
+      questions.forEach((question) => {
+        const raw = answers[String(question.id)]
+        const numericValue = typeof raw === "number" ? raw : Number(raw)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        e += scoreYesNo(question.id, numericValue, eYes, eNo)
+        n += scoreYesNo(question.id, numericValue, nYes, new Set())
+        p += scoreYesNo(question.id, numericValue, pYes, pNo)
+        l += scoreYesNo(question.id, numericValue, lYes, lNo)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const notes: string[] = []
+      if (e > 15) notes.push("外向倾向明显，偏好社交与刺激。")
+      if (e < 8) notes.push("内向倾向明显，更偏好独处与秩序。")
+      if (n > 14) notes.push("情绪性较高，容易焦虑或情绪波动。")
+      if (n < 9) notes.push("情绪较稳定，抗压性较好。")
+      if (p > 8) notes.push("精神质偏高，可能更独立或不受常规约束。")
+      if (l > 18) notes.push("掩饰分偏高，作答可能存在社会期许偏差。")
+
+      setEpqSummary({ e, n, p, l, notes })
+
+      return [
+        { name: "外向(E)", score: e, maxScore: 21, level: "normal", description: `E 分 ${e}/21` },
+        { name: "神经质(N)", score: n, maxScore: 24, level: "normal", description: `N 分 ${n}/24` },
+        { name: "精神质(P)", score: p, maxScore: 20, level: "normal", description: `P 分 ${p}/20` },
+        { name: "掩饰(L)", score: l, maxScore: 20, level: "normal", description: `L 分 ${l}/20` },
+      ]
     }
 
     if (scaleId === "挫折能力测试") {
@@ -460,6 +525,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setResultSource("sample")
       setMbtiType(null)
       setSdsSummary(null)
+      setEpqSummary(null)
       return
     }
 
@@ -472,11 +538,13 @@ export function TestResult({ scaleId }: TestResultProps) {
           setMbtiType(computed.type)
           setResultSource("computed")
           setSdsSummary(null)
+          setEpqSummary(null)
         } else {
           setDimensionResults(generateResults())
           setMbtiType(null)
           setResultSource("sample")
           setSdsSummary(null)
+          setEpqSummary(null)
         }
       } else if (scaleId === "sds-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
@@ -489,6 +557,19 @@ export function TestResult({ scaleId }: TestResultProps) {
           setSdsSummary(null)
         }
         setMbtiType(null)
+        setEpqSummary(null)
+      } else if (scaleId === "word-_-_epq") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setEpqSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -500,6 +581,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         }
         setMbtiType(null)
         setSdsSummary(null)
+        setEpqSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -507,6 +589,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setResultSource("sample")
       setMbtiType(null)
       setSdsSummary(null)
+      setEpqSummary(null)
     }
   }, [scaleId, scale])
 
@@ -703,6 +786,31 @@ export function TestResult({ scaleId }: TestResultProps) {
                   <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                     {sdsSummary.dimensionNotes.map((item) => (
                       <p key={item.name}>{item.name}：{item.note}</p>
+                    ))}
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {epqSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                EPQ 报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  E={epqSummary.e} · N={epqSummary.n} · P={epqSummary.p} · L={epqSummary.l}
+                </p>
+                {epqSummary.notes.length > 0 && (
+                  <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                    {epqSummary.notes.map((note, index) => (
+                      <p key={`${note}-${index}`}>{note}</p>
                     ))}
                   </div>
                 )}
