@@ -204,6 +204,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     top: { name: string; score: number; level: string }[]
     bottom: { name: string; score: number; level: string }[]
   } | null>(null)
+  const [familyOriginSummary, setFamilyOriginSummary] = useState<{
+    total: number
+    level: string
+    note: string
+    relativeScore: number
+    dimensionNotes: { name: string; score: number; level: string }[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -2497,6 +2504,98 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "115") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const maxMap: Record<string, number> = {
+        家庭氛围与父母关系: 100,
+        父母教养方式与言语对待: 125,
+        身体与行为对待: 100,
+        隐私与边界侵犯: 75,
+        情感忽视与责任强加: 100,
+        个人成长与人际影响: 75,
+      }
+
+      const getDimensionLevel = (ratio: number) => {
+        if (ratio <= 0.4) return "轻度影响"
+        if (ratio <= 0.7) return "中度影响"
+        return "重度影响"
+      }
+
+      const scores = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        return { name: dim.name, score: sum, maxScore: maxMap[dim.name] || 0 }
+      })
+
+      const total = scores.reduce((sum, item) => sum + item.score, 0)
+      const relativeScore = total > 0 ? Number(((total / 575) * 100).toFixed(1)) : 0
+
+      let level = "一级预警（轻度影响）"
+      let note = "原生家庭影响较轻，可通过自我反思与积极体验巩固良好状态。"
+      if (total >= 231 && total <= 380) {
+        level = "二级预警（中度影响）"
+        note = "影响已较明显，建议主动自我调节并建立稳定支持系统。"
+      } else if (total >= 381 && total <= 480) {
+        level = "三级预警（较重度影响）"
+        note = "影响较重，建议寻求专业支持，系统梳理原生家庭创伤。"
+      } else if (total >= 481) {
+        level = "四级预警（重度影响）"
+        note = "影响程度很高，建议尽快进行专业心理治疗与支持介入。"
+      }
+
+      setFamilyOriginSummary({
+        total,
+        level,
+        note,
+        relativeScore,
+        dimensionNotes: scores.map((item) => {
+          const maxScore = item.maxScore || 1
+          const ratio = item.score / maxScore
+          return {
+            name: item.name,
+            score: item.score,
+            level: getDimensionLevel(ratio),
+          }
+        }),
+      })
+
+      return scores.map((item) => {
+        const ratio = item.score / (item.maxScore || 1)
+        const label = getDimensionLevel(ratio)
+        const level: DimensionResult["level"] =
+          label === "轻度影响" ? "low" : label === "中度影响" ? "mild" : "severe"
+        return {
+          name: item.name,
+          score: item.score,
+          maxScore: item.maxScore || 0,
+          level,
+          description: `${label}（${item.score}/${item.maxScore || 0}）`,
+        }
+      })
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2912,6 +3011,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setKolbSummary(null)
       setAisSummary(null)
       setSubjectInterestSummary(null)
+      setFamilyOriginSummary(null)
       return
     }
 
@@ -2927,6 +3027,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setKolbSummary(null)
       setAisSummary(null)
       setSubjectInterestSummary(null)
+      setFamilyOriginSummary(null)
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
@@ -3398,6 +3499,33 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "115") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setFamilyOriginSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setTimeMgmtSummary(null)
+        setTemperamentSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -3551,6 +3679,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setKolbSummary(null)
       setAisSummary(null)
       setSubjectInterestSummary(null)
+      setFamilyOriginSummary(null)
     }
   }, [scaleId, scale])
 
@@ -4026,6 +4155,34 @@ export function TestResult({ scaleId }: TestResultProps) {
                   {subjectInterestSummary.bottom.map((item) => (
                     <p key={item.name}>
                       {item.name}：{item.score}/45（{item.level}）
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {familyOriginSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                原生家庭影响摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-3">
+                <p className="text-sm text-muted-foreground">
+                  总分 {familyOriginSummary.total} · {familyOriginSummary.level} · 相对得分 {familyOriginSummary.relativeScore}%
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {familyOriginSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {familyOriginSummary.dimensionNotes.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}（{item.level}）
                     </p>
                   ))}
                 </div>
