@@ -12,6 +12,7 @@ export function Footer() {
           <p className="text-center text-sm text-muted-foreground">
             © 2025 心理测验平台. 所有权利保留. 仅供参考，不作为临床诊断依据。
           </p>
+          <p className="text-center text-sm text-muted-foreground">更多信息请添加微信【FYW3986】</p>
         </div>
       </div>
     </footer>

@@ -128,6 +128,7 @@ export default function AboutPage() {
                     </span>
                   </div>
                   <p className="text-xs text-muted-foreground/80">帮你精准实现精神成长！</p>
+                  <p className="text-xs text-muted-foreground">更多信息请添加微信【FYW3986】</p>
                 </div>
                 <div className="flex-shrink-0">
                   <div className="rounded-2xl bg-white p-3 shadow-lg">
