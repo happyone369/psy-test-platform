@@ -9,6 +9,7 @@ import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Label } from "@/components/ui/label"
 import { ChevronLeft, ChevronRight, CheckCircle2 } from "lucide-react"
 import { LoginCodeModal } from "@/components/login-code-modal"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
 interface Scale {
   id: string
@@ -29,6 +30,15 @@ interface Question {
   optionB?: string
   answerType?: string
   options?: { value: number | string; label: string }[]
+  conditions?: {
+    minAge?: number
+    maxAge?: number
+    requiresPartner?: boolean
+    requiresSingle?: boolean
+    requiresMarried?: boolean
+    requiresSexExperience?: boolean
+  }
+  variants?: { when: { gender?: string; relationship?: string }; text: string }[]
 }
 
 interface QuestionsData {
@@ -49,12 +59,54 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
   const [currentIndex, setCurrentIndex] = useState(0)
   const [answers, setAnswers] = useState<Record<number, string | number>>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
+  const [srlProfile, setSrlProfile] = useState<{
+    ageGroup?: "14-17" | "18-25" | "26-45"
+    relationship?: "single" | "partner" | "married"
+    sexExperience?: "yes" | "no"
+    gender?: "female" | "male" | "nonbinary" | "unknown"
+  }>({})
 
   const { instruction, options, questions } = questionsData
-  const currentQuestion = questions[currentIndex]
-  const progress = ((currentIndex + 1) / questions.length) * 100
-  const answeredCount = Object.keys(answers).length
-  const allAnswered = answeredCount === questions.length
+  const isSrlScale = scale.id === "srl-58-126"
+  const getAgeValue = (ageGroup?: string) => {
+    if (ageGroup === "14-17") return 16
+    if (ageGroup === "18-25") return 21
+    if (ageGroup === "26-45") return 35
+    return 0
+  }
+  const matchesSrlConditions = (question: Question) => {
+    if (!isSrlScale) return true
+    const conditions = question.conditions
+    if (!conditions) return true
+    const ageValue = getAgeValue(srlProfile.ageGroup)
+    if (conditions.minAge && ageValue < conditions.minAge) return false
+    if (conditions.maxAge && ageValue > conditions.maxAge) return false
+    if (conditions.requiresMarried && srlProfile.relationship !== "married") return false
+    if (conditions.requiresSingle && srlProfile.relationship !== "single") return false
+    if (conditions.requiresPartner && srlProfile.relationship === "single") return false
+    if (conditions.requiresSexExperience && srlProfile.sexExperience !== "yes") return false
+    return true
+  }
+  const activeQuestions = isSrlScale ? questions.filter(matchesSrlConditions) : questions
+  const resolveQuestionText = (question: Question) => {
+    if (!question.variants || question.variants.length === 0) return question.text
+    const matchVariant = question.variants.find((variant) => {
+      const when = variant.when
+      if (when.gender) {
+        return when.gender === srlProfile.gender
+      }
+      if (when.relationship) {
+        if (when.relationship === "partner") return srlProfile.relationship !== "single"
+        return when.relationship === srlProfile.relationship
+      }
+      return false
+    })
+    return matchVariant?.text || question.text || question.variants[0]?.text || ""
+  }
+  const currentQuestion = activeQuestions[currentIndex]
+  const progress = activeQuestions.length > 0 ? ((currentIndex + 1) / activeQuestions.length) * 100 : 0
+  const answeredCount = activeQuestions.filter((q) => answers[q.id] !== undefined).length
+  const allAnswered = answeredCount === activeQuestions.length
   const isMatrixOptions =
     scale.id === "scale" && (currentQuestion?.options || options)?.length === 7
   const hasNonNumericOptions = (currentQuestion?.options || options)?.some((option) => {
@@ -86,7 +138,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
   }
 
   const handleNext = () => {
-    if (currentIndex < questions.length - 1) {
+    if (currentIndex < activeQuestions.length - 1) {
       setCurrentIndex(currentIndex + 1)
     }
   }
@@ -98,6 +150,12 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         scaleId: scale.id,
         answers,
         submittedAt: Date.now(),
+        meta: isSrlScale
+          ? {
+              profile: srlProfile,
+              questionIds: activeQuestions.map((q) => q.id),
+            }
+          : undefined,
       }
       try {
         localStorage.setItem(`test-result:${scale.id}`, JSON.stringify(payload))
@@ -121,6 +179,110 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
     )
   }
 
+  if (isSrlScale && (!srlProfile.ageGroup || !srlProfile.relationship || !srlProfile.sexExperience)) {
+    return (
+      <div className="min-h-screen bg-background py-8">
+        <div className="container mx-auto max-w-2xl px-4">
+          <Card className="card-shadow border-0 bg-card rounded-xl">
+            <CardContent className="p-6 md:p-8 space-y-4">
+              <h2 className="text-lg font-medium text-foreground">请先完成适配信息</h2>
+              <p className="text-sm text-muted-foreground">
+                为保证题目适配度，需要根据年龄、关系状态与性经验筛选题目范围。
+              </p>
+              <div className="grid gap-4 md:grid-cols-2">
+                <div className="space-y-2">
+                  <Label className="text-sm text-muted-foreground">年龄段</Label>
+                  <Select
+                    value={srlProfile.ageGroup}
+                    onValueChange={(value) => setSrlProfile((prev) => ({ ...prev, ageGroup: value as typeof prev.ageGroup }))}
+                  >
+                    <SelectTrigger className="rounded-lg">
+                      <SelectValue placeholder="选择年龄段" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="14-17">14-17 岁</SelectItem>
+                      <SelectItem value="18-25">18-25 岁</SelectItem>
+                      <SelectItem value="26-45">26-45 岁</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div className="space-y-2">
+                  <Label className="text-sm text-muted-foreground">关系状态</Label>
+                  <Select
+                    value={srlProfile.relationship}
+                    onValueChange={(value) =>
+                      setSrlProfile((prev) => ({ ...prev, relationship: value as typeof prev.relationship }))
+                    }
+                  >
+                    <SelectTrigger className="rounded-lg">
+                      <SelectValue placeholder="选择关系状态" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="single">单身</SelectItem>
+                      <SelectItem value="partner">有伴侣</SelectItem>
+                      <SelectItem value="married">已婚</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div className="space-y-2">
+                  <Label className="text-sm text-muted-foreground">性经验</Label>
+                  <Select
+                    value={srlProfile.sexExperience}
+                    onValueChange={(value) =>
+                      setSrlProfile((prev) => ({ ...prev, sexExperience: value as typeof prev.sexExperience }))
+                    }
+                  >
+                    <SelectTrigger className="rounded-lg">
+                      <SelectValue placeholder="是否有性经验" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="yes">有</SelectItem>
+                      <SelectItem value="no">无</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+                <div className="space-y-2">
+                  <Label className="text-sm text-muted-foreground">性别（可选）</Label>
+                  <Select
+                    value={srlProfile.gender}
+                    onValueChange={(value) => setSrlProfile((prev) => ({ ...prev, gender: value as typeof prev.gender }))}
+                  >
+                    <SelectTrigger className="rounded-lg">
+                      <SelectValue placeholder="选择性别" />
+                    </SelectTrigger>
+                    <SelectContent>
+                      <SelectItem value="female">女性</SelectItem>
+                      <SelectItem value="male">男性</SelectItem>
+                      <SelectItem value="nonbinary">非二元性别</SelectItem>
+                      <SelectItem value="unknown">不便透露</SelectItem>
+                    </SelectContent>
+                  </Select>
+                </div>
+              </div>
+              <Button
+                onClick={() => setCurrentIndex(0)}
+                disabled={!srlProfile.ageGroup || !srlProfile.relationship || !srlProfile.sexExperience}
+                className="w-full rounded-xl bg-primary py-6 text-primary-foreground hover:bg-primary/90"
+              >
+                开始测评
+              </Button>
+            </CardContent>
+          </Card>
+        </div>
+      </div>
+    )
+  }
+
+  if (!currentQuestion) {
+    return (
+      <div className="min-h-screen bg-background py-8">
+        <div className="container mx-auto max-w-2xl px-4 text-center text-muted-foreground">
+          暂无可作答题目，请检查筛选条件。
+        </div>
+      </div>
+    )
+  }
+
   return (
     <div className="min-h-screen bg-background py-8">
       <div className="container mx-auto max-w-3xl px-4">
@@ -134,7 +296,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         <div className="mb-6">
           <div className="mb-2 flex items-center justify-between text-sm">
             <span className="text-muted-foreground">
-              第 {currentIndex + 1} / {questions.length} 题
+              第 {currentIndex + 1} / {activeQuestions.length} 题
             </span>
             <span className="text-muted-foreground">已完成 {answeredCount} 题</span>
           </div>
@@ -148,7 +310,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
           </div>
           <CardContent className="p-6 md:p-8">
             <h2 className="mb-6 text-lg font-medium text-foreground md:text-xl">
-              第 {currentIndex + 1} 题：{currentQuestion.text}
+              第 {currentIndex + 1} 题：{resolveQuestionText(currentQuestion)}
             </h2>
 
             {/* MBTI 特殊选项格式 */}
@@ -261,7 +423,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
             上一题
           </Button>
 
-          {currentIndex === questions.length - 1 ? (
+          {currentIndex === activeQuestions.length - 1 ? (
             <Button
               onClick={handleSubmit}
               disabled={!allAnswered || isSubmitting}
@@ -275,7 +437,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               ) : (
                 <>
                   <CheckCircle2 className="mr-2 h-5 w-5" />
-                  提交答卷 ({answeredCount}/{questions.length})
+                  提交答卷 ({answeredCount}/{activeQuestions.length})
                 </>
               )}
             </Button>
@@ -295,7 +457,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
           <CardContent className="p-4">
             <p className="mb-3 text-sm font-medium text-muted-foreground">题目导航</p>
             <div className="flex flex-wrap gap-2">
-              {questions.map((q, index) => (
+              {activeQuestions.map((q, index) => (
                 <button
                   key={q.id}
                   onClick={() => setCurrentIndex(index)}

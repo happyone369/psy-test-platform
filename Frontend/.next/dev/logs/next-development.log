@@ -330,3 +330,33 @@ https://react.dev/link/hydration-mismatch
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
+[00:44:04.931] Server  LOG      ✓ Compiled in 80ms
+[00:45:13.924] Server  LOG      ✓ Compiled in 117ms
+[00:45:30.196] Server  LOG      ✓ Compiled in 44ms
+[00:45:58.228] Server  LOG      ✓ Compiled in 42ms
+[00:46:21.297] Server  LOG      ✓ Compiled in 85ms
+[00:46:21.975] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:46:21.975] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:47:10.623] Server  LOG      ✓ Compiled in 85ms
+[00:47:31.881] Server  LOG      ✓ Compiled in 79ms
+[00:47:48.018] Server  LOG      ✓ Compiled in 61ms
+[00:47:55.915] Server  LOG      ✓ Compiled in 62ms
+[00:48:33.528] Server  LOG      ✓ Compiled in 90ms
+[00:49:04.855] Server  LOG      ✓ Compiled in 64ms
+[00:49:26.007] Server  LOG      ✓ Compiled in 85ms
+[00:49:26.987] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:49:26.987] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[00:50:11.091] Server  LOG      ✓ Compiled in 59ms
+[00:51:04.280] Server  LOG      ✓ Compiled in 40ms

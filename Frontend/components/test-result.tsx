@@ -211,6 +211,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     relativeScore: number
     dimensionNotes: { name: string; score: number; level: string }[]
   } | null>(null)
+  const [srlSummary, setSrlSummary] = useState<{
+    total: number
+    maxTotal: number
+    level: string
+    note: string
+    relativeScore: number
+    dimensionNotes: { name: string; score: number; maxScore: number; level: string }[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -358,6 +366,47 @@ export function TestResult({ scaleId }: TestResultProps) {
     return { level: "severe" as const, description: "明显偏高，建议咨询" }
   }
 
+  type SrlProfile = {
+    ageGroup?: "14-17" | "18-25" | "26-45"
+    relationship?: "single" | "partner" | "married"
+    sexExperience?: "yes" | "no"
+    gender?: "female" | "male" | "nonbinary" | "unknown"
+  }
+
+  const getSrlAgeValue = (ageGroup?: string) => {
+    if (ageGroup === "14-17") return 16
+    if (ageGroup === "18-25") return 21
+    if (ageGroup === "26-45") return 35
+    return 0
+  }
+
+  const filterSrlQuestions = (profile?: SrlProfile) => {
+    const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+    if (!scaleQuestions) return []
+    if (!profile) return scaleQuestions.questions
+    const ageValue = getSrlAgeValue(profile.ageGroup)
+    return scaleQuestions.questions.filter((question) => {
+      const conditions = (question as {
+        conditions?: {
+          minAge?: number
+          maxAge?: number
+          requiresPartner?: boolean
+          requiresSingle?: boolean
+          requiresMarried?: boolean
+          requiresSexExperience?: boolean
+        }
+      }).conditions
+      if (!conditions) return true
+      if (conditions.minAge && ageValue < conditions.minAge) return false
+      if (conditions.maxAge && ageValue > conditions.maxAge) return false
+      if (conditions.requiresMarried && profile.relationship !== "married") return false
+      if (conditions.requiresSingle && profile.relationship !== "single") return false
+      if (conditions.requiresPartner && profile.relationship === "single") return false
+      if (conditions.requiresSexExperience && profile.sexExperience !== "yes") return false
+      return true
+    })
+  }
+
   const getNumericOptions = (options?: { value: number | string; label: string }[]) =>
     (options || [])
       .map((option) => (typeof option.value === "number" ? option.value : Number(option.value)))
@@ -427,7 +476,7 @@ export function TestResult({ scaleId }: TestResultProps) {
     })
   }
 
-  const computeResultsFromAnswers = (answers: Record<string, string | number>) => {
+  const computeResultsFromAnswers = (answers: Record<string, string | number>, profile?: SrlProfile) => {
     const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
     if (!scaleQuestions) {
       return null
@@ -2504,6 +2553,80 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "srl-58-126") {
+      const activeQuestions = filterSrlQuestions(profile)
+      if (activeQuestions.length === 0) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      activeQuestions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const dimensionNotes = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        const maxScore = values.length * 5
+        const ratio = maxScore > 0 ? sum / maxScore : 0
+        let level = "轻度"
+        if (ratio > 0.8) level = "重度"
+        else if (ratio > 0.6) level = "较重"
+        else if (ratio > 0.4) level = "中度"
+        return { name: dim.name, score: sum, maxScore, level }
+      })
+
+      const total = dimensionNotes.reduce((sum, item) => sum + item.score, 0)
+      const maxTotal = dimensionNotes.reduce((sum, item) => sum + item.maxScore, 0)
+      const relativeScore = maxTotal > 0 ? Number(((total / maxTotal) * 100).toFixed(1)) : 0
+      let level = "轻度"
+      let note = "性压抑水平较低，可能对生活影响有限。"
+      if (relativeScore > 80) {
+        level = "重度"
+        note = "压抑程度较高，建议尽快寻求专业支持或进行系统调整。"
+      } else if (relativeScore > 60) {
+        level = "较重"
+        note = "压抑程度偏高，可能已影响情绪或关系体验，建议重点关注。"
+      } else if (relativeScore > 40) {
+        level = "中度"
+        note = "压抑程度中等，建议结合生活体验进行自我调节。"
+      }
+
+      setSrlSummary({
+        total,
+        maxTotal,
+        level,
+        note,
+        relativeScore,
+        dimensionNotes,
+      })
+
+      return dimensionNotes.map((item) => {
+        const ratio = item.maxScore > 0 ? item.score / item.maxScore : 0
+        const levelLabel = ratio > 0.8 ? "severe" : ratio > 0.6 ? "moderate" : ratio > 0.4 ? "mild" : "low"
+        return {
+          name: item.name,
+          score: item.score,
+          maxScore: item.maxScore,
+          level: levelLabel,
+          description: `${item.level}（${item.score}/${item.maxScore}）`,
+        }
+      })
+    }
+
     if (scaleId === "115") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -3012,11 +3135,15 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAisSummary(null)
       setSubjectInterestSummary(null)
       setFamilyOriginSummary(null)
+      setSrlSummary(null)
       return
     }
 
     try {
-      const parsed = JSON.parse(raw) as { answers?: Record<string, string | number> }
+      const parsed = JSON.parse(raw) as {
+        answers?: Record<string, string | number>
+        meta?: { profile?: SrlProfile }
+      }
       setMhsSummary(null)
       setAqSummary(null)
       setMhrspSummary(null)
@@ -3028,6 +3155,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAisSummary(null)
       setSubjectInterestSummary(null)
       setFamilyOriginSummary(null)
+      setSrlSummary(null)
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
@@ -3056,7 +3184,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "sds-2") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3071,7 +3199,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "word-_-_epq") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3087,7 +3215,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "60") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3104,7 +3232,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "60-2") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3122,7 +3250,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "animal_plasticity_fun") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3140,7 +3268,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "1") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3160,7 +3288,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "disc") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3179,7 +3307,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "tcm_constitution") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3197,7 +3325,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "yale_brown_ocd") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3215,7 +3343,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "msmt") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3233,7 +3361,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
       } else if (scaleId === "mhrsp") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3255,7 +3383,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setAqSummary(null)
         setLpasSummary(null)
       } else if (scaleId === "37") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3278,7 +3406,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhrspSummary(null)
         setHamdSummary(null)
       } else if (scaleId === "scale-8") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3302,7 +3430,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setLpasSummary(null)
         setWangSummary(null)
       } else if (scaleId === "scale-2") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3325,7 +3453,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "scale-5") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3348,7 +3476,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "scale-9") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3371,7 +3499,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "0129") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3395,7 +3523,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "scale-14") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3420,7 +3548,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "scale-15") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3446,7 +3574,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "scale-16") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3472,8 +3600,35 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "srl-58-126") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setSrlSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setTimeMgmtSummary(null)
+        setTemperamentSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-4") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3500,7 +3655,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "115") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3527,7 +3682,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3553,7 +3708,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setHamaSummary(null)
         setKolbSummary(null)
       } else if (scaleId === "scale-11") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3580,7 +3735,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setWangSummary(null)
         setAisSummary(null)
       } else if (scaleId === "scale-13") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3607,7 +3762,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setWangSummary(null)
         setKolbSummary(null)
       } else if (scaleId === "hama") {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3629,7 +3784,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setYaleSummary(null)
         setMsmtSummary(null)
       } else {
-        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
           setDimensionResults(computed)
           setResultSource("computed")
@@ -3680,6 +3835,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAisSummary(null)
       setSubjectInterestSummary(null)
       setFamilyOriginSummary(null)
+      setSrlSummary(null)
     }
   }, [scaleId, scale])
 
@@ -4183,6 +4339,34 @@ export function TestResult({ scaleId }: TestResultProps) {
                   {familyOriginSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
                       {item.name}：{item.score}（{item.level}）
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {srlSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                性压抑测评摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-3">
+                <p className="text-sm text-muted-foreground">
+                  总分 {srlSummary.total}/{srlSummary.maxTotal} · {srlSummary.level} · 相对得分 {srlSummary.relativeScore}%
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {srlSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {srlSummary.dimensionNotes.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/{item.maxScore}（{item.level}）
                     </p>
                   ))}
                 </div>
