@@ -219,6 +219,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     relativeScore: number
     dimensionNotes: { name: string; score: number; maxScore: number; level: string }[]
   } | null>(null)
+  const [vulnerabilitySummary, setVulnerabilitySummary] = useState<{
+    total: number
+    level: string
+    note: string
+    relativeScore: number
+    dimensionNotes: { name: string; score: number; maxScore: number; level: string }[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -2627,6 +2634,85 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "40") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const maxMap: Record<string, number> = {
+        原生家庭烙印: 50,
+        自我价值感: 40,
+        边界建立与维护: 40,
+        情绪调节与表达: 35,
+        社会支持与求助: 35,
+      }
+
+      const getLevel = (ratio: number) => {
+        if (ratio <= 0.4) return "低脆弱性"
+        if (ratio <= 0.7) return "中脆弱性"
+        return "高脆弱性"
+      }
+
+      const dimensionNotes = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        const maxScore = maxMap[dim.name] || values.length * 5
+        const ratio = maxScore > 0 ? sum / maxScore : 0
+        return { name: dim.name, score: sum, maxScore, level: getLevel(ratio) }
+      })
+
+      const total = dimensionNotes.reduce((sum, item) => sum + item.score, 0)
+      const relativeScore = Number(((total / 200) * 100).toFixed(1))
+      let level = "低脆弱性"
+      let note = "人际适应能力较好，仅有轻微困扰，可通过自我调节改善。"
+      if (total >= 81 && total <= 140) {
+        level = "中脆弱性"
+        note = "人际脆弱性较明显，部分维度已影响关系质量，建议重点调整。"
+      } else if (total >= 141) {
+        level = "高脆弱性"
+        note = "人际脆弱性较高，易受伤或回避社交，建议寻求专业支持。"
+      }
+
+      setVulnerabilitySummary({
+        total,
+        level,
+        note,
+        relativeScore,
+        dimensionNotes,
+      })
+
+      return dimensionNotes.map((item) => {
+        const ratio = item.maxScore > 0 ? item.score / item.maxScore : 0
+        const levelLabel = ratio <= 0.4 ? "low" : ratio <= 0.7 ? "mild" : "severe"
+        return {
+          name: item.name,
+          score: item.score,
+          maxScore: item.maxScore,
+          level: levelLabel,
+          description: `${item.level}（${item.score}/${item.maxScore}）`,
+        }
+      })
+    }
+
     if (scaleId === "115") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -3136,6 +3222,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setSubjectInterestSummary(null)
       setFamilyOriginSummary(null)
       setSrlSummary(null)
+      setVulnerabilitySummary(null)
       return
     }
 
@@ -3156,6 +3243,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setSubjectInterestSummary(null)
       setFamilyOriginSummary(null)
       setSrlSummary(null)
+      setVulnerabilitySummary(null)
       setDiscSummary(null)
       setNeixaoSummary(null)
       setStudyHabitSummary(null)
@@ -3654,6 +3742,33 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "40") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setVulnerabilitySummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setTimeMgmtSummary(null)
+        setTemperamentSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "115") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers, parsed.meta?.profile) : null
         if (computed) {
@@ -3836,6 +3951,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setSubjectInterestSummary(null)
       setFamilyOriginSummary(null)
       setSrlSummary(null)
+      setVulnerabilitySummary(null)
     }
   }, [scaleId, scale])
 
@@ -4365,6 +4481,35 @@ export function TestResult({ scaleId }: TestResultProps) {
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {srlSummary.dimensionNotes.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/{item.maxScore}（{item.level}）
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {vulnerabilitySummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                人际脆弱性摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-3">
+                <p className="text-sm text-muted-foreground">
+                  总分 {vulnerabilitySummary.total} · {vulnerabilitySummary.level} · 相对得分{" "}
+                  {vulnerabilitySummary.relativeScore}%
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {vulnerabilitySummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {vulnerabilitySummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
                       {item.name}：{item.score}/{item.maxScore}（{item.level}）
                     </p>
@@ -5040,11 +5185,19 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <div className="space-y-4">
                   <div className="rounded-xl bg-secondary/50 p-4">
                     <h4 className="font-medium text-foreground mb-2">整体评估</h4>
-                    <p className="text-muted-foreground leading-relaxed">
-                      根据您的测评结果，您的 {scale.name} 综合评级为「{overallRating.label}」， 平均因子分为{" "}
-                      {averageScore.toFixed(2)}。在 {dimensionResults.length} 个评估维度中， 有 {positiveCount}{" "}
-                      个维度得分达到阳性标准，其中 {severeCount} 个维度需要重点关注。
-                    </p>
+                    {scaleId === "40" && vulnerabilitySummary ? (
+                      <p className="text-muted-foreground leading-relaxed">
+                        根据您的测评结果，您的人际脆弱性为「{vulnerabilitySummary.level}」，总分{" "}
+                        {vulnerabilitySummary.total}/200，相对得分 {vulnerabilitySummary.relativeScore}%。
+                        {vulnerabilitySummary.note}
+                      </p>
+                    ) : (
+                      <p className="text-muted-foreground leading-relaxed">
+                        根据您的测评结果，您的 {scale.name} 综合评级为「{overallRating.label}」， 平均因子分为{" "}
+                        {averageScore.toFixed(2)}。在 {dimensionResults.length} 个评估维度中， 有 {positiveCount}{" "}
+                        个维度得分达到阳性标准，其中 {severeCount} 个维度需要重点关注。
+                      </p>
+                    )}
                   </div>
                   {severeCount > 0 && (
                     <div className="rounded-xl bg-amber-50 dark:bg-amber-900/20 p-4 border border-amber-200 dark:border-amber-800">
