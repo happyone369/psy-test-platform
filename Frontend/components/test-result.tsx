@@ -270,6 +270,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     issues: string[]
     note: string
   } | null>(null)
+  const [collegeMhsSummary, setCollegeMhsSummary] = useState<{
+    total: number
+    index: number
+    level: string
+    note: string
+    groups: { name: string; score: number; note?: string }[]
+  } | null>(null)
   const [lpasSummary, setLpasSummary] = useState<{
     control: number
     jealousy: number
@@ -487,6 +494,66 @@ export function TestResult({ scaleId }: TestResultProps) {
     const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
     if (!scaleQuestions) {
       return null
+    }
+
+    if (scaleId === "college_mental_health_self_test") {
+      const groups = [
+        { name: "类型一", ids: [1, 8, 15, 22, 29, 36, 43, 50, 57, 64] },
+        { name: "类型二", ids: [2, 9, 16, 23, 30, 37, 44, 51, 58, 65] },
+        { name: "类型三", ids: [3, 10, 17, 24, 31, 38, 45, 52, 59, 66] },
+        { name: "类型四", ids: [4, 11, 18, 25, 32, 39, 46, 53, 60, 67] },
+        { name: "类型五", ids: [5, 12, 19, 26, 33, 40, 47, 54, 61, 68] },
+        { name: "类型六", ids: [6, 13, 20, 27, 34, 41, 48, 55, 62, 69] },
+      ]
+      const nonScored = { name: "类型七（不计分）", ids: [7, 14, 21, 28, 35, 42, 49, 56, 63, 70] }
+
+      const scoreOf = (id: number) => {
+        const rawValue = answers[String(id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        return Number.isFinite(numericValue) ? numericValue : 0
+      }
+
+      const groupScores = groups.map((group) => ({
+        name: group.name,
+        score: group.ids.reduce((sum, id) => sum + scoreOf(id), 0),
+      }))
+      const total = groupScores.reduce((sum, group) => sum + group.score, 0)
+      const index = total * 3
+      const nonScoredScore = nonScored.ids.reduce((sum, id) => sum + scoreOf(id), 0)
+
+      let level = "良好"
+      let note = "良好"
+      if (index >= 33 && index <= 47) {
+        level = "较好"
+        note = "较好。但要检查个别过高得分题"
+      } else if (index >= 48 && index <= 61) {
+        level = "一般"
+        note = "一般。要找原因，并调整健康状况"
+      } else if (index >= 62 && index <= 76) {
+        level = "有心理疾病征兆"
+        note = "有心理疾病征兆"
+      } else if (index >= 77) {
+        level = "已经患有心理疾病"
+        note = "已经患有心理疾病"
+      }
+
+      setCollegeMhsSummary({
+        total,
+        index,
+        level,
+        note,
+        groups: [...groupScores, { name: nonScored.name, score: nonScoredScore, note: "不计分" }],
+      })
+
+      return [
+        {
+          name: "综合评估",
+          score: total,
+          maxScore: 120,
+          level: "normal",
+          description: `总分 ${total}/120`,
+        },
+      ]
     }
 
     if (scaleId === "sds-2") {
@@ -3213,6 +3280,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhsSummary(null)
       setAqSummary(null)
       setMhrspSummary(null)
+      setCollegeMhsSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
       setHamaSummary(null)
@@ -3234,6 +3302,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhsSummary(null)
       setAqSummary(null)
       setMhrspSummary(null)
+      setCollegeMhsSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
       setHamaSummary(null)
@@ -4760,6 +4829,36 @@ export function TestResult({ scaleId }: TestResultProps) {
                   {mhsSummary.domains.map((item) => (
                     <p key={item.name}>
                       {item.name}（平均 {item.score}）：{item.note}
+                    </p>
+                  ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {collegeMhsSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                大学生心理健康报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {collegeMhsSummary.total} · 心理症状指数 {collegeMhsSummary.index} · {collegeMhsSummary.level}
+                </p>
+                <p className="text-sm text-muted-foreground">分级依据：心理症状指数（3X）</p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {collegeMhsSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {collegeMhsSummary.groups.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}
+                      {item.note ? `（${item.note}）` : ""}
                     </p>
                   ))}
                 </div>

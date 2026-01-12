@@ -258,13 +258,13 @@
       "id": "college_mental_health_self_test",
       "name": "大学生心理健康自测表",
       "description": "本测评用于了解大学生心理健康状态。\n请根据最近的真实感受作答。\n每题仅选一个选项。\n选项对应：完全符合2分、基本符合1分、不符合或不清楚0分。\n总分为各题得分之和。\n分数越高代表心理健康水平越佳。\n若某些题目得分偏高，建议留意对应状态。\n结果仅供参考，不替代专业诊断。\n如有持续困扰可寻求专业支持。\n建议结合日常体验综合解读。",
-      "total_items": 246,
+      "total_items": 70,
       "expect_finish_time": 8,
       "category": "其他量表",
       "dimensions": [
         {
           "name": "综合评估",
-          "items": 246
+          "items": 70
         }
       ]
     },
