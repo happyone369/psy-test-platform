@@ -157,6 +157,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     level: string
     note: string
   } | null>(null)
+  const [examAnxietySummary, setExamAnxietySummary] = useState<{
+    total: number
+    level: string
+    note: string
+  } | null>(null)
   const [eqSummary, setEqSummary] = useState<{
     total: number
     level: string
@@ -2997,6 +3002,66 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-12") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let totalScore = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        totalScore += numericValue
+        answeredCount += 1
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      let level = "镇定"
+      let note = "考前与考中焦虑水平较低，可保持现有节奏与准备方式。"
+      if (totalScore >= 75) {
+        level = "重度焦虑"
+        note = "焦虑强度高，易影响发挥，建议尽快寻求专业支持。"
+      } else if (totalScore >= 50) {
+        level = "中度焦虑"
+        note = "焦虑感较强，可能影响表现，建议进行减压与辅导。"
+      } else if (totalScore >= 25) {
+        level = "轻度焦虑"
+        note = "有一定紧张感，通常处于可控范围，可通过调整作息缓解。"
+      } else if (totalScore >= 13) {
+        level = "区间未定义"
+        note = "原文未定义该区间等级，建议结合实际感受与近期状态综合解读。"
+      }
+
+      setExamAnxietySummary({
+        total: totalScore,
+        level,
+        note,
+      })
+
+      return [
+        {
+          name: "综合评估",
+          score: totalScore,
+          maxScore: 99,
+          level: level.includes("重度")
+            ? "severe"
+            : level.includes("中度")
+              ? "moderate"
+              : level.includes("轻度")
+                ? "mild"
+                : "normal",
+          description: `总分 ${totalScore}/99 · ${level}`,
+        },
+      ]
+    }
+
     if (scaleId === "scale-6") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -3451,6 +3516,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
@@ -3501,6 +3567,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
@@ -3782,6 +3849,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         }
         setMbtiType(null)
         setSdsSummary(null)
@@ -3817,6 +3885,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setLoveStyleSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
@@ -3842,6 +3911,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
@@ -3866,6 +3936,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setNeixaoSummary(null)
@@ -3892,6 +3963,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3919,6 +3991,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3947,6 +4020,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -3976,6 +4050,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -4005,6 +4080,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -4034,6 +4110,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -4063,6 +4140,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setMentalSelfSummary(null)
         setLoveStyleSummary(null)
         setPartnerSummary(null)
@@ -4172,6 +4250,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setStudyHabitSummary(null)
         setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
         setNeixaoSummary(null)
         setTcmSummary(null)
         setYaleSummary(null)
@@ -4209,6 +4288,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setStudyHabitSummary(null)
       setEqSummary(null)
       setResilienceSummary(null)
+      setExamAnxietySummary(null)
       setNeixaoSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
@@ -4512,6 +4592,28 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <p className="text-sm text-muted-foreground">分级区间：≥19 强，9–18 一般，≤8 弱</p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {resilienceSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {examAnxietySummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                考试焦虑摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {examAnxietySummary.total}/99 · {examAnxietySummary.level}
+                </p>
+                <p className="text-sm text-muted-foreground">分级区间：0–12 镇定，25–49 轻度，50–74 中度，75–99 重度</p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {examAnxietySummary.note}
                 </div>
               </div>
             </CardContent>
