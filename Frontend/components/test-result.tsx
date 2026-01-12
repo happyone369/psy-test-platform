@@ -23,6 +23,7 @@ import {
   Sparkles,
   Heart,
   Brain,
+  Moon,
   Shield,
 } from "lucide-react"
 import {
@@ -208,6 +209,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     ac: number
     ae: number
     style: string
+    note: string
+  } | null>(null)
+  const [aisSummary, setAisSummary] = useState<{
+    total: number
+    night: number
+    day: number
+    level: string
     note: string
   } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
@@ -1565,6 +1573,57 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-13") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let night = 0
+      let day = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (question.dimension === "夜间睡眠障碍") night += numericValue
+        else if (question.dimension === "日间功能损害") day += numericValue
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const total = night + day
+      let level = "无失眠倾向"
+      let note = "睡眠状态总体良好，可保持规律作息。"
+      if (total >= 15) {
+        level = "重度失眠"
+        note = "失眠症状明显，建议尽快就医评估并干预。"
+      } else if (total >= 7) {
+        level = "轻中度失眠"
+        note = "存在明显睡眠问题，建议调整作息并考虑专业咨询。"
+      } else if (total >= 4) {
+        level = "可疑失眠"
+        note = "有轻微睡眠困扰，建议优化睡眠习惯并观察。"
+      }
+
+      setAisSummary({
+        total,
+        night,
+        day,
+        level,
+        note,
+      })
+
+      return [
+        { name: "夜间睡眠障碍", score: night, maxScore: 15, level: "normal", description: `得分 ${night}/15` },
+        { name: "日间功能损害", score: day, maxScore: 9, level: "normal", description: `得分 ${day}/9` },
+      ]
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1789,6 +1848,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setHamdSummary(null)
       setWangSummary(null)
       setKolbSummary(null)
+      setAisSummary(null)
       return
     }
 
@@ -1801,6 +1861,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setHamdSummary(null)
       setWangSummary(null)
       setKolbSummary(null)
+      setAisSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2076,6 +2137,33 @@ export function TestResult({ scaleId }: TestResultProps) {
         setLpasSummary(null)
         setHamdSummary(null)
         setWangSummary(null)
+        setAisSummary(null)
+      } else if (scaleId === "scale-13") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setAisSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+        setMhsSummary(null)
+        setAqSummary(null)
+        setMhrspSummary(null)
+        setLpasSummary(null)
+        setHamdSummary(null)
+        setWangSummary(null)
+        setKolbSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -2115,6 +2203,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setHamdSummary(null)
       setWangSummary(null)
       setKolbSummary(null)
+      setAisSummary(null)
     }
   }, [scaleId, scale])
 
@@ -2706,6 +2795,30 @@ export function TestResult({ scaleId }: TestResultProps) {
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {kolbSummary.style}：{kolbSummary.note}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {aisSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Moon className="h-5 w-5 text-[var(--primary-text)]" />
+                阿森斯失眠量表摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {aisSummary.total} · {aisSummary.level}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  夜间睡眠 {aisSummary.night} · 日间功能 {aisSummary.day}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {aisSummary.note}
                 </div>
               </div>
             </CardContent>
