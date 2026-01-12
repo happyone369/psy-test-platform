@@ -164,6 +164,18 @@ export function TestResult({ scaleId }: TestResultProps) {
     scores: { name: string; score: number }[]
     note: string
   } | null>(null)
+  const [partnerSummary, setPartnerSummary] = useState<{
+    attachmentType: string
+    avoidance: number
+    anxiety: number
+    motiveLabel: string
+    standardLabel: string
+    note: string
+    motiveAdvice: string
+    standardAdvice: string
+    motiveScores: { name: string; score: number }[]
+    standardScores: { name: string; score: number }[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -1857,6 +1869,135 @@ export function TestResult({ scaleId }: TestResultProps) {
       }))
     }
 
+    if (scaleId === "0129") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      const getMinMax = (question: { options?: { value: number | string }[] }) => {
+        const opts = (question.options || scaleQuestions.options || [])
+          .map((opt) => Number(opt.value))
+          .filter((value) => Number.isFinite(value))
+        if (opts.length === 0) return null
+        return { min: Math.min(...opts), max: Math.max(...opts) }
+      }
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        const minMax = getMinMax(question)
+        if (!minMax) return
+        const adjustedValue = question.reverse ? minMax.max + minMax.min - numericValue : numericValue
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(adjustedValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const sumBy = (name: string) => (dimensionMap.get(name) || []).reduce((sum, value) => sum + value, 0)
+      const avoidance = sumBy("恋爱依恋回避")
+      const anxiety = sumBy("恋爱依恋焦虑")
+
+      const avoidHigh = avoidance > 68
+      const anxHigh = anxiety > 68
+      let attachmentType = "安全型"
+      if (!avoidHigh && anxHigh) attachmentType = "焦虑型"
+      else if (avoidHigh && !anxHigh) attachmentType = "拒绝型"
+      else if (avoidHigh && anxHigh) attachmentType = "恐惧型"
+
+      const attachmentNotes: Record<string, string> = {
+        安全型: "依恋相对稳定，既能亲近也能保持适度独立。",
+        焦虑型: "更需要安全感与确认，关系中可能更敏感。",
+        拒绝型: "倾向保持距离，重视独立与边界感。",
+        恐惧型: "既渴望亲近又害怕受伤，关系中易矛盾拉扯。",
+      }
+      const motiveAdviceMap: Record<string, string> = {
+        情感型: "重视爱与归属感，适合能提供情感支持、愿意深度沟通的伴侣。",
+        情欲型: "看重浪漫与吸引力，适合重视亲密与表达、愿意共同经营激情的伴侣。",
+        婚姻型: "以长期稳定为核心，适合价值观一致、愿意承诺与规划未来的伴侣。",
+        社会型: "受外界期望影响较多，适合能共同面对社会压力、关系节奏稳定的伴侣。",
+        游戏型: "偏好轻松有趣的相处，适合幽默灵活、不过度束缚的伴侣。",
+        混合型择偶动机: "动机多元且分散，建议优先明确最看重的需求再进入关系。",
+      }
+      const standardAdviceMap: Record<string, string> = {
+        才智: "重视能力与思维契合，适合能交流成长、认知对话顺畅的伴侣。",
+        外貌: "重视外在吸引力，适合审美一致、愿意经营仪式感的伴侣。",
+        家庭背景: "看重现实与稳定性，适合家庭价值观接近、生活方式匹配的伴侣。",
+        个性品质: "重视性格与价值观，适合性格互补、沟通顺畅的伴侣。",
+        混合型择偶标准: "标准多元，建议先排序优先级，避免在选择中犹豫不决。",
+      }
+
+      const motiveNames = ["情感型", "情欲型", "婚姻型", "社会型", "游戏型"]
+      const standardNames = ["才智", "外貌", "家庭背景", "个性品质"]
+      const motiveScores = motiveNames.map((name) => ({ name, score: sumBy(name) }))
+      const standardScores = standardNames.map((name) => ({ name, score: sumBy(name) }))
+
+      const pickTopLabel = (items: { name: string; score: number }[], mixedLabel: string) => {
+        const max = Math.max(...items.map((item) => item.score))
+        const tops = items.filter((item) => item.score === max).map((item) => item.name)
+        if (tops.length === 1) return tops[0]
+        if (tops.length === 2) return tops.join("、")
+        return mixedLabel
+      }
+
+      const motiveLabel = pickTopLabel(motiveScores, "混合型择偶动机")
+      const standardLabel = pickTopLabel(standardScores, "混合型择偶标准")
+
+      setPartnerSummary({
+        attachmentType,
+        avoidance,
+        anxiety,
+        motiveLabel,
+        standardLabel,
+        note: attachmentNotes[attachmentType] || "",
+        motiveAdvice: motiveAdviceMap[motiveLabel] || "择偶动机多元，可结合现实情况进一步澄清需求。",
+        standardAdvice: standardAdviceMap[standardLabel] || "择偶标准多元，可结合实际关系体验调整权重。",
+        motiveScores,
+        standardScores,
+      })
+
+      return [
+        {
+          name: "恋爱依恋回避",
+          score: avoidance,
+          maxScore: 105,
+          level: avoidHigh ? "severe" : "normal",
+          description: `得分 ${avoidance}/105`,
+        },
+        {
+          name: "恋爱依恋焦虑",
+          score: anxiety,
+          maxScore: 105,
+          level: anxHigh ? "severe" : "normal",
+          description: `得分 ${anxiety}/105`,
+        },
+        ...motiveScores.map((item) => ({
+          name: item.name,
+          score: item.score,
+          maxScore: 15,
+          level: "normal" as const,
+          description: `得分 ${item.score}/15`,
+        })),
+        ...standardScores.map((item) => ({
+          name: item.name,
+          score: item.score,
+          maxScore: 15,
+          level: "normal" as const,
+          description: `得分 ${item.score}/15`,
+        })),
+      ]
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2289,6 +2430,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setStudyHabitSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
+      setPartnerSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2320,6 +2462,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setStudyHabitSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
+      setPartnerSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2653,6 +2796,30 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "0129") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setPartnerSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -2789,6 +2956,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setNeixaoSummary(null)
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
+      setPartnerSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -3110,6 +3278,34 @@ export function TestResult({ scaleId }: TestResultProps) {
                       {item.name}：{item.score}/35
                     </p>
                   ))}
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {partnerSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Heart className="h-5 w-5 text-[var(--primary-text)]" />
+                恋爱伴侣画像摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  依恋类型：{partnerSummary.attachmentType}（回避 {partnerSummary.avoidance} · 焦虑 {partnerSummary.anxiety}）
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  择偶动机：{partnerSummary.motiveLabel}｜择偶标准：{partnerSummary.standardLabel}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {partnerSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  <p>动机建议：{partnerSummary.motiveAdvice}</p>
+                  <p>标准建议：{partnerSummary.standardAdvice}</p>
                 </div>
               </div>
             </CardContent>
