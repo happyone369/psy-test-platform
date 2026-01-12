@@ -1301,3 +1301,46 @@ Import traces:
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
 [01:08:50.478] Server  LOG      ✓ Compiled in 44ms
+[01:11:05.525] Server  LOG      ✓ Compiled in 54ms
+[01:11:24.120] Server  LOG      ✓ Compiled in 63ms
+[01:11:24.976] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:11:24.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:11:24.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:11:24.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:12:17.865] Server  LOG      ✓ Compiled in 59ms
+[01:12:28.574] Server  LOG      ✓ Compiled in 62ms
+[01:12:39.159] Server  LOG      ✓ Compiled in 46ms
+[01:12:49.651] Server  LOG      ✓ Compiled in 51ms
+[01:13:14.627] Server  LOG      ✓ Compiled in 59ms
+[01:13:14.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:13:14.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:13:14.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:13:14.977] Browser WARN    The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+[01:13:57.071] Server  LOG      ✓ Compiled in 44ms
+[01:15:22.265] Server  LOG      ✓ Compiled in 47ms
+[01:15:47.117] Server  LOG      ✓ Compiled in 57ms
+[01:16:00.972] Server  LOG      ✓ Compiled in 61ms

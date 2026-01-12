@@ -178,6 +178,18 @@ export function TestResult({ scaleId }: TestResultProps) {
     issues: string[]
     note: string
   } | null>(null)
+  const [lpasSummary, setLpasSummary] = useState<{
+    control: number
+    jealousy: number
+    dependency: number
+    insecurity: number
+    total: number
+    level: string
+    type: string
+    note: string
+    validityNote?: string
+    advice?: string[]
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -1169,6 +1181,154 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "37") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const buckets: Record<string, number[]> = {
+        控制欲望: [],
+        嫉妒强度: [],
+        情感依赖: [],
+        关系不安全感: [],
+      }
+
+      let answeredCount = 0
+      const validityIds = new Set([10, 20, 28, 36])
+      let validityHigh = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (buckets[question.dimension]) {
+          buckets[question.dimension].push(numericValue)
+        }
+        if (validityIds.has(question.id) && numericValue >= 6) {
+          validityHigh += 1
+        }
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const avg = (values: number[]) => {
+        if (values.length === 0) return 0
+        return values.reduce((sum, value) => sum + value, 0) / values.length
+      }
+
+      const control = avg(buckets["控制欲望"])
+      const jealousy = avg(buckets["嫉妒强度"])
+      const dependency = avg(buckets["情感依赖"])
+      const insecurity = avg(buckets["关系不安全感"])
+      const total = (control + jealousy + dependency + insecurity) / 4
+
+      let level = "安全级"
+      let note = "占有欲处于安全范围，关系边界较稳定。"
+      if (total >= 4.5) {
+        level = "高危级"
+        note = "占有欲明显偏高，关系易出现控制与冲突，建议尽快调整建议或寻求支持。"
+      } else if (total >= 3.5) {
+        level = "风险级"
+        note = "占有欲中度偏高，部分维度突出，可能引发关系紧张。"
+      } else if (total >= 2.5) {
+        level = "关注级"
+        note = "占有欲轻度偏高，建议关注沟通方式与边界感。"
+      }
+
+      let type = "安全型"
+      const highDimensions = [
+        { name: "控制欲望", score: control },
+        { name: "嫉妒强度", score: jealousy },
+        { name: "情感依赖", score: dependency },
+        { name: "关系不安全感", score: insecurity },
+      ].filter((item) => item.score >= 4.5)
+
+      if (total >= 4.5 && highDimensions.length >= 2) {
+        type = "偏执型"
+      } else if (total >= 3.5 && highDimensions.length > 0) {
+        const top = highDimensions.sort((a, b) => b.score - a.score)[0]
+        if (top?.name === "控制欲望") type = "控制型"
+        else if (top?.name === "嫉妒强度") type = "嫉妒型"
+        else if (top?.name === "情感依赖") type = "依赖型"
+        else type = "偏执型"
+      } else if (total >= 2.5) {
+        type = "关注型"
+      }
+
+      let validityNote = ""
+      if (validityHigh >= 3 && level !== "高危级") {
+        level = "高危级"
+        validityNote = "效验题高分较多，已上调为高危级，建议谨慎解读并关注极端行为风险。"
+      } else {
+        const maxDim = Math.max(control, jealousy, dependency, insecurity)
+        if (total < 3.5 && maxDim >= 5.5) {
+          validityNote = "维度分与总分不一致，结果参考有限，建议复测。"
+        }
+      }
+
+      const typeAdvice: Record<string, string[]> = {
+        安全型: [
+          "保持边界感，持续进行情绪与需求沟通。",
+          "固定安排“二人时间 + 各自时间”，平衡独立与亲密。",
+        ],
+        关注型: [
+          "记录触发占有欲的情境，练习用“描述感受”替代指责。",
+          "建立可执行的沟通规则（如晚归提前说明）。",
+        ],
+        控制型: [
+          "减少查岗与监控行为，用“每天10分钟沟通”替代追问。",
+          "约定边界与尊重隐私，给予伴侣一定自主空间。",
+          "当焦虑升高时先暂停行动，做呼吸放松再沟通。",
+        ],
+        嫉妒型: [
+          "把“对方正常互动≠不爱我”写成提醒卡片反复练习。",
+          "遇到不安时先表达感受，再讨论事实而非猜测。",
+          "培养自我价值感（记录每日3件优点/成就）。",
+        ],
+        依赖型: [
+          "每周安排1次独立活动，培养个人兴趣与社交。",
+          "把“需求与请求”分开表达，减少讨好与过度迎合。",
+          "学习情绪自我调节（写情绪日记或冥想）。",
+        ],
+        偏执型: [
+          "立即停止监控、威胁等高风险行为，确保关系安全。",
+          "尽快寻求专业心理支持，优先处理创伤与不安全感。",
+          "与可信任的人建立支持网络，避免把全部情绪压在伴侣身上。",
+        ],
+      }
+
+      setLpasSummary({
+        control: Number(control.toFixed(2)),
+        jealousy: Number(jealousy.toFixed(2)),
+        dependency: Number(dependency.toFixed(2)),
+        insecurity: Number(insecurity.toFixed(2)),
+        total: Number(total.toFixed(2)),
+        level,
+        type,
+        note,
+        validityNote: validityNote || undefined,
+        advice: typeAdvice[type] || [],
+      })
+
+      const toLevel = (value: number): DimensionResult["level"] => {
+        if (value >= 5.5) return "severe"
+        if (value >= 4.5) return "moderate"
+        if (value >= 3.5) return "mild"
+        return "low"
+      }
+
+      return [
+        { name: "控制欲望", score: Number(control.toFixed(2)), maxScore: 7, level: toLevel(control), description: "维度均分" },
+        { name: "嫉妒强度", score: Number(jealousy.toFixed(2)), maxScore: 7, level: toLevel(jealousy), description: "维度均分" },
+        { name: "情感依赖", score: Number(dependency.toFixed(2)), maxScore: 7, level: toLevel(dependency), description: "维度均分" },
+        { name: "关系不安全感", score: Number(insecurity.toFixed(2)), maxScore: 7, level: toLevel(insecurity), description: "维度均分" },
+      ]
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1389,6 +1549,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhsSummary(null)
       setAqSummary(null)
       setMhrspSummary(null)
+      setLpasSummary(null)
       return
     }
 
@@ -1397,6 +1558,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhsSummary(null)
       setAqSummary(null)
       setMhrspSummary(null)
+      setLpasSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1574,6 +1736,29 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMsmtSummary(null)
         setMhsSummary(null)
         setAqSummary(null)
+        setLpasSummary(null)
+      } else if (scaleId === "37") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setLpasSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
+        setMhsSummary(null)
+        setAqSummary(null)
+        setMhrspSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1609,6 +1794,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhsSummary(null)
       setAqSummary(null)
       setMhrspSummary(null)
+      setLpasSummary(null)
     }
   }, [scaleId, scale])
 
@@ -2086,6 +2272,42 @@ export function TestResult({ scaleId }: TestResultProps) {
                 {mhrspSummary.issues.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                     需要关注：{mhrspSummary.issues.join("、")}
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {lpasSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Heart className="h-5 w-5 text-[var(--primary-text)]" />
+                恋爱占有欲报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {lpasSummary.total} · {lpasSummary.level} · {lpasSummary.type}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  C {lpasSummary.control} · J {lpasSummary.jealousy} · D {lpasSummary.dependency} · I {lpasSummary.insecurity}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {lpasSummary.note}
+                </div>
+                {lpasSummary.advice && lpasSummary.advice.length > 0 && (
+                  <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">
+                    {lpasSummary.advice.map((item, index) => (
+                      <p key={`${item}-${index}`}>{item}</p>
+                    ))}
+                  </div>
+                )}
+                {lpasSummary.validityNote && (
+                  <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
+                    {lpasSummary.validityNote}
                   </div>
                 )}
               </div>
