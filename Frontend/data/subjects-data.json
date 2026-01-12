@@ -642,11 +642,20 @@
     {
       "id": "hama",
       "name": "(完整版)汉密尔顿焦虑量表(HAMA)",
-      "description": "【项目和评定标准】 汉密顿焦虑量表（Hamilton Anxiety Scale，HAMA）由Hamilton于1959年编制。它是精神科临床中常用的量表之一，包括14个项目。HAMA所有项目采用0～4分的5级评分法，各级的标准为：（0）为...",
-      "total_items": 0,
-      "expect_finish_time": 5,
+      "description": "痛点：当你持续紧张、担忧或身体不适时，用本量表评估焦虑程度。\n目的：评估精神性与躯体性焦虑水平。\n时间：约5-8分钟，共14题。\n结果：获得总分与分级解读，并区分两类焦虑表现。\n隐私：结果仅在本机生成，不会上传或保存。\n来源：Hamilton Anxiety Scale（1959）。\n指引：请按近一周真实感受作答。",
+      "total_items": 14,
+      "expect_finish_time": 8,
       "category": "其他量表",
-      "dimensions": []
+      "dimensions": [
+        {
+          "name": "精神性焦虑",
+          "items": 7
+        },
+        {
+          "name": "躯体性焦虑",
+          "items": 7
+        }
+      ]
     },
     {
       "id": "mhrsp",

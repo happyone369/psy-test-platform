@@ -214,6 +214,13 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     naNote?: string
   } | null>(null)
+  const [hamaSummary, setHamaSummary] = useState<{
+    total: number
+    psychic: number
+    somatic: number
+    level: string
+    note: string
+  } | null>(null)
   const [wangSummary, setWangSummary] = useState<{
     totalAvg: number
     level: string
@@ -1641,6 +1648,60 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "hama") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let psychic = 0
+      let somatic = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (question.dimension === "精神性焦虑") psychic += numericValue
+        else if (question.dimension === "躯体性焦虑") somatic += numericValue
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const total = psychic + somatic
+      let level = "无明显焦虑"
+      let note = "总体焦虑水平较低，建议保持规律作息与稳定情绪管理。"
+      if (total >= 30) {
+        level = "严重焦虑"
+        note = "焦虑症状显著，已明显影响身心状态，建议尽快进行专业评估。"
+      } else if (total >= 22) {
+        level = "明显焦虑"
+        note = "焦虑症状较突出，可能影响日常功能，建议及时寻求支持。"
+      } else if (total >= 15) {
+        level = "肯定有焦虑"
+        note = "已出现较明显焦虑表现，建议关注压力来源并进行调节。"
+      } else if (total >= 8) {
+        level = "可能有焦虑"
+        note = "存在一定焦虑迹象，可尝试改善睡眠与放松训练。"
+      }
+
+      setHamaSummary({
+        total,
+        psychic,
+        somatic,
+        level,
+        note,
+      })
+
+      return [
+        { name: "精神性焦虑", score: psychic, maxScore: 28, level: "normal", description: `得分 ${psychic}/28` },
+        { name: "躯体性焦虑", score: somatic, maxScore: 28, level: "normal", description: `得分 ${somatic}/28` },
+      ]
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2079,6 +2140,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhrspSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
+      setHamaSummary(null)
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
@@ -2092,6 +2154,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhrspSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
+      setHamaSummary(null)
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
@@ -2386,6 +2449,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhrspSummary(null)
         setLpasSummary(null)
         setHamdSummary(null)
+        setHamaSummary(null)
         setKolbSummary(null)
       } else if (scaleId === "scale-11") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
@@ -2411,6 +2475,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhrspSummary(null)
         setLpasSummary(null)
         setHamdSummary(null)
+        setHamaSummary(null)
         setWangSummary(null)
         setAisSummary(null)
       } else if (scaleId === "scale-13") {
@@ -2437,8 +2502,31 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhrspSummary(null)
         setLpasSummary(null)
         setHamdSummary(null)
+        setHamaSummary(null)
         setWangSummary(null)
         setKolbSummary(null)
+      } else if (scaleId === "hama") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setHamaSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -2479,6 +2567,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMhrspSummary(null)
       setLpasSummary(null)
       setHamdSummary(null)
+      setHamaSummary(null)
       setWangSummary(null)
       setKolbSummary(null)
       setAisSummary(null)
@@ -3097,6 +3186,30 @@ export function TestResult({ scaleId }: TestResultProps) {
                     {hamdSummary.naNote}
                   </div>
                 )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {hamaSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Shield className="h-5 w-5 text-[var(--primary-text)]" />
+                汉密尔顿焦虑量表摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {hamaSummary.total} · {hamaSummary.level}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  精神性 {hamaSummary.psychic} · 躯体性 {hamaSummary.somatic}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {hamaSummary.note}
+                </div>
               </div>
             </CardContent>
           </Card>
