@@ -191,6 +191,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     note: string
     norms: { name: string; male: string; female: string }[]
   } | null>(null)
+  const [hollandSummary, setHollandSummary] = useState<{
+    code: string
+    dominant: string
+    secondary?: string
+    scores: { name: string; score: number }[]
+    note: string
+    majors: string[]
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -336,6 +344,75 @@ export function TestResult({ scaleId }: TestResultProps) {
       return { level: "moderate" as const, description: "中度偏高，建议调整" }
     }
     return { level: "severe" as const, description: "明显偏高，建议咨询" }
+  }
+
+  const getNumericOptions = (options?: { value: number | string; label: string }[]) =>
+    (options || [])
+      .map((option) => (typeof option.value === "number" ? option.value : Number(option.value)))
+      .filter((value) => Number.isFinite(value))
+
+  const computeGenericDimensionResults = (answers: Record<string, string | number>) => {
+    const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+    if (!scaleQuestions) {
+      return null
+    }
+
+    const dimensionMap = new Map<string, number[]>()
+    let answeredCount = 0
+    const globalOptions = getNumericOptions(scaleQuestions.options)
+    const defaultMaxScore = globalOptions.length > 0 ? Math.max(...globalOptions) : 5
+
+    scaleQuestions.questions.forEach((question) => {
+      const rawValue = answers[String(question.id)]
+      if (rawValue === undefined || rawValue === null || rawValue === "") {
+        return
+      }
+      const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+      if (!Number.isFinite(numericValue)) {
+        return
+      }
+
+      const optionValues = getNumericOptions(question.options || scaleQuestions.options)
+      let scoredValue = numericValue
+      if (question.reverse && optionValues.length > 0) {
+        const minValue = Math.min(...optionValues)
+        const maxValue = Math.max(...optionValues)
+        scoredValue = maxValue + minValue - numericValue
+      }
+
+      if (!dimensionMap.has(question.dimension)) {
+        dimensionMap.set(question.dimension, [])
+      }
+      dimensionMap.get(question.dimension)?.push(scoredValue)
+      answeredCount += 1
+    })
+
+    if (answeredCount === 0) {
+      return null
+    }
+
+    return scale.dimensions.map((dim) => {
+      const values = dimensionMap.get(dim.name) || []
+      if (values.length === 0) {
+        return {
+          name: dim.name,
+          score: 0,
+          maxScore: defaultMaxScore,
+          level: "normal" as const,
+          description: "未作答",
+        }
+      }
+      const sum = values.reduce((total, value) => total + value, 0)
+      const avg = sum / values.length
+      const levelInfo = getLevelInfo(avg)
+      return {
+        name: dim.name,
+        score: Number(avg.toFixed(2)),
+        maxScore: defaultMaxScore,
+        level: levelInfo.level,
+        description: `均分 ${avg.toFixed(2)}`,
+      }
+    })
   }
 
   const computeResultsFromAnswers = (answers: Record<string, string | number>) => {
@@ -2204,6 +2281,138 @@ export function TestResult({ scaleId }: TestResultProps) {
       }))
     }
 
+    if (scaleId === "scale-16") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const dimensionMap = new Map<string, number[]>()
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        if (!dimensionMap.has(question.dimension)) {
+          dimensionMap.set(question.dimension, [])
+        }
+        dimensionMap.get(question.dimension)?.push(numericValue)
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const scores = scale.dimensions.map((dim) => {
+        const values = dimensionMap.get(dim.name) || []
+        const sum = values.reduce((total, value) => total + value, 0)
+        return { name: dim.name, score: sum }
+      })
+
+      const allZero = scores.every((item) => item.score === 0)
+      const allEqualNonZero =
+        scores.length > 0 && scores.every((item) => item.score === scores[0].score) && scores[0].score !== 0
+      const sorted = [...scores].sort((a, b) => b.score - a.score)
+      const top = sorted.slice(0, 3).map((item) => item.name.match(/[A-Z]/)?.[0] || "").join("")
+      const dominant = sorted[0]?.name || "现实型(R)"
+      const secondary = sorted[1]?.name
+      const notes: Record<string, string> = {
+        "现实型(R)": "偏好动手操作与具体事务，适合实践与技能导向方向。",
+        "研究型(I)": "偏好分析与探索，适合研究与逻辑推理导向方向。",
+        "艺术型(A)": "偏好创意与表达，适合艺术与创新导向方向。",
+        "社会型(S)": "偏好助人沟通，适合教育与服务导向方向。",
+        "管理型(E)": "偏好领导与影响，适合管理与商业导向方向。",
+        "传统型(C)": "偏好规则与秩序，适合事务处理与数据管理方向。",
+      }
+      const majorMap: Record<string, string[]> = {
+        "艺术型(A)": [
+          "艺术学类",
+          "新闻传播",
+          "汉语言文学",
+          "艺术教育",
+          "装潢设计与工艺教育",
+          "广播电视工程",
+        ],
+        "传统型(C)": [
+          "会计学",
+          "财务管理",
+          "经济学类",
+          "法学类",
+          "图书馆学",
+          "档案学",
+        ],
+        "管理型(E)": [
+          "工商管理",
+          "公共管理",
+          "市场营销",
+          "管理科学与工程",
+          "人力资源管理",
+          "金融与国际贸易",
+        ],
+        "研究型(I)": [
+          "理学类",
+          "工学类",
+          "基础医学",
+          "心理学",
+          "统计学",
+          "教育技术学",
+        ],
+        "现实型(R)": [
+          "工学类",
+          "土建类",
+          "测绘类",
+          "交通运输",
+          "应用电子技术教育",
+          "运动人体科学",
+        ],
+        "社会型(S)": [
+          "教育学类",
+          "心理学/应用心理学",
+          "社会学/社会工作",
+          "护理学",
+          "公共事业管理",
+          "旅游管理",
+        ],
+      }
+
+      if (allZero) {
+        setHollandSummary({
+          code: "",
+          dominant: "未形成明显兴趣倾向",
+          scores,
+          note: "全部作答为“否”，尚未体现明显职业兴趣倾向，可尝试重新作答或结合实际兴趣再判断。",
+          majors: [],
+        })
+      } else if (allEqualNonZero) {
+        setHollandSummary({
+          code: "",
+          dominant: "兴趣广泛/均衡型",
+          scores,
+          note: "六维度得分一致，兴趣覆盖较广，建议结合学科优势与职业体验深入辨别。",
+          majors: [],
+        })
+      } else {
+        setHollandSummary({
+          code: top || "RIA",
+          dominant,
+          secondary,
+          scores,
+          note: notes[dominant] || "职业兴趣倾向较均衡，可结合学科优势再选择。",
+          majors: majorMap[dominant] || [],
+        })
+      }
+
+      return scores.map((item) => ({
+        name: item.name,
+        score: item.score,
+        maxScore: 8,
+        level: "normal" as const,
+        description: `得分 ${item.score}/8`,
+      }))
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2508,54 +2717,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
-    const numericOptions = (scaleQuestions.options || [])
-      .map((opt) => Number(opt.value))
-      .filter((value) => Number.isFinite(value))
-    if (numericOptions.length === 0) {
-      return null
-    }
-
-    const minValue = Math.min(...numericOptions)
-    const maxValue = Math.max(...numericOptions)
-    const dimensionMap = new Map<string, number[]>()
-
-    scaleQuestions.questions.forEach((question) => {
-      const key = String(question.id)
-      const rawValue = answers[key]
-      const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
-      if (!Number.isFinite(numericValue)) {
-        return
-      }
-
-      const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
-      if (!dimensionMap.has(question.dimension)) {
-        dimensionMap.set(question.dimension, [])
-      }
-      dimensionMap.get(question.dimension)?.push(adjustedValue)
-    })
-
-    return scale.dimensions.map((dim) => {
-      const values = dimensionMap.get(dim.name) || []
-      if (values.length === 0) {
-        return {
-          name: dim.name,
-          score: 0,
-          maxScore: maxValue,
-          level: "low" as const,
-          description: "未检测到该维度作答",
-        }
-      }
-
-      const rawScore = values.reduce((sum, value) => sum + value, 0) / values.length
-      const { level, description } = getLevelInfo(rawScore)
-      return {
-        name: dim.name,
-        score: Number(rawScore.toFixed(2)),
-        maxScore: maxValue,
-        level,
-        description,
-      }
-    })
+    return computeGenericDimensionResults(answers)
   }
 
   const computeMbtiResults = (answers: Record<string, string | number>) => {
@@ -2621,7 +2783,20 @@ export function TestResult({ scaleId }: TestResultProps) {
 
   useEffect(() => {
     const storageKey = `test-result:${scaleId}`
-    const raw = typeof window !== "undefined" ? localStorage.getItem(storageKey) : null
+    let raw = typeof window !== "undefined" ? localStorage.getItem(storageKey) : null
+    if (!raw && typeof window !== "undefined") {
+      const fallbackRaw = localStorage.getItem("test-result:last")
+      if (fallbackRaw) {
+        try {
+          const fallbackParsed = JSON.parse(fallbackRaw) as { scaleId?: string }
+          if (fallbackParsed?.scaleId === scaleId) {
+            raw = fallbackRaw
+          }
+        } catch (error) {
+          console.error("读取最近测评结果失败:", error)
+        }
+      }
+    }
     if (!raw) {
       setDimensionResults(generateResults())
       setResultSource("sample")
@@ -2639,6 +2814,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setPartnerSummary(null)
       setTimeMgmtSummary(null)
       setTemperamentSummary(null)
+      setHollandSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2673,6 +2849,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setPartnerSummary(null)
       setTimeMgmtSummary(null)
       setTemperamentSummary(null)
+      setHollandSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -3081,6 +3258,33 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "scale-16") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setHollandSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setTimeMgmtSummary(null)
+        setTemperamentSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -3220,6 +3424,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setPartnerSummary(null)
       setTimeMgmtSummary(null)
       setTemperamentSummary(null)
+      setHollandSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -3639,6 +3844,43 @@ export function TestResult({ scaleId }: TestResultProps) {
                     </p>
                   ))}
                 </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {hollandSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Target className="h-5 w-5 text-[var(--primary-text)]" />
+                霍兰德兴趣摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  兴趣代码：{hollandSummary.code}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  主导类型：{hollandSummary.dominant}
+                  {hollandSummary.secondary ? `｜次高：${hollandSummary.secondary}` : ""}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {hollandSummary.note}
+                </div>
+                <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                  {hollandSummary.scores.map((item) => (
+                    <p key={item.name}>
+                      {item.name}：{item.score}/8
+                    </p>
+                  ))}
+                </div>
+                {hollandSummary.majors.length > 0 && (
+                  <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
+                    <p>对应专业建议：{hollandSummary.majors.join("、")}</p>
+                  </div>
+                )}
               </div>
             </CardContent>
           </Card>
@@ -4395,6 +4637,12 @@ export function TestResult({ scaleId }: TestResultProps) {
                   <div className="rounded-xl bg-secondary/50 p-4">
                     <h4 className="font-medium text-foreground mb-2">量表说明</h4>
                     <p className="text-muted-foreground text-sm leading-relaxed">{scale.description}</p>
+                  </div>
+                  <div className="rounded-xl bg-secondary/50 p-4">
+                    <h4 className="font-medium text-foreground mb-2">沟通建议</h4>
+                    <p className="text-muted-foreground text-sm leading-relaxed">
+                      如为在校生，建议与老师或辅导员进行更深层的沟通，结合学业与兴趣倾向做进一步规划。
+                    </p>
                   </div>
                 </div>
               </TabsContent>

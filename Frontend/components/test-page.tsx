@@ -99,7 +99,12 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         answers,
         submittedAt: Date.now(),
       }
-      localStorage.setItem(`test-result:${scale.id}`, JSON.stringify(payload))
+      try {
+        localStorage.setItem(`test-result:${scale.id}`, JSON.stringify(payload))
+        localStorage.setItem("test-result:last", JSON.stringify(payload))
+      } catch (error) {
+        console.error("保存测评结果失败:", error)
+      }
     }
     // 模拟提交延迟
     setTimeout(() => {
