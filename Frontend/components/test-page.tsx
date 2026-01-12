@@ -57,6 +57,11 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
   const allAnswered = answeredCount === questions.length
   const isMatrixOptions =
     scale.id === "scale" && (currentQuestion?.options || options)?.length === 7
+  const hasNonNumericOptions = (currentQuestion?.options || options)?.some((option) => {
+    if (typeof option.value === "number") return false
+    const numeric = Number(option.value)
+    return Number.isNaN(numeric)
+  })
 
   const handleVerifySuccess = () => {
     setIsVerified(true)
@@ -212,7 +217,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               /* 普通选项格式 */
               <RadioGroup
                 value={answers[currentQuestion.id]?.toString() || ""}
-                onValueChange={(value) => handleAnswer(Number(value))}
+                onValueChange={(value) => handleAnswer(hasNonNumericOptions ? value : Number(value))}
                 className={isMatrixOptions ? "grid gap-3 sm:grid-cols-2" : "space-y-3"}
               >
                 {(currentQuestion.options || options).map((option) => (

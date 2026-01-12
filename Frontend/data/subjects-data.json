@@ -769,14 +769,38 @@
     {
       "id": "scale-8",
       "name": "汉密尔顿抑郁量表",
-      "description": "评分标准 1 抑郁情绪",
-      "total_items": 69,
-      "expect_finish_time": 17,
+      "description": "痛点：当情绪低落影响到睡眠与功能时，本量表可帮助量化严重程度。\n目的：评估抑郁情绪、躯体症状与功能受损水平。\n时间：约10-15分钟，24题。\n结果：得到总分分级与因子维度分数。\n隐私：结果仅在本机生成，不会上传或保存。\n来源：汉密尔顿抑郁量表（HAMD-24）。\n指引：按0-4或0-2等级选择，尽量客观描述。",
+      "total_items": 24,
+      "expect_finish_time": 12,
       "category": "其他量表",
       "dimensions": [
         {
-          "name": "综合评估",
-          "items": 69
+          "name": "焦虑/躯体化",
+          "items": 5
+        },
+        {
+          "name": "体重",
+          "items": 1
+        },
+        {
+          "name": "认识障碍",
+          "items": 6
+        },
+        {
+          "name": "日夜变化",
+          "items": 1
+        },
+        {
+          "name": "阻滞",
+          "items": 4
+        },
+        {
+          "name": "睡眠障碍",
+          "items": 3
+        },
+        {
+          "name": "绝望感",
+          "items": 3
         }
       ]
     },

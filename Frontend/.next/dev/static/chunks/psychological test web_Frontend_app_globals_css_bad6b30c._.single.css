@@ -121,6 +121,9 @@
     --color-rose-600: #e70044;
     --color-rose-700: #c20039;
     --color-rose-900: #8b0836;
+    --color-slate-50: #f8fafc;
+    --color-slate-200: #e2e8f0;
+    --color-slate-700: #314158;
     --color-gray-100: #f3f4f6;
     --color-gray-300: #d1d5dc;
     --color-gray-400: #99a1af;
@@ -214,6 +217,9 @@
       --color-rose-600: lab(49.1882% 81.577 36.0311);
       --color-rose-700: lab(41.1651% 71.6251 30.3087);
       --color-rose-900: lab(29.7104% 51.514 12.6253);
+      --color-slate-50: lab(98.1434% -.369519 -1.05966);
+      --color-slate-200: lab(91.7353% -.998765 -4.76968);
+      --color-slate-700: lab(26.9569% -1.47016 -15.6993);
       --color-gray-100: lab(96.1596% -.0823438 -1.13575);
       --color-gray-300: lab(85.1236% -.612259 -3.7138);
       --color-gray-400: lab(65.9269% -.832707 -8.17473);
@@ -1974,6 +1980,10 @@
     border-color: var(--color-sky-200);
   }
 
+  .border-slate-200 {
+    border-color: var(--color-slate-200);
+  }
+
   .border-transparent {
     border-color: #0000;
   }
@@ -2210,6 +2220,10 @@
 
   .bg-sky-50 {
     background-color: var(--color-sky-50);
+  }
+
+  .bg-slate-50 {
+    background-color: var(--color-slate-50);
   }
 
   .bg-transparent {
@@ -2729,6 +2743,10 @@
 
   .text-sky-700 {
     color: var(--color-sky-700);
+  }
+
+  .text-slate-700 {
+    color: var(--color-slate-700);
   }
 
   .text-white {

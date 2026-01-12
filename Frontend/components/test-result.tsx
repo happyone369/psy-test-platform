@@ -190,6 +190,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     validityNote?: string
     advice?: string[]
   } | null>(null)
+  const [hamdSummary, setHamdSummary] = useState<{
+    total: number
+    level: string
+    note: string
+    naNote?: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -1329,6 +1335,94 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-8") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const maxPerItem = new Map<number, number>()
+      scaleQuestions.questions.forEach((question) => {
+        const values = (question.options || [])
+          .map((opt) => Number(opt.value))
+          .filter((value) => Number.isFinite(value))
+        maxPerItem.set(question.id, values.length > 0 ? Math.max(...values) : 0)
+      })
+
+      const factorMap: Record<string, number[]> = {
+        "焦虑/躯体化": [10, 11, 12, 15, 17],
+        体重: [16],
+        认识障碍: [2, 3, 9, 19, 20, 21],
+        日夜变化: [18],
+        阻滞: [1, 7, 8, 14],
+        睡眠障碍: [4, 5, 6],
+        绝望感: [22, 23, 24],
+      }
+
+      const factorScores = new Map<string, number>()
+      Object.keys(factorMap).forEach((key) => factorScores.set(key, 0))
+
+      let total = 0
+      let answeredCount = 0
+      let hasNa = false
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        if (rawValue === "na") {
+          hasNa = true
+          return
+        }
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        answeredCount += 1
+        total += numericValue
+        for (const [factor, ids] of Object.entries(factorMap)) {
+          if (ids.includes(question.id)) {
+            factorScores.set(factor, (factorScores.get(factor) || 0) + numericValue)
+            break
+          }
+        }
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      let level = "正常"
+      let note = "抑郁症状总体较轻或未见明显异常。"
+      if (total > 35) {
+        level = "严重抑郁"
+        note = "症状严重，建议尽快进行专业评估与干预。"
+      } else if (total >= 21) {
+        level = "可确诊抑郁"
+        note = "抑郁症状明显，建议寻求专业帮助。"
+      } else if (total >= 8) {
+        level = "可能有抑郁"
+        note = "存在抑郁倾向，建议关注情绪变化与支持系统。"
+      }
+
+      setHamdSummary({
+        total,
+        level,
+        note,
+        naNote: hasNa ? "性症状选择不适用，未计入总分。" : undefined,
+      })
+
+      return scale.dimensions.map((dim) => {
+        const ids = factorMap[dim.name] || []
+        const score = factorScores.get(dim.name) || 0
+        const maxScore = ids.reduce((sum, id) => sum + (maxPerItem.get(id) || 0), 0) || 1
+        const level: DimensionResult["level"] = score >= maxScore * 0.6 ? "moderate" : "normal"
+        return {
+          name: dim.name,
+          score,
+          maxScore,
+          level,
+          description: `得分 ${score}/${maxScore}`,
+        }
+      })
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -1550,6 +1644,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAqSummary(null)
       setMhrspSummary(null)
       setLpasSummary(null)
+      setHamdSummary(null)
       return
     }
 
@@ -1559,6 +1654,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAqSummary(null)
       setMhrspSummary(null)
       setLpasSummary(null)
+      setHamdSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -1759,6 +1855,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMhsSummary(null)
         setAqSummary(null)
         setMhrspSummary(null)
+        setHamdSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1795,6 +1892,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setAqSummary(null)
       setMhrspSummary(null)
       setLpasSummary(null)
+      setHamdSummary(null)
     }
   }, [scaleId, scale])
 
@@ -2308,6 +2406,32 @@ export function TestResult({ scaleId }: TestResultProps) {
                 {lpasSummary.validityNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
                     {lpasSummary.validityNote}
+                  </div>
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {hamdSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Heart className="h-5 w-5 text-[var(--primary-text)]" />
+                汉密尔顿抑郁量表摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总分 {hamdSummary.total} · {hamdSummary.level}
+                </p>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {hamdSummary.note}
+                </div>
+                {hamdSummary.naNote && (
+                  <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
+                    {hamdSummary.naNote}
                   </div>
                 )}
               </div>
