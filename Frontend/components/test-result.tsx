@@ -176,6 +176,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     motiveScores: { name: string; score: number }[]
     standardScores: { name: string; score: number }[]
   } | null>(null)
+  const [timeMgmtSummary, setTimeMgmtSummary] = useState<{
+    valueScore: number
+    monitorScore: number
+    efficacyScore: number
+    subScores: { name: string; score: number }[]
+    totalAvg: number
+    note: string
+  } | null>(null)
   const [neixaoSummary, setNeixaoSummary] = useState<{
     total: number
     level: string
@@ -1998,6 +2006,107 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "scale-14") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      const numericOptions = (scaleQuestions.options || [])
+        .map((opt) => Number(opt.value))
+        .filter((value) => Number.isFinite(value))
+      if (numericOptions.length === 0) {
+        return null
+      }
+      const minValue = Math.min(...numericOptions)
+      const maxValue = Math.max(...numericOptions)
+
+      let valueTotal = 0
+      let monitorTotal = 0
+      let efficacyTotal = 0
+      let valueCount = 0
+      let monitorCount = 0
+      let efficacyCount = 0
+      const subTotals: Record<string, { total: number; count: number }> = {}
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        const adjustedValue = question.reverse ? maxValue + minValue - numericValue : numericValue
+        const sub = question.dimension
+        if (!subTotals[sub]) {
+          subTotals[sub] = { total: 0, count: 0 }
+        }
+        subTotals[sub].total += adjustedValue
+        subTotals[sub].count += 1
+        if (question.dimension.startsWith("时间价值感")) {
+          valueTotal += adjustedValue
+          valueCount += 1
+        } else if (question.dimension.startsWith("时间监控观")) {
+          monitorTotal += adjustedValue
+          monitorCount += 1
+        } else if (question.dimension.startsWith("时间效能感")) {
+          efficacyTotal += adjustedValue
+          efficacyCount += 1
+        }
+      })
+
+      const totalCount = valueCount + monitorCount + efficacyCount
+      if (totalCount == 0) {
+        return null
+      }
+
+      const valueAvg = valueCount ? valueTotal / valueCount : 0
+      const monitorAvg = monitorCount ? monitorTotal / monitorCount : 0
+      const efficacyAvg = efficacyCount ? efficacyTotal / efficacyCount : 0
+      const totalAvg = Number(((valueAvg + monitorAvg + efficacyAvg) / 3).toFixed(2))
+      const subScores = Object.entries(subTotals).map(([name, meta]) => ({
+        name,
+        score: Number((meta.total / meta.count).toFixed(2)),
+      }))
+
+      let note = "时间管理倾向良好，能较好规划并执行目标。"
+      if (totalAvg < 2.5) {
+        note = "时间管理倾向偏弱，建议加强计划性与执行复盘。"
+      } else if (totalAvg < 3.5) {
+        note = "时间管理倾向一般，可通过设定优先级与复盘提升效率。"
+      }
+
+      setTimeMgmtSummary({
+        valueScore: Number(valueAvg.toFixed(2)),
+        monitorScore: Number(monitorAvg.toFixed(2)),
+        efficacyScore: Number(efficacyAvg.toFixed(2)),
+        subScores,
+        totalAvg,
+        note,
+      })
+
+      return [
+        {
+          name: "时间价值感",
+          score: Number(valueAvg.toFixed(2)),
+          maxScore: maxValue,
+          level: getLevelInfo(valueAvg).level,
+          description: `平均 ${valueAvg.toFixed(2)}/${maxValue}`,
+        },
+        {
+          name: "时间监控观",
+          score: Number(monitorAvg.toFixed(2)),
+          maxScore: maxValue,
+          level: getLevelInfo(monitorAvg).level,
+          description: `平均 ${monitorAvg.toFixed(2)}/${maxValue}`,
+        },
+        {
+          name: "时间效能感",
+          score: Number(efficacyAvg.toFixed(2)),
+          maxScore: maxValue,
+          level: getLevelInfo(efficacyAvg).level,
+          description: `平均 ${efficacyAvg.toFixed(2)}/${maxValue}`,
+        },
+      ]
+    }
+
     if (scaleId === "scale-2") {
       const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
       if (!scaleQuestions) {
@@ -2431,6 +2540,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
+      setTimeMgmtSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -2463,6 +2573,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
+      setTimeMgmtSummary(null)
       if (scaleId === "MBTI职业性格测试_最佳完整版_全") {
         const computed = parsed.answers ? computeMbtiResults(parsed.answers) : null
         if (computed) {
@@ -2820,6 +2931,31 @@ export function TestResult({ scaleId }: TestResultProps) {
         setTcmSummary(null)
         setYaleSummary(null)
         setMsmtSummary(null)
+      } else if (scaleId === "scale-14") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setTimeMgmtSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setDiscSummary(null)
+        setStudyHabitSummary(null)
+        setMentalSelfSummary(null)
+        setLoveStyleSummary(null)
+        setPartnerSummary(null)
+        setNeixaoSummary(null)
+        setTcmSummary(null)
+        setYaleSummary(null)
+        setMsmtSummary(null)
       } else if (scaleId === "scale-10") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -2957,6 +3093,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setMentalSelfSummary(null)
       setLoveStyleSummary(null)
       setPartnerSummary(null)
+      setTimeMgmtSummary(null)
       setTcmSummary(null)
       setYaleSummary(null)
       setMsmtSummary(null)
@@ -3306,6 +3443,39 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   <p>动机建议：{partnerSummary.motiveAdvice}</p>
                   <p>标准建议：{partnerSummary.standardAdvice}</p>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {timeMgmtSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Clock className="h-5 w-5 text-[var(--primary-text)]" />
+                时间管理倾向摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  总体均分 {timeMgmtSummary.totalAvg}
+                </p>
+                <p className="text-sm text-muted-foreground">
+                  时间价值感 {timeMgmtSummary.valueScore} · 时间监控观 {timeMgmtSummary.monitorScore} · 时间效能感 {timeMgmtSummary.efficacyScore}
+                </p>
+                {timeMgmtSummary.subScores.length > 0 && (
+                  <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
+                    {timeMgmtSummary.subScores.map((item) => (
+                      <p key={item.name}>
+                        {item.name}：{item.score}
+                      </p>
+                    ))}
+                  </div>
+                )}
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {timeMgmtSummary.note}
                 </div>
               </div>
             </CardContent>

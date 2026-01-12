@@ -1063,11 +1063,24 @@
     {
       "id": "scale-14",
       "name": "青少年时间管理倾向量表",
-      "description": "反向计分题 时间价值感 个人取向",
-      "total_items": 0,
-      "expect_finish_time": 5,
+      "description": "痛点：当学习效率波动或拖延频繁时，用本量表快速定位原因。\n目的：评估时间价值感、时间监控观与时间效能感。\n时间：约8-10分钟，共44题。\n结果：获得三大分量表得分与时间管理倾向解读。\n隐私：结果仅在本机生成，不会上传或保存。\n来源：青少年时间管理倾向量表（ATMD）。\n指引：按近期真实情况作答。",
+      "total_items": 44,
+      "expect_finish_time": 10,
       "category": "其他量表",
-      "dimensions": []
+      "dimensions": [
+        {
+          "name": "时间价值感",
+          "items": 10
+        },
+        {
+          "name": "时间监控观",
+          "items": 24
+        },
+        {
+          "name": "时间效能感",
+          "items": 10
+        }
+      ]
     },
     {
       "id": "scale-15",
