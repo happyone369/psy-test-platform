@@ -148,6 +148,15 @@ export function TestResult({ scaleId }: TestResultProps) {
     scores: { name: string; score: number }[]
     advice: string[]
   } | null>(null)
+  const [yaleSummary, setYaleSummary] = useState<{
+    obsession: number
+    compulsion: number
+    total: number
+    level: string
+    note: string
+    obsessionNote: string
+    compulsionNote: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -760,6 +769,77 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
     }
 
+    if (scaleId === "yale_brown_ocd") {
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) {
+        return null
+      }
+
+      let obsession = 0
+      let compulsion = 0
+      let answeredCount = 0
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) {
+          return
+        }
+        answeredCount += 1
+        if (question.id <= 5) {
+          obsession += numericValue
+        } else {
+          compulsion += numericValue
+        }
+      })
+
+      if (answeredCount === 0) {
+        return null
+      }
+
+      const total = obsession + compulsion
+      let level = "亚临床"
+      let note = "强迫症状轻微或处于亚临床范围，建议保持自我观察。"
+      if (total >= 8 && total <= 15) {
+        level = "轻度"
+        note = "强迫症状轻度，可能影响部分日常效率，建议关注压力来源。"
+      } else if (total >= 16 && total <= 23) {
+        level = "中度"
+        note = "强迫症状中度，可能对生活造成明显影响，建议考虑专业评估。"
+      } else if (total >= 24 && total <= 31) {
+        level = "重度"
+        note = "强迫症状明显，可能干扰学习、工作或社交，建议尽快寻求专业支持。"
+      } else if (total >= 32) {
+        level = "极重"
+        note = "强迫症状严重，建议尽快联系专业心理或医疗资源。"
+      }
+
+      setYaleSummary({
+        obsession,
+        compulsion,
+        total,
+        level,
+        note,
+        obsessionNote: (() => {
+          if (obsession <= 4) return "强迫思维影响轻微，对日常影响较小。"
+          if (obsession <= 9) return "强迫思维开始干扰注意力与效率，建议关注频率与触发因素。"
+          if (obsession <= 14) return "强迫思维较明显，可能造成明显困扰，建议增加放松与认知调节。"
+          return "强迫思维突出，容易反复侵入，建议尽快寻求专业评估。"
+        })(),
+        compulsionNote: (() => {
+          if (compulsion <= 4) return "强迫行为影响轻微，对日常影响较小。"
+          if (compulsion <= 9) return "强迫行为开始占用时间，建议关注行为频率与可替代方式。"
+          if (compulsion <= 14) return "强迫行为较明显，可能影响生活节奏，建议进行行为管理。"
+          return "强迫行为突出，可能明显妨碍生活，建议尽快寻求专业支持。"
+        })(),
+      })
+
+      return [
+        { name: "强迫思维", score: obsession, maxScore: 20, level: "normal", description: `分量表分 ${obsession}` },
+        { name: "强迫行为", score: compulsion, maxScore: 20, level: "normal", description: `分量表分 ${compulsion}` },
+      ]
+    }
+
     if (scaleId === "animal_plasticity_fun") {
       const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
       const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
@@ -975,6 +1055,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDarkTriadSummary(null)
       setAnimalSummary(null)
       setTcmSummary(null)
+      setYaleSummary(null)
       return
     }
 
@@ -996,6 +1077,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           setEpqSummary(null)
         }
         setTcmSummary(null)
+        setYaleSummary(null)
       } else if (scaleId === "sds-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1009,6 +1091,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setMbtiType(null)
         setEpqSummary(null)
         setTcmSummary(null)
+        setYaleSummary(null)
       } else if (scaleId === "word-_-_epq") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1023,6 +1106,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setSdsSummary(null)
         setBsriSummary(null)
         setTcmSummary(null)
+        setYaleSummary(null)
       } else if (scaleId === "60") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1038,6 +1122,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setDarkTriadSummary(null)
         setTcmSummary(null)
+        setYaleSummary(null)
       } else if (scaleId === "60-2") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1054,6 +1139,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setBsriSummary(null)
         setAnimalSummary(null)
         setTcmSummary(null)
+        setYaleSummary(null)
       } else if (scaleId === "animal_plasticity_fun") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1070,6 +1156,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setBsriSummary(null)
         setDarkTriadSummary(null)
         setTcmSummary(null)
+        setYaleSummary(null)
       } else if (scaleId === "tcm_constitution") {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1086,6 +1173,24 @@ export function TestResult({ scaleId }: TestResultProps) {
         setBsriSummary(null)
         setDarkTriadSummary(null)
         setAnimalSummary(null)
+        setYaleSummary(null)
+      } else if (scaleId === "yale_brown_ocd") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setYaleSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
+        setAnimalSummary(null)
+        setTcmSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -1102,6 +1207,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setDarkTriadSummary(null)
         setAnimalSummary(null)
         setTcmSummary(null)
+        setYaleSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -1114,6 +1220,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setDarkTriadSummary(null)
       setAnimalSummary(null)
       setTcmSummary(null)
+      setYaleSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1448,6 +1555,31 @@ export function TestResult({ scaleId }: TestResultProps) {
                     ))}
                   </div>
                 )}
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {yaleSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Brain className="h-5 w-5 text-[var(--primary-text)]" />
+                Y-BOCS 报告摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  强迫思维 {yaleSummary.obsession} · 强迫行为 {yaleSummary.compulsion} · 总分 {yaleSummary.total}
+                </p>
+                <div className="rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-sm text-sky-700">
+                  <p>强迫思维：{yaleSummary.obsessionNote}</p>
+                  <p>强迫行为：{yaleSummary.compulsionNote}</p>
+                </div>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
+                  {yaleSummary.level}：{yaleSummary.note}
+                </div>
               </div>
             </CardContent>
           </Card>

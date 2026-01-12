@@ -5281,79 +5281,79 @@
     ]
   },
   "yale_brown_ocd": {
-    "instruction": "请根据你的实际情况选择最符合的选项。",
+    "instruction": "如果你反复被某些想法或行为困扰，这份测验能帮你量化强迫程度。\n测验目的：评估强迫思维与强迫行为的影响强度。\n行动指引：请依据最近一周真实感受，凭第一反应作答。",
     "options": [
       {
+        "value": 0,
+        "label": "无"
+      },
+      {
         "value": 1,
-        "label": "完全不符合"
+        "label": "轻"
       },
       {
         "value": 2,
-        "label": "比较不符合"
+        "label": "中"
       },
       {
         "value": 3,
-        "label": "一般"
+        "label": "重"
       },
       {
         "value": 4,
-        "label": "比较符合"
-      },
-      {
-        "value": 5,
-        "label": "非常符合"
+        "label": "极重"
       }
     ],
     "questions": [
       {
         "id": 1,
         "text": "每天强迫思维的时间或频率",
-        "dimension": "综合评估"
+        "dimension": "强迫思维"
       },
       {
         "id": 2,
         "text": "强迫思维对学业、工作、社交或日常活动任意一项的妨碍（请考虑因为强迫思维而不去做或减少做的事情）",
-        "dimension": "综合评估"
+        "dimension": "强迫思维"
       },
       {
         "id": 3,
         "text": "强迫思维带来的苦恼或困扰",
-        "dimension": "综合评估"
+        "dimension": "强迫思维"
       },
       {
         "id": 4,
         "text": "与强迫思维的抗衡",
-        "dimension": "综合评估"
+        "dimension": "强迫思维"
       },
       {
         "id": 5,
         "text": "对强迫思维的掌控",
-        "dimension": "综合评估"
+        "dimension": "强迫思维"
       },
       {
         "id": 6,
         "text": "每天强迫行为的时间或频率",
-        "dimension": "综合评估"
+        "dimension": "强迫行为"
       },
       {
         "id": 7,
         "text": "强迫行为对学业、工作、社交或日常活动任意一项的妨碍（请考虑因为强迫行为而不去做或减少做的事情）",
-        "dimension": "综合评估"
+        "dimension": "强迫行为"
       },
       {
         "id": 8,
         "text": "强迫行为被制止时的焦虑程度",
-        "dimension": "综合评估"
+        "dimension": "强迫行为"
       },
       {
         "id": 9,
         "text": "与抗强迫行为的抗衡",
-        "dimension": "综合评估"
+        "dimension": "强迫行为"
       },
       {
         "id": 10,
         "text": "对强迫行为的掌控（回想那些控制强迫行为的情境，以便回答此题）",
-        "dimension": "综合评估"
+        "dimension": "强迫行为"
       }
     ]
   },
