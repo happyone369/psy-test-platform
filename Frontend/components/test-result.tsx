@@ -135,6 +135,11 @@ export function TestResult({ scaleId }: TestResultProps) {
     riskLevel: string
     notes: string[]
   } | null>(null)
+  const [animalSummary, setAnimalSummary] = useState<{
+    type: string
+    counts: Record<string, number>
+    description: string
+  } | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -562,6 +567,40 @@ export function TestResult({ scaleId }: TestResultProps) {
       ]
     }
 
+    if (scaleId === "animal_plasticity_fun") {
+      const counts = { 柔和型: 0, 锐利型: 0, 梦幻型: 0, 简约型: 0 }
+      const typeMap = ["柔和型", "锐利型", "梦幻型", "简约型"]
+      const descriptions: Record<string, string> = {
+        柔和型: "偏好温暖柔和的表达，注重亲和与舒适感。",
+        锐利型: "风格干练有力，喜欢清晰边界与明确结构。",
+        梦幻型: "想象力丰富，倾向浪漫与创意表达。",
+        简约型: "追求简洁与实用，强调清晰与秩序感。",
+      }
+
+      const scaleQuestions = questionsData[scaleId as keyof typeof questionsData]
+      if (!scaleQuestions) return null
+
+      scaleQuestions.questions.forEach((question) => {
+        const rawValue = answers[String(question.id)]
+        const numericValue = typeof rawValue === "number" ? rawValue : Number(rawValue)
+        if (!Number.isFinite(numericValue)) return
+        const index = numericValue - 1
+        const type = typeMap[index]
+        if (type) counts[type] += 1
+      })
+
+      const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1])
+      const top = sorted[0]?.[0] || "柔和型"
+      setAnimalSummary({ type: top, counts, description: descriptions[top] || "" })
+
+      return [
+        { name: "柔和型", score: counts["柔和型"], maxScore: 10, level: "normal", description: "选择次数" },
+        { name: "锐利型", score: counts["锐利型"], maxScore: 10, level: "normal", description: "选择次数" },
+        { name: "梦幻型", score: counts["梦幻型"], maxScore: 10, level: "normal", description: "选择次数" },
+        { name: "简约型", score: counts["简约型"], maxScore: 10, level: "normal", description: "选择次数" },
+      ]
+    }
+
     if (scaleId === "挫折能力测试") {
       const questions = scaleQuestions.questions || []
       let totalScore = 0
@@ -741,6 +780,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setEpqSummary(null)
       setBsriSummary(null)
       setDarkTriadSummary(null)
+      setAnimalSummary(null)
       return
     }
 
@@ -814,6 +854,22 @@ export function TestResult({ scaleId }: TestResultProps) {
         setSdsSummary(null)
         setEpqSummary(null)
         setBsriSummary(null)
+        setAnimalSummary(null)
+      } else if (scaleId === "animal_plasticity_fun") {
+        const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
+        if (computed) {
+          setDimensionResults(computed)
+          setResultSource("computed")
+        } else {
+          setDimensionResults(generateResults())
+          setResultSource("sample")
+          setAnimalSummary(null)
+        }
+        setMbtiType(null)
+        setSdsSummary(null)
+        setEpqSummary(null)
+        setBsriSummary(null)
+        setDarkTriadSummary(null)
       } else {
         const computed = parsed.answers ? computeResultsFromAnswers(parsed.answers) : null
         if (computed) {
@@ -828,6 +884,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         setEpqSummary(null)
         setBsriSummary(null)
         setDarkTriadSummary(null)
+        setAnimalSummary(null)
       }
     } catch (error) {
       console.error("读取作答结果失败:", error)
@@ -838,6 +895,7 @@ export function TestResult({ scaleId }: TestResultProps) {
       setEpqSummary(null)
       setBsriSummary(null)
       setDarkTriadSummary(null)
+      setAnimalSummary(null)
     }
   }, [scaleId, scale])
 
@@ -1119,6 +1177,25 @@ export function TestResult({ scaleId }: TestResultProps) {
                     <p key={`${note}-${index}`}>{note}</p>
                   ))}
                 </div>
+              </div>
+            </CardContent>
+          </Card>
+        )}
+
+        {animalSummary && (
+          <Card className="card-shadow border-0 bg-card">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
+                <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
+                动物塑性测评摘要
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="flex flex-col gap-2">
+                <p className="text-sm text-muted-foreground">
+                  你的风格倾向：{animalSummary.type}
+                </p>
+                <p className="text-sm leading-relaxed text-muted-foreground">{animalSummary.description}</p>
               </div>
             </CardContent>
           </Card>
