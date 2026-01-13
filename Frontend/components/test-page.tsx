@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { useRouter } from "next/navigation"
+import { useRouter, useParams } from "next/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Progress } from "@/components/ui/progress"
@@ -54,6 +54,8 @@ interface TestPageProps {
 
 export function TestPage({ scale, questionsData }: TestPageProps) {
   const router = useRouter()
+  const params = useParams()
+  const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
   const [isVerified, setIsVerified] = useState(false)
   const [showModal, setShowModal] = useState(true)
   const [currentIndex, setCurrentIndex] = useState(0)
@@ -121,7 +123,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
   }
 
   const handleCloseModal = () => {
-    router.push("/")
+    router.push(`/${locale}`)
   }
 
   const handleAnswer = (value: string | number) => {
@@ -166,7 +168,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
     }
     // 模拟提交延迟
     setTimeout(() => {
-      router.push(`/result?scale=${scale.id}`)
+      router.push(`/${locale}/result?scale=${scale.id}`)
     }, 1000)
   }
 

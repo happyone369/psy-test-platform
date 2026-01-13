@@ -7,11 +7,13 @@ import { ReportExample } from "@/components/report-example"
 import subjectsData from "@/data/subjects-data.json"
 
 interface PageProps {
-  params: Promise<{ subjectId: string }>
+  params: { locale: string; subjectId: string }
 }
 
-export default async function SubjectPage({ params }: PageProps) {
-  const { subjectId } = await params
+const locales = ["zh-CN", "zh-TW", "en"] as const
+
+export default function SubjectPage({ params }: PageProps) {
+  const { subjectId } = params
   const scale = subjectsData.scales.find((s) => s.id === subjectId)
 
   if (!scale) {
@@ -34,7 +36,10 @@ export default async function SubjectPage({ params }: PageProps) {
 }
 
 export async function generateStaticParams() {
-  return subjectsData.scales.map((scale) => ({
-    subjectId: scale.id,
-  }))
+  return locales.flatMap((locale) =>
+    subjectsData.scales.map((scale) => ({
+      locale,
+      subjectId: scale.id,
+    })),
+  )
 }

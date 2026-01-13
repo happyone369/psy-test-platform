@@ -4,11 +4,13 @@ import questionsData from "@/data/questions-data.json"
 import { TestPage } from "@/components/test-page"
 
 interface Props {
-  params: Promise<{ scaleId: string }>
+  params: { locale: string; scaleId: string }
 }
 
-export default async function TestPageRoute({ params }: Props) {
-  const { scaleId } = await params
+const locales = ["zh-CN", "zh-TW", "en"] as const
+
+export default function TestPageRoute({ params }: Props) {
+  const { scaleId } = params
 
   const scale = subjectsData.scales.find((s) => s.id === scaleId)
   const questions = questionsData[scaleId as keyof typeof questionsData]
@@ -21,7 +23,10 @@ export default async function TestPageRoute({ params }: Props) {
 }
 
 export async function generateStaticParams() {
-  return subjectsData.scales.map((scale) => ({
-    scaleId: scale.id,
-  }))
+  return locales.flatMap((locale) =>
+    subjectsData.scales.map((scale) => ({
+      locale,
+      scaleId: scale.id,
+    })),
+  )
 }

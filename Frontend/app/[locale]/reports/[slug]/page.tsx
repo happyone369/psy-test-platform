@@ -5,11 +5,13 @@ import { ReportRenderer } from "@/components/report-renderer"
 import reportsData from "@/data/reports.json"
 
 interface PageProps {
-  params: Promise<{ slug: string }>
+  params: { locale: string; slug: string }
 }
 
-export default async function ReportPage({ params }: PageProps) {
-  const { slug } = await params
+const locales = ["zh-CN", "zh-TW", "en"] as const
+
+export default function ReportPage({ params }: PageProps) {
+  const { slug } = params
   const report = reportsData.templates.find((t) => t.slug === slug)
 
   if (!report) {
@@ -30,7 +32,10 @@ export default async function ReportPage({ params }: PageProps) {
 }
 
 export async function generateStaticParams() {
-  return reportsData.templates.map((template) => ({
-    slug: template.slug,
-  }))
+  return locales.flatMap((locale) =>
+    reportsData.templates.map((template) => ({
+      locale,
+      slug: template.slug,
+    })),
+  )
 }

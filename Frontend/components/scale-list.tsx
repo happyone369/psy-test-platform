@@ -2,6 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import { useParams } from "next/navigation"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
@@ -11,6 +12,8 @@ import subjectsData from "@/data/subjects-data.json"
 
 export function ScaleList() {
   const [selectedCategory, setSelectedCategory] = useState("全部")
+  const params = useParams()
+  const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
   const { scales, categories } = subjectsData
 
   const filteredScales =
@@ -66,7 +69,7 @@ export function ScaleList() {
                   <TableRow key={scale.id} className="group transition-colors hover:bg-primary/30">
                     <TableCell>
                       <Link
-                        href={`/subjects/${scale.id}`}
+                        href={`/${locale}/subjects/${scale.id}`}
                         className="font-medium text-[var(--primary-text)] hover:underline"
                       >
                         {scale.name}
@@ -100,7 +103,7 @@ export function ScaleList() {
             {filteredScales.map((scale) => (
               <Link
                 key={scale.id}
-                href={`/subjects/${scale.id}`}
+                href={`/${locale}/subjects/${scale.id}`}
                 className="block rounded-xl bg-secondary/50 p-4 transition-all hover:bg-primary/30"
               >
                 <div className="mb-2 flex items-start justify-between gap-2">

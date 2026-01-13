@@ -1,0 +1,31 @@
+{
+  "sorted_middleware": [],
+  "middleware": {
+    "/": {
+      "files": [
+        "server/edge/chunks/psychological test web_Frontend_7b288303._.js",
+        "server/edge/chunks/[root-of-the-server]__95e95736._.js",
+        "server/edge/chunks/turbopack-psychological test web_Frontend_edge-wrapper_9a86937b.js"
+      ],
+      "name": "middleware",
+      "page": "/",
+      "matchers": [
+        {
+          "regexp": "/:nextData(_next/data/[^/]{1,})?/((?!_next|api|.*\\..*).*){(\\\\.json)}?",
+          "originalSource": "/((?!_next|api|.*\\..*).*)"
+        }
+      ],
+      "wasm": [],
+      "assets": [],
+      "env": {
+        "__NEXT_BUILD_ID": "development",
+        "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY": "HagENMc0sSLSMadRxIo+Y3eQXdSoPUjIgXO9iysLshc=",
+        "__NEXT_PREVIEW_MODE_ID": "64fc72c95bf3ab24bda3c653655bba20",
+        "__NEXT_PREVIEW_MODE_ENCRYPTION_KEY": "ccd2ff27191781d4c9fef1de454159923e05f1aaf6650888908c5c4f9cfd1abe",
+        "__NEXT_PREVIEW_MODE_SIGNING_KEY": "30be47bd6889b991fcb0752c85031cc3a2b14003dabdb443ec81d22d472b9c4a"
+      }
+    }
+  },
+  "instrumentation": null,
+  "functions": {}
+}

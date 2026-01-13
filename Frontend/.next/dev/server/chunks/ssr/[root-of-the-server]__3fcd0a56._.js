@@ -51,47 +51,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$
 ;
 __turbopack_context__.n(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$test$2d$page$2e$tsx__$5b$app$2d$rsc$5d$__$28$client__reference__proxy$29$__);
 }),
-"[project]/psychological test web/Frontend/app/test/[scaleId]/page.tsx [app-rsc] (ecmascript)", ((__turbopack_context__) => {
-"use strict";
+"[project]/psychological test web/Frontend/app/test/[scaleId]/page.tsx [app-rsc] (ecmascript)", ((__turbopack_context__, module, exports) => {
 
-__turbopack_context__.s([
-    "default",
-    ()=>TestPageRoute,
-    "generateStaticParams",
-    ()=>generateStaticParams
-]);
-var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/psychological test web/Frontend/node_modules/.pnpm/next@16.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$api$2f$navigation$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/psychological test web/Frontend/node_modules/.pnpm/next@16.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/api/navigation.react-server.js [app-rsc] (ecmascript) <locals>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$client$2f$components$2f$navigation$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/psychological test web/Frontend/node_modules/.pnpm/next@16.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/client/components/navigation.react-server.js [app-rsc] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$data$2f$subjects$2d$data$2e$json__$28$json$29$__ = __turbopack_context__.i("[project]/psychological test web/Frontend/data/subjects-data.json (json)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$data$2f$questions$2d$data$2e$json__$28$json$29$__ = __turbopack_context__.i("[project]/psychological test web/Frontend/data/questions-data.json (json)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$test$2d$page$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/psychological test web/Frontend/components/test-page.tsx [app-rsc] (ecmascript)");
-;
-;
-;
-;
-;
-async function TestPageRoute({ params }) {
-    const { scaleId } = await params;
-    const scale = __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$data$2f$subjects$2d$data$2e$json__$28$json$29$__["default"].scales.find((s)=>s.id === scaleId);
-    const questions = __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$data$2f$questions$2d$data$2e$json__$28$json$29$__["default"][scaleId];
-    if (!scale || !questions) {
-        (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$client$2f$components$2f$navigation$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["notFound"])();
-    }
-    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$node_modules$2f2e$pnpm$2f$next$40$16$2e$0$2e$7_react$2d$dom$40$19$2e$2$2e$0_react$40$19$2e$2$2e$0_$5f$react$40$19$2e$2$2e$0$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$components$2f$test$2d$page$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["TestPage"], {
-        scale: scale,
-        questionsData: questions
-    }, void 0, false, {
-        fileName: "[project]/psychological test web/Frontend/app/test/[scaleId]/page.tsx",
-        lineNumber: 20,
-        columnNumber: 10
-    }, this);
-}
-async function generateStaticParams() {
-    return __TURBOPACK__imported__module__$5b$project$5d2f$psychological__test__web$2f$Frontend$2f$data$2f$subjects$2d$data$2e$json__$28$json$29$__["default"].scales.map((scale)=>({
-            scaleId: scale.id
-        }));
-}
+const e = new Error("Could not parse module '[project]/psychological test web/Frontend/app/test/[scaleId]/page.tsx', file not found");
+e.code = 'MODULE_UNPARSABLE';
+throw e;
 }),
 "[project]/psychological test web/Frontend/app/test/[scaleId]/page.tsx [app-rsc] (ecmascript, Next.js Server Component)", ((__turbopack_context__) => {
 

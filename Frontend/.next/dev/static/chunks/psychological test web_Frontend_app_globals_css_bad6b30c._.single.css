@@ -1235,6 +1235,10 @@
     width: calc(var(--spacing) * 72);
   }
 
+  .w-\[96px\] {
+    width: 96px;
+  }
+
   .w-\[100px\] {
     width: 100px;
   }

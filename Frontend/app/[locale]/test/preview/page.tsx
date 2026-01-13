@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { useRouter } from "next/navigation"
+import { useRouter, useParams } from "next/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Progress } from "@/components/ui/progress"
@@ -41,6 +41,8 @@ const questionsData = {
 
 export default function TestPreviewPage() {
   const router = useRouter()
+  const params = useParams()
+  const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
   const [currentIndex, setCurrentIndex] = useState(0)
   const [answers, setAnswers] = useState<Record<number, number>>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -73,7 +75,7 @@ export default function TestPreviewPage() {
   const handleSubmit = () => {
     setIsSubmitting(true)
     setTimeout(() => {
-      router.push(`/result?scale=${scale.id}`)
+      router.push(`/${locale}/result?scale=${scale.id}`)
     }, 1000)
   }
 

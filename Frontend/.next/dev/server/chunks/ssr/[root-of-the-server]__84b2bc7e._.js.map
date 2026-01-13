@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///Users/chauncey/psychological%20test%20web/Frontend/app/page.tsx"],"sourcesContent":["import { redirect } from \"next/navigation\"\n\nexport default function RootPage() {\n  redirect(\"/zh-CN\")\n}\n"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,IAAA,wWAAQ,EAAC;AACX"}}]
+}

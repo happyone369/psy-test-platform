@@ -1,5 +1,5 @@
 "use client"
-import { useRouter } from "next/navigation"
+import { useRouter, useParams } from "next/navigation"
 import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
@@ -21,11 +21,13 @@ interface ScaleInfoProps {
 
 export function ScaleInfo({ scale }: ScaleInfoProps) {
   const router = useRouter()
+  const params = useParams()
+  const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
   // 模拟完成人数
   const completions = Math.floor(Math.random() * 2000) + 500
 
   const handleStartTest = () => {
-    router.push(`/test/${scale.id}`)
+    router.push(`/${locale}/test/${scale.id}`)
   }
 
   return (

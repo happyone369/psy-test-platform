@@ -1195,3 +1195,109 @@ https://react.dev/link/hydration-mismatch
        please check the style of container, or the props width(100%) and height(100%),
        or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
        height and width.
+[04:02:11.235] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[04:02:11.561] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[04:02:11.561] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[04:02:11.561] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768234184635}
+[15:02:06.410] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:02:06.661] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:02:06.661] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/about","route":"/about"}
+[15:02:06.661] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273780315}
+[15:02:41.367] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:02:41.661] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:02:41.661] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/about","route":"/about"}
+[15:02:41.661] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273815153}
+[15:02:51.227] Server  LOG      ✓ Compiled in 60ms
+[15:02:52.115] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:02:52.127] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:02:52.666] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:02:52.666] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/about","route":"/about"}
+[15:02:52.666] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273825917}
+[15:02:52.666] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:02:52.666] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
+[15:02:52.666] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=gad-7 color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=gad-7","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273825901}
+[15:03:20.162] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:20.175] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:20.269] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:20.662] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:20.662] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/about","route":"/about"}
+[15:03:20.662] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273853944}
+[15:03:20.662] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:20.662] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
+[15:03:20.662] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=gad-7 color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=gad-7","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273853964}
+[15:03:20.663] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:20.663] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/word-_-_epq","route":"/subjects/word-_-_epq"}
+[15:03:20.663] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/word-_-_epq color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/word-_-_epq","o":"http://localhost:3000/subjects/word-_-_epq","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273854170}
+[15:03:29.472] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:29.491] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:29.526] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:29.660] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:29.660] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/result"}
+[15:03:29.660] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=gad-7 color: rgb(120, 120, 120) color: inherit {"dp":"/result","o":"http://localhost:3000/result?scale=gad-7","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273863254}
+[15:03:29.661] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:29.661] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/about","route":"/about"}
+[15:03:29.662] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273863307}
+[15:03:29.663] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:29.663] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/subjects/word-_-_epq","route":"/subjects/word-_-_epq"}
+[15:03:29.663] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/subjects/word-_-_epq color: rgb(120, 120, 120) color: inherit {"dp":"/subjects/word-_-_epq","o":"http://localhost:3000/subjects/word-_-_epq","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273863300}
+[15:03:41.167] Server  LOG      ✓ Compiled in 66ms
+[15:03:41.776] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:41.814] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:42.796] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:42.796] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[15:03:42.796] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273875709}
+[15:03:42.896] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:42.906] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:43.664] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:43.664] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/about","route":"/[locale]"}
+[15:03:43.664] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/[locale]","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273876862}
+[15:03:43.665] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:43.665] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/result","route":"/[locale]"}
+[15:03:43.665] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/result?scale=gad-7 color: rgb(120, 120, 120) color: inherit {"dp":"/[locale]","o":"http://localhost:3000/result?scale=gad-7","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273876858}
+[15:03:48.660] Browser ERROR   unhandledRejection: Error: Failed to load chunk /_next/static/chunks/psychological%20test%20web_Frontend_app_layout_tsx_70725c9d._.js from module [project]/psychological test web/Frontend/node_modules/.pnpm/next@16.0.7_react-dom@19.2.0_react@19.2.0__react@19.2.0/node_modules/next/dist/compiled/react-server-dom-turbopack/cjs/react-server-dom-turbopack-client.browser.development.js [app-client] (ecmascript)
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:50.680] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:03:51.215] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:03:51.661] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:03:51.661] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/zh-CN","route":"/[locale]"}
+[15:03:51.661] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/zh-CN color: rgb(120, 120, 120) color: inherit {"dp":"/[locale]","o":"http://localhost:3000/zh-CN","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1768273885216}
+[15:04:06.231] Server  WARN    Error: Route "/[locale]" used `params.locale`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[15:04:06.282] Server  WARN    Error: Route "/[locale]" used `params.locale`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[15:04:06.335] Server  WARN    Error: Route "/[locale]" used `params.locale`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+[15:04:06.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.173] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[15:04:22.212] Server  LOG      ✓ Compiled in 32.1s
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
+[15:04:22.661] Browser ERROR   uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization.
