@@ -1,0 +1,493 @@
+{
+  "id": "tcm_constitution",
+  "title": "Traditional Chinese Medicine Constitution Table (9 Types)",
+  "description": "Select 1-5 points based on the experience over the past year, calculate conversion scores by each physical quality dimension, and determine the physical quality type.",
+  "scaleType": "likert_1_5",
+  "options": [
+    {
+      "label": "Not at all",
+      "score": 1
+    },
+    {
+      "label": "Very little",
+      "score": 2
+    },
+    {
+      "label": "Sometimes (some)",
+      "score": 3
+    },
+    {
+      "label": "Often (quite)",
+      "score": 4
+    },
+    {
+      "label": "Always (very)",
+      "score": 5
+    }
+  ],
+  "items": [
+    {
+      "id": "yangxu_1",
+      "type": "Yin deficiency constitution",
+      "text": "Do you have cold hands and feet?"
+    },
+    {
+      "id": "yangxu_2",
+      "type": "Yin deficiency constitution",
+      "text": "Do you feel cold in your stomach, back, or lower back and knees?"
+    },
+    {
+      "id": "yangxu_3",
+      "type": "Yin deficiency constitution",
+      "text": "Do you feel cold and wear more clothes than others?"
+    },
+    {
+      "id": "yangxu_4",
+      "type": "Yin deficiency constitution",
+      "text": "You are less tolerant of cold than the average person (the cold of winter, the coolness of air conditioning and fans in summer, etc.)"
+    },
+    {
+      "id": "yangxu_5",
+      "type": "Yin deficiency constitution",
+      "text": "Are you more prone to catching a cold than others?"
+    },
+    {
+      "id": "yangxu_6",
+      "type": "Yin deficiency constitution",
+      "text": "Do you feel uncomfortable or afraid to eat (drink) cold things?"
+    },
+    {
+      "id": "yangxu_7",
+      "type": "Yin deficiency constitution",
+      "text": "Do you easily have diarrhea after getting cold or eating (drinking) cold things?"
+    },
+    {
+      "id": "yinxu_1",
+      "type": "Yin Deficiency Constitution",
+      "text": "Do you feel heat in your palms and soles?"
+    },
+    {
+      "id": "yinxu_2",
+      "type": "Yin Deficiency Constitution",
+      "text": "Do you feel heat in your body or face?"
+    },
+    {
+      "id": "yinxu_3",
+      "type": "Yin Deficiency Constitution",
+      "text": "Is your skin or lips dry?"
+    },
+    {
+      "id": "yinxu_4",
+      "type": "Yin Deficiency Constitution",
+      "text": "Is the color of your lips redder than most people's?"
+    },
+    {
+      "id": "yinxu_5",
+      "type": "Yin Deficiency Constitution",
+      "text": "Do you often experience constipation or dry stools?"
+    },
+    {
+      "id": "yinxu_6",
+      "type": "Yin Deficiency Constitution",
+      "text": "Is your face flushed or slightly red?"
+    },
+    {
+      "id": "yinxu_7",
+      "type": "Yin Deficiency Constitution",
+      "text": "Do you feel dry eyes?"
+    },
+    {
+      "id": "yinxu_8",
+      "type": "Yin Deficiency Constitution",
+      "text": "Do you easily sweat when you are a bit active?"
+    },
+    {
+      "id": "qixu_1",
+      "type": "Qi deficiency constitution",
+      "text": "Do you easily feel fatigued?"
+    },
+    {
+      "id": "chronic_2",
+      "type": "Qi deficiency constitution",
+      "text": "Do you often feel short of breath (breathing difficulties, unable to catch your breath)?"
+    },
+    {
+      "id": "qixu_3",
+      "type": "Qi deficiency constitution",
+      "text": "Do you often feel anxious?"
+    },
+    {
+      "id": "qixu_4",
+      "type": "Qi deficiency constitution",
+      "text": "Do you often feel dizzy or lightheaded when standing up?"
+    },
+    {
+      "id": "Continuous {{count}}",
+      "type": "Qi deficiency constitution",
+      "text": "Are you more prone to catching a cold than others?"
+    },
+    {
+      "id": "Continuous {{count}} times",
+      "type": "Qi deficiency constitution",
+      "text": "Do you prefer silence and feel too lazy to talk?"
+    },
+    {
+      "id": "qixu_7",
+      "type": "Qi deficiency constitution",
+      "text": "Do you speak weakly?"
+    },
+    {
+      "id": "qixu_8",
+      "type": "Qi deficiency constitution",
+      "text": "Do you easily sweat when you are active?"
+    },
+    {
+      "id": "tanshi_1",
+      "type": "Phlegm-damp constitution",
+      "text": "Do you feel chest tightness or abdominal bloating?"
+    },
+    {
+      "id": "tanshi_2",
+      "type": "Phlegm-damp constitution",
+      "text": "Do you feel physically uncomfortable or unwell?"
+    },
+    {
+      "id": "tanshi_3",
+      "type": "Phlegm-damp constitution",
+      "text": "Is your abdomen plump and soft?"
+    },
+    {
+      "id": "tanshi_4",
+      "type": "Phlegm-damp constitution",
+      "text": "Do you have excessive oil secretion on your forehead?"
+    },
+    {
+      "id": "tanshi_5",
+      "type": "Phlegm-damp constitution",
+      "text": "Is your upper eyelid more swollen than others (still slightly raised)?"
+    },
+    {
+      "id": "tanshi_6",
+      "type": "Phlegm-damp constitution",
+      "text": "Do you have a sticky feeling in your mouth?"
+    },
+    {
+      "id": "tanshi_7",
+      "type": "Phlegm-damp constitution",
+      "text": "Do you usually have a lot of phlegm, especially feeling like there's phlegm stuck in your throat?"
+    },
+    {
+      "id": "tanshi_8",
+      "type": "Phlegm-damp constitution",
+      "text": "Do you have a thick or coated feeling on your tongue?"
+    },
+    {
+      "id": "shire_1",
+      "type": "Damp-heat constitution",
+      "text": "Do you have an oily or shiny feeling on your face or nose?"
+    },
+    {
+      "id": "shire_2",
+      "type": "Damp-heat constitution",
+      "text": "Are you prone to acne or boils?"
+    },
+    {
+      "id": "shire_3",
+      "type": "Damp-heat constitution",
+      "text": "Do you feel a bitter taste or an unusual flavor in your mouth?"
+    },
+    {
+      "id": "shire_4",
+      "type": "Damp-heat constitution",
+      "text": "Do you feel sticky and uncomfortable, with an endless sense of unease?"
+    },
+    {
+      "id": "shire_5",
+      "type": "Damp-heat constitution",
+      "text": "Do you feel a burning sensation in your urethra when urinating, and is your urine dark (deep) in color?"
+    },
+    {
+      "id": "shire_6",
+      "type": "Damp-heat constitution",
+      "text": "Do you have yellow discharge (yellow color of white discharge)? (For female respondents only)"
+    },
+    {
+      "id": "shire_7",
+      "type": "Damp-heat constitution",
+      "text": "Is your scrotum moist?"
+    },
+    {
+      "id": "xueyu_1",
+      "type": "Blood stasis constitution",
+      "text": "Does your skin unknowingly develop bruises (subcutaneous bleeding)?"
+    },
+    {
+      "id": "xueyu_2",
+      "type": "Blood stasis constitution",
+      "text": "Do you have fine red lines on your cheekbones?"
+    },
+    {
+      "id": "xueyu_3",
+      "type": "Blood stasis constitution",
+      "text": "Do you have any pain in your body?"
+    },
+    {
+      "id": "xueyu_4",
+      "type": "Blood stasis constitution",
+      "text": "Do you have a dull complexion or are you prone to brown spots?"
+    },
+    {
+      "id": "xueyu_5",
+      "type": "Blood stasis constitution",
+      "text": "Do you easily have dark circles under your eyes?"
+    },
+    {
+      "id": "xueyu_6",
+      "type": "Blood stasis constitution",
+      "text": "Do you often forget things?"
+    },
+    {
+      "id": "xueyu_7",
+      "type": "Blood stasis constitution",
+      "text": "Is the color of your lips dark?"
+    },
+    {
+      "id": "cliff_1",
+      "type": "special constitution",
+      "text": "Do you sneeze even when you don't have a cold?"
+    },
+    {
+      "id": "tebing_2",
+      "type": "special constitution",
+      "text": "Do you have a stuffy nose or runny nose even when you don't have a cold?"
+    },
+    {
+      "id": "tebing_3",
+      "type": "special constitution",
+      "text": "Do you have symptoms of coughing or wheezing due to seasonal changes, temperature changes, or odors?"
+    },
+    {
+      "id": "tebing_4",
+      "type": "special constitution",
+      "text": "Are you prone to allergies (to medications, food, odors, pollen, or during seasonal changes and climate shifts)?"
+    },
+    {
+      "id": "tebing_5",
+      "type": "special constitution",
+      "text": "Is your skin prone to hives (wheals, urticaria)?"
+    },
+    {
+      "id": "tebing_6",
+      "type": "special constitution",
+      "text": "Have you had purpura (purple-red spots, bruises) due to allergies?"
+    },
+    {
+      "id": "tebing_7",
+      "type": "special constitution",
+      "text": "Does your skin turn red and show scratch marks when you scratch it?"
+    },
+    {
+      "id": "qiyu_1",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Do you feel gloomy?"
+    },
+    {
+      "id": "qiyu_2",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Do you often feel tense and anxious?"
+    },
+    {
+      "id": "qiyu_3",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Are you sentimental and emotionally fragile?"
+    },
+    {
+      "id": "qiyu_4",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Do you often feel scared or frightened?"
+    },
+    {
+      "id": "qiyu_5",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Do you have pain in your side or breast?"
+    },
+    {
+      "id": "qiyu_6",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Do you sigh for no reason?"
+    },
+    {
+      "id": "qiyu_7",
+      "type": "Liver Qi Stagnation Type",
+      "text": "Do you have a sensation of a foreign body in your throat that you can't cough up or swallow?"
+    },
+    {
+      "id": "pinghe_1",
+      "type": "Pinghe Quality",
+      "text": "Are you energetic?"
+    },
+    {
+      "id": "pinghe_2",
+      "type": "Pinghe Quality",
+      "text": "Do you easily get fatigued?*"
+    },
+    {
+      "id": "pinghe_3",
+      "type": "Pinghe Quality",
+      "text": "Do you speak weakly?*"
+    },
+    {
+      "id": "pinghe_4",
+      "type": "Pinghe Quality",
+      "text": "Are you feeling down?*"
+    },
+    {
+      "id": "pinghe_5",
+      "type": "Pinghe Quality",
+      "text": "Are you less tolerant of the cold than the average person (the cold in winter, the cool air conditioning and fans in summer)?*"
+    },
+    {
+      "id": "pinghe_6",
+      "type": "Pinghe Quality",
+      "text": "Can you adapt to changes in the natural and social environment?"
+    },
+    {
+      "id": "pinghe_7",
+      "type": "Pinghe Quality",
+      "text": "Do you have trouble sleeping?*"
+    },
+    {
+      "id": "pinghe_8",
+      "type": "Pinghe Quality",
+      "text": "Are you prone to forgetfulness?*"
+    }
+  ],
+  "scoring": {
+    "method": "subscale",
+    "subscales": {
+      "Yang deficiency": {
+        "slug": "yangxu",
+        "itemIds": [
+          "yangxu_1",
+          "yangxu_2",
+          "yangxu_3",
+          "yangxu_4",
+          "yangxu_5",
+          "yangxu_6",
+          "yangxu_7"
+        ]
+      },
+      "Yin deficiency": {
+        "slug": "yinxu",
+        "itemIds": [
+          "yinxu_1",
+          "yinxu_2",
+          "yinxu_3",
+          "yinxu_4",
+          "yinxu_5",
+          "yinxu_6",
+          "yinxu_7",
+          "yinxu_8"
+        ]
+      },
+      "Qi deficiency": {
+        "slug": "persistent",
+        "itemIds": [
+          "qixu_1",
+          "chronic_2",
+          "qixu_3",
+          "qixu_4",
+          "Continuous {{count}}",
+          "Continuous {{count}} times",
+          "qixu_7",
+          "qixu_8"
+        ]
+      },
+      "Phlegm-dampness": {
+        "slug": "exploratory",
+        "itemIds": [
+          "tanshi_1",
+          "tanshi_2",
+          "tanshi_3",
+          "tanshi_4",
+          "tanshi_5",
+          "tanshi_6",
+          "tanshi_7",
+          "tanshi_8"
+        ]
+      },
+      "Damp-heat": {
+        "slug": "shire",
+        "itemIds": [
+          "shire_1",
+          "shire_2",
+          "shire_3",
+          "shire_4",
+          "shire_5",
+          "shire_6",
+          "shire_7"
+        ]
+      },
+      "Blood stasis": {
+        "slug": "snowfish",
+        "itemIds": [
+          "xueyu_1",
+          "xueyu_2",
+          "xueyu_3",
+          "xueyu_4",
+          "xueyu_5",
+          "xueyu_6",
+          "xueyu_7"
+        ]
+      },
+      "Special diathesis": {
+        "slug": "cliff",
+        "itemIds": [
+          "cliff_1",
+          "tebing_2",
+          "tebing_3",
+          "tebing_4",
+          "tebing_5",
+          "tebing_6",
+          "tebing_7"
+        ]
+      },
+      "Qi stagnation": {
+        "slug": "qi yu",
+        "itemIds": [
+          "qiyu_1",
+          "qiyu_2",
+          "qiyu_3",
+          "qiyu_4",
+          "qiyu_5",
+          "qiyu_6",
+          "qiyu_7"
+        ]
+      },
+      "Balanced constitution": {
+        "slug": "pinghe",
+        "itemIds": [
+          "pinghe_1",
+          "pinghe_2",
+          "pinghe_3",
+          "pinghe_4",
+          "pinghe_5",
+          "pinghe_6",
+          "pinghe_7",
+          "pinghe_8"
+        ]
+      }
+    },
+    "transformFormula": "transform = ((raw - itemCount) / (itemCount * 4)) * 100",
+    "classification": {
+      "balanced": {
+        "rule": "Peaceful constitution conversion score >= 60 and other 8 constitution conversion scores < 40",
+        "label": "Basically peaceful constitution"
+      },
+      "biased": {
+        "rule": "Any biased constitution transformation score >=40 is yes; 30-39 is tendency; <30 is no",
+        "label": "Biased constitution determination"
+      }
+    }
+  }
+}

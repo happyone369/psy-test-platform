@@ -1,5 +1,7 @@
 "use client"
 
+"use client"
+
 import { useState } from "react"
 import { useRouter, useParams } from "next/navigation"
 import { Card, CardContent } from "@/components/ui/card"
@@ -8,44 +10,46 @@ import { Progress } from "@/components/ui/progress"
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group"
 import { Label } from "@/components/ui/label"
 import { ChevronLeft, ChevronRight, CheckCircle2 } from "lucide-react"
-
-// 直接内嵌示例数据用于预览
-const scale = {
-  id: "scl-90",
-  name: "症状自评量表（SCL-90）",
-  description: "SCL-90是世界上最著名的心理健康测试量表之一",
-}
-
-const questionsData = {
-  instruction: "以下问题描述了您最近一周的感受，请根据实际情况选择最符合的选项",
-  options: [
-    { value: 1, label: "没有 - 从来没有这种感觉" },
-    { value: 2, label: "很轻 - 偶尔有，程度很轻" },
-    { value: 3, label: "中等 - 有时有，程度中等" },
-    { value: 4, label: "偏重 - 经常有，程度较重" },
-    { value: 5, label: "严重 - 总是有，程度严重" },
-  ],
-  questions: [
-    { id: 1, text: "头痛", dimension: "躯体化" },
-    { id: 2, text: "神经过敏，心中不踏实", dimension: "焦虑" },
-    { id: 3, text: "头脑中有不必要的想法或字句盘旋", dimension: "强迫症状" },
-    { id: 4, text: "头昏或昏倒", dimension: "躯体化" },
-    { id: 5, text: "对异性的兴趣减退", dimension: "抑郁" },
-    { id: 6, text: "对旁人责备求全", dimension: "敌对" },
-    { id: 7, text: "感到别人能控制你的思想", dimension: "精神病性" },
-    { id: 8, text: "责怪别人制造麻烦", dimension: "偏执" },
-    { id: 9, text: "忘性大", dimension: "强迫症状" },
-    { id: 10, text: "担心自己的衣饰整齐及仪态的端正", dimension: "强迫症状" },
-  ],
-}
+import { useI18n } from "@/lib/i18n-context"
 
 export default function TestPreviewPage() {
+  const { t } = useI18n()
   const router = useRouter()
   const params = useParams()
   const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
   const [currentIndex, setCurrentIndex] = useState(0)
   const [answers, setAnswers] = useState<Record<number, number>>({})
   const [isSubmitting, setIsSubmitting] = useState(false)
+
+  // 直接内嵌示例数据用于预览
+  const scale = {
+    id: "scl-90",
+    name: t("症状自评量表（SCL-90）"),
+    description: t("SCL-90是世界上最著名的心理健康测试量表之一"),
+  }
+
+  const questionsData = {
+    instruction: t("以下问题描述了您最近一周的感受，请根据实际情况选择最符合的选项"),
+    options: [
+      { value: 1, label: t("没有 - 从来没有这种感觉") },
+      { value: 2, label: t("很轻 - 偶尔有，程度很轻") },
+      { value: 3, label: t("中等 - 有时有，程度中等") },
+      { value: 4, label: t("偏重 - 经常有，程度较重") },
+      { value: 5, label: t("严重 - 总是有，程度严重") },
+    ],
+    questions: [
+      { id: 1, text: t("头痛"), dimension: t("躯体化") },
+      { id: 2, text: t("神经过敏，心中不踏实"), dimension: t("焦虑") },
+      { id: 3, text: t("头脑中有不必要的想法或字句盘旋"), dimension: t("强迫症状") },
+      { id: 4, text: t("头昏或昏倒"), dimension: t("躯体化") },
+      { id: 5, text: t("对异性的兴趣减退"), dimension: t("抑郁") },
+      { id: 6, text: t("对旁人责备求全"), dimension: t("敌对") },
+      { id: 7, text: t("感到别人能控制你的思想"), dimension: t("精神病性") },
+      { id: 8, text: t("责怪别人制造麻烦"), dimension: t("偏执") },
+      { id: 9, text: t("忘性大"), dimension: t("强迫症状") },
+      { id: 10, text: t("担心自己的衣饰整齐及仪态的端正"), dimension: t("强迫症状") },
+    ],
+  }
 
   const { instruction, options, questions } = questionsData
   const currentQuestion = questions[currentIndex]
@@ -92,9 +96,12 @@ export default function TestPreviewPage() {
         <div className="mb-6">
           <div className="mb-2 flex items-center justify-between text-sm">
             <span className="text-muted-foreground">
-              第 {currentIndex + 1} / {questions.length} 题
+              {t("第 {{current}} / {{total}} 题", {
+                current: currentIndex + 1,
+                total: questions.length,
+              })}
             </span>
-            <span className="text-muted-foreground">已完成 {answeredCount} 题</span>
+            <span className="text-muted-foreground">{t("已完成 {{count}} 题", { count: answeredCount })}</span>
           </div>
           <Progress value={progress} className="h-2" />
         </div>
@@ -106,7 +113,10 @@ export default function TestPreviewPage() {
           </div>
           <CardContent className="p-6 md:p-8">
             <h2 className="mb-6 text-lg font-medium text-foreground md:text-xl">
-              {currentQuestion.id}. {currentQuestion.text}
+              {t("{{index}}. {{question}}", {
+                index: currentQuestion.id,
+                question: currentQuestion.text,
+              })}
             </h2>
 
             <RadioGroup
@@ -143,7 +153,7 @@ export default function TestPreviewPage() {
             className="flex-1 rounded-xl py-6 bg-transparent"
           >
             <ChevronLeft className="mr-2 h-5 w-5" />
-            上一题
+            {t("上一题")}
           </Button>
 
           {currentIndex === questions.length - 1 ? (
@@ -155,12 +165,15 @@ export default function TestPreviewPage() {
               {isSubmitting ? (
                 <>
                   <span className="mr-2 h-5 w-5 animate-spin rounded-full border-2 border-current border-t-transparent" />
-                  提交中...
+                  {t("提交中...")}
                 </>
               ) : (
                 <>
                   <CheckCircle2 className="mr-2 h-5 w-5" />
-                  提交答卷 ({answeredCount}/{questions.length})
+                  {t("提交答卷 ({{answered}}/{{total}})", {
+                    answered: answeredCount,
+                    total: questions.length,
+                  })}
                 </>
               )}
             </Button>
@@ -169,7 +182,7 @@ export default function TestPreviewPage() {
               onClick={handleNext}
               className="flex-1 rounded-xl bg-primary py-6 text-primary-foreground hover:bg-primary/90"
             >
-              下一题
+              {t("下一题")}
               <ChevronRight className="ml-2 h-5 w-5" />
             </Button>
           )}
@@ -178,7 +191,7 @@ export default function TestPreviewPage() {
         {/* 题目导航网格 */}
         <Card className="mt-6 border-0 bg-card rounded-xl">
           <CardContent className="p-4">
-            <p className="mb-3 text-sm font-medium text-muted-foreground">题目导航</p>
+            <p className="mb-3 text-sm font-medium text-muted-foreground">{t("题目导航")}</p>
             <div className="flex flex-wrap gap-2">
               {questions.map((q, index) => (
                 <button

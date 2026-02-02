@@ -1,0 +1,76 @@
+{
+  "id": "Junior high school student study habit self-assessment",
+  "title": "Junior high school student study habit self-assessment",
+  "scaleType": "likert_a_b_c",
+  "items": [
+    {
+      "id": 1,
+      "text": "Do you study at a fixed time?"
+    },
+    {
+      "id": 2,
+      "text": "Must it be very quiet around you while studying?"
+    },
+    {
+      "id": 3,
+      "text": "Do you often refer to dictionaries and other reference books?"
+    },
+    {
+      "id": 4,
+      "text": "Do you have any subconscious actions while studying?"
+    },
+    {
+      "id": 5,
+      "text": "Do you follow your own study plan again?"
+    },
+    {
+      "id": 6,
+      "text": "Do you often get lost in daydreams while studying?"
+    },
+    {
+      "id": 7,
+      "text": "Do you tidy up your desk after studying?"
+    },
+    {
+      "id": 8,
+      "text": "Do you study while listening to the radio or watching TV?"
+    },
+    {
+      "id": 9,
+      "text": "Can you seriously summarize and analyze the flaws in the returned exam paper yourself?"
+    },
+    {
+      "id": 10,
+      "text": "Is it true that you 'don't pray regularly but clutch the Buddha's feet before the exam'?"
+    },
+    {
+      "id": 11,
+      "text": "Do you think your preview effect is good?"
+    },
+    {
+      "id": 12,
+      "text": "Are you unwilling to put in effort to learn courses you are not interested in?"
+    },
+    {
+      "id": 13,
+      "text": "Can the knowledge learned be reviewed immediately?"
+    },
+    {
+      "id": 14,
+      "text": "Even if there are unclear questions, are you unwilling to ask the teacher in the office?"
+    },
+    {
+      "id": 15,
+      "text": "Even if there are TV shows you like, should you finish the day's study tasks before watching them?"
+    },
+    {
+      "id": 16,
+      "text": "Is it common to waste time with no interest in books?"
+    }
+  ],
+  "sourceText": "Middle School Student Study Habit Self-Assessment.txt",
+  "scoringNotes": [
+    "Scoring Method: For odd-numbered questions, choose A for 2 points, B for 1 point, C for 0 points; for even-numbered questions, choose A for 0 points, B for 1 point, C for 2 points. Add up the scores of each question to get the total score. A total score above 27 indicates your study habits are excellent; 22-26 indicates your study habits are good; 16-21 indicates your study habits are average; below 15 indicates there are many issues with your study habits that need to be corrected."
+  ],
+  "needsItems": true
+}

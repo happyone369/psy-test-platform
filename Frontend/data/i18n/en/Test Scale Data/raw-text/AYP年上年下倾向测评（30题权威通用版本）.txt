@@ -1,0 +1,136 @@
+AYP Age Preference Assessment (30-Item Standard Version)
+I. Basic information
+Scale name: AYP Age Preference in Intimate Relationships Scale (AYP) 30-item standard version
+Scale overview: Based on adult attachment theory, social role theory, and self-determination theory, this assessment was developed by a relationship psychology research team. It focuses on age preference in intimate relationships. This 30-item standard version uses three item types (older-partner preference, younger-partner preference, and validity items) to quantify the strength of age preference, underlying motives, and real-life fit, while reducing social desirability bias. Cronbach's alpha for each core dimension is >= 0.80. Chinese norms are stratified by age: 18-25, 26-35, 36-45. It is suitable for self-exploration, counseling support, matchmaking filtering, and academic research. It has solid theory, strong discriminative power, and cultural fit.
+Applicable population:
+- Adults aged 18-45 with independent reading and emotional cognition (single, married, divorced);
+- Individuals who want to clarify their age preference in relationships;
+- Marriage/relationship counseling support;
+- Matchmaking platforms and dating apps for preference screening;
+- University research on age preference;
+- Not suitable for minors under 18, people with no relationship experience, people with unresolved relationship trauma, or those unable to understand emotional preference descriptions.
+Test time: 8-12 minutes. Complete independently in a quiet environment, based on true needs. Avoid masking preferences due to traditional views (e.g., "women should choose older partners").
+Format: Paper or electronic. Items randomized (10 older, 10 younger, 10 validity). A unified 6-point scale ensures comparability.
+
+II. Items and options
+Option description
+All items use a 6-point scale matching "degree of fit to your needs":
+1 = Completely inconsistent (I have no such need)
+2 = Very inconsistent (I basically do not have such a need)
+3 = Somewhat inconsistent (I sometimes have this need, but not strong)
+4 = Somewhat consistent (I often have this need, and it is fairly strong)
+5 = Very consistent (I have this need most of the time, very strong)
+6 = Completely consistent (I always have this need; it is a core demand)
+
+Core items (30 items: 10 older preference, 10 younger preference, 10 validity; type labeled)
+(A) Older-partner preference (10 items: security, guidance, resources)
+1. I hope my partner can give clear advice when I am confused (career choice, life planning). (Older preference)
+2. It is important that my partner is emotionally stable and can support me when I feel anxious or down. (Older preference)
+3. I prefer a partner with more life/work experience who can help me avoid risks. (Older preference)
+4. A partner with some financial foundation or resources makes me feel more secure. (Older preference)
+5. I am used to being "taken care of" and want my partner to arrange details (travel, dates). (Older preference)
+6. When conflicts arise, I want my partner to resolve them maturely and avoid emotional arguing. (Older preference)
+7. I appreciate "reliability" (keeping promises, taking responsibility); it is an important selection standard. (Older preference)
+8. I rely more on the "certainty" brought by an older partner, such as clearer future planning. (Older preference)
+9. When I make mistakes or face setbacks, I want my partner to guide me with tolerance rather than blame. (Older preference)
+10. Compared with same-age or younger partners, I feel older partners understand my deeper needs better. (Older preference)
+
+(B) Younger-partner preference (10 items: dominance, nurturing, vitality)
+11. I enjoy guiding my partner's growth, such as sharing my experience or knowledge. (Younger preference)
+12. When my partner relies on my decisions or advice, I feel needed and valued. (Younger preference)
+13. I prefer a partner full of vitality who can bring me new experiences (new entertainment, trends). (Younger preference)
+14. Taking a "caregiver" role (caring for life, supporting goals) makes me feel satisfied. (Younger preference)
+15. I want more leadership in the relationship, such as deciding dates and future plans. (Younger preference)
+16. Compared with older partners, younger partners feel more straightforward and less "hidden" in communication. (Younger preference)
+17. I enjoy providing life or career support and feel a sense of achievement when they improve. (Younger preference)
+18. My partner's "innocence or enthusiasm" can inspire me and make me more positive. (Younger preference)
+19. In the relationship, I am more willing to take the initiative to resolve conflicts and help my partner ease anxiety or stress. (Younger preference)
+20. Compared to being cared for, I enjoy caring for my partner; it makes the relationship more meaningful. (Younger preference)
+
+(C) Validity items (10 items: 5 social desirability, 5 reverse validation)
+21. I believe relationship quality depends on compatibility, not age difference. (Social desirability)
+22. I care about negative comments on "older woman/younger man" or "older man/younger woman" and avoid large age gaps. (Social desirability)
+23. As a child, I relied more on older family members and was used to being cared for. (Reverse validation - older motive)
+24. I think partners close in age have more common topics and fewer communication barriers. (Social desirability)
+25. As a child, I often cared for younger siblings or friends and was used to the "older" role. (Reverse validation - younger motive)
+26. I think "men older than women" is a more reasonable partner pattern, matching tradition. (Social desirability)
+27. Age difference means nothing to me as long as my core needs are met. (Reverse validation - preference authenticity)
+28. I worry that large age gaps lead to mismatched life stages (marriage, parenting, retirement). (Social desirability)
+29. When choosing a partner, I prioritize mental maturity rather than actual age. (Reverse validation - maturity vs age)
+30. I once had conflicts due to age gap and now prefer partners close in age. (Reverse validation - past experience)
+
+III. Scoring standards / weights
+(A) Basic scoring rules
+Older-preference score:
+Average of items 1-10. Older score (O) = (item 1 + ... + item 10) / 10. Range 1-6.
+Median by age: 18-25 = 3.8, 26-35 = 3.5, 36-45 = 3.2. Score >= median = "high older preference"; < median = "low older preference."
+
+Younger-preference score:
+Average of items 11-20. Younger score (Y) = (item 11 + ... + item 20) / 10. Range 1-6.
+Median by age: 18-25 = 3.0, 26-35 = 3.3, 36-45 = 3.1. Score >= median = "high younger preference"; < median = "low younger preference."
+
+Validity interpretation:
+Social desirability items (21, 22, 24, 26, 28) sum as social desirability total (range 5-30).
+Reverse items (23, 25, 27, 29, 30) are cross-checked with core scores: if item 23 >= 4 (used to being cared for) but older preference < median, or item 25 >= 4 (used to caring) but younger preference < median, it suggests motive-preference conflict and possible concealment.
+If social desirability total > 20 (avg > 4) and both core scores < median, it suggests social pressure may mask true preference; note "limited interpretability" and retest after 1 month in a no-pressure setting.
+
+Preference type classification (example for 26-35 group; use that group's medians):
+- Strong older preference: O >= 3.5 and Y < 3.3
+- Strong younger preference: Y >= 3.3 and O < 3.5
+- Flexible compatible: O >= 3.5 and Y >= 3.3
+- Unclear/undetermined: O < 3.5 and Y < 3.3
+
+(B) Weighting
+Equal weights within dimensions. Each item is 10% of its dimension. Rationale:
+- Older items cover emotional safety, experience/resources, interaction mode, need fit; younger items cover dominance, nurturing, vitality, communication fit. Factor loadings >= 0.75 with no significant differences.
+- Equal weighting matches AYP standardization and avoids subjective bias.
+- Validity items do not affect preference classification; they only check credibility.
+
+(C) Scoring notes
+- If a core dimension has >= 4 items scored "1" or "6," check for extreme responding.
+- If completion time < 5 minutes (avg < 10 sec per item), invalid; retake to exclude random ticking.
+- For non-binary or same-sex respondents, ignore traditional gender-age norms; classify by core scores; item 26 can be ignored.
+- If item 30 >= 4 (past age-gap conflict), note "past experience may influence current preference" and judge with actual needs.
+
+IV. Report explanation
+(A) Preference type interpretation
+Strong older preference (O >= median, Y < median)
+Core needs: security and being cared for; values partner maturity, experience, reliability; uses partner guidance to reduce uncertainty.
+Attachment: often anxious attachment (68%); tends to choose older stable partners as a "safe base."
+Bem trait link: female stereotype (low M, high F) 72%; male undifferentiated 59%, both rely on partner resources.
+Partner fit: 3-8 years older, emotionally stable, clear life plan, some resources, good listener and supporter.
+Advice: Avoid over-dependence; cultivate independent thinking. Express appreciation; attend to older partner's stress and provide support.
+
+Strong younger preference (Y >= median, O < median)
+Core needs: dominance and being needed; values guiding/caring and sense of control and vitality.
+Attachment: mostly secure (57%) or avoidant (31%); secure gains confidence through leadership; avoidant reduces emotional dependence by caregiving.
+Bem traits: male stereotype 65%; female cross-gender 61% (high M, low F), enjoy leadership role.
+Partner fit: 2-7 years younger, mature for age, energetic, willing to be guided and express dependence.
+Advice: Avoid over-control; respect partner's independence; allow growth and mistakes; balance caregiver vs partner roles.
+
+Flexible compatible (O >= median, Y >= median)
+Core needs: compatibility first; age is secondary; can switch roles (being cared for / caring for others).
+Attachment: 90% secure; confident in relationships.
+Bem traits: androgynous 82% (high M and F), flexible across modes.
+Partner fit: age gap within +/-5, emotionally stable, role complementary, respects diverse modes.
+Advice: Prioritize values alignment, communicate role needs, plan for life-stage issues.
+
+Unclear/undetermined (O < median, Y < median)
+Core needs: unclear; may be due to limited experience, negative past, or social pressure.
+Attachment: avoidant 45%, anxious 38%.
+Bem traits: undifferentiated 73% (low M and F), unclear whether they need care or to care.
+Partner fit: age gap within +/-2, mature and patient, can guide exploration without forcing.
+Advice: Start with small need exploration, build experience, consider counseling if trauma affects clarity.
+
+(B) Dimension strength interpretation (1-6)
+Older preference: very low (1-2), low (2-3), medium (3-4), high (4-5), very high (5-6). Very high may indicate over-dependence.
+Younger preference: very low (1-2), low (2-3), medium (3-4), high (4-5), very high (5-6). Very high may indicate over-control.
+
+(C) Special notes
+- Trait-preference linkage with Bem: androgynous -> flexible compatible; male stereotype & female cross-gender -> strong younger; female stereotype & male undifferentiated -> strong older. If mismatch, check validity items for social pressure or past experience.
+- Age cohort differences: 18-25 more strong older; 26-35 more strong younger in females; 36-45 more flexible compatible.
+- Real-life factors: consider life-stage planning (marriage, parenting, retirement) and align expectations.
+
+(D) Application scenarios
+Self-exploration, matchmaking filtering, counseling support, relationship management.
+(Note: Some content in this document may be generated by AI.)

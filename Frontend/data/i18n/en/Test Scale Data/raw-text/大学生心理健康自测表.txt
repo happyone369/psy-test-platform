@@ -1,0 +1,486 @@
+College Student Mental Health Self-Assessment Form
+Mental health is as important as physical health. It directly affects people's study, life, and work. Everyone wants a healthy mind, so how is your mental health? In the table below, choose the item that best matches you and mark "V". Answer quickly and do not think too much.
+No.
+Question
+Options
+Completely
+match
+(2 points)
+Basically
+match
+(1 point)
+Does not match
+or
+unclear
+(0 points)
+
+If there is noise around, I cannot fall asleep immediately.
+
+Often burst into anger.
+
+The scenes in dreams coincide with what I usually think.
+
+Used to chatting with strangers naturally.
+
+Often feel mentally listless.
+
+Often want to change my living environment.
+
+Unwilling to break old rules.
+
+Get very impatient if I have to wait even a little.
+
+Often feel a tight band around my head.
+
+Notice very small sounds around me.
+
+Rarely feel sad.
+
+Often think about the future and feel uneasy.
+
+Often feel upset when alone.
+
+Believe I never lie to others.
+
+When I panic, I completely fail.
+
+Often worry about others' opinions of me.
+
+Often think my behavior is controlled by others.
+
+When doing things centered on myself, I am often very active and not tired at all.
+
+Often worry about earthquakes and fires.
+
+Hope to live a life different from others.
+
+Believe I never resent others.
+
+After failure, I stay in a depressed mood for a long time.
+
+When excited, I often become faint or confused.
+
+Even if something happens recently, I often do not care at all.
+
+Often get very excited over small things.
+
+Many times, even when the weather is good, my mood is not good.
+
+When working, I often get very excited over small things.
+
+Do not want others to mention me often.
+
+Often brood over others' criticism.
+
+Often feel pain in some part of my body because of bad mood.
+
+Often suddenly forget previous plans.
+
+Do not care about lack of sleep or continuous work.
+
+Life has no pressure, willpower is low.
+
+Work seriously but sometimes have absurd thoughts.
+
+Believe I never waste time.
+
+When making appointments, I often feel a headache.
+
+When everything looks unpleasant, I often feel a headache.
+
+Often hear sounds that others cannot hear.
+
+Often feel happy for no reason.
+
+Sweat heavily when nervous.
+
+More than before, I dislike today and often hope something would happen.
+
+Believe I often tell the truth to others.
+
+Often ignore small matters and make no progress.
+
+When nervous, facial muscles often twitch.
+
+Sometimes think people around me are completely different from me.
+
+Often carelessly forget appointments.
+
+Like to reflect and meditate.
+
+When I hear people talk about benevolence and morality, I become angry.
+
+Believe I have never been scolded by my parents.
+
+When anxious, I always worry about time and look at the clock often.
+
+Even if not ill, I often feel my heart and chest are stuffy.
+
+Do not like to play with others.
+
+Often so excited that I cannot sleep and always want to do something.
+
+Even small failures, I always blame my own mistakes.
+
+Often want to do things others are unwilling to do.
+
+Used to getting along with others in a friendly and kind way.
+
+When I must do things in front of others, my heart beats violently.
+
+My mood often changes a lot with the current atmosphere.
+
+Even if something major happens to me, I think about it as if it were not mine.
+
+Often get extremely excited over very small pleasures.
+
+When I have worries, I often feel very depressed.
+
+Believe life is corrupt and no matter how hard I try I will not be happy.
+
+Believe I have never argued with others.
+
+After one failure, I worry a lot when doing things again.
+
+Often feel a blocked throat.
+
+Often treat parents and siblings like strangers.
+
+Often chat happily with people I meet for the first time.
+
+Never forget past failures.
+
+Often become angry because things do not progress as I imagined.
+
+Believe I have never been ill.
+
+Scoring method: Completely match = 2 points; Basically match = 1 point; Does not match or unclear = 0 points.
+
+Mental Health Self-Evaluation Scoring Sheet
+Type code
+Question numbers
+Score
+Total
+I 1 8 15 22 29 36 43 50 57 64 X1 Raw total:
+X = X1 + X2 + X3 + X4 + X5 + X6
+= ( )
+
+Mental symptom index:
+Y = 3X = ( )
+II 2 9 16 23 30 37 44 51 58 65 X2
+III 3 10 17 24 31 38 45 52 59 66 X3
+IV 4 11 18 25 32 39 46 53 60 67 X4
+V 5 12 19 26 33 40 47 54 61 68 X5
+VI 6 13 20 27 34 41 48 55 62 69 X6
+VII 7 14 21 28 35 42 49 56 63 70 (not scored)
+
+College Student Mental Health Status Count Table
+Mental symptom index
+Number of people
+Below 32
+
+33-47
+
+48-61
+
+62-76
+
+77 or above
+
+Total
+
+Mental symptom index and mental health status comparison table
+Mental symptom index
+Mental health status
+Below 32
+Good
+33-47
+Fairly good, but check items with individual high scores
+48-61
+Average; find causes and adjust health status
+62-76
+Signs of mental illness
+77 or above
+Already has mental illness
+
+Total score 32
+Health index: 96
+1
+
+1
+
+2
+
+
+0
+3
+
+
+0
+4
+
+
+0
+5
+
+
+0
+6
+2
+
+
+7
+
+1
+
+8
+
+
+0
+9
+
+1
+
+10
+
+1
+
+11
+
+1
+
+12
+2
+
+
+13
+
+
+0
+14
+2
+
+
+15
+
+
+0
+16
+
+
+0
+17
+
+1
+
+18
+2
+
+
+19
+
+
+0
+20
+
+
+0
+21
+
+
+0
+22
+
+1
+
+23
+
+
+0
+24
+
+
+0
+25
+
+
+0
+26
+
+
+0
+27
+
+
+0
+28
+
+
+0
+29
+
+
+0
+30
+
+
+0
+31
+
+
+0
+32
+2
+
+
+33
+
+
+0
+34
+
+1
+
+35
+
+1
+
+36
+
+
+0
+37
+
+
+0
+38
+
+
+0
+39
+
+1
+
+40
+
+
+0
+41
+
+
+0
+42
+
+1
+
+43
+
+1
+
+44
+2
+
+
+45
+
+1
+
+46
+2
+
+
+47
+
+1
+
+48
+
+
+0
+49
+
+
+0
+50
+2
+
+
+51
+
+
+0
+52
+
+
+0
+53
+
+1
+
+54
+
+1
+
+55
+
+
+0
+56
+
+1
+
+57
+
+
+0
+58
+
+1
+
+59
+2
+
+
+60
+
+
+0
+61
+
+
+0
+62
+
+
+0
+63
+
+
+0
+64
+
+1
+
+65
+
+
+0
+66
+
+
+0
+67
+
+1
+
+68
+
+
+0
+69
+
+
+0
+70
+
+1

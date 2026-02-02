@@ -1,0 +1,159 @@
+ABO Psychological Gender Test (40-Item Deep Expanded Version)
+I. Basic information
+Scale name: ABO Psychological Gender Deep Assessment Scale (APG-D)
+Scale overview: Based on the ABO subculture setting of "Alpha dominance, Beta balance, Omega attachment," and combined with real personality traits (dominance, social adaptability, emotional dependence, intimacy patterns), this 40-item deep version breaks the basic "binary" limitation and adds "subtype assessment" (e.g., Alpha: strong-attack / gentle; Omega: independent / soft). Scenario-based items capture personality details. The scale has no clinical diagnostic value. It is mainly for subculture enthusiasts' self-exploration, fan-creation character positioning, and social topic interaction. Completion time is about 12-15 minutes. Reliability was verified by a small subculture sample (N=500) with consistency coefficients >= 0.75.
+Applicable population:
+- ABO subculture enthusiasts aged 16 and above (e.g., fandom, ACG communities);
+- Individuals who want to explore their "psychological gender temperament" (not biological sex);
+- Fan creators for character settings (e.g., "Which Alpha/Omega is this character?");
+- Friends' fun interaction and community identity building (e.g., "ABO type matching in the community").
+Not suitable for: minors under 16 (cognition not mature), people unfamiliar with ABO culture, or situations requiring professional personality assessment.
+Prerequisite: Respondents should understand the basic ABO setting (core trait differences among Alpha/Beta/Omega). Results only represent "psychological temperament tendency" and are not necessarily related to biological sex or sexual orientation.
+Format: Electronic (preferred) or paper. Uses a 1-5 Likert scale. Items are grouped by four dimensions: dominance -> social adaptability -> emotional dependence -> intimacy pattern, for subtype analysis.
+
+II. Items and options
+Instructions
+Answer according to your true thoughts and behavior tendencies without deliberately matching an "ideal type." Scenarios are common daily situations. There are no right or wrong answers; they only reflect trait tendencies.
+Options
+1 = Completely inconsistent (I would never do/think this)
+2 = Mostly inconsistent (I rarely do/think this)
+3 = Not sure (I sometimes do/think this; no clear tendency)
+4 = Mostly consistent (I often do/think this)
+5 = Completely consistent (I almost always do/think this)
+
+Core items (40 items, grouped by 4 dimensions and 4 sub-scenarios)
+(A) Dominance dimension (10 items; Alpha core traits)
+1.1 Decision scenarios (items 1-3)
+1. When the team has a disagreement, I actively propose a specific plan and push for execution. (Dominance)
+2. When friends ask for help, I prefer giving "solutions" rather than only listening and comforting. (Dominance)
+3. In group activities, if no one takes the lead, I will take on the coordinating role. (Dominance)
+1.2 Conflict scenarios (items 4-6)
+4. When others question my view, I clearly state reasons to rebut rather than stay silent. (Dominance)
+5. If I find others' work has mistakes, I point it out directly and suggest improvements. (Dominance)
+6. When my rights are harmed, I will actively fight for them rather than endure silently. (Dominance)
+1.3 Responsibility scenarios (items 7-10)
+7. When a project fails, I first review the issues and lead a remedy plan rather than shirk responsibility. (Dominance)
+8. When relatives or friends encounter difficulties, I provide practical help (e.g., contacting resources) rather than only verbal concern. (Dominance)
+9. If I promise something to others, I will do my best to complete it even if it's difficult. (Dominance)
+10. When group goals are not achieved, I feel "I am responsible to push improvement" rather than blame others. (Dominance)
+
+(B) Social adaptability dimension (10 items; Beta core traits)
+2.1 Integration scenarios (items 11-13)
+11. When joining a new community, I observe interaction patterns first and then adjust how I integrate. (Adaptability)
+12. When getting along with different personalities, I can adjust my communication style (gentle with introverts, direct with extroverts). (Adaptability)
+13. In group discussions, I balance "expressing myself" and "listening to others," neither dominating nor staying silent. (Adaptability)
+2.2 Coordination scenarios (items 14-17)
+14. When friends have conflicts, I act as a "mediator" to help both sides find a compromise. (Adaptability)
+15. If someone dominates in the team, I remind them to consider others; if someone is silent, I encourage them to speak. (Adaptability)
+16. When I encounter different views, I first understand "why the other thinks that way" before expressing my view. (Adaptability)
+17. In social situations, if I notice others are embarrassed (awkward silence or mistake), I ease the atmosphere. (Adaptability)
+2.3 Boundary scenarios (items 18-20)
+18. When others ask for help, I decide based on my ability; I neither force myself nor brush them off. (Adaptability)
+19. In social interactions I keep "moderate distance," neither over-involving in privacy nor letting others depend too much on me. (Adaptability)
+20. When others make excessive demands (e.g., taking a lot of my time), I politely refuse without wronging myself. (Adaptability)
+
+(C) Emotional dependence dimension (10 items; Omega core traits)
+3.1 Emotional need scenarios (items 21-23)
+21. When I face setbacks, I want trusted people to accompany and comfort me rather than endure alone. (Emotional dependence)
+22. When I achieve small successes (e.g., pass an exam, finish work), I share with close ones right away and expect recognition. (Emotional dependence)
+23. When I feel lonely, I actively contact others to chat or meet and dislike long periods alone. (Emotional dependence)
+3.2 Empathy scenarios (items 24-27)
+24. When I see others sad (movie characters or friends), I empathize strongly and may feel sad too. (Emotional dependence)
+25. When others confide in me, I first listen patiently and express understanding before giving advice. (Emotional dependence)
+26. I pay attention to close ones' emotional changes (pale face, less talk) and ask if something happened. (Emotional dependence)
+27. When I see someone needing help (elder carrying heavy items, child lost), I offer help even if I don't know them. (Emotional dependence)
+3.3 Security scenarios (items 28-30)
+28. In unfamiliar environments (new city, new workplace), I hope someone familiar accompanies or guides me. (Emotional dependence)
+29. Before making important decisions, I consult relatives/friends and feel more confident after support. (Emotional dependence)
+30. In intimate relationships, I confirm the other's care through "daily little things" (sharing daily life, physical contact) to feel secure. (Emotional dependence)
+
+(D) Intimacy pattern dimension (10 items; subtype traits)
+4.1 Alpha subtype scenarios (items 31-33)
+31. In intimate relationships, I plan dates/trips so the other feels cared for. (Gentle Alpha)
+32. If conflicts arise, I prioritize "solving the problem" and restrain my temper even when emotional. (Gentle Alpha)
+33. When my partner is in trouble, I step in to protect and help them immediately. (Strong-attack Alpha)
+4.2 Beta subtype scenarios (items 34-36)
+34. In intimate relationships, I keep "equal division" (take turns cooking, plan future together), neither relying nor making them rely. (Balanced Beta)
+35. When my partner needs space, I respect it; when I need support, I tell them directly. (Balanced Beta)
+36. I adjust myself according to my partner's state (care more when they are tired, cooperate when they want to lead). (Flexible Beta)
+4.3 Omega subtype scenarios (items 37-40)
+37. In intimate relationships, I do small things (prepare breakfast, tidy clothes) to show care. (Soft Omega)
+38. When problems arise, I rely on my partner's judgment but still express my views, not blindly obey. (Independent Omega)
+39. I like my partner to show "protectiveness" (block drinks, remind safety) and feel reassured. (Soft Omega)
+40. Even in intimate relationships, I keep my own hobbies and social circle, not revolve entirely around my partner. (Independent Omega)
+
+III. Scoring standards / weights
+(A) Basic scoring rules
+Four dimension scores:
+Dominance (A): sum of items 1-10 (range 10-50)
+Social adaptability (B): sum of items 11-20 (range 10-50)
+Emotional dependence (O): sum of items 21-30 (range 10-50)
+Intimacy pattern (S, for subtype): sum of items 31-40 (range 10-50), where:
+- Gentle Alpha (A1): items 31-32 sum (range 2-10)
+- Strong-attack Alpha (A2): item 33 (range 1-5)
+- Balanced Beta (B1): items 34-35 sum (range 2-10)
+- Flexible Beta (B2): item 36 (range 1-5)
+- Soft Omega (O1): items 37-39 sum (range 3-15)
+- Independent Omega (O2): items 38 and 40 sum (range 2-10)
+
+Core type (Alpha/Beta/Omega):
+Compute "advantage value": A_adv = A - (B+O)/2; B_adv = B - (A+O)/2; O_adv = O - (A+B)/2.
+The highest advantage value determines the core type (e.g., A highest -> Alpha).
+If any two advantage values differ by <= 2 points, classify as "mixed type" (e.g., Alpha-Beta).
+
+Weights:
+Core type: A, B, O are equal weights (each 33.3%).
+Subtypes: Alpha: A1 66.7%, A2 33.3%; Beta: B1 66.7%, B2 33.3%; Omega: O1 60%, O2 40%. Choose the subtype with higher weighted score.
+
+(B) Core type and subtype thresholds
+Core type | Advantage condition | Subtype criteria (dimension scores)
+Alpha | A highest and A >= 35 | Gentle: A1 >= 7; Strong-attack: A2 >= 4; if both, pick higher A1/A2
+Beta | B highest and B >= 35 | Balanced: B1 >= 7; Flexible: B2 >= 4; if both, pick higher B1/B2
+Omega | O highest and O >= 35 | Soft: O1 >= 10; Independent: O2 >= 7; if both, pick higher O1/O2
+Mixed | Any two advantage values <= 2 | Name by top two dimensions; subtype from higher dimension
+
+IV. Report explanation
+(A) Core type interpretation (4 core + 3 mixed)
+Alpha (dominance advantage)
+Core traits: Likes to lead decisions, responsible, emotionally rational, good at solving problems rather than only empathizing; often a "core figure" in social settings.
+Typical behavior: Takes the lead in teams, offers solutions to friends, proactively cares for partner.
+Subtypes:
+- Gentle Alpha (A1 >= 7): leads without being forceful, cares about others' feelings; e.g., asks partner's opinion when planning dates.
+- Strong-attack Alpha (A2 >= 4): decisive, strong protective tendency; e.g., quickly steps in when partner has trouble.
+Social fit: Good with independent Omega and balanced Beta; former feels protected, latter balances dominance.
+
+Beta (social adaptability advantage)
+Core traits: Good at coordination, clear boundaries, emotionally stable; neither dominates nor depends; a "social lubricant."
+Typical behavior: Mediates conflicts, balances opinions, equal division in relationships.
+Subtypes:
+- Balanced Beta (B1 >= 7): highly balanced and boundary-aware.
+- Flexible Beta (B2 >= 4): high adaptability, adjusts to partner's state.
+Social fit: Suitable with all types; adapts to Alpha's dominance and Omega's dependence.
+
+Omega (emotional dependence advantage)
+Core traits: High empathy, needs emotional support, good at caring; often a "cared-for" person but can also provide warmth.
+Typical behavior: Needs companionship when upset, empathizes with others, does small caring acts in relationships.
+Subtypes:
+- Soft Omega (O1 >= 10): strong dependence, gentle and considerate.
+- Independent Omega (O2 >= 7): needs support but keeps own opinions and independence.
+Social fit: Good with gentle Alpha and flexible Beta; former provides stability, latter respects dependence.
+
+Mixed types (two advantage values within 2 points)
+Alpha-Beta: Both dominance and adaptability, e.g., leads but also mediates. Compatible with all types.
+Alpha-Omega: Both dominance and dependence; seeks to protect and be cared for; fits with balanced Beta.
+Beta-Omega: Both adaptability and dependence; good mediator but needs comfort; fits with strong-attack Alpha.
+
+(B) Scores and trait strength
+Use 35 points as the "salient" threshold.
+Dominance (A): 10-24 low, 25-34 medium, 35-50 high.
+Social adaptability (B): 10-24 low, 25-34 medium, 35-50 high.
+Emotional dependence (O): 10-24 low, 25-34 medium, 35-50 high.
+
+(C) Special notes
+No relation to biological sex or sexual orientation: Results only reflect "psychological temperament tendency." Female can be Alpha, male can be Omega; all normal.
+Limitations: No clinical value; not a substitute for professional tests (MBTI, Big Five). Scenario bias is normal; results are for reference. Traits can change with age and experience; retest after a year is recommended.
+Subculture application: For fan creation, community matching, and self-acceptance. Respect others' preferences; no forced social segmentation by type.
+
+(D) Application scenarios
+Self-exploration, social interaction, fan creation, community building.
+(Note: Some content in this document may be generated by AI.)

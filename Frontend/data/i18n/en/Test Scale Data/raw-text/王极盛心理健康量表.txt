@@ -1,0 +1,246 @@
+Wang Jisheng's Middle School Student Mental Health Scale
+Below are some questions about your recent psychological state. Please read each item carefully and answer based on your actual situation. There are no right or wrong answers. Please respond quickly and do not overthink each item. After you finish the questionnaire, you will hand it in to us. We will keep it strictly confidential, so please do not worry.
+Each item has five levels for you to choose from, indicated by 5, 4, 3, 2, 1 from high to low. Please choose the level that best describes your actual situation and mark the corresponding number.
+Note: Only one level can be selected for each item, and every item must be answered. (Please fill the most suitable level in the parentheses after each item.)
+Grade:------  Class:--------  Gender:--------  From:------
+1       2       3        4       5
+None   Mild    Moderate  Rather   Severe
+
+1. I do not like participating in school extracurricular activities ( )
+2. My mood is sometimes good and sometimes bad ( )
+3. I must repeatedly check my homework ( )
+4. I feel people are unfriendly to me and do not like me ( )
+5. I feel depressed ( )
+6. I feel nervous or easily tense ( )
+7. My study motivation is sometimes high and sometimes low ( )
+8. I feel I cannot adapt to current school life ( )
+9. I disapprove of the current social atmosphere ( )
+10. To ensure correctness, I must do things very slowly ( )
+11. My ideas are always different from others ( )
+12. I always worry whether my clothes are neat ( )
+13. I cry easily ( )
+14. I feel there is no hope for the future ( )
+15. I feel restless and uneasy ( )
+16. I often blame myself ( )
+17. When others look at me or talk about me, I feel uncomfortable ( )
+18. I feel others do not understand me or sympathize with me ( )
+19. I often lose my temper and cannot control it ( )
+20. I feel others want to take advantage of me ( )
+21. I shout or throw things ( )
+22. I always think about unnecessary things ( )
+23. I must repeatedly wash my hands or repeatedly count ( )
+24. I always feel someone is talking about me behind my back ( )
+25. I often argue and bicker with others ( )
+26. I feel most people are not trustworthy ( )
+27. My enthusiasm for homework rises and falls ( )
+28. When classmates' exam scores are higher than mine, I feel sad ( )
+29. I cannot adapt to the teacher's teaching style ( )
+30. Teachers are unfair to me ( )
+31. I feel the learning burden is heavy ( )
+32. I am sometimes warm and sometimes cold toward classmates ( )
+33. In class, I always worry the teacher will ask me questions ( )
+34. I suddenly feel afraid for no reason ( )
+35. I am sometimes close and sometimes distant with teachers ( )
+36. As soon as I hear there will be an exam, I feel nervous ( )
+37. When other classmates dress better or are richer than me, I feel uncomfortable ( )
+38. I hate doing homework ( )
+39. The home environment interferes with my study ( )
+40. I hate going to school ( )
+41. I do not like the atmosphere of the class ( )
+42. Parents are unfair to me ( )
+43. I feel irritable ( )
+44. I often feel listless and cannot get motivated ( )
+45. My feelings are easily hurt by others ( )
+46. I feel uneasy inside ( )
+47. Others evaluate my performance inappropriately ( )
+48. I know worrying is useless, but I still fear doing poorly on exams ( )
+49. I always feel others are against me ( )
+50. I am easily excited and troubled ( )
+51. When I am with the opposite sex, I feel shy and uncomfortable ( )
+52. I have impulses to hurt others or hit people ( )
+53. I am sometimes affectionate and sometimes cold toward my parents ( )
+54. I am not convinced by classmates who are stronger than me ( )
+55. I hate exams ( )
+56. I always feel there is something on my mind ( )
+57. I often have suicidal thoughts ( )
+58. I have impulses to throw things ( )
+59. I require others to be perfect ( )
+60. Classmates' exam scores are higher than mine, but their ability is not stronger than mine ( )
+Thank you for your cooperation! Wish you smooth study!
+
+The China Middle School Student Mental Health Scale consists of 60 items. Each item is rated on a 5-point scale.
+Each item has five levels: none, mild, moderate, rather severe, and severe.
+They correspond to 1, 2, 3, 4, and 5.
+1. None: no awareness of a problem in this item.
+2. Mild: awareness of a mild problem in this item.
+3. Moderate: awareness of a moderate problem in this item.
+4. Rather severe: awareness of a relatively severe problem in this item.
+5. Severe: awareness of a very severe problem in this item.
+
+1. Scoring method
+The total mean score of the China Middle School Student Mental Health Scale is the sum of the 60 item scores divided by 60, representing overall mental health.
+The scale has 10 subscales, each composed of 6 items. The sum of the 6 items divided by 6 is the average score of that subscale.
+The scale uses a 5-point scoring method: none = 1, mild = 2, moderate = 3, rather severe = 4, severe = 5.
+
+2. Score standards for judging mental health
+For simplicity, based on large-scale testing results, a score of 2 is used as the cutoff for whether mental health problems exist.
+If the total mean score is below 2, overall mental health is good.
+If the total mean score exceeds 2, there are certain problems.
+If the total mean score is between 2 and 2.9, there are mild problems overall.
+If the total mean score is between 3 and 3.99, there are moderate problems.
+If the total mean score is between 4 and 4.99, there are rather severe problems.
+If the total mean score is 5, there are severe problems.
+Judging mental health by the total mean score is important, but a normal total mean does not mean every subscale is normal. A student may have problems on the anxiety subscale that are not reflected in the overall mean. Therefore, we should judge both the overall mean and the 10 subscales to obtain a comprehensive and specific assessment.
+The scale has 60 items and 10 subscales: obsessive-compulsive symptoms, paranoia, hostility, interpersonal sensitivity, depression, anxiety, learning pressure, maladaptation, emotional instability, and psychological imbalance. The total mean score is the sum of all 60 items divided by 60, reflecting overall mental health. Below are the items included in each subscale.
+1) Obsessive-compulsive symptoms
+This subscale reflects repeated checking of homework, repeated hand washing, repeated unnecessary thoughts, worry about neat clothing, and worry about exam performance. It includes items 3, 10, 12, 22, 23, and 48.
+2) Paranoia
+This subscale reflects feeling others talk about you behind your back, others take advantage of you, others evaluate you inappropriately, distrust of most people, and others opposing you. It includes items 11, 20, 24, 26, 47, and 49.
+3) Hostility
+This subscale reflects frequent temper loss, frequent arguments, easy agitation, and impulse to throw things. It includes items 19, 21, 25, 50, 52, and 58.
+4) Interpersonal sensitivity and tension
+This subscale reflects feeling others are unfriendly, feelings easily hurt, demanding perfection from others, and discomfort with the opposite sex. It includes items 4, 17, 18, 45, 51, and 59.
+5) Depression
+This subscale reflects feeling depressed, hopeless about the future, frequent self-blame, and listlessness. It includes items 5, 13, 14, 16, 44, and 57.
+6) Anxiety
+This subscale reflects feeling nervous and uneasy, irritability, inner uneasiness, and always feeling something is on the mind. It includes items 6, 15, 34, 43, 46, and 56.
+7) Learning pressure
+This subscale reflects heavy learning burden, fear of teacher questioning, fear of exams, hatred of homework, and dislike of exams. It includes items 31, 33, 36, 38, 40, and 55.
+8) Maladaptation
+This subscale reflects poor adaptation to school life, disapproval of social atmosphere, not adapting to teaching methods, and not adapting to the home learning environment. It includes items 1, 8, 9, 29, 39, and 41.
+9) Emotional instability
+This subscale reflects mood swings, fluctuating study motivation, and being sometimes close and sometimes distant to teachers, classmates, and parents. It includes items 2, 7, 27, 32, 35, and 53.
+10) Psychological imbalance
+This subscale reflects feeling teachers or parents are unfair, feeling sad when classmates score higher, and not accepting classmates who are stronger. It includes items 28, 30, 37, 42, 54, and 60.
+The author, Professor Wang Jisheng, conducted a large-sample test (20,000 participants). Results show item-total correlations between 0.4 and 0.76, indicating good discrimination. Test-retest reliability for the 10 subscales is 0.716-0.905, internal consistency is 0.601-0.8577, split-half reliability is 0.6341-0.8726. Correlations between subscales and total scale are 0.7652-0.8726, with good content validity.
+
+Notes for administration:
+1. Respondents should answer truthfully; there are no right or wrong answers. Answer quickly without overthinking.
+2. Confidentiality should be ensured so respondents have no concerns when answering.
+
+Scoring standards:
+Based on the factor scores of the 10 factors after completing the scale, you can preliminarily judge which factors show mental health problems.
+2.00-2.99 indicates mild problems for that factor.
+3.00-3.99 indicates moderate symptoms for that factor.
+4.00-4.99 indicates rather severe symptoms for that factor.
+If the score is 5, it indicates severe psychological symptoms for that factor.
+For a factor with mild problems, self-adjustment may improve and eliminate them.
+If a factor score exceeds 3 but not 4, self-adjustment may gradually reduce symptoms. If self-adjustment for over one month does not improve, consult a psychologist.
+If a factor score exceeds 4, attempt self-adjustment and test again after one week. If it remains above 4, consult a psychologist.
+In addition to factor scores, overall mean score is used to assess overall mental health. The overall mean is calculated by summing the 60 item scores and dividing by 60.
+
+Using overall mean to assess mental health:
+2.00-2.99 indicates mild mental health problems.
+3.00-3.99 indicates moderate mental health problems.
+4.00-4.99 indicates rather severe mental health problems.
+If the score is 5, it indicates very severe mental health problems.
+Recommendation: If the overall mean exceeds 2, consult a psychologist.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Middle School Student Mental Health Survey
+
+Grade        Class        Gender       Home address
+
+Below are some questions about your recent psychological state. Please read each item carefully and answer based on your actual situation. There are no right or wrong answers. Please respond quickly and do not overthink each item. After you finish the items, you will hand them in to us. We will keep it strictly confidential, so please do not worry.
+Each item has five levels for you to choose from, indicated by 5, 4, 3, 2, 1 from high to low. Please choose the level that best describes your actual situation and mark the corresponding number.
+Note: Only one level can be selected for each item, and every item must be answered. (Please fill the most suitable level in the parentheses after each item.)
+1        2       3         4       5
+None     Mild    Moderate  Rather   Severe
+
+1. I do not like participating in school extracurricular activities ( )
+2. My mood is sometimes good and sometimes bad ( )
+3. I must repeatedly check my homework ( )
+4. I feel people are unfriendly to me and do not like me ( )
+5. I feel depressed ( )
+6. I feel nervous or easily tense ( )
+7. My study motivation is sometimes high and sometimes low ( )
+8. I feel I cannot adapt to current school life ( )
+9. I disapprove of the current social atmosphere ( )
+10. To ensure correctness, I must do things very slowly ( )
+11. My ideas are always different from others ( )
+12. I always worry whether my clothes are neat ( )
+13. I cry easily ( )
+14. I feel there is no hope for the future ( )
+15. I feel restless and uneasy ( )
+16. I often blame myself ( )
+17. When others look at me or talk about me, I feel uncomfortable ( )
+18. I feel others do not understand me or sympathize with me ( )
+19. I often lose my temper and cannot control it ( )
+20. I feel others want to take advantage of me ( )
+21. I shout or throw things ( )
+22. I always think about unnecessary things ( )
+23. I must repeatedly wash my hands or repeatedly count ( )
+24. I always feel someone is talking about me behind my back ( )
+25. I often argue and bicker with others ( )
+26. I feel most people are not trustworthy ( )
+27. My enthusiasm for homework rises and falls ( )
+28. When classmates' exam scores are higher than mine, I feel sad ( )
+1        2       3         4       5
+None     Mild    Moderate  Rather   Severe
+
+29. I cannot adapt to the teacher's teaching style ( )
+30. Teachers are unfair to me ( )
+31. I feel the learning burden is heavy ( )
+32. I am sometimes warm and sometimes cold toward classmates ( )
+33. In class, I always worry the teacher will ask me questions ( )
+34. I suddenly feel afraid for no reason ( )
+35. I am sometimes close and sometimes distant with teachers ( )
+36. As soon as I hear there will be an exam, I feel nervous ( )
+37. When other classmates dress better or are richer than me, I feel uncomfortable ( )
+38. I hate doing homework ( )
+39. The home environment interferes with my study ( )
+40. I hate going to school ( )
+41. I do not like the atmosphere of the class ( )
+42. Parents are unfair to me ( )
+43. I feel irritable ( )
+44. I often feel listless and cannot get motivated ( )
+45. My feelings are easily hurt by others ( )
+46. I feel uneasy inside ( )
+47. Others evaluate my performance inappropriately ( )
+48. I know worrying is useless, but I still fear doing poorly on exams ( )
+49. I always feel others are against me ( )
+50. I am easily excited and troubled ( )
+51. When I am with the opposite sex, I feel shy and uncomfortable ( )
+52. I have impulses to hurt others or hit people ( )
+53. I am sometimes affectionate and sometimes cold toward my parents ( )
+54. I am not convinced by classmates who are stronger than me ( )
+55. I hate exams ( )
+56. I always feel there is something on my mind ( )
+57. I often have suicidal thoughts ( )
+58. I have impulses to throw things ( )
+59. I require others to be perfect ( )
+60. Classmates' exam scores are higher than mine, but their ability is not stronger than mine ( )
+
+Thank you for your cooperation! Wish you better study!
+
+
+
+
+
+
+
+PAGE
+
+
+PAGE  6

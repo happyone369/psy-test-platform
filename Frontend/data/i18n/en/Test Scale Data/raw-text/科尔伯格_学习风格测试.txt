@@ -1,0 +1,55 @@
+Learning Style Test
+    Learning style refers to an individual's learning preferences during the learning process, that is, habitual response tendencies for achieving effective learning:
+    Hello! This "Learning Style Questionnaire" aims to understand your learning methods, thinking activity style, and the way you handle daily life situations.
+    There are 12 questions below. Each question has four answer options: A, B, C, D. None of the options are right or wrong; they simply reflect your learning preferences and tendencies. Please base your answers on your recent learning situation (within the last two weeks) and score each option according to how well it matches your actual situation, then fill the scores on the answer sheet in the corresponding places.
+    The scoring method is as follows:
+1) Most consistent with your situation: 4 points; 2) More consistent: 3 points;
+3) Generally consistent: 2 points; 4) Basically inconsistent: 1 point.
+Please note: you cannot assign the same score within a single question.
+If you understand the scoring standard, please complete the following questions:
+(1) In my learning process:
+A. I like to engage my emotions    B. I like to think    C. I like to learn by doing    D. I like to watch and listen
+(2) When do I feel learning works best:
+A. When I listen carefully and observe    B. When I use logical thinking
+C. When I trust my intuition and experience    D. When I work hard to finish things
+(3) In my learning process:
+A. I like to reason    B. I am conscientious    C. I am quiet and steady    D. I have strong emotional reactions
+(4) What way do I use to learn:
+A. Emotional experience    B. Practice    C. Observation    D. Thinking
+(5) When I study:
+A. I take an open attitude toward new experiences    B. I observe problems from multiple angles
+C. I like to analyze things and break the whole into parts    D. I like to experiment
+(6) When I study:
+A. I like to observe    B. I am active    C. I value intuition    D. I focus on logical thinking
+(7) Through what way do I learn best:
+A. Observation    B. Interpersonal interaction    C. Sound theories    D. Opportunities to try and practice
+(8) When I study:
+A. I like to see my learning results    B. I like ideas and theories
+C. I prefer to prepare well before acting    D. I like to fully engage in learning
+(9) When do I learn best:
+A. When relying on observation    B. When relying on feelings    C. When I try to do it myself    D. When thinking
+(10) In my learning:
+A. I am calm and reserved    B. I am receptive
+C. I am responsible    D. I am rational
+(11) When I study:
+A. I like to immerse myself    B. I like to observe
+C. I like to evaluate things    D. I like to act actively
+(12) When can I achieve the most ideal learning results:
+A. When thinking and analyzing    B. When receptive and open-minded
+C. When careful and meticulous    D. When applying what I learn
+
+Section 3. Scoring and notes
+Scoring for each question: Based on how well it fits your situation, assign scores to A, B, C, D for each question. The 12 questions are the same.
+Add the scores for the same option across all questions to get a total (12 questions: sum of all A scores; sum of all B scores; sum of all C scores; sum of all D scores) to obtain 4 totals.
+Then rank the 4 totals from high to low. This reflects which learning style is dominant.
+Section 4. Interpretation
+There are 4 total scores, representing the four stages in Kolb's experiential learning cycle:
+Concrete experience: obtain actual experience through personal feelings;
+Reflective observation: analyze from different perspectives to make value judgments;
+Abstract conceptualization: replace feelings with mental understanding to develop general rules and theories to solve problems;
+Active experimentation: test theories, follow procedures, and use practical methods to influence people or events.
+Based on the four stages, learning styles fall into four quadrants: Diverger, Assimilator, Converger, and Accommodator. Characteristics are as follows:
+Diverger: prefers reflective observation and concrete experience, has strong imagination and creativity, and is good at brainstorming. Because they observe more and act less, they need images or holistic concepts to help learning, prefer open-ended assignments and self-judgment activities, and do not like peer interactive learning. Talent development suggestions: internal mentoring, on-the-job learning, public courses, MBA or university courses, multimedia courses. Training formats: experiments, demonstrations, exercises, interviews, observation, group discussions.
+Assimilator: prefers reflective observation and abstract conceptualization, has the ability to inductively reason and build theoretical frameworks, can assimilate very different findings into a complete explanation, prefers direction-oriented learning, but lacks practical value judgments about people and things. Talent development suggestions: public courses, MBA or university courses, reading books, online learning or multimedia courses. Training formats: group discussions, lectures, literature.
+Converger: prefers active experimentation and abstract conceptualization, is good at problem solving, gains knowledge through hypotheses and deductive reasoning, believes in single answers, general knowledge, and practical value, and values expert-style learning and well-structured knowledge. Talent development suggestions: reading books, online learning or multimedia courses, MBA or university courses, on-the-job learning. Training formats: lectures, literature, group design to solve problems.
+Accommodator: prefers active experimentation and concrete experience, likes to complete plans or tasks in practice to gain new experience, is more adventurous, most often uses intuition and trial-and-error to deal with problems, adapts easily to new environments, does not need structure or authority, and needs interactive learning. Talent development suggestions: on-the-job learning, internal mentoring. Training formats: group design to solve problems, experiments, demonstrations, exercises, interviews, observation.

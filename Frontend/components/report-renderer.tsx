@@ -5,6 +5,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { Badge } from "@/components/ui/badge"
 import { AlertCircle, CheckCircle2, Info, TrendingUp, Calendar } from "lucide-react"
 import { ResponsiveContainer, RadarChart, PolarGrid, PolarAngleAxis, PolarRadiusAxis, Radar, Tooltip } from "recharts"
+import { useI18n } from "@/lib/i18n-context"
 
 type SectionType = "hero" | "metric-cards" | "radar-chart" | "tabs" | "callout"
 
@@ -85,11 +86,12 @@ function SectionRenderer({ section }: { section: Section }) {
 }
 
 function HeroRenderer({ section }: { section: HeroSection }) {
+  const { t } = useI18n()
   return (
     <Card className="card-shadow border-0 bg-primary/50 rounded-xl overflow-hidden">
       <CardContent className="p-8 text-center">
         <Badge variant="secondary" className="mb-4 rounded-md bg-card">
-          心理评估报告
+          {t("心理评估报告")}
         </Badge>
         <h1 className="mb-2 text-2xl font-medium text-foreground md:text-3xl">{section.title}</h1>
         <p className="mb-4 text-muted-foreground">{section.subtitle}</p>
@@ -144,6 +146,7 @@ function MetricCardsRenderer({ section }: { section: MetricCardsSection }) {
 }
 
 function RadarChartRenderer({ section }: { section: RadarChartSection }) {
+  const { t } = useI18n()
   return (
     <Card className="card-shadow border-0 bg-card rounded-xl">
       <CardContent className="p-6">
@@ -154,14 +157,20 @@ function RadarChartRenderer({ section }: { section: RadarChartSection }) {
               <PolarGrid stroke="var(--border)" />
               <PolarAngleAxis dataKey="dimension" tick={{ fontSize: 11 }} />
               <PolarRadiusAxis angle={30} domain={[0, 5]} tick={{ fontSize: 10 }} />
-              <Radar name="得分" dataKey="score" stroke="var(--primary-text)" fill="var(--primary)" fillOpacity={0.6} />
+              <Radar
+                name={t("得分")}
+                dataKey="score"
+                stroke="var(--primary-text)"
+                fill="var(--primary)"
+                fillOpacity={0.6}
+              />
               <Tooltip
                 contentStyle={{
                   backgroundColor: "var(--card)",
                   border: "1px solid var(--border)",
                   borderRadius: "8px",
                 }}
-                formatter={(value: number) => [value.toFixed(2), "得分"]}
+                formatter={(value: number) => [value.toFixed(2), t("得分")]}
               />
             </RadarChart>
           </ResponsiveContainer>

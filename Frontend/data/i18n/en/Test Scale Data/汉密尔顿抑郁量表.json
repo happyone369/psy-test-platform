@@ -1,0 +1,292 @@
+{
+  "id": "Hamilton Depression Scale",
+  "title": "Hamilton Depression Scale",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "Not appeared"
+    },
+    {
+      "id": 2,
+      "text": "Only mentioned when asked;"
+    },
+    {
+      "id": 3,
+      "text": "Spontaneously describe during the interview"
+    },
+    {
+      "id": 4,
+      "text": "This emotion can be expressed without words through expressions, gestures, voice, or the urge to cry"
+    },
+    {
+      "id": 5,
+      "text": "The patient's spontaneous speech and non-verbal expressions (facial expressions, actions) almost entirely manifest this emotion of guilt {{count}}"
+    },
+    {
+      "id": 6,
+      "text": "Not appeared"
+    },
+    {
+      "id": 7,
+      "text": "Blaming oneself, feeling that one has already implicated others"
+    },
+    {
+      "id": 8,
+      "text": "Believing oneself has committed a crime, or repeatedly thinking about past mistakes and errors 3. Believing illness is a punishment for one's mistakes, or having guilty delusions"
+    },
+    {
+      "id": 9,
+      "text": "Guilty delusions accompanied by accusations or threatening fantasies 3 suicide"
+    },
+    {
+      "id": 10,
+      "text": "Not appeared"
+    },
+    {
+      "id": 11,
+      "text": "Feel that life has no meaning"
+    },
+    {
+      "id": 12,
+      "text": "Hope that I am already dead, or often think about things related to death."
+    },
+    {
+      "id": 13,
+      "text": "Negative thoughts (suicidal ideation)"
+    },
+    {
+      "id": 14,
+      "text": "Severe suicidal behavior 4 difficulty sleeping (initial insomnia)"
+    },
+    {
+      "id": 15,
+      "text": "No difficulty falling asleep"
+    },
+    {
+      "id": 16,
+      "text": "Patient reports difficulty falling asleep, still unable to sleep half an hour after getting into bed (note the usual time the patient falls asleep)"
+    },
+    {
+      "id": 17,
+      "text": "Main complaint: Difficulty falling asleep every night, 5 shallow sleep (mid-stage insomnia)"
+    },
+    {
+      "id": 18,
+      "text": "Not appeared"
+    },
+    {
+      "id": 19,
+      "text": "Shallow sleep with many nightmares"
+    },
+    {
+      "id": 20,
+      "text": "Woke up in the middle of the night (before 12 AM) 6 early awakenings (end-stage insomnia)"
+    },
+    {
+      "id": 21,
+      "text": "Not appeared"
+    },
+    {
+      "id": 22,
+      "text": "Woke up early, 1 hour earlier than usual, but could fall back asleep"
+    },
+    {
+      "id": 23,
+      "text": "Unable to fall back asleep after waking up early 7 work and interests"
+    },
+    {
+      "id": 24,
+      "text": "Not appeared"
+    },
+    {
+      "id": 25,
+      "text": "Only express when asking questions"
+    },
+    {
+      "id": 26,
+      "text": "Spontaneously express direct or indirect loss of interest in activities, work, or study, such as feeling unmotivated, indecisive, unable to persist, or needing to force oneself to work or labor"
+    },
+    {
+      "id": 27,
+      "text": "Hospital labor or entertainment for less than 3 hours"
+    },
+    {
+      "id": 28,
+      "text": "Due to illness, hospitalized patients do not participate in any activities or cannot complete daily tasks in the ward without assistance {{count}}. Slowness refers to slow thinking and speech, difficulty concentrating, and reduced initiative."
+    },
+    {
+      "id": 29,
+      "text": "Thinking and language are normal."
+    },
+    {
+      "id": 30,
+      "text": "Mild delay found in mental examination"
+    },
+    {
+      "id": 31,
+      "text": "Significant delay found in mental examination"
+    },
+    {
+      "id": 32,
+      "text": "Difficulty in conducting mental examination"
+    },
+    {
+      "id": 33,
+      "text": "Completely unable to answer questions (wooden rigidity) 9 agitation"
+    },
+    {
+      "id": 34,
+      "text": "No anomalies detected"
+    },
+    {
+      "id": 35,
+      "text": "Somewhat distracted during the check"
+    },
+    {
+      "id": 36,
+      "text": "Clearly restless or fidgety"
+    },
+    {
+      "id": 37,
+      "text": "Cannot sit still, stood up during the examination"
+    },
+    {
+      "id": 38,
+      "text": "Rubbing hands, biting fingers, hair, biting lips 10 mental anxiety"
+    },
+    {
+      "id": 39,
+      "text": "No abnormalities"
+    },
+    {
+      "id": 40,
+      "text": "Ask at the right time"
+    },
+    {
+      "id": 41,
+      "text": "Express spontaneously"
+    },
+    {
+      "id": 42,
+      "text": "The expressions and speech reveal obvious concern"
+    },
+    {
+      "id": 43,
+      "text": "Obvious panic 11 somatic anxiety refers to the physiological symptoms of anxiety, including dry mouth, bloating, diarrhea, hiccups, abdominal cramps, palpitations, headaches, hyperventilation and sighing, as well as frequent urination and sweating."
+    },
+    {
+      "id": 44,
+      "text": "Not appeared"
+    },
+    {
+      "id": 45,
+      "text": "Mild"
+    },
+    {
+      "id": 46,
+      "text": "Moderate, with definite symptoms mentioned above"
+    },
+    {
+      "id": 47,
+      "text": "Severe, the above symptoms are serious, affecting life or requiring management"
+    },
+    {
+      "id": 48,
+      "text": "Severely affects life and activities 12 gastrointestinal symptoms"
+    },
+    {
+      "id": 49,
+      "text": "Not appeared"
+    },
+    {
+      "id": 50,
+      "text": "Reduced appetite, but eats on their own without encouragement from others"
+    },
+    {
+      "id": 51,
+      "text": "Needs prompting or requests from others to eat and requires laxatives or digestive aids for systemic symptoms"
+    },
+    {
+      "id": 52,
+      "text": "Not appeared"
+    },
+    {
+      "id": 53,
+      "text": "Heaviness in limbs, back, or neck, back pain, headache, muscle pain, general weakness or fatigue"
+    },
+    {
+      "id": 54,
+      "text": "Symptoms include 14 significant symptoms such as decreased libido, menstrual irregularities, etc."
+    },
+    {
+      "id": 55,
+      "text": "No abnormalities"
+    },
+    {
+      "id": 56,
+      "text": "Mild"
+    },
+    {
+      "id": 57,
+      "text": "Severe uncertainty, or this item is not suitable for the evaluated (not included in the total score) 15 hypochondria"
+    },
+    {
+      "id": 58,
+      "text": "Not present 1. Excessive concern for the body: 2. Repeatedly thinking about health issues; 3. Having hypochondriacal delusions, often seeking medical attention due to hypochondria 4. Hypochondriacal delusions accompanied by hallucinations. 16 Weight loss assessed by A or B A, assessed by medical history;"
+    },
+    {
+      "id": 59,
+      "text": "Not reducing 1 patient may have weight loss 2 definitely weight loss B, assessed by weight record:"
+    },
+    {
+      "id": 60,
+      "text": "Weight loss within 1 pound in a week 1 weight loss exceeding 0.5kg in a week 2 weight loss exceeding 1kg in a week 17 self-awareness"
+    },
+    {
+      "id": 61,
+      "text": "Knowing that one is ill, manifested as depression"
+    },
+    {
+      "id": 62,
+      "text": "Knowing that one is ill, but blaming poor diet, environmental issues, being overworked, viral infection, or needing rest. Completely denying being ill. Changes over 18 days and nights (if symptoms worsen in the morning or evening, first indicate which one, then score according to the degree of change)"
+    },
+    {
+      "id": 63,
+      "text": "Morning and evening emotions are indistinguishable. 1 Mild worsening in the morning or evening; 2 Severe in the morning or evening. 19 Depersonalization or derealization refers to feelings of unreality or nihilistic delusions. 0 None; 1 Reported only when asked; 2 Naturally reported; 3 With nihilistic delusions; 4 Accompanied by hallucinations of nihilistic delusions. 20 Paranoid symptoms: 0 None; 1 Suspicious; 2 Ideas of reference; 3 Delusions of reference or persecution; 4 Delusions of reference or persecution with hallucinations. 21 Compulsive symptoms refer to obsessive thoughts and compulsive behaviors. 0 None; 1 Reported only when asked; 2 Spontaneously reported. 22 Feelings of diminished ability: 0 None; 1 Only mentioned when asked; 2 Patient actively expresses feelings of diminished ability; 3 Needs encouragement, guidance, and comfort to complete daily tasks or personal hygiene; 4 Requires assistance from others for dressing, grooming, eating, making the bed, or personal hygiene. 23 Feelings of hopelessness: 0 None; 1 Sometimes doubts if the situation will improve but can accept after explanation; 2 Continually feels 'there is no hope' but can accept after explanation; 3 Feels discouraged, pessimistic, and hopeless about the future, cannot dismiss after explanation; 4 Repeatedly states 'my illness will not get better' or similar situations. 24 Feelings of inferiority: 0 None; 1 Only mentions feelings of inferiority compared to others when asked; 2 Spontaneously mentions feelings of inferiority; 3 Patient actively states: 'I am worthless' or inferior; 4 Feelings of inferiority reach the level of delusion, such as 'I am trash' or similar situations. Total score analysis: The lighter the condition, the lower the total score; the heavier the condition, the higher the total score. Total score < 8: Normal; 8~20: Possible depression; 21~35: Diagnosable depression; >35: Severe depression. Notes."
+    },
+    {
+      "id": 64,
+      "text": "Applicable to adult patients with depressive symptoms."
+    },
+    {
+      "id": 65,
+      "text": "The HAMD combined assessment should be conducted by two trained raters for the patient."
+    },
+    {
+      "id": 66,
+      "text": "Generally, conversation and observation are used, and after the assessment, the two raters score independently."
+    },
+    {
+      "id": 67,
+      "text": "Assessment time frame: At enrollment, assess the situation at that time or one week prior to enrollment, and again 2 to 6 weeks after treatment, comparing changes in symptoms and condition before and after treatment."
+    },
+    {
+      "id": 68,
+      "text": "In HAMD, items 8, 9, and 11 are assessed based on observations of the patient; the remaining items are scored based on the patient's own verbal descriptions; item 1 requires consideration of both. Additionally, items 7 and 22 require information from the patient's family or ward staff; item 16 is best recorded based on weight, but can also be assessed based on the patient's complaints and information provided by family or ward staff."
+    },
+    {
+      "id": 69,
+      "text": "Some versions have only 21 items, which is 3 items fewer than the 24-item scale, with item 7 scored on a 0-2 scale in 3 levels, now using a 0-4 scale in 5 levels. Other versions have only 17 items, missing items 18-24. The result analysis shows that the lighter the condition, the lower the total score; the more severe the condition, the higher the total score. 2. Factor scores: HAMD can be summarized into 7 categories of factor structure: (1) Anxiety/Somatization: composed of 5 items including mental anxiety, somatic anxiety, gastrointestinal symptoms, hypochondriasis, and insight; (2) Weight: which is the item of weight loss; (3) Cognitive impairment: composed of 6 items including guilt, suicide, agitation, personality disintegration, reality disintegration, paranoid symptoms, and obsessive symptoms; (4) Day-night variation: only one item of day-night variation; (5) Blockage: composed of 4 items including depressive mood, work and interest, blockage, and sexual symptoms; (6) Sleep disorders: composed of 3 items including difficulty falling asleep, shallow sleep, and early awakening; (7) Despair: composed of 3 items including feelings of reduced ability, despair, and inferiority. This reflects the actual characteristics of patients more clearly and concisely. 3. According to the classification by Davis JM, a total score above 35 may indicate severe depression; above 20 may indicate mild or moderate depression; if below 8, the patient has no depressive symptoms. Generally, the cut-off scores for the 17-item HAMD are 24, 17, and 7."
+    }
+  ],
+  "sourceText": "Hamilton Depression Scale.txt",
+  "scoringNotes": [
+    "Rating Criteria 1 Depression Mood",
+    "(If symptoms worsen in the morning or evening, first indicate which one, then rate according to the degree of change) 0. No difference in mood between morning and evening 1. Mild worsening in the morning or evening;",
+    "3. Generally, conversations and observations are used; after the examination, the two evaluators score independently. 4. Evaluation time frame: at enrollment, the situation at the time of evaluation or one week prior to enrollment, and 2 to 6 weeks after treatment. In the same manner, patients enrolled are re-evaluated to compare changes in symptoms and conditions before and after treatment. 5. In HAMD, items 8, 9, and 11 are evaluated based on observations of the patient; the remaining items are scored based on the patient's own verbal descriptions; item 1 requires consideration of both. Additionally, items 7 and 22 require collecting information from the patient's family or ward staff; item 16 is best recorded based on weight, but can also be evaluated based on the patient's complaints and information provided by family or ward staff.",
+    "5. In HAMD, items 8, 9, and 11 are evaluated based on observations of the patient; the remaining items are scored based on the patient's own verbal descriptions; item 1 requires consideration of both. Additionally, items 7 and 22 require collecting information from the patient's family or ward staff; item 16 is best recorded based on weight, but can also be evaluated based on the patient's complaints and information provided by family or ward staff. 6. Some versions have only 21 items, which is 3 items less than the 24-item scale, where item 7 is scored using a 0-2 point 3-level scoring method, now using a 0-4 point 5-level scoring method. Other versions have only 17 items, excluding items 18-24. Result analysis.",
+    "Result analysis: The lighter the condition, the lower the total score; the heavier the condition, the higher the total score. 2. Factor scores: HAMD can be summarized into 7 categories of factor structure: (1) Anxiety/Somatization: composed of 5 items including mental anxiety, somatic anxiety, gastrointestinal symptoms, hypochondriasis, and self-awareness; (2) Weight: referring to weight loss; (3) Cognitive impairment: composed of 6 items including guilt, suicidal thoughts, agitation, personality disintegration, reality disintegration, paranoid symptoms, and obsessive symptoms; (4) Day-night variation: only one item on day-night variation; (5) Blockage: composed of 4 items including depressive mood, work and interest, blockage, and sexual symptoms; (6) Sleep disorders: composed of 3 items including difficulty falling asleep, shallow sleep, and early waking; (7) Feelings of hopelessness: composed of 3 items including feelings of diminished ability, hopelessness, and inferiority. This reflects the actual characteristics of patients more concisely and clearly."
+  ],
+  "needsOptions": true
+}

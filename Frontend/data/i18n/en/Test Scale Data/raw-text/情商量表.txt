@@ -1,0 +1,164 @@
+Emotional Intelligence (EQ) Questionnaire
+Please choose the answer that best fits you.
+Item
+Answer
+1. I have the ability to overcome various difficulties:
+A. Yes
+B. Not necessarily
+C. No
+2. If I move to a new environment, I will arrange my life:
+A. Similar to before
+B. Not necessarily
+C. Different from before
+3. In life, I feel I can achieve the goals I expect:
+A. Yes
+B. Not necessarily
+C. No
+4. For some reason, some people always avoid or are cold to me:
+A. No
+B. Not necessarily
+C. Yes
+5. On the street, I often avoid people I do not want to greet:
+A. Never
+B. Occasionally
+C. Sometimes
+6. When I am focused on work, if someone speaks loudly next to me:
+A. I can still focus on work
+B. Not sure
+C. I cannot focus and feel angry
+7. I can clearly distinguish directions wherever I go:
+A. Yes
+B. Not necessarily
+C. No
+8. I love the major I study and the work I do:
+A. Yes
+B. Not necessarily
+C. No
+9. Changes in weather do not affect my mood:
+A. Yes
+B. Not necessarily
+C. No
+10. I never get angry because of rumors:
+A. Yes
+B. Not necessarily
+C. No
+11. I am good at controlling my facial expressions:
+A. Yes
+B. Not necessarily
+C. No
+12. When I go to bed, I often:
+A. Fall asleep easily
+B. Not necessarily
+C. Have difficulty falling asleep
+13. When someone invades my privacy, I will:
+A. Stay calm
+B. Not necessarily
+C. Protest loudly to vent my anger
+14. After arguing or making mistakes at work, I often feel trembling, exhausted, and cannot continue working calmly:
+A. No
+B. Not necessarily
+C. Yes
+15. I am often troubled by trivial matters:
+A. No
+B. Not necessarily
+C. Yes
+16. I would rather live in a quiet suburb than in a noisy city:
+A. No
+B. Not necessarily
+C. Yes
+17. I have been given nicknames or mocked by friends or colleagues:
+A. Never
+B. Occasionally
+C. Often
+18. There is a kind of food that makes me vomit after eating:
+A. No
+B. Not sure
+C. Yes
+19. Apart from the world I see, there is no other world in my mind:
+A. No
+B. Not necessarily
+C. Yes
+20. I think about things that will make me extremely uneasy in the future:
+A. Never
+B. Occasionally
+C. Often
+21. I often feel my family treats me badly, but I also know they are actually good to me:
+A. No
+B. Not necessarily
+C. Yes
+22. Every day when I get home, I immediately close the door:
+A. No
+B. Not necessarily
+C. Yes
+23. I sit in a room with the door closed, but still feel uneasy:
+A. No
+B. Not necessarily
+C. Yes
+24. When something requires me to make a decision, I often feel it is hard:
+A. No
+B. Not necessarily
+C. Yes
+25. I often use games such as coin flips, paper flips, or drawing lots to predict good or bad luck:
+A. No
+B. Not necessarily
+C. Yes
+26. I work early and late; when I get up in the morning, I often feel exhausted:
+Yes
+No
+27. In certain moods, I may fall into daydreaming due to confusion and put aside work:
+Yes
+No
+28. My nerves are fragile; a slight stimulus makes me tremble:
+Yes
+No
+29. In my sleep, I often wake up from nightmares:
+Yes
+No
+
+Item
+Never
+Almost never
+Half the time
+Most of the time
+Always
+30. At work, I am willing to challenge difficult tasks
+1
+2
+3
+4
+5
+31. I often find others' good intentions
+1
+2
+3
+4
+5
+32. I can listen to different opinions, including criticism of me
+1
+2
+3
+4
+5
+33. I often encourage myself and feel hopeful about the future
+1
+2
+3
+4
+5
+
+Scoring standard: Calculate each section score according to the standard, then sum to get the final score.
+Items 1-9: A=6, B=3, C=0. Subtotal ____.
+Items 10-16: A=5, B=2, C=0. Subtotal ____.
+Items 17-25: A=5, B=2, C=0. Subtotal ____.
+Items 26-29: "Yes"=0, "No"=5. Subtotal ____.
+Items 30-33: left to right scores are 1, 2, 3, 4, 5. Subtotal ____.
+Total: ____.
+
+(1) High EQ (EQ above 150)
+Features: respect everyone's rights and dignity; do not impose one's own values on others; clear self-awareness; can handle stress; confident but not arrogant. Good interpersonal relationships; gets along well with friends or colleagues. Good at handling various life problems. Takes every matter seriously.
+(2) Higher EQ (130-149)
+Features: responsible "good" citizen. Self-respect. Independent personality, but in some situations easily affected by others' anxiety. Confident but not arrogant. Good interpersonal relations. Can handle most problems with no great mental pressure.
+(3) Lower EQ (90-129)
+Features: more forgiving than low-EQ individuals, can control the mind. Can handle mild anxiety. Self-esteem is based on others' recognition. Lacks firm self-awareness. Poor interpersonal relationships.
+(4) Low EQ (below 90)
+Features: no definite goals and no plan to put them into practice. Seriously dependent on others. Poor interpersonal handling. Poor anxiety coping. Disorganized life. Lack of responsibility and likes to complain.

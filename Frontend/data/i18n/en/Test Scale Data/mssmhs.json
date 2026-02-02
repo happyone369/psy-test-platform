@@ -1,0 +1,2091 @@
+{
+  "id": "mssmhs",
+  "title": "Middle School Student Mental Health Scale (MSSMHS)",
+  "scaleType": "likert_1_5",
+  "items": [
+    {
+      "id": 1,
+      "text": "I don't like participating in school extracurricular activities.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "My mood is sometimes good and sometimes bad.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Homework must be checked repeatedly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "I feel that people are unfriendly to me and don't like me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "I feel distressed.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "I feel nervous or easily anxious.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "My motivation for studying fluctuates.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "I feel out of place in my current school life.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "I can't stand the current social atmosphere.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "To ensure correctness, things must be done very slowly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "My thoughts are always different from others.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Always worried about whether my clothes are tidy.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Easily brought to tears.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "I feel hopeless about the future.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "I feel restless and unsettled.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Often blame myself.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Feel uncomfortable when others look at me or talk about me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "18 I feel that others do not understand me and do not sympathize with me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "19 I often lose my temper; I want to control it but can't.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "20 feels that others want to take advantage of me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "21 shout or throw things.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "22 is always thinking about unnecessary things.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "23 must wash hands repeatedly or count repeatedly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "24 Overall, I feel like someone is talking about me behind my back.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "25 Often argue with others, nitpick.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "26 I feel that most people are not trustworthy.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "27 My enthusiasm for doing homework fluctuates.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Student {{count}} scored higher than me in the exam, and I feel sad.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "I am not accustomed to the teacher's teaching method.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "The teacher is unfair to me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "I feel a heavy burden of study.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "I am hot and cold towards my classmates.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "During class, I always worry that the teacher will call on me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "I suddenly feel scared for no reason {{count}}.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "I am sometimes close to the teacher, sometimes distant {{count}}.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "36 As soon as I hear there's an exam, I feel nervous.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "37 Other classmates dress better than me, are wealthy, and I feel uncomfortable.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "38 I hate doing homework.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "39 The environment at home distracts me from doing homework.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "40 I hate going to school.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "41 I don't like the atmosphere in the class.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "42 Parents are unfair to me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "43 Feeling restless inside.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "I often feel listless and lack energy.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "I am easily hurt by others' feelings.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "46 feels uneasy inside.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "47 Others' evaluations of my performance are inappropriate.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "48 Knowing it's useless to worry, but always afraid of not doing well on the exam.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "49 Always feel like others are against me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "I easily get excited and anxious.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "I feel shy and uncomfortable when I'm with the opposite sex.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "52 has the urge to harm others or hit them.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "53 I am sometimes affectionate and sometimes distant with my parents.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "I am not convinced by my classmates who are stronger than me.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "I hate exams.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "I always feel like something is wrong.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "I often have thoughts of suicide.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "58 has the thought of wanting to throw something.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "59 expects others to be perfect.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "60 students scored higher than me in the exam, but their abilities are not stronger than mine.",
+      "options": [
+        {
+          "label": "A",
+          "text": "None",
+          "score": 1
+        },
+        {
+          "label": "B",
+          "text": "Mild",
+          "score": 2
+        },
+        {
+          "label": "C",
+          "text": "Moderate",
+          "score": 3
+        },
+        {
+          "label": "D",
+          "text": "Emphasis",
+          "score": 4
+        },
+        {
+          "label": "E",
+          "text": "Serious",
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "subscales": {
+      "Obsessive-compulsive symptoms": [
+        3,
+        10,
+        12,
+        22,
+        23,
+        48
+      ],
+      "Paranoia": [
+        11,
+        20,
+        24,
+        26,
+        47,
+        49
+      ],
+      "Hostility": [
+        19,
+        21,
+        25,
+        50,
+        52,
+        58
+      ],
+      "Interpersonal sensitivity and tension": [
+        4,
+        17,
+        18,
+        45,
+        51,
+        59
+      ],
+      "Depression": [
+        5,
+        13,
+        14,
+        16,
+        44,
+        57
+      ],
+      "Anxiety": [
+        6,
+        15,
+        34,
+        43,
+        46,
+        56
+      ],
+      "Learning pressure": [
+        31,
+        33,
+        36,
+        38,
+        40,
+        55
+      ],
+      "Maladaptation": [
+        1,
+        8,
+        9,
+        29,
+        39,
+        41
+      ],
+      "Emotional imbalance": [
+        2,
+        7,
+        27,
+        32,
+        35,
+        53
+      ],
+      "Psychological imbalance": [
+        28,
+        30,
+        37,
+        42,
+        54,
+        60
+      ]
+    },
+    "totalAverage": "sum(items)/60",
+    "severityRanges": [
+      {
+        "min": 2,
+        "max": 2.99,
+        "label": "Mild"
+      },
+      {
+        "min": 3,
+        "max": 3.99,
+        "label": "Moderate"
+      },
+      {
+        "min": 4,
+        "max": 4.99,
+        "label": "Relatively heavy"
+      },
+      {
+        "min": 5,
+        "max": 5,
+        "label": "Serious"
+      }
+    ]
+  },
+  "notes": [
+    "In 1997, Wang Jisheng from the Institute of Psychology, Chinese Academy of Sciences, developed the Middle School Student Mental Health Scale (MSSMHS), which consists of 60 items, including 10 subscales. These are obsessive symptoms, paranoia, hostility, interpersonal sensitivity, depression, anxiety, learning stress perception, maladjustment, emotional instability, and psychological imbalance, using a 5-point scoring system. The correlation between the subscales and the total scale ranges from 0.7652 to 0.8726, indicating relatively ideal content validity[1]. Besides the commonly used scales mentioned above, tools such as the Chinese version of the Family Environment Scale, the Chinese revised version of the Children's Fourteen Personality Problems (CPQ), and the Child Behavior Questionnaire are also used for assessment.",
+    "Based on the factor scores of the 10 factors after completing the questionnaire, a preliminary judgment can be made on which factors have symptoms of mental health issues.",
+    "2 points - 2.99 points, indicating that this factor has mild problems.",
+    "3 points - 3.99 points, indicating a moderate level of symptoms for this factor.",
+    "4 points - 4.99 points, indicating a severe level of symptoms for this factor.",
+    "A score of 5 indicates that the factor has severe psychological symptoms.",
+    "If a factor score exceeds 3 but does not exceed 4, self-psychological adjustment can gradually alleviate and eliminate symptoms. If self-psychological adjustment has not improved after more than a month, it is best to consult a psychologist.",
+    "If a factor score exceeds 4, self-psychological adjustment is recommended. Test again with the Chinese Middle School Student Mental Health Scale after a week. If the factor score is still above 4, please consult a psychologist.",
+    "The Chinese Middle School Student Health Scale assesses the mental health status of middle school students. In addition to judging based on the scores of 10 factors, it also uses the overall average score for overall evaluation. The calculation method for the overall average score is: the sum of the scores of the 60 items on the scale divided by 60, resulting in the total average score of the subject's mental health.",
+    "Assessing the mental health status of middle school students using overall average scores:",
+    "2 points - 2.99 points indicate mild mental health issues.",
+    "3 points - 3.99 points indicate a moderate level of mental health issues.",
+    "4 points - 4.99 points indicate a more severe mental health issue.",
+    "A score of 5 indicates a very serious mental health issue. It is recommended that if the subject's overall mental health score is above 2, they should consult a psychologist."
+  ],
+  "scoringReference": {
+    "subscales": {
+      "Obsessive-compulsive symptoms": [
+        3,
+        10,
+        12,
+        22,
+        23,
+        48
+      ],
+      "Paranoia": [
+        11,
+        20,
+        24,
+        26,
+        47,
+        49
+      ],
+      "Hostility": [
+        19,
+        21,
+        25,
+        50,
+        52,
+        58
+      ],
+      "Interpersonal sensitivity and tension": [
+        4,
+        17,
+        18,
+        45,
+        51,
+        59
+      ],
+      "Depression": [
+        5,
+        13,
+        14,
+        16,
+        44,
+        57
+      ],
+      "Anxiety": [
+        6,
+        15,
+        34,
+        43,
+        46,
+        56
+      ],
+      "Learning pressure": [
+        31,
+        33,
+        36,
+        38,
+        40,
+        55
+      ],
+      "Maladaptation": [
+        1,
+        8,
+        9,
+        29,
+        39,
+        41
+      ],
+      "Emotional imbalance": [
+        2,
+        7,
+        27,
+        32,
+        35,
+        53
+      ],
+      "Psychological imbalance": [
+        28,
+        30,
+        37,
+        42,
+        54,
+        60
+      ]
+    },
+    "notes": [
+      "In 1997, Wang Jisheng from the Institute of Psychology, Chinese Academy of Sciences, developed the Middle School Student Mental Health Scale (MSSMHS), which consists of 60 items, including 10 subscales. These are obsessive symptoms, paranoia, hostility, interpersonal sensitivity, depression, anxiety, learning stress perception, maladjustment, emotional instability, and psychological imbalance, using a 5-point scoring system. The correlation between the subscales and the total scale ranges from 0.7652 to 0.8726, indicating relatively ideal content validity[1]. Besides the commonly used scales mentioned above, tools such as the Chinese version of the Family Environment Scale, the Chinese revised version of the Children's Fourteen Personality Problems (CPQ), and the Child Behavior Questionnaire are also used for assessment.",
+      "Based on the factor scores of the 10 factors after completing the questionnaire, a preliminary judgment can be made on which factors have symptoms of mental health issues.",
+      "2 points - 2.99 points, indicating that this factor has mild problems.",
+      "3 points - 3.99 points, indicating a moderate level of symptoms for this factor.",
+      "4 points - 4.99 points, indicating a severe level of symptoms for this factor.",
+      "A score of 5 indicates that the factor has severe psychological symptoms.",
+      "If a factor score exceeds 3 but does not exceed 4, self-psychological adjustment can gradually alleviate and eliminate symptoms. If self-psychological adjustment has not improved after more than a month, it is best to consult a psychologist.",
+      "If a factor score exceeds 4, self-psychological adjustment is recommended. Test again with the Chinese Middle School Student Mental Health Scale after a week. If the factor score is still above 4, please consult a psychologist.",
+      "The Chinese Middle School Student Health Scale assesses the mental health status of middle school students. In addition to judging based on the scores of 10 factors, it also uses the overall average score for overall evaluation. The calculation method for the overall average score is: the sum of the scores of the 60 items on the scale divided by 60, resulting in the total average score of the subject's mental health.",
+      "Assessing the mental health status of middle school students using overall average scores:",
+      "2 points - 2.99 points indicate mild mental health issues.",
+      "3 points - 3.99 points indicate a moderate level of mental health issues.",
+      "4 points - 4.99 points indicate a more severe mental health issue.",
+      "A score of 5 indicates a very serious mental health issue. It is recommended that if the subject's overall mental health score is above 2, they should consult a psychologist."
+    ],
+    "source": "Chinese Middle School Students' Mental Health Scale Scoring Criteria (No Title)"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "id": "Emotional Intelligence Scale",
+  "title": "Emotional Intelligence Scale",
+  "scaleType": "likert_1_5",
+  "items": [
+    {
+      "id": 1,
+      "text": "I know when it is the right time to talk to others about my personal issues"
+    },
+    {
+      "id": 2,
+      "text": "When I face certain difficulties, I can recall times when I faced the same challenges and overcame them"
+    },
+    {
+      "id": 3,
+      "text": "I hope I can do most of the things I want to do"
+    },
+    {
+      "id": 4,
+      "text": "Others find it easy to trust me"
+    },
+    {
+      "id": 5,
+      "text": "I find it hard to understand others' body language"
+    },
+    {
+      "id": 6,
+      "text": "Some significant events in my life have made me reassess what is important and what is not"
+    },
+    {
+      "id": 7,
+      "text": "When I'm in a good state of mind, I can see new hope"
+    },
+    {
+      "id": 8,
+      "text": "Whether my life is meaningful, emotions are one of the influencing factors"
+    },
+    {
+      "id": 9,
+      "text": "I can clearly recognize the emotions I experience"
+    },
+    {
+      "id": 10,
+      "text": "I hope good things can happen"
+    },
+    {
+      "id": 11,
+      "text": "I like to share my feelings with others"
+    },
+    {
+      "id": 12,
+      "text": "When I'm in a good mood, I know how to prolong it"
+    },
+    {
+      "id": 13,
+      "text": "Arrange related matters, I will do my best to make others feel satisfied"
+    },
+    {
+      "id": 14,
+      "text": "I will look for some activities that make me feel happy"
+    },
+    {
+      "id": 15,
+      "text": "I am very aware of the non-verbal messages I convey to others"
+    },
+    {
+      "id": 16,
+      "text": "I try to do better to leave a good impression on others"
+    },
+    {
+      "id": 17,
+      "text": "When I'm in a good mood, solving problems is easy for me"
+    },
+    {
+      "id": 18,
+      "text": "By observing facial expressions, I can discern others' emotions"
+    },
+    {
+      "id": 19,
+      "text": "I know the reason for my emotional changes"
+    },
+    {
+      "id": 20,
+      "text": "When I'm in a good mood, I tend to have more novel ideas"
+    },
+    {
+      "id": 21,
+      "text": "I can control my emotions"
+    },
+    {
+      "id": 22,
+      "text": "I am very clear about my emotions at any given moment"
+    },
+    {
+      "id": 23,
+      "text": "When studying, I imagine the good grades I will achieve to motivate myself"
+    },
+    {
+      "id": 24,
+      "text": "When others excel in a certain area, I will praise them"
+    },
+    {
+      "id": 25,
+      "text": "I can understand the non-verbal messages others convey to me"
+    },
+    {
+      "id": 26,
+      "text": "When others tell me about a significant event in their life, I almost feel as if it is happening to me"
+    },
+    {
+      "id": 27,
+      "text": "When I feel a change in emotions, some novel ideas will emerge"
+    },
+    {
+      "id": 28,
+      "text": "When faced with difficulties, the thought of possibly failing makes me retreat"
+    },
+    {
+      "id": 29,
+      "text": "Just a glance, and I can tell how others feel"
+    },
+    {
+      "id": 30,
+      "text": "When others are down, I can help them feel a bit better"
+    },
+    {
+      "id": 31,
+      "text": "In the face of setbacks, I burn myself to maintain a good mood to cope with challenges"
+    },
+    {
+      "id": 32,
+      "text": "I can judge someone's emotions at the time by the tone of their speech"
+    },
+    {
+      "id": 33,
+      "text": "I find it hard to understand others' thoughts and feelings"
+    }
+  ],
+  "sourceText": "Emotional Intelligence Scale.txt",
+  "scoringNotes": [
+    "Options correspond to: 1 point - very inconsistent, 2 points - somewhat inconsistent, 3 points - average, 4 points - somewhat consistent, 5 points - very consistent.",
+    "Questions 5, 28, and 33 are reverse-scoring questions.",
+    "Dimensions: Emotional perception, self-emotion management, others' emotion management, emotion application and expression.",
+    "The score for each dimension is the sum of the scores for the questions in that dimension.",
+    "The total score is the sum of the scores for each question.",
+    "Total score range: 0–89 Low, 90–124 Average, 125–144 High, 145 and above Very High.",
+    "Dimension grading: Emotional perception 0–30 Low / 30–45 Medium / 45–60 High.",
+    "Dimension grading: Self-emotional management 0–20 Low / 20–30 Medium / 30–40 High.",
+    "Dimension grading: Others' emotional management 0–10 Low / 10–20 Medium / 20–30 High.",
+    "Dimension grading: Emotional use and expression 0–15 Low / 15–25 Medium / 25–35 High.",
+    "The higher the score, the higher the emotional intelligence level.",
+    "The results are for reference only; please interpret them in conjunction with the actual situation."
+  ],
+  "needsItems": true
+}

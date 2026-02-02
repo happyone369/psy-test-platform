@@ -1,0 +1,266 @@
+Symptom Checklist (SCL-90)
+(1) Introduction
+The Symptom Checklist (SCL-90) has 90 items. Each item is rated on a 5-point scale. It covers a broad range of psychiatric symptom content, including sensation, emotion, thinking, consciousness, behavior, lifestyle, interpersonal relations, diet, and more. It can accurately describe the respondent's subjective symptoms and reflect the respondent's problems, severity, and changes. It is one of the most widely used self-report scales in neurosis research and in general hospital inpatients or psychological counseling clinics.
+
+
+
+Symptom Checklist (SCL-90)
+
+ID________  Name________  Gender____  Age____  Test date_________
+
+Instructions: The following lists some problems some people may have. Please read each item carefully. Based on how much the situation affected you in the past week, mark the severity score for each item. "None" is 1, "Very mild" is 2, "Moderate" is 3, "Rather severe" is 4, "Severe" is 5.
+_________________________________________________________________
+                 Item                                     Choice
+_________________________________________________________________
+ 1. Headache.                                          1-2-3-4-5
+ 2. Nervousness, inner uneasiness.                     1-2-3-4-5
+ 3. Unnecessary thoughts or words circling in the mind.1-2-3-4-5
+ 4. Dizziness or fainting.                             1-2-3-4-5
+ 5. Decreased interest in the opposite sex.            1-2-3-4-5
+ 6. Blaming or demanding too much from others.         1-2-3-4-5
+ 7. Feeling others can control your thoughts.          1-2-3-4-5
+ 8. Blaming others for making trouble.                 1-2-3-4-5
+ 9. Poor memory.                                       1-2-3-4-5
+10. Worrying about neat clothing and proper manners.   1-2-3-4-5
+11. Easily annoyed and excited.                        1-2-3-4-5
+12. Chest pain.                                        1-2-3-4-5
+13. Fear of open places or streets.                    1-2-3-4-5
+14. Feeling low energy, slowed activity.               1-2-3-4-5
+15. Wanting to end your life.                          1-2-3-4-5
+16. Hearing voices others cannot hear.                 1-2-3-4-5
+17. Trembling.                                         1-2-3-4-5
+18. Feeling most people are not trustworthy.           1-2-3-4-5
+19. Poor appetite.                                     1-2-3-4-5
+20. Easily crying.                                     1-2-3-4-5
+21. Feeling shy and uneasy with the opposite sex.      1-2-3-4-5
+22. Feeling cheated, trapped, or someone wants to catch you. 1-2-3-4-5
+23. Sudden fear for no reason.                         1-2-3-4-5
+24. Uncontrollable outbursts of anger.                 1-2-3-4-5
+25. Fear of going out alone.                           1-2-3-4-5
+26. Often blaming yourself.                            1-2-3-4-5
+27. Low back pain.                                     1-2-3-4-5
+28. Feeling it is hard to complete tasks.              1-2-3-4-5
+29. Feeling lonely.                                    1-2-3-4-5
+30. Feeling depressed.                                 1-2-3-4-5
+31. Excessive worry.                                   1-2-3-4-5
+32. Not interested in things.                          1-2-3-4-5
+33. Feeling afraid.                                    1-2-3-4-5
+34. Feelings easily hurt.                              1-2-3-4-5
+35. Others can know your private thoughts.             1-2-3-4-5
+36. Feeling others do not understand or sympathize.    1-2-3-4-5
+37. Feeling people are unfriendly and dislike you.     1-2-3-4-5
+38. Must do things very slowly to ensure correctness.  1-2-3-4-5
+39. Heart pounding strongly.                           1-2-3-4-5
+40. Nausea or stomach discomfort.                      1-2-3-4-5
+41. Feeling inferior to others.                        1-2-3-4-5
+42. Muscle soreness.                                   1-2-3-4-5
+43. Feeling someone is watching or talking about you.  1-2-3-4-5
+44. Difficulty falling asleep.                         1-2-3-4-5
+45. Must repeatedly check things.                      1-2-3-4-5
+46. Difficulty making decisions.                       1-2-3-4-5
+47. Fear of riding streetcars, buses, subways, trains. 1-2-3-4-5
+48. Difficulty breathing.                              1-2-3-4-5
+49. Chills or hot flashes.                             1-2-3-4-5
+50. Avoid certain things, places, or activities out of fear. 1-2-3-4-5
+51. Mind goes blank.                                   1-2-3-4-5
+52. Numbness or tingling in the body.                  1-2-3-4-5
+53. Lump in the throat.                                1-2-3-4-5
+54. Feeling there is no hope for the future.           1-2-3-4-5
+55. Cannot concentrate.                                1-2-3-4-5
+56. Feeling weakness in a part of the body.            1-2-3-4-5
+57. Feeling nervous or easily tense.                   1-2-3-4-5
+58. Feeling hands or feet heavy.                       1-2-3-4-5
+59. Thinking about death.                              1-2-3-4-5
+60. Eating too much.                                   1-2-3-4-5
+61. Feeling uncomfortable when others look or talk about you. 1-2-3-4-5
+62. Having some thoughts that are not your own.        1-2-3-4-5
+63. Impulse to hit or hurt others.                     1-2-3-4-5
+64. Waking too early.                                  1-2-3-4-5
+65. Must repeatedly wash hands, count, or touch things.1-2-3-4-5
+66. Sleep is restless and shallow.                     1-2-3-4-5
+67. Impulse to smash or destroy things.                1-2-3-4-5
+68. Having some ideas or thoughts others do not have.  1-2-3-4-5
+69. Feeling overly sensitive to others.                1-2-3-4-5
+70. Feeling uncomfortable in crowded places such as stores or cinemas. 1-2-3-4-5
+71. Feeling everything is difficult.                   1-2-3-4-5
+72. Waves of fear or panic.                            1-2-3-4-5
+73. Feeling uncomfortable eating in public.            1-2-3-4-5
+74. Often arguing with others.                         1-2-3-4-5
+75. Feeling very nervous when alone.                   1-2-3-4-5
+76. Others do not evaluate your performance appropriately. 1-2-3-4-5
+77. Feeling lonely even with others.                   1-2-3-4-5
+78. Feeling restless and uneasy.                       1-2-3-4-5
+79. Feeling you are worthless.                         1-2-3-4-5
+80. Feeling familiar things become strange or unreal.  1-2-3-4-5
+81. Shouting or throwing things.                       1-2-3-4-5
+82. Fear of fainting in public.                        1-2-3-4-5
+83. Feeling others want to take advantage of you.      1-2-3-4-5
+84. Distressed by sexual thoughts.                     1-2-3-4-5
+85. Feeling you should be punished for your mistakes.  1-2-3-4-5
+86. Feeling you must finish things quickly.            1-2-3-4-5
+87. Feeling your body has serious problems.            1-2-3-4-5
+88. Never feeling close to others.                     1-2-3-4-5
+89. Feeling guilty.                                    1-2-3-4-5
+90. Feeling something is wrong with your mind.         1-2-3-4-5
+_________________________________________________________________
+
+
+
+Symptom Checklist (SCL-90) Standard Interpretation
+SCL-90 has 10 factors. Each factor reflects a specific aspect and can be used to understand the symptom distribution and evolution. Definitions:
+(1) Somatization: subjective physical discomfort, including cardiovascular, gastrointestinal, and respiratory complaints, plus headaches, back pain, muscle soreness, and other somatic manifestations of anxiety.
+(2) Obsessive-compulsive: meaningless thoughts, impulses, or behaviors that are known to be unnecessary but cannot be stopped. It also includes more general perceptual issues (e.g., mind going blank, "poor memory").
+(3) Interpersonal sensitivity: discomfort and inferiority, especially when comparing oneself to others. Inferiority, distress, and poor interpersonal relations often score high here.
+(4) Depression: a broad concept linked to clinical depressive symptoms. Depressed mood is representative, with loss of interest in life, lack of motivation, reduced activity, and includes disappointment, sighing, and related perceptual and somatic problems.
+(5) Anxiety: symptoms typically linked to anxiety, including restlessness, nervousness, tension, and resulting somatic signs (e.g., tremor). Free-floating anxiety and panic are key contents; it also includes an item reflecting "dissociation".
+(6) Hostility: hostile expressions, thoughts, emotions, and behaviors, from annoyance, arguing, and throwing things to fighting and uncontrollable impulses.
+(7) Phobic anxiety: consistent with traditional phobia, including travel, open spaces, crowds, public places, or transportation; also includes social phobia items.
+(8) Paranoid ideation: includes basic contents such as thought-related issues like projection, hostility, suspicion, ideas of reference, delusions, passive experiences, and grandiosity.
+(9) Psychoticism: includes fantasy, thought broadcasting, being controlled, thought insertion, and other schizophrenia-related items.
+(10) Other: reflects sleep and eating issues.
+[Scoring rules]
+If A=1, B=2, C=3, D=4, E=5. Sum the item scores for each factor: F1 (Somatization), F2 (Obsessive-compulsive), F3 (Interpersonal sensitivity), F4 (Depression), F5 (Anxiety), F6 (Hostility), F7 (Phobic anxiety), F8 (Paranoid ideation), F9 (Psychoticism), F10 (Other). Divide each factor sum by its item count to obtain the factor score (T score). Example: if the somatization total is 8 with 8 items, the factor score is 1.
+SCL-90 provides these analysis indicators:
+Total score and mean score: total is the sum of 90 items, min 90, max 450. Mean = total/90, indicating the overall range from 1 to 5.
+Negative item count: number of items with "no symptoms".
+Positive item count: number of items with "symptoms".
+Positive symptom mean: average score of items with symptoms, reflecting severity range.
+Table 6-8 SCL-90 scoring conversion table
+Factor
+Item numbers for factor
+Total score (S)
+T score (S/item count)
+F1
+1,4,12,27,40,42,48,49,52,53,56,58
+
+F2
+3,9,10,28,38,45,46,51,55,65
+
+F3
+6,21,34,36,37,41,61,69,73
+
+F4
+5,14,15,20,22,26,29,30,31,32,54,71,79
+
+F5
+2,17,23,33,39,57,72,78,80,86
+
+F6
+11,24,63,67,74,81
+
+F7
+13,25,47,50,70,75,82
+
+F8
+8,18,43,68,76,83
+
+F9
+7,16,35,62,77,84,85,87,88,90
+
+F10
+19,44,59,60,64,66,89
+
+Total positive items:
+(=90 minus number of items scored A)
+Total cumulative score:
+Total factor score:
+[Result interpretation]
+SCL-90 results can be interpreted from many angles. One can use the overall positive symptom breadth and total factor score to judge general psychological disorder, and also evaluate deviation of a specific factor score from the norm mean.
+SCL-90 has national norms for ages 18-29 in China (see Table 6-9). The norm provides mean X and standard deviation SD for each factor. Generally, if a factor score deviates from the norm mean by two SDs, it is abnormal. In college student screening and counseling, a simple rule is whether factor scores exceed 3 (1-5 scale); if above 3, the factor symptoms are at least moderate. In a 0-4 scale, above 2 indicates at least moderate severity. In these cases, necessary psychological treatment should be considered.
+
+Table 6-9 SCL-90 factor distribution for normal adults ages 18-29
+Item
+X+SD
+Item
+X+SD
+Somatization
+Obsessive-compulsive
+Interpersonal sensitivity
+Depression
+Anxiety
+1.34+0.45
+1.69+0.61
+1.76+0.67
+1.57+0.61
+1.42+0.43
+Hostility
+Phobic anxiety
+Paranoid ideation
+Psychoticism
+Positive item count
+1.50+0.57
+1.33+0.47
+1.52+0.60
+1.36+0.47
+27.45+/-19.32
+
+Table 6-10 SCL-90 statistics for 1,388 normal Chinese adults (1986)
+
+Statistics
+Mean +/- SD
+Factor score
+Mean +/- SD
+Total score
+Total mean
+Positive item count
+Negative item count
+Positive symptom mean
+129.96 +/- 38.76
+1.44 +/- 0.43
+24.92 +/- 18.41
+65.08 +/- 18.33
+2.60 +/- 0.59
+
+Somatization
+Obsessive-compulsive
+Interpersonal sensitivity
+Depression
+Anxiety
+Hostility
+Phobic anxiety
+Paranoid ideation
+Psychoticism
+1.37 +/- 0.48
+1.62 +/- 0.58
+1.65 +/- 0.51
+1.50 +/- 0.59
+1.39 +/- 0.43
+1.48 +/- 0.56
+1.23 +/- 0.41
+1.43 +/- 0.57
+1.29 +/- 0.42
+
+National college student norms
+
+Norm mean
+Norm SD
+HYPERLINK "file:///F:\\hhz\\hhz\\data\\land_acquisition_farmer_mental_health_norms.files\\sheet001.htm" \l "_msocom_1" Somatization
+1.44
+0.51
+Obsessive-compulsive
+1.92
+0.64
+Interpersonal sensitivity
+1.85
+0.64
+Depression
+1.76
+0.64
+Anxiety
+1.59
+0.57
+Hostility
+1.68
+0.65
+Phobic anxiety
+1.42
+0.51
+Paranoid ideation
+1.78
+0.65
+Psychoticism
+1.58
+0.54
+
+Norm sample size is 23891
+1998 national revised norms

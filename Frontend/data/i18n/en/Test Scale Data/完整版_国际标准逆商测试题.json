@@ -1,0 +1,94 @@
+{
+  "id": "Complete International Standard Adversity Quotient Test Questions",
+  "title": "(Complete) International Standard Adversity Quotient Test Questions",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "If I take the exam paper to a quiet, empty room, my score might be better. (    )"
+    },
+    {
+      "id": 2,
+      "text": "My scores in formal exams or tests are much better than usual. (     )"
+    },
+    {
+      "id": 3,
+      "text": "Although I have memorized the speech well, I always make some mistakes during the presentation. (     )"
+    },
+    {
+      "id": 4,
+      "text": "If necessary, I can work and study all night long. (     )"
+    },
+    {
+      "id": 5,
+      "text": "In summer, I fear the heat more than others, and in winter, I fear the cold more than others. (     )"
+    },
+    {
+      "id": 6,
+      "text": "Even in a chaotic and noisy environment, I can still focus and study and work efficiently. (     )"
+    },
+    {
+      "id": 7,
+      "text": "During the physical examination, the doctor said my heart rate was too fast, but my pulse is actually normal. (     )"
+    },
+    {
+      "id": 8,
+      "text": "I am calmer and more natural than others when speaking at the meeting. (     )"
+    },
+    {
+      "id": 9,
+      "text": "I often try to avoid them when family friends come over. (     )"
+    },
+    {
+      "id": 10,
+      "text": "When going out, I can quickly adapt to local customs. (     )"
+    },
+    {
+      "id": 11,
+      "text": "When facing major competitions, the more lively the scene, the worse my performance. (     )"
+    },
+    {
+      "id": 12,
+      "text": "I can express my views fluently when discussing issues. (     )"
+    },
+    {
+      "id": 13,
+      "text": "There are many things I prefer to do alone rather than collaborate with others. (     )"
+    },
+    {
+      "id": 14,
+      "text": "Considering that everyone needs to coexist, I often cannot firmly hold my position or opinion. (     )"
+    },
+    {
+      "id": 15,
+      "text": "In public or when facing strangers, I often feel my heart racing. (     )"
+    },
+    {
+      "id": 16,
+      "text": "I can notice the details that should be noticed, no matter how urgent the situation is. (     )"
+    },
+    {
+      "id": 17,
+      "text": "When giving a lecture to others, I often feel like I have nothing to say, but afterwards I realize I have many reasons to refute the other party. (     )"
+    },
+    {
+      "id": 18,
+      "text": "My formal exam results are better than usual. (     )"
+    },
+    {
+      "id": 19,
+      "text": "Whenever I arrive in a new place, I often suffer from minor issues like insomnia, irritability, poor appetite, and diarrhea. (     )"
+    },
+    {
+      "id": 20,
+      "text": "I can see more clearly than others when walking at night. (     )"
+    }
+  ],
+  "sourceText": "Full version_International Standard Reverse Intelligence Test Questions.txt",
+  "scoringNotes": [
+    "The International Standard AQ Test AQ (Adversity Quotient) measures our ability to cope with adversity. It clearly depicts a person's resilience to setbacks. According to research by AQ expert Dr. Paul Stoltz, the higher a person's AQ, the more resilient they are in facing adversity, remaining positive and optimistic, accepting challenges, and creatively finding solutions, thus demonstrating perseverance and ultimately achieving excellence (20 questions, 15 minutes test time).",
+    "3. Scoring: For odd-numbered questions (e.g., 1, 3, 5, etc.), the answer options from A to E are scored as A (1 point), B (2 points), C (3 points), D (4 points), E (5 points). For even-numbered questions (e.g., 2, 4, 6, etc.), the answer options from A to E are scored as A (5 points), B (4 points), C (3 points), D (2 points), E (1 point). 4. Answers and Analysis:",
+    "The relationship between the total score of 20 questions and psychological adaptability: 81~100: Strong psychological adaptability 61~80: Moderate psychological adaptability"
+  ],
+  "needsOptions": true
+}

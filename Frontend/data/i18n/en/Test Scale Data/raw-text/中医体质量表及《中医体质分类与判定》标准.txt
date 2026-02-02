@@ -1,0 +1,227 @@
+Standards for TCM Constitution Classification and Identification
+
+On April 9, 2009, the "Standards for TCM Constitution Classification and Identification" were officially released. This standard is the first document in China to guide and standardize the research and application of TCM constitution. It aims to provide a basis for constitution identification and for prevention, health care, and health management related to constitution-associated diseases, so that constitution classification becomes scientific and standardized.
+The work on the "Standards for TCM Constitution Classification and Identification" began in June 2006 and was led by the State Administration of Traditional Chinese Medicine, compiled by the Constitution Branch of the China Association of Chinese Medicine. The standard consists of five parts: scope, terms and definitions, nine basic constitution types and characteristics, identification of constitution types, and appendix (TCM constitution classification and identification form). TCM constitution scholars classify human constitution based on body structure, physiological function, psychological characteristics, and response state, and formulated the TCM Constitution Scale and the "Standards for TCM Constitution Classification and Identification." The standard integrates methods from TCM constitution science, genetics, epidemiology, psychometrics, and mathematical statistics, and was established through repeated discussions and demonstrations by TCM constitution experts, clinical experts, and epidemiologists. A nationwide epidemiological survey of 21,948 cases showed good adaptability and feasibility.
+The standard classifies constitutions into nine types: Balanced (Pinghe), Qi-deficiency, Yang-deficiency, Yin-deficiency, Phlegm-dampness, Damp-heat, Blood-stasis, Qi-stagnation, and Special (allergic/atypical). It is a standardized tool for constitution identification established through multidisciplinary methods such as epidemiology, immunology, molecular biology, genetics, and mathematical statistics, and has been further improved in the National 973 Program project "Basic Research on TCM Constitution Theory Based on Individualized Treatment." The survey of 21,948 cases shows the standard is guiding, universal, and referential, suitable for TCM clinicians, researchers, and related managers, and can serve as an important reference for clinical practice, judgment standards, and quality evaluation. It has been piloted in multiple "preventive treatment" centers and TCM research units as well as in 26 provinces, municipalities, and autonomous regions (including Hong Kong SAR and Taiwan).
+
+TCM Constitution Scale and the "Standards for TCM Constitution Classification and Identification"
+The standard classifies constitutions into nine types: Balanced, Qi-deficiency, Yang-deficiency, Yin-deficiency, Phlegm-dampness, Damp-heat, Blood-stasis, Qi-stagnation, and Special.
+
+I. TCM Constitution Classification and Identification
+(1) Balanced constitution (Type A)
+Overall characteristics: Yin-yang and qi-blood are harmonious; main features include moderate build, ruddy complexion, and abundant energy.
+Body characteristics: Well-proportioned and sturdy.
+Common manifestations: Moist and lustrous complexion and skin, thick and shiny hair, bright eyes, normal nasal color, clear sense of smell, ruddy lips, not easily fatigued, abundant energy, tolerant of cold and heat, good sleep, good appetite, normal urination and bowel movements, light red tongue with thin white coating, and a gentle but forceful pulse.
+Psychological traits: Easygoing and cheerful.
+Disease tendency: Fewer illnesses in general.
+Adaptability to external environment: Strong adaptability to natural and social environments.
+
+(2) Qi-deficiency constitution (Type B)
+Overall characteristics: Insufficient primordial qi; main features include fatigue, shortness of breath, and spontaneous sweating.
+Body characteristics: Soft and weak muscles.
+Common manifestations: Low voice, shortness of breath and reluctance to speak, easy fatigue, poor spirit, easy sweating, pale red tongue with teeth marks on edges, weak pulse.
+Psychological traits: Introverted, not fond of adventure.
+Disease tendency: Prone to colds and organ prolapse; slow recovery after illness.
+Adaptability to external environment: Intolerant of wind, cold, heat, and dampness.
+
+(3) Yang-deficiency constitution (Type C)
+Overall characteristics: Insufficient yang qi; main features include fear of cold and cold limbs.
+Body characteristics: Soft and weak muscles.
+Common manifestations: Fear of cold, cold hands and feet, preference for warm food and drinks, poor spirit, pale and swollen tongue, deep and slow pulse.
+Psychological traits: Quiet and introverted.
+Disease tendency: Prone to phlegm retention, edema, diarrhea; external pathogens tend to transform into cold.
+Adaptability to external environment: Tolerates summer but not winter; prone to wind, cold, and dampness.
+
+(4) Yin-deficiency constitution (Type D)
+Overall characteristics: Deficiency of yin fluids; main features include dry mouth and throat, and heat in palms and soles.
+Body characteristics: Lean build.
+Common manifestations: Heat in palms and soles, dry mouth and throat, slightly dry nose, preference for cold drinks, dry stool, red tongue with little fluid, thin and rapid pulse.
+Psychological traits: Impatient, outgoing, lively.
+Disease tendency: Prone to consumptive disease, seminal emission, insomnia; external pathogens tend to transform into heat.
+Adaptability to external environment: Tolerates winter but not summer; intolerant of summer-heat, heat, and dryness.
+
+(5) Phlegm-dampness constitution (Type E)
+Overall characteristics: Accumulation of phlegm-dampness; main features include obesity, full abdomen, sticky mouth and greasy tongue coating.
+Body characteristics: Overweight, soft and full abdomen.
+Common manifestations: Oily facial skin, profuse and sticky sweat, chest oppression, much phlegm, sticky or sweet taste in mouth, preference for greasy/sweet/sticky foods, greasy tongue coating, slippery pulse.
+Psychological traits: Gentle and steady, good at endurance.
+Disease tendency: Prone to diabetes, stroke, and chest obstruction.
+Adaptability to external environment: Poor adaptation to rainy seasons and damp environments.
+
+(6) Damp-heat constitution (Type F)
+Overall characteristics: Internal damp-heat; main features include oily/dirty facial skin, bitter taste in mouth, and yellow greasy coating.
+Body characteristics: Medium or lean build.
+Common manifestations: Oily/greasy face, prone to acne, bitter mouth and dry mouth, heavy body and fatigue, sticky or hard stool, short and dark urine, scrotal dampness in males, increased vaginal discharge in females, red tongue with yellow greasy coating, slippery and rapid pulse.
+Psychological traits: Easily irritable.
+Disease tendency: Prone to boils, jaundice, and stranguria.
+Adaptability to external environment: Poor adaptation to hot and humid climate in late summer and early autumn, or to humid/high-temperature environments.
+
+(7) Blood-stasis constitution (Type G)
+Overall characteristics: Poor blood circulation; main features include dull complexion and dark purple tongue.
+Body characteristics: Either overweight or thin.
+Common manifestations: Dull complexion, pigmentation, easy bruising, dark lips, dark tongue or petechiae, dark or enlarged sublingual veins, choppy pulse.
+Psychological traits: Irritable, forgetful.
+Disease tendency: Prone to masses, pain syndromes, and bleeding disorders.
+Adaptability to external environment: Intolerant of cold.
+
+(8) Qi-stagnation constitution (Type H)
+Overall characteristics: Stagnated qi; main features include depressed mood, worry, and vulnerability.
+Body characteristics: Mostly thin.
+Common manifestations: Depressed mood, emotional fragility, sadness, light red tongue with thin white coating, wiry pulse.
+Psychological traits: Introverted and unstable, sensitive and anxious.
+Disease tendency: Prone to visceral agitation, globus hystericus, lily disease, and depressive disorders.
+Adaptability to external environment: Poor adaptation to mental stress; not suited to rainy days.
+
+(9) Special constitution (Type I)
+Overall characteristics: Congenital abnormalities; main features include physiological defects and allergic reactions.
+Body characteristics: Allergic types usually have no special features; those with congenital endowment abnormalities may have deformities or physiological defects.
+Common manifestations: Allergic types often have asthma, hives, itchy throat, nasal congestion, sneezing; hereditary diseases show vertical inheritance, congenital and familial characteristics; fetal-origin diseases show maternal influence on fetal growth and related diseases.
+Psychological traits: Vary with constitution.
+Disease tendency: Allergic types are prone to asthma, urticaria, hay fever, and drug allergies; hereditary diseases such as hemophilia and congenital intellectual disability; fetal-origin diseases such as five delays (sitting, walking, hair, teeth, speech), five flaccidities (head, neck, limbs, muscles, mouth), cranial non-closure, fetal fright, etc.
+Adaptability to external environment: Poor adaptability; for example, allergic types are poorly adapted to seasons prone to allergens and are prone to recurrence.
+
+II. Identification of TCM Constitution Types
+(1) Method
+Answer all questions in the "TCM Constitution Classification and Identification Form." Each question is scored on 5 levels. Calculate the raw score and transformed score, and identify the constitution type according to the standard.
+Raw score = sum of item scores.
+Transformed score = [(raw score - number of items) / (number of items x 4)] x 100.
+
+(2) Identification criteria
+Balanced constitution is normal; the other 8 are biased constitutions. See the table below.
+
+Balanced vs. biased constitution criteria
+Constitution type | Condition | Result
+Balanced
+Transformed score >= 60 | Yes
+Other 8 types all < 30 | Transformed score >= 60 | Basically yes
+Other 8 types all < 40 | Not meeting the above conditions | No
+Biased constitution
+Transformed score >= 40 | Yes
+Transformed score 30-39 | Tendency
+Transformed score < 30 | No
+
+(3) Example 1
+A person's transformed scores: Balanced 75, Qi-deficiency 56, Yang-deficiency 27, Yin-deficiency 25, Phlegm-dampness 12, Damp-heat 15, Blood-stasis 20, Qi-stagnation 18, Special 10. According to the criteria, although Balanced >= 60, the other 8 are not all < 40, and Qi-deficiency >= 40. Therefore this person is not Balanced and should be identified as Qi-deficiency.
+
+Example 2
+A person's transformed scores: Balanced 75, Qi-deficiency 16, Yang-deficiency 27, Yin-deficiency 25, Phlegm-dampness 32, Damp-heat 25, Blood-stasis 10, Qi-stagnation 18, Special 10. According to the criteria, Balanced >= 60 and the other 8 are all < 40, so it can be identified as basically Balanced. At the same time, Phlegm-dampness is 30-39, so it can be identified as a Phlegm-dampness tendency. Final result: basically Balanced, with a tendency to Phlegm-dampness.
+
+(4) Questionnaire items
+Yang-deficiency constitution
+Please answer based on your experience and feelings in the past year
+None (not at all) / Rarely (a little) / Sometimes (some) / Often (quite) / Always (very)
+(1) Do your hands and feet feel cold?
+(2) Do you feel cold in the epigastrium, back, or waist and knees?
+(3) Do you feel cold and wear more clothes than others?
+(4) Are you more intolerant of cold than ordinary people (winter cold, summer air conditioning/fans)?
+(5) Do you catch colds more easily than others?
+(6) Do you feel uncomfortable when eating/drinking cold things or are you afraid to eat/drink cold things?
+(7) After getting chilled or eating/drinking cold things, do you have diarrhea easily?
+Result: □ Yes  □ Tendency  □ No
+
+Yin-deficiency constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you feel heat in your palms and soles?
+(2) Do you feel heat in your body or face?
+(3) Is your skin or lips dry?
+(4) Are your lips redder than ordinary people?
+(5) Are you prone to constipation or dry stool?
+(6) Do you have flushed cheeks or a reddish face?
+(7) Do your eyes feel dry?
+(8) Do you sweat easily with a little activity?
+Result: □ Yes  □ Tendency  □ No
+
+Qi-deficiency constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you tire easily?
+(2) Do you get short of breath easily (short breath, cannot catch up)?
+(3) Are you prone to palpitations?
+(4) Do you get dizzy easily or feel dizzy when standing up?
+(5) Do you catch colds more easily than others?
+(6) Do you like being quiet and are reluctant to talk?
+(7) Is your voice weak?
+(8) Do you sweat easily with a little activity?
+Result: □ Yes  □ Tendency  □ No
+
+Phlegm-dampness constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you feel chest tightness or abdominal fullness?
+(2) Do you feel your body is heavy or uncomfortable?
+(3) Is your abdomen full and soft?
+(4) Do you have oily secretion on your forehead?
+(5) Are your upper eyelids more swollen than others (slight puffiness)?
+(6) Do you have a sticky feeling in your mouth?
+(7) Do you usually have a lot of phlegm, especially a feeling of phlegm stuck in the throat?
+(8) Is your tongue coating thick and greasy, or does it feel thick?
+Result: □ Yes  □ Tendency  □ No
+
+Damp-heat constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Is your face or nose oily or shiny?
+(2) Are you prone to acne or boils?
+(3) Do you feel a bitter taste in the mouth or bad breath?
+(4) Is your stool sticky or hard to pass, with a feeling of incomplete evacuation?
+(5) When urinating, do you feel heat in the urethra and dark urine?
+(6) Do you have yellow vaginal discharge? (female only)
+(7) Is your scrotal area damp? (male)
+Result: □ Yes  □ Tendency  □ No
+
+Blood-stasis constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you develop bluish-purple bruises (subcutaneous bleeding) without knowing it?
+(2) Do you have fine red blood vessels on the cheeks?
+(3) Do you have pain somewhere in the body?
+(4) Is your complexion dull or do you easily develop brown spots?
+(5) Are you prone to dark circles under the eyes?
+(6) Are you prone to forgetfulness?
+(7) Are your lips dark in color?
+Result: □ Yes  □ Tendency  □ No
+
+Special constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you sneeze even when you do not have a cold?
+(2) Do you have nasal congestion and runny nose even without a cold?
+(3) Do you have coughing or wheezing caused by seasonal changes, temperature changes, or odors?
+(4) Are you prone to allergies (to drugs, food, smells, pollen, or seasonal/climate changes)?
+(5) Is your skin prone to hives (wheals, rashes)?
+(6) Have you had purpura (purple-red spots or bruises) caused by allergy?
+(7) Does your skin turn red and show scratch marks when you scratch?
+Result: □ Yes  □ Tendency  □ No
+
+Qi-stagnation constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you feel depressed?
+(2) Are you easily nervous, anxious, or uneasy?
+(3) Are you sentimental and emotionally fragile?
+(4) Are you easily frightened or startled?
+(5) Do you have pain in the hypochondrium or breast?
+(6) Do you sigh for no reason?
+(7) Do you feel something stuck in your throat that you cannot spit out or swallow?
+Result: □ Yes  □ Tendency  □ No
+
+Balanced constitution
+Please answer based on your experience and feelings in the past year
+None / Rarely / Sometimes / Often / Always
+(1) Do you have abundant energy?
+(2) Do you tire easily?*
+(3) Is your voice weak?*
+(4) Do you feel depressed?*
+(5) Are you more intolerant of cold than ordinary people (winter cold, summer air conditioning/fans)?*
+(6) Can you adapt to changes in the natural and social environment?
+(7) Are you prone to insomnia?*
+(8) Are you prone to forgetfulness?*
+Result: □ Yes  □ Tendency  □ No
+
+(Note: Items marked with * are reverse-scored: 1->5, 2->4, 3->3, 4->2, 5->1, then use the formula to convert.)
+
+III. How to regulate after identifying constitution?
+Constitution can be adjusted. Constitution is endowed by innate factors and also related to acquired factors. Its stability is formed by similar genetic backgrounds, and age and sex can also make constitution show certain stability. However, this stability is relative. In the process of growth and aging, factors such as environment, mental state, nutrition, exercise, and disease can change constitution. Thus, constitution is relatively stable but also dynamic and changeable. This is the basis for adjustability.
+Drugs and related treatments can correct imbalances of yin-yang, qi-blood, and body fluids, which is the practical basis for adjustability. For example, a phlegm-resolving and dampness-removing formula can reduce fat accumulation, alter lipid metabolism, reduce blood viscosity, improve phlegm-dampness constitution, reverse fatty liver, and prevent liver fibrosis.
+Emphasizing the internal connection between different constitutions and diseases/syndromes, and differences in treatment response, is the practice of individualized diagnosis and treatment and the "treatment according to the person" principle. According to different constitution types or states, one may tonify qi, nourish yin, warm yang, promote dampness, relieve stagnation, or invigorate blood, to adjust yin-yang balance and tendencies. This reflects the principles of "people-oriented" and "treat the root." Early discovery and intervention of biased constitution allows prevention of causes, pre-clinical prevention, and clinical prevention, achieving constitution adjustment to resist pathogens and prevent disease and progression, embodying TCM's "preventive treatment." For example, people with yang-deficiency who fear cold can eat more warming foods such as beef, mutton, chives, and ginger, and less cold foods such as pears, watermelon, and water chestnut, drink less green tea, and can also eat angelica-ginger mutton soup.

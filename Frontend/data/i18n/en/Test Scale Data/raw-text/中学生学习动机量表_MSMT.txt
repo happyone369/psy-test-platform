@@ -1,0 +1,48 @@
+Middle School Students Learning Motivation Scale (MSMT)
+I. Items
+Instructions: This questionnaire is used to understand whether middle school students have behavioral difficulties in learning motivation, learning interest, and setting learning goals. It consists of 20 items. When taking the test, read each item carefully and compare it with your actual situation. If it matches, choose A; if it does not, choose B.
+Options: A: Matches  B: Does not match
+1. If no one urges you, you rarely study on your own initiative.
+2. When you read, it takes a long time to get yourself going.
+3. As soon as you read, you feel tired and bored and just want to sleep.
+4. Besides the homework assigned by teachers, you do not want to read more.
+5. If there is something you do not understand, you do not want to figure it out at all.
+6. You often think you do not need to spend much time and your grades will still surpass others.
+7. You eagerly hope to greatly improve your grades in a short time.
+8. You often feel very upset that your grades have not improved in a short time.
+9. To finish an assignment in time, you would rather go without sleep and stay up all night.
+10. In order to do well in your studies, you give up many activities you are interested in, such as sports, movies, and outings.
+11. You feel studying is meaningless and want to find a job.
+12. You often think the basic knowledge in textbooks is not worth learning; only reading advanced theories and big books is exciting.
+13. You work hard only in subjects you like, and let subjects you dislike drift.
+14. You spend much more time on extracurricular reading than on textbooks.
+15. You distribute your time evenly across subjects.
+16. The learning goals you set for yourself are mostly abandoned because you cannot achieve them.
+17. The learning goals you set for yourself are mostly abandoned because you cannot achieve them.
+18. You are always busy trying to achieve several learning goals at the same time, in a fluster.
+19. To cope with daily study tasks, you already feel powerless.
+20. To achieve a big goal, you no longer set small step-by-step goals for yourself.
+
+II. Introduction and scoring
+The Middle School Students Learning Motivation Scale (MSMT) is used to understand whether middle school students have difficulties in learning motivation, learning interest, and the setting of learning goals.
+The questionnaire has 20 items. Each item is evaluated as "matches" or "does not match." It includes four subscales:
+(1) Motivation too weak, used to assess whether learning motivation is too weak;
+(2) Motivation too strong, used to assess whether learning motivation is too strong;
+(3) Learning interest, used to assess whether there are difficulties in learning interest;
+(4) Learning goals, used to assess whether there are difficulties in learning goals.
+Each subscale includes 5 items, with a score range of 0-5.
+
+[Scoring rules and interpretation]
+For each item, choose A = 1 point, choose B = 0 points.
+The 20 items can be divided into 4 groups, measuring difficulties in four aspects of learning desire:
+Items 1-5 measure whether motivation is too weak;
+Items 6-10 measure whether motivation is too strong;
+Items 11-15 measure whether there are difficulties in learning interest;
+Items 16-20 measure whether there are difficulties in learning goals.
+If a respondent's score in any group (5 items per group) is 3 points or above, it can be determined that they have some incorrect understanding or a certain degree of difficulty in the corresponding learning desire.
+
+III. Interpretation and norms (with categories)
+Provide results for the 4 subscales, i.e., whether problems exist. For example:
+Motivation too weak:
+Score: 4 points, your learning motivation is too weak;
+Others are analogous.

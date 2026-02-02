@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { Clock, FileText, Users, PlayCircle } from "lucide-react"
+import { useI18n } from "@/lib/i18n-context"
 
 interface Scale {
   id: string
@@ -20,6 +21,7 @@ interface ScaleInfoProps {
 }
 
 export function ScaleInfo({ scale }: ScaleInfoProps) {
+  const { t } = useI18n()
   const router = useRouter()
   const params = useParams()
   const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
@@ -53,7 +55,7 @@ export function ScaleInfo({ scale }: ScaleInfoProps) {
                 className="btn-hover-effect rounded-xl bg-accent text-accent-foreground hover:bg-accent/90 px-10 py-6 text-lg"
               >
                 <PlayCircle className="mr-2 h-6 w-6" />
-                开始测评
+                {t("开始测评")}
               </Button>
             </div>
           </div>
@@ -66,8 +68,8 @@ export function ScaleInfo({ scale }: ScaleInfoProps) {
                 <FileText className="h-5 w-5 text-primary-foreground" />
               </div>
               <div>
-                <p className="text-sm text-muted-foreground">题目数量</p>
-                <p className="text-lg font-medium text-foreground">{scale.total_items} 题</p>
+                <p className="text-sm text-muted-foreground">{t("题目数量")}</p>
+                <p className="text-lg font-medium text-foreground">{t("{{count}} 题", { count: scale.total_items })}</p>
               </div>
             </div>
 
@@ -76,8 +78,10 @@ export function ScaleInfo({ scale }: ScaleInfoProps) {
                 <Clock className="h-5 w-5 text-primary-foreground" />
               </div>
               <div>
-                <p className="text-sm text-muted-foreground">预计时间</p>
-                <p className="text-lg font-medium text-foreground">{scale.expect_finish_time} 分钟</p>
+                <p className="text-sm text-muted-foreground">{t("预计时间")}</p>
+                <p className="text-lg font-medium text-foreground">
+                  {t("{{count}} 分钟", { count: scale.expect_finish_time })}
+                </p>
               </div>
             </div>
 
@@ -86,8 +90,10 @@ export function ScaleInfo({ scale }: ScaleInfoProps) {
                 <Users className="h-5 w-5 text-primary-foreground" />
               </div>
               <div>
-                <p className="text-sm text-muted-foreground">完成人数</p>
-                <p className="text-lg font-medium text-foreground">{completions.toLocaleString()} 人</p>
+                <p className="text-sm text-muted-foreground">{t("完成人数")}</p>
+                <p className="text-lg font-medium text-foreground">
+                  {t("{{count}} 人", { count: completions.toLocaleString() })}
+                </p>
               </div>
             </div>
           </div>

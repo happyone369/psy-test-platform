@@ -1,0 +1,33 @@
+{
+  "id": "Middle School Student Learning Motivation Scale_MSMT",
+  "title": "Middle School Student Learning Motivation Scale (MSMT)",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "The motivation is too weak, used to check if middle school students' learning motivation is too weak;"
+    },
+    {
+      "id": 2,
+      "text": "The motivation is too strong, used to check whether the learning motivation of middle school students is too strong;"
+    },
+    {
+      "id": 3,
+      "text": "Learning interest, used to check whether there are concerns about learning interest;"
+    },
+    {
+      "id": 4,
+      "text": "Learning objectives, used to assess whether there are concerns about learning objectives. Each subscale includes 5 items, with a score range of 0-5. 【Scoring rules and result interpretation】 Each question scores 1 point for option A and 0 points for option B. The 20 questions can be divided into 4 groups, each measuring the degree of concern in four aspects of students' learning motivation: Questions 1-5 assess whether students' motivation is too weak; Questions 6-10 assess whether students' motivation is too strong; Questions 11-15 assess whether there are concerns about learning interest; Questions 16-20 assess whether there are concerns about learning objectives. If a participant scores above 3 in any group (5 questions each), it can be determined that they have some incorrect understanding or a certain degree of concern regarding the corresponding aspect of learning motivation."
+    }
+  ],
+  "sourceText": "Middle School Student Motivation Scale_MSMT.txt",
+  "scoringNotes": [
+    "Each subscale includes 5 items, with a score range of 0-5.  【Scoring Rules and Result Interpretation】     If option A is selected for each question, 1 point is awarded; if option B is selected, 0 points are awarded.     The aforementioned 20 questions can be divided into 4 groups, each measuring the degree of students' concerns in four aspects of learning motivation: Questions 1-5 assess whether students' motivation is too weak;",
+    " 【Scoring Rules and Result Interpretation】     If option A is selected for each question, 1 point is awarded; if option B is selected, 0 points are awarded.     The aforementioned 20 questions can be divided into 4 groups, each measuring the degree of students' concerns in four aspects of learning motivation: Questions 1-5 assess whether students' motivation is too weak; Questions 6-10 assess whether students' motivation is too strong;",
+    "If the score of the subjects in a group (5 questions per group) is above 3, it can be determined that they have some incorrect understanding of the corresponding learning motivation or are experiencing a certain degree of confusion. 3. Explanation and Norms (with divisions) Provide the results of the 4 subscales, i.e., whether there are issues, for example:",
+    "3. Explanation and Norms (with divisions) Provide the results of the 4 subscales, i.e., whether there are issues, for example: Learning motivation is too weak:",
+    "Provide the results of the 4 subscales separately, indicating whether there are issues, for example: Learning motivation is too weak: Score: 4, your learning motivation is too weak;",
+    "Score: 4, your learning motivation is too weak; others follow this pattern."
+  ],
+  "needsOptions": true
+}

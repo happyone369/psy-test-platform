@@ -1,0 +1,1217 @@
+{
+  "id": "epq_child",
+  "title": "Children's Personality Questionnaire (EPQ)",
+  "description": "Question 74 is a true/false question, scored according to the scoring rules for each dimension and converted to T-scores.",
+  "scaleType": "yesno",
+  "items": [
+    {
+      "id": 1,
+      "text": "Do you like having many lively things around you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Are you an easily angered person?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Are you willing to hurt those you like?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Do you get bored easily?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Do you like to make some over-the-top jokes that can really hurt others sometimes?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Do you always immediately do what others tell you to?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Would you rather be alone than with other kids?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Are there thoughts that keep you from sleeping?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Have you ever violated school rules (such as fidgeting in class)?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Do you like to scare other kids?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Are you very lively?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Are there many things that trouble you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Have you ever taken someone else's things (even a needle and thread, a pencil, or a piece of eraser)?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Do you have many friends?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Have you ever felt really miserable for no reason?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Do you sometimes enjoy teasing animals?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Have you ever pretended not to hear when someone called you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Do you like to venture into 'haunted' caves?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Do you often feel that life is monotonous?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Are you more prone to arguing and fighting than most kids?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Do you always finish your homework before playing?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Do you like doing those fast-paced, intense tasks?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Are you worried that something terrible might happen?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "When you hear other kids cursing, do you stop them?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Can you make a party go well?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Do you get easily upset when someone points out mistakes in you or your work?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "If you are rude to others, do you always want to say 'sorry'?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Is there someone who thinks you have wronged them and wants to take revenge on you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Do you often feel tired for no reason?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Do you like to tease other kids?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Do you always stay quiet when adults are talking?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Are you always proactive when meeting new friends?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Are you angry about something?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "You seem to get into fights often, right?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Do you like to tell jokes or funny stories to your friends?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Do you usually pick up the paper and trash others throw on the classroom floor?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Do you have many different hobbies and interests?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Do you like to tease others?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Do you always wash your hands before meals?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "At the party, would you rather sit and watch than play?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Do you often feel very frustrated?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "When you see a group of people teasing or bullying a child, do you sometimes find it amusing?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Are you always quiet in class (even when the teacher is not in the classroom)?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Do you sometimes find it hard to sit quietly in your chair for a while?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Do you like to hang out with other kids?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Are your parents too strict with you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "Do you like skydiving?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "If you think you've done something silly, have you been worried for a long time?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "At a pleasant gathering, can you usually have a great time?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "Do you sometimes feel that life is meaningless?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "Do you feel sad when animals fall into traps?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "Have you ever been rude to your parents?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "Do you often get distracted when you're doing something?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "Do you prefer diving or jumping in the sea or a pond?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "Are you unable to sleep at night because you're worried about something?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "Have you ever scribbled or doodled in school or in someone else's book?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "Do others think you are very lively?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "Do you often feel lonely?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "Are you always particularly careful with other people's things?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "Do you always share your candy with everyone?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "text": "Do you like going out often?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "text": "Have you ever deceived someone while playing games?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "text": "Do you feel that it's hard to have fun at a pleasant party?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "text": "Do you sometimes feel particularly happy, while at other times you feel sad for no reason?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "text": "Do you throw waste paper on the ground when there are no bins nearby?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "text": "Do you consider yourself a carefree person?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "text": "Do you like riding motorcycles that go very fast?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "text": "Are there bad people who want to harm you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "text": "Have you ever damaged or lost someone else's belongings?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "text": "Do you feel that most things don't matter to you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "text": "Are there a few people who often avoid you?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "text": "Have you ever been late for school?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "text": "Have others told you many lies?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "text": "Are you willing to admit if you make a mistake?",
+      "options": [
+        {
+          "label": "Yes",
+          "score": 1
+        },
+        {
+          "label": "No",
+          "score": 0
+        }
+      ]
+    }
+  ],
+  "scoring": {
+    "method": "keyed",
+    "dimensions": {
+      "E": {
+        "label": "Extroverted-Introverted",
+        "yesItems": [
+          1,
+          11,
+          14,
+          18,
+          22,
+          25,
+          32,
+          35,
+          37,
+          45,
+          47,
+          49,
+          54,
+          57,
+          61,
+          66,
+          67
+        ],
+        "noItems": [
+          7,
+          40,
+          63
+        ]
+      },
+      "N": {
+        "label": "Neuroticism (Emotional Stability)",
+        "yesItems": [
+          2,
+          4,
+          8,
+          12,
+          15,
+          19,
+          23,
+          26,
+          29,
+          33,
+          41,
+          44,
+          48,
+          50,
+          53,
+          55,
+          58,
+          64
+        ],
+        "noItems": []
+      },
+      "P": {
+        "label": "Psychoticism",
+        "yesItems": [
+          3,
+          5,
+          10,
+          16,
+          20,
+          28,
+          30,
+          34,
+          38,
+          42,
+          46,
+          68,
+          70,
+          71,
+          73
+        ],
+        "noItems": [
+          51,
+          59
+        ]
+      },
+      "L": {
+        "label": "Disguise (Lying Scale)",
+        "yesItems": [
+          6,
+          21,
+          24,
+          27,
+          31,
+          36,
+          39,
+          43,
+          60,
+          74
+        ],
+        "noItems": [
+          9,
+          13,
+          17,
+          52,
+          56,
+          62,
+          65,
+          69,
+          72
+        ]
+      }
+    },
+    "norms": {
+      "male": {
+        "P": {
+          "mean": 4.02,
+          "sd": 2.75
+        },
+        "E": {
+          "mean": 13.49,
+          "sd": 3.02
+        },
+        "N": {
+          "mean": 5.98,
+          "sd": 3.51
+        },
+        "L": {
+          "mean": 12.48,
+          "sd": 3.35
+        }
+      },
+      "female": {
+        "P": {
+          "mean": 3.08,
+          "sd": 2.27
+        },
+        "E": {
+          "mean": 12.48,
+          "sd": 3.45
+        },
+        "N": {
+          "mean": 6.08,
+          "sd": 3.8
+        },
+        "L": {
+          "mean": 13.52,
+          "sd": 3.32
+        }
+      }
+    },
+    "tScoreFormula": "T=50+10*(raw-mean)/sd",
+    "tScoreFlags": [
+      {
+        "rule": "T<30 or T>70",
+        "label": "Typical tendency"
+      },
+      {
+        "rule": "T<40 or T>60",
+        "label": "Has a tendency"
+      }
+    ]
+  },
+  "reports": {
+    "E": {
+      "high": "Extroverted personality, may crave excitement and adventure; emotions are easily expressed and impulsive; enjoys lively socializing, cheerful and lively.",
+      "low": "Introverted personality, prefers quiet, solitary, introspective; generally silent and indifferent to others; dislikes excitement, adventure, and impulsiveness, with more stable emotions."
+    },
+    "N": {
+      "high": "May often feel anxious, tense, worried, with significant mood swings, and have strong emotional reactions to stimuli.",
+      "low": "Emotional reactions are slower and milder, easily returning to calm, showing steadiness, gentleness, and good self-control."
+    },
+    "P": {
+      "high": "Possibly lonely, lacking empathy, hostile towards others, stubborn, aggressive, and reckless.",
+      "low": "Able to get along with others, adaptable, gentle in attitude, not rough, and understanding."
+    },
+    "L": {
+      "high": "May have tendencies of concealment or self-defense, or be more mature and sophisticated.",
+      "low": "Less concealment, answers are more direct."
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "id": "Youth Mental Health Scale",
+  "title": "Youth Mental Health Scale",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "I am often distracted by some meaningless things, making it hard to study and work."
+    },
+    {
+      "id": 2,
+      "text": "I pay too much attention to the details of the problems, affecting my study and work efficiency."
+    },
+    {
+      "id": 3,
+      "text": "I can focus on doing everything with dedication."
+    },
+    {
+      "id": 4,
+      "text": "I can concentrate on doing what must be done."
+    },
+    {
+      "id": 5,
+      "text": "I can focus on doing what I love to do."
+    },
+    {
+      "id": 6,
+      "text": "I can't concentrate when studying and working."
+    },
+    {
+      "id": 7,
+      "text": "I can't stick to anything for more than a few minutes."
+    },
+    {
+      "id": 8,
+      "text": "Unpleasant experiences from the past involuntarily invade my mind and can't be dismissed."
+    },
+    {
+      "id": 9,
+      "text": "I often think of unpleasant things."
+    },
+    {
+      "id": 10,
+      "text": "My memory is good; I remember things quickly and firmly."
+    },
+    {
+      "id": 11,
+      "text": "My memory is quite good, and I can basically remember things I want to remember."
+    },
+    {
+      "id": 12,
+      "text": "My memory is average, and I occasionally forget some small things."
+    },
+    {
+      "id": 13,
+      "text": "I find it hard to remember things and often forget important matters."
+    },
+    {
+      "id": 14,
+      "text": "My memory is particularly poor, and I constantly look for things."
+    },
+    {
+      "id": 15,
+      "text": "My mind is flooded with a multitude of thoughts that I can't stop."
+    },
+    {
+      "id": 16,
+      "text": "My thinking is particularly fast, with ideas appearing one after another."
+    },
+    {
+      "id": 17,
+      "text": "I think about problems quickly and fluently."
+    },
+    {
+      "id": 18,
+      "text": "Others believe I consider issues comprehensively and my thinking is organized."
+    },
+    {
+      "id": 19,
+      "text": "I feel that I don't think things through or I'm a bit slow in my thinking."
+    },
+    {
+      "id": 20,
+      "text": "I feel that my logical thinking is poor, and others don't understand my ideas."
+    },
+    {
+      "id": 21,
+      "text": "I feel my thoughts are chaotic, sometimes stagnant, and sometimes completely unable to think. Five, the content of thought."
+    },
+    {
+      "id": 22,
+      "text": "I pay special attention to some small evidence and enjoy sophistry."
+    },
+    {
+      "id": 23,
+      "text": "I value evidence highly; if I feel that someone's arguments are insufficient, I will debate with them."
+    },
+    {
+      "id": 24,
+      "text": "Others think my speech is reasonable and my analysis of problems is well-founded."
+    },
+    {
+      "id": 25,
+      "text": "Others think I approach problems very practically and realistically."
+    },
+    {
+      "id": 26,
+      "text": "I have a tendency to fantasize or doubt."
+    },
+    {
+      "id": 27,
+      "text": "Others find my thinking strange and hard to understand."
+    },
+    {
+      "id": 28,
+      "text": "Some special things that happen to me or things I am absolutely sure of, others just don't believe. 6. The autonomy of thought."
+    },
+    {
+      "id": 29,
+      "text": "Feel that I can control or predict others' words and actions."
+    },
+    {
+      "id": 30,
+      "text": "I feel that I can know what others are thinking."
+    },
+    {
+      "id": 31,
+      "text": "I can think about problems freely."
+    },
+    {
+      "id": 32,
+      "text": "I can control my thoughts well."
+    },
+    {
+      "id": 33,
+      "text": "My mind sometimes doesn't listen, thinking about meaningless things."
+    },
+    {
+      "id": 34,
+      "text": "I always think of meaningless questions that I can't escape from."
+    },
+    {
+      "id": 35,
+      "text": "I feel like my thoughts aren't my own; everyone knows what I'm thinking. Seven, language expression."
+    },
+    {
+      "id": 36,
+      "text": "Others think I focus too much on details when I speak, which is cumbersome."
+    },
+    {
+      "id": 37,
+      "text": "Others think I speak too elaborately, and I notice they are somewhat impatient."
+    },
+    {
+      "id": 38,
+      "text": "I can express my thoughts accurately."
+    },
+    {
+      "id": 39,
+      "text": "I can clearly express my thoughts."
+    },
+    {
+      "id": 40,
+      "text": "I can make others understand my meaning."
+    },
+    {
+      "id": 41,
+      "text": "I find that others often don't understand what I'm saying."
+    },
+    {
+      "id": 42,
+      "text": "Others notice that I often talk to myself, and they find it very strange. Eight, language comprehension"
+    },
+    {
+      "id": 43,
+      "text": "The broadcast and TV have said some things deliberately targeting me, and others often discuss me."
+    },
+    {
+      "id": 44,
+      "text": "I am very sensitive to what others say and always feel that they are commenting on me."
+    },
+    {
+      "id": 45,
+      "text": "I can accurately understand what others say."
+    },
+    {
+      "id": 46,
+      "text": "I can understand what others say relatively well."
+    },
+    {
+      "id": 47,
+      "text": "I occasionally misunderstand others' meaning."
+    },
+    {
+      "id": 48,
+      "text": "I find it hard to understand what others say."
+    },
+    {
+      "id": 49,
+      "text": "I feel that everyone's words are so unfamiliar and incomprehensible. Nine, intelligence"
+    },
+    {
+      "id": 50,
+      "text": "I have a particularly keen intuition that can foresee all things in the universe."
+    },
+    {
+      "id": 51,
+      "text": "I think I'm particularly smart; others' words and actions are so foolish and ridiculous."
+    },
+    {
+      "id": 52,
+      "text": "I have strong comprehension skills, can learn and apply knowledge flexibly, and adapt well."
+    },
+    {
+      "id": 53,
+      "text": "I learn new knowledge quickly, but my ability to apply it flexibly is poor; I can adapt to the environment well."
+    },
+    {
+      "id": 54,
+      "text": "Others think I am honest and sincere; I learn new things slowly, but I can adapt to the environment."
+    },
+    {
+      "id": 55,
+      "text": "I accept new things slowly and have some difficulty adapting to the environment."
+    },
+    {
+      "id": 56,
+      "text": "My learning and comprehension skills are poor, making it hard to adapt to the environment. 10. Confidence and self-esteem"
+    },
+    {
+      "id": 57,
+      "text": "I am better than others in every aspect, I can do anything."
+    },
+    {
+      "id": 58,
+      "text": "Others think I overestimate my abilities, appearance, or knowledge."
+    },
+    {
+      "id": 59,
+      "text": "I have full confidence in myself and am full of energy."
+    },
+    {
+      "id": 60,
+      "text": "I can reasonably assess my strengths and weaknesses."
+    },
+    {
+      "id": 61,
+      "text": "I underestimate my strengths and worry about my weaknesses."
+    },
+    {
+      "id": 62,
+      "text": "I lack confidence in myself and care a lot about others' opinions."
+    },
+    {
+      "id": 63,
+      "text": "\"I feel like I'm worthless and not as good as others. 11. Safety and Trust I think everyone is very friendly and I never doubt anyone. I trust others too much and often get deceived. I believe most people and never worry about being tricked. I feel that most people are trustworthy and feel safe and satisfied with reality. I don't easily trust others, but I can maintain a good connection with reality. I feel that others are unreliable and life lacks a sense of security. I don't trust anyone and live in constant fear. 12. Sense of Responsibility I always feel that I'm not doing well enough and blame myself. I'm afraid that I won't do well and others will be dissatisfied. I have a strong sense of responsibility and always want to do better. I am a responsible person and take my work seriously. Others think my sense of responsibility is poor and that I'm a bit self-centered. My parents think I lack a sense of responsibility and like to blame others. Everyone says I live lazily and complain all day. 13. Liveliness Others think I act impulsively and don't consider the consequences. My parents think I'm restless, playful, and make friends indiscriminately. Others see me as lively, cheerful, and sociable. Others think I'm relatively steady, simple, and sociable. My personality is more introverted, deep, and emotional. Others think I'm reclusive, taciturn, and unsociable. Others find my personality strange, solitary, and hard to approach. 14. Kindness Others think I have a bad temper and am cruel. My parents think I'm impatient and lack compassion. I am careless in my work and don't pay much attention to others' feelings. Others think I'm easygoing and understanding. My parents think I'm very gentle and sentimental. My personality is relatively weak, timid, and fearful. I always lower myself in front of others, lacking dignity. 15. Need for Satisfaction I approach everything from a sense of \"should\" and never consider my own needs. I care too much about others' opinions and excessively suppress myself. I pay attention to others' views and rarely consider my own needs. I can appropriately meet my own needs without violating social norms. Others think I have a strong desire for gain and don't care much about others' opinions. I always consider my own gains and losses, often harming others' interests. Others think I disregard reality and blindly pursue personal satisfaction. 16. Anxiety Experience I feel inexplicably anxious all day or extremely fearful of certain situations, severely affecting my life. I often feel tense and anxious or afraid of certain situations, impacting my personal potential. I sometimes feel a bit anxious but can resolve it myself. My life is busy, but I am mostly happy. I live relatively easily and never feel tense. I have no plans for the future and take each day as it comes. My parents think I'm lazy and idle all day. 17. Pleasant Experience I feel particularly happy and have no worries. I feel very happy and indifferent to difficulties. I live a relatively pleasant and happy life. Although there are unsatisfactory things in life, I am generally happy. I sometimes feel sad and melancholic but can resolve it myself. I always feel dissatisfied, regretful, complain, troubled, and unhappy. I cannot experience any joy in life and feel that life is meaningless. 18. Emotional Response My emotions are extremely unstable, easily angered, sad, tearful, and moved. My emotions are unstable and often unpredictable. My emotional responses are strong, with clear likes and dislikes, and I am easily swayed by feelings. My emotions are stable, responses are moderate, and I am good at controlling them. My emotional responses are slow, weak in intensity, and my expressions are indifferent. I cannot experience joy or sadness and have no emotional communication with my loved ones. Others think my emotions are immature, indifferent, or completely lacking emotional response. 19. Behavior I feel that I am too constrained by social norms to dare to do anything. I am indecisive in my actions, forced, and overly worried about others' opinions. I have a lot of energy and am daring, but I consciously adhere to social norms. I am proactive in life, study, and work, have ambition, and comply with social norms. I study and work to live, trying to make my behavior conform to social norms as much as possible. Others think I am a rebel, impulsive in my actions, and unwilling to take social responsibility. I have a strong aversion to social norms and see teachers doing things that violate rules and laws. 20. Activity I am impulsive and adventurous, enjoying engaging in dangerous activities. I can't stay quiet all day, constantly fidgeting or exhibiting some odd, stereotyped movements. I am playful, active, talkative, and can't sit still all day. I plan my actions, have regular activities, and have strong self-control. I don't like to be active and prefer quiet study and work. My activity has noticeably decreased, and I move slowly or sit still. I want to lie in bed all day and don't want to say a word. 21. Interests I want to do everything, but end up accomplishing nothing, affecting my normal life. My interests are short-lived and changeable, affecting my study and work. I have a wide range of interests and a colorful life. I love life, study, and work, and have some hobbies. Besides normal life, study, and work, I have no hobbies. My interests have noticeably declined, and I feel bored with life, study, and work. I have no interest in life and dislike it. 22. Interpersonal Relationships I often make friends indiscriminately, affecting my normal life. I have too many friends, affecting my study and work. I am good at interacting with others and find joy in socializing. I actively engage with others and am willing to help. I interact with others purposefully and can help them. I am afraid of socializing and feel nervous in crowded situations. I refuse to socialize and feel fear in interacting with others. 23. Learning and Work My expectations are too high, and the pressure is immense, making me feel like I'm about to break down. I have high demands on myself and cannot find joy in learning and work. I have a strong interest in learning and work, achieving excellent results or significant performance. I am proactive in work and study, feeling satisfied with my achievements. I study hard and work diligently, but my results are average. I have no interest in learning and work, can complete tasks, but my performance is poor. I detest learning and work, cannot complete tasks, and my results are very poor. 24. Health Concerns I am convinced that I have an incurable disease and spend all day seeing doctors and taking medicine. I suspect I have a serious illness and repeatedly check but still feel uneasy. I am sensitive to physical discomfort, exaggerate my condition, and over-treat. I care about my health and seek timely treatment when ill. I don't pay much attention to my health and don't seek timely treatment when sick. I don't care about my health, smoke excessively, drink alcohol, or use drugs. I intentionally harm my health and have self-harming or suicidal behaviors.\""
+    }
+  ],
+  "sourceText": "Child and Adolescent Mental Health Scale.txt",
+  "scoringNotes": [
+    "2 subscale scores and total score: When calculating subscale scores and total scores, a 5-level scoring system is used. First, the original item scores are converted, meaning that a score of 7 is changed to 1, a score of 6 to 2, and scores of 1, 2, and other scores of 3 to 5 remain unchanged. The meanings of the new five levels are 5 for high health status, 4 for general health status, 2 for sub-health status, and 1 for disease status. Then, the corresponding items are summed to obtain the subscale score and total score. Youth mental health scale norms for 5 health statuses across dimensions.",
+    "Youth mental health scale norms for 5 health statuses across dimensions: High health.",
+    "I want to do everything, but end up achieving nothing, which affects my normal life. My interests are short-lived and changeable, impacting my studies and work. My interests are diverse, making my life colorful."
+  ],
+  "needsOptions": true
+}

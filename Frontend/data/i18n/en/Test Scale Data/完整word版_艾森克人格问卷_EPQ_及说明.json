@@ -1,0 +1,550 @@
+{
+  "id": "Complete Word version of Eysenck Personality Questionnaire (EPQ) and Instructions",
+  "title": "(Complete) Eysenck Personality Questionnaire (EPQ)",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "Do you always stop and think carefully before doing anything?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Does your mood often fluctuate? A. Yes B. No"
+    },
+    {
+      "id": 3,
+      "text": "Have you ever accepted an award knowing it was someone else's achievement? A. Yes B. No 5. Are you talkative?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Is B. No 6. Does debt make you uneasy? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No 7. Have you ever felt 'really uncomfortable' for no reason? A. Yes B. No 8. Have you ever coveted something excessive? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Do you carefully close the doors and windows at night? A. Yes B. No"
+    },
+    {
+      "id": 5,
+      "text": "Are you relatively active?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Do you feel very sad when you see a child or an animal being tortured?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Do you often feel anxious about things you shouldn't have done or things you shouldn't have said? A. Yes B. No 13. Do you like skydiving?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 14. Usually, can you enjoy yourself at a lively party?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Are you easily excited?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Have you ever blamed others for your own mistakes?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 17. Do you like meeting strangers?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No 18. Do you believe that the insurance system is a good way? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No 19. Are you an emotionally sensitive person? A. Yes B. No"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Are all your habits good? A. Yes B. No"
+    },
+    {
+      "id": 11,
+      "text": "Do you often hesitate to stand out in social situations?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 22. Do you take any unusual or dangerous medications? A. Yes B. No 23. Do you often feel a sense of 'boredom'? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Have you ever taken something from others (even a needle or thread)?  A. Yes      B. No"
+    },
+    {
+      "id": 13,
+      "text": "Do you often love to go out?  A. Yes      B. No"
+    },
+    {
+      "id": 14,
+      "text": "Do you take pleasure in hurting those you love? A. Yes B. No"
+    },
+    {
+      "id": 15,
+      "text": "Do you often struggle with feelings of guilt? A. Yes",
+      "options": [
+        {
+          "label": "B",
+          "text": "No 28. Do you sometimes pretend to understand when you don't? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No 29. Would you rather read a book than meet people? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No 30. Do you have enemies you want to harm?"
+        },
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Do you think you are a neurotic person?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Do you often feel the need to apologize when you are rude to someone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 33. Do you have many friends? A. Yes B. No"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Do you enjoy telling jokes that can sometimes hurt people? A. Yes B. No"
+    },
+    {
+      "id": 19,
+      "text": "Are you a person who worries a lot? A. Yes B. No"
+    },
+    {
+      "id": 20,
+      "text": "Did you do whatever you were told to do in your childhood without complaint? A. Yes B. No"
+    },
+    {
+      "id": 21,
+      "text": "Do you consider yourself an optimist? A. Yes B. No 38. Are you particular about manners and cleanliness?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Are you always worried that terrible things will happen?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes B. No 40. Have you ever damaged or lost someone else's belongings?"
+        },
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "When making new friends, do you usually take the initiative? A. Yes B. No"
+    },
+    {
+      "id": 24,
+      "text": "When others confide in you, do you find it easy to understand their suffering?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 43. Do you think you are very tense, like a 'stretched string'? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "When there is no trash can, do you throw paper on the floor? A. Yes",
+      "options": [
+        {
+          "label": "B",
+          "text": "No 45. When you're with others, do you speak very little?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No 46. Do you think the institution of marriage is outdated and should be abolished? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Do you sometimes feel sorry for yourself?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 48. Do you sometimes brag a little?"
+        },
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Are you easily able to liven up a quiet gathering? A. Yes B. No"
+    },
+    {
+      "id": 28,
+      "text": "Do you hate those people who drive very cautiously?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 51. Are you worried about your health?"
+        },
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Have you ever spoken ill of someone?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes B. No 53. Do you like to tell jokes and funny stories to friends?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No 54. Were you rude and disrespectful to your parents when you were a child?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No 55. Do you like being around people? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "If you know you made a mistake at work, would it make you sad? A. Yes B. No"
+    },
+    {
+      "id": 31,
+      "text": "Do you suffer from insomnia? A. Yes B. No"
+    },
+    {
+      "id": 32,
+      "text": "Do you always wash your hands before eating?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No 59. Do you often feel lethargic and fatigued for no reason? A. Yes B. No"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Have you ever cheated while playing games with others?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Do you like to engage in some fast-paced work? A. Yes",
+      "options": [
+        {
+          "label": "B",
+          "text": "No 62. Is your mother a kind woman?"
+        },
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Do you often feel that life is very dull? A. Yes B. No 64. Have you ever used someone to gain benefits for yourself? A. Yes B. No"
+    },
+    {
+      "id": 36,
+      "text": "Do you often participate in many activities beyond what your time allows?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Are there a few people who are always avoiding you? A. Yes B. No"
+    },
+    {
+      "id": 38,
+      "text": "Are you very troubled by your appearance? A. Yes B. No"
+    },
+    {
+      "id": 39,
+      "text": "Do you think people spend too much time on savings and insurance for future security?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes B. No 69. Have you ever wished you were better off dead? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "If you were sure you'd never be found out, would you evade taxes? A. Yes B. No"
+    },
+    {
+      "id": 41,
+      "text": "Can you ensure a meeting goes smoothly? A. Yes B. No"
+    },
+    {
+      "id": 42,
+      "text": "Can you restrain yourself from being rude to others? A. Yes B. No 73. After experiencing an embarrassing situation, do you still feel upset for a long time? A. Yes B. No"
+    },
+    {
+      "id": 43,
+      "text": "Do you suffer from 'nervousness'?",
+      "options": [
+        {
+          "label": "A",
+          "text": "is"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Have you ever intentionally said something to hurt someone else's feelings?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Yes B. No 76. Is your friendship with others easily broken, even if it's not your fault?"
+        },
+        {
+          "label": "A",
+          "text": "A. Yes B. No 77. Do you often feel lonely? A. Yes B. No 78. When people point out your mistakes or find faults in your work, do you easily feel discouraged? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No 79. Have you ever been late for an appointment or work?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No 80. Do you like living a busy life?"
+        },
+        {
+          "label": "A",
+          "text": "Yes B. No 81. Would you like others to be afraid of you? A. Yes"
+        },
+        {
+          "label": "B",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Do you sometimes feel full of energy and other times lazy? A. Yes B. No 83. Do you sometimes put off things you should do today until tomorrow? A. Yes B. No 84. Do others think you are lively? A. Yes B. No"
+    },
+    {
+      "id": 46,
+      "text": "Have others told you many lies? A. Yes B. No"
+    },
+    {
+      "id": 47,
+      "text": "Are you easily angered by certain things? A. Yes B. No"
+    },
+    {
+      "id": 48,
+      "text": "When you make a mistake, are you often willing to admit it? A. Yes B. No"
+    },
+    {
+      "id": 49,
+      "text": "Do you feel sad when an animal falls into a trap and gets caught? A. Yes B. No The Eysenck Personality Questionnaire (EPQ) was developed by Professor Eysenck from the Department of Psychology and the Institute of Psychiatry at the University of London. Professor Eysenck collected a large amount of data on non-cognitive traits and, through factor analysis, identified three orthogonal dimensions that determine personality: Extraversion (E), Neuroticism (N), and Psychoticism (P). The different tendencies and degrees of expression in these three aspects constitute different personality traits. It is particularly noted that the introversion-extraversion dimension was first proposed by Jung based on psychodynamic theory. Eysenck based his research on laboratory and clinical evidence, studying the correlation between the E factor and the intensity of excitation and inhibition in the central nervous system, and the correlation between the N factor and the instability of the autonomic nervous system. Eysenck believed that genetics strongly influences both the E and N factors and is also related to the P dimension. He argued that normal individuals also possess neuroticism and psychoticism, and if the activity of the higher nervous system develops pathologically under adverse influences, neuroticism can develop into neurosis, and psychoticism can develop into psychosis. Therefore, neuroticism and psychoticism are not pathological, although some mental illnesses and criminals develop on the basis of the former. Professor Eysenck believed that personality is a hierarchical structure organically organized from behaviors and behavioral clusters. The lowest level consists of countless specific responses, which are directly observable behaviors. A higher level consists of habitual responses, which are behavioral tendencies that have been fixed through repetition. An even higher level is traits, which are organic combinations of a group of habitual responses, such as anxiety and stubbornness. The highest level is types, which are organic combinations of a group of related traits, characterized by high generalization and having a broad influence on human behavior. Through factor analysis of personality questionnaire data, Eysenck identified three basic dimensions of personality types. Based on the extraversion dimension, personality can be divided into extraverted and introverted types; based on emotional stability, personality can be divided into emotional and stable types; based on psychopathic tendencies, personality can be divided into disordered and integrated types. Compared to other personality questionnaires developed using factor analysis, it involves fewer concepts, is convenient to administer, and has certain reliability and validity. The original EPQ was developed in 1975; it is a self-report scale with both adult and youth forms (this scale is the adult form), each including four scales: E—Extraversion; N—Neuroticism, also known as emotionality; P—Psychoticism, also known as stubbornness or practicality; L—Lie or self-concealment. According to factor analysis calculations by Eysenck and others, the first three scales represent three dimensions of personality structure, which are independent of each other, while L is a validity scale representing feigned personality traits and also reflects social simplicity and childishness. Although L has some correlation with other scales, it itself represents a stable personality function. The results measured by the EPQ can be corroborated by various experimental psychology studies, making it one of the bases for validating personality dimension theory. The Eysenck Personality Questionnaire is currently one of the most widely used questionnaires in fields such as medicine, law, education, and psychological counseling. Scoring method: E scale: Extraversion-Introversion. Questions 1, 5, 9, 13, 16, 22, 29, 32, 35, 40, 43, 46, 49, 53, 56, 61, 72, 76, 85 score 1 point for answering 'Yes' and questions 26, 37 score 1 point for answering 'No'. N scale: Neuroticism (also known as emotionality). Questions 3, 6, 11, 14, 18, 20, 24, 28, 30, 34, 36, 42, 47, 51, 54, 59, 63, 66, 67, 70, 74, 78, 82, 84 score 1 point for answering 'Yes'. P scale: Psychoticism (also known as stubbornness). Questions 19, 23, 27, 38, 41, 44, 57, 58, 65, 69, 73, 77 score 1 point for answering 'Yes' and questions 2, 8, 10, 17, 33, 50, 62, 80 score 1 point for answering 'No'. L scale: Measures the subject's concealment, feigning, or self-concealment, or measures their simplicity and childishness. Questions 12, 31, 48, 68, 79, 81 score 1 point for answering 'Yes' and questions 4, 7, 15, 21, 25, 39, 45, 52, 55, 60, 64, 71, 75, 83 score 1 point for answering 'No'. General result interpretation: (In practice, it should be calculated according to standard deviation). E scale score: A score above 15 indicates an extraverted personality, likely sociable, craving stimulation and adventure, with impulsive emotions. A score below 8 indicates an introverted personality, such as being quiet, introspective, disliking stimulation, and preferring an orderly lifestyle with relatively stable emotions. N scale score: A score above 14 indicates anxiety, worry, frequent melancholy, strong emotional reactions, and even irrational behavior. A score below 9 indicates emotional stability. P scale score: A score above 8 indicates possible loneliness, indifference to others, difficulty adapting to the external environment, unfriendliness, a tendency to provoke trouble, a liking for peculiar activities, and disregard for danger. L scale score: If the L scale score is above 18, it indicates a tendency to conceal, and the test results may be distorted. (Complete Word version) Eysenck Personality Questionnaire (EPQ) and instructions (Complete Word version) Eysenck Personality Questionnaire (EPQ) and instructions (Complete Word version) Eysenck Personality Questionnaire (EPQ) and instructions"
+    }
+  ],
+  "sourceText": "Complete Word version_Eysenck Personality Questionnaire_EPQ_and instructions.txt",
+  "scoringNotes": [
+    "2. This test is the original Eysenck scale norm, using a forced-choice format with human-computer dialogue to prevent missing questions. SHAPE \\* MERGEFORMAT Instructions:",
+    "The results obtained from the EPQ can be corroborated by various experimental psychology studies, making it one of the bases for validating personality dimension theories. The Eysenck Personality Questionnaire is one of the most widely used questionnaires in fields such as medicine, law, education, and psychological counseling. Scoring method: E scale: Extraversion - Introversion. Answering 'yes' to questions 1, 5, 9, 13, 16, 22, 29, 32, 35, 40, 43, 46, 49, 53, 56, 61, 72, 76, 85 and 'no' to questions 26 and 37 earns 1 point each.",
+    "L Scale: Measures the subject's tendency to conceal, pretend, or be self-hidden, or measures their simplicity and naivety level. Each 'yes' answer to questions 12, 31, 48, 68, 79, 81 earns 1 point, and each 'no' answer to questions 4, 7, 15, 21, 25, 39, 45, 52, 55, 60, 64, 71, 75, 83 earns 1 point. General result interpretation: (should actually be calculated based on standard deviation) E Scale score: A score above 15 indicates an extroverted personality, possibly sociable, craving stimulation and adventure, with emotions prone to impulsivity. A score below 8 indicates an introverted personality, such as being quiet, introspective, disliking stimulation, preferring an orderly lifestyle, and having relatively stable emotions. N Scale score: A score above 14 indicates anxiety, worry, frequent sadness, strong emotional reactions, and even irrational behavior. Below 9 indicates emotional stability. P Scale score: A score above 8 indicates possible loneliness, lack of concern for others, difficulty adapting to external environments, being unfriendly, enjoying provocation, engaging in peculiar activities, and disregarding danger.",
+    "E Scale score: A score above 15 indicates an extroverted personality, possibly sociable, craving stimulation and adventure, with emotions prone to impulsivity. A score below 8 indicates an introverted personality, such as being quiet, introspective, disliking stimulation, preferring an orderly lifestyle, and having relatively stable emotions. N Scale score: A score above 14 indicates anxiety, worry, frequent sadness, strong emotional reactions, and even irrational behavior. Below 9 indicates emotional stability. P Scale score: A score above 8 indicates possible loneliness, lack of concern for others, difficulty adapting to external environments, being unfriendly, enjoying provocation, engaging in peculiar activities, and disregarding danger. L Scale score: If the L Scale score is above 18, it indicates the subject has a tendency to conceal, and the test results may be distorted.",
+    "P scale score: A score above 8 indicates possible loneliness, lack of concern for others, difficulty adapting to external environments, being unsociable, unfriendly, enjoying provocation, engaging in peculiar activities, and disregarding danger. L scale score: If the L scale score is above 18, it indicates a tendency to conceal, and the test results may be distorted. (Complete Word version) Eysenck Personality Questionnaire (EPQ) and instructions",
+    "L scale score: If the L scale score is above 18, it indicates a tendency to conceal, and the test results may be distorted. (Complete Word version) Eysenck Personality Questionnaire (EPQ) and instructions (Complete Word version) Eysenck Personality Questionnaire (EPQ) and instructions"
+  ]
+}

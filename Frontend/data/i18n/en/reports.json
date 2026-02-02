@@ -1,0 +1,114 @@
+{
+  "templates": [
+    {
+      "slug": "mental health report",
+      "title": "Comprehensive Mental Health Report",
+      "sections": [
+        {
+          "type": "hero",
+          "title": "Mental Health Assessment Report",
+          "subtitle": "Professional assessment based on the SCL-90 scale",
+          "date": "March 15, 2024"
+        },
+        {
+          "type": "metric-cards",
+          "metrics": [
+            {
+              "label": "Total Score",
+              "value": "145",
+              "status": "normal",
+              "description": "Within normal range"
+            },
+            {
+              "label": "Number of positive items",
+              "value": "23",
+              "status": "warning",
+              "description": "Slightly elevated"
+            },
+            {
+              "label": "Positive symptoms evenly distributed",
+              "value": "2.1",
+              "status": "normal",
+              "description": "Within normal range"
+            }
+          ]
+        },
+        {
+          "type": "radar-chart",
+          "title": "Score distribution across dimensions",
+          "data": [
+            {
+              "dimension": "Somatization",
+              "score": 1.5,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Obsessive symptoms",
+              "score": 2.1,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Interpersonal sensitivity",
+              "score": 1.8,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Depression",
+              "score": 1.6,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Anxiety",
+              "score": 2.3,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Hostile",
+              "score": 1.2,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Terror",
+              "score": 1.1,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Paranoid",
+              "score": 1.4,
+              "fullMark": 5
+            },
+            {
+              "dimension": "Psychotic",
+              "score": 1.3,
+              "fullMark": 5
+            }
+          ]
+        },
+        {
+          "type": "tabs",
+          "title": "Detailed Analysis",
+          "tabs": [
+            {
+              "label": "Symptom Analysis",
+              "content": "Based on your assessment results, your scores in the anxiety and obsessive symptoms dimensions are slightly above average. This may indicate that you are facing some stress recently, and it is recommended to pay attention to your emotional changes and engage in appropriate relaxation training."
+            },
+            {
+              "label": "Suggested Measures",
+              "content": "1. Maintain a regular schedule\n2. Engage in moderate physical exercise\n3. Learn relaxation techniques such as deep breathing and meditation\n4. Keep good social connections with friends and family\n5. If symptoms persist, it is advisable to seek professional help"
+            },
+            {
+              "label": "Notes",
+              "content": "This report is for reference only and cannot be used as a basis for clinical diagnosis. If you have persistent psychological distress, please consult a professional psychologist or psychiatrist in a timely manner."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "variant": "info",
+          "title": "Warm reminder",
+          "content": "Mental health is an important component of overall health. Regular psychological assessments help identify issues early and take action."
+        }
+      ]
+    }
+  ]
+}

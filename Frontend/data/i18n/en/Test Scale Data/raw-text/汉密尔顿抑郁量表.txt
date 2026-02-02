@@ -1,0 +1,198 @@
+Hamilton Depression Rating Scale (HAMD)
+Name: Gender: Age: Occupation: Education: Inpatient No.: Outpatient No.:
+
+Items
+Scoring criteria
+1
+Depressed mood
+0. Not present
+1. Only reported when asked
+2. Spontaneously reported during interview
+3. Evident from facial expression, posture, voice, or tearfulness without words
+4. Spontaneous speech and nonverbal expression (facial expression, movements) are almost entirely this mood
+2
+Guilt
+0. Not present
+1. Self-blame; feels they have burdened others
+2. Feels they have committed sins or repeatedly thinks about past faults and errors
+3. Feels illness is punishment for mistakes, or has delusional guilt
+4. Delusional guilt with accusatory or threatening fantasies
+3
+Suicide
+0. Not present
+1. Feels life is meaningless
+2. Wishes to be dead or often thinks about death
+3. Negative ideas (suicidal thoughts)
+4. Severe suicidal behavior
+4
+Difficulty falling asleep (initial insomnia)
+0. No difficulty falling asleep
+1. Complains of difficulty falling asleep, still not asleep after 30 minutes in bed (consider usual sleep time)
+2. Complains of difficulty falling asleep every night
+5
+Sleep not deep (middle insomnia)
+0. Not present
+1. Light sleep with many bad dreams
+2. Wakes up during the night (before midnight) (excluding getting up to use the toilet)
+6
+Early waking (late insomnia)
+0. Not present
+1. Early waking, 1 hour earlier than usual, but can fall asleep again
+2. Cannot fall asleep again after early waking
+7
+Work and
+interest
+0. Not present
+1. Only reported when asked
+2. Spontaneously and directly or indirectly expresses loss of interest in activity, work, or study, e.g., feels listless, indecisive, cannot persist, or must force self to work or labor
+3. Ward work or recreation less than 3 hours
+4. Stops work due to illness; inpatient does not participate in any activity or cannot complete ward daily affairs without help
+8
+Retardation
+Refers to slow thinking and speech, difficulty concentrating, reduced initiative
+0. Thinking and speech normal
+1. Mild retardation found in mental status exam
+2. Obvious retardation found in mental status exam
+3. Mental status exam difficult to conduct
+4. Completely unable to answer questions (stupor)
+9
+Agitation
+0. No abnormality
+1. Some restlessness during exam
+2. Obvious restlessness or frequent fidgeting
+3. Cannot sit still; stood up during exam
+4. Hand-wringing, biting fingers, hair, or lips
+10
+Psychic anxiety
+0. No abnormality
+1. Reported when asked
+2. Spontaneously expressed
+3. Marked worry shown in expression and speech
+4. Marked panic
+11
+Somatic
+anxiety
+Refers to physiological symptoms of anxiety, including dry mouth, abdominal distension, diarrhea, belching, abdominal cramps, palpitations, headache, hyperventilation and sighing, and urinary frequency and sweating.
+0. Not present
+1. Mild
+2. Moderate, with definite symptoms above
+3. Severe, symptoms are severe, affect life or need treatment
+4. Severe impact on life and activities
+12
+Gastrointestinal
+symptoms
+0. Not present
+1. Appetite decreased, but eats without encouragement
+2. Needs urging or requests to eat and requires laxatives or digestive aids
+13
+General symptoms
+0. Not present
+1. Heaviness in limbs, back, or neck; back pain, headache, muscle pain, general fatigue or tiredness
+2. Symptoms obvious
+14
+Sex symptoms
+Refers to decreased libido, menstrual irregularity, etc.
+0. No abnormality
+1. Mild
+2. Severe
+Cannot be determined, or item not applicable to the examinee (not included in total score)
+15
+Hypochondriasis
+0. Not present
+1. Excessive concern about the body
+2. Repeatedly thinks about health problems
+3. Hypochondriacal delusions, often seeks medical care due to hypochondriasis
+4. Hypochondriacal delusions with hallucinations
+16
+Weight loss
+Rate by A or B
+A. Based on history
+0. No loss
+1. Patient reports possible weight loss
+2. Definite weight loss
+B. Based on weight records
+0. Weight loss within 0.5 kg in a week
+1. Weight loss over 0.5 kg in a week
+2. Weight loss over 1 kg in a week
+17
+Insight
+0. Knows they are ill, with depressed mood
+1. Knows they are ill, but attributes it to poor diet, environment, overwork, viral infection, or need for rest
+2. Completely denies illness
+18
+Diurnal variation
+(If symptoms worsen in the morning or evening, specify which, then rate degree)
+0. No difference between morning and evening
+1. Mild worsening in morning or evening
+2. Severe worsening in morning or evening
+
+19
+Depersonalization or derealization
+Refers to feelings of unreality or nihilistic delusions.
+0. None
+1. Only reported when asked
+2. Spontaneously reported
+3. Nihilistic delusions
+4. Nihilistic delusions with hallucinations
+
+20
+Paranoid symptoms
+0. None
+1. Suspiciousness
+2. Ideas of reference
+3. Delusions of reference or persecution
+4. Delusions of reference or persecution with hallucinations
+21
+Obsessive-compulsive symptoms
+Refers to obsessions and compulsions.
+0. None
+1. Only reported when asked
+2. Spontaneously reported
+
+22
+Decreased capacity
+0. None
+1. Only elicited when asked
+2. Patient spontaneously reports decreased capacity
+3. Needs encouragement, guidance, and reassurance to complete ward daily affairs or personal hygiene
+4. Dressing, washing, eating, making the bed, or personal hygiene all require assistance
+
+23
+Hopelessness
+0. None
+1. Sometimes doubts "whether the situation will improve", but accepts after explanation
+2. Persistent feeling of "no hope", but accepts after explanation
+3. Feels depressed, pessimistic, and hopeless about the future; cannot be dispelled after explanation
+4. Repeatedly and spontaneously says "my illness will never get better" or similar
+24
+Inferiority
+
+0. None
+1. Reports inferiority only when asked
+2. Spontaneously reports inferiority
+3. Patient spontaneously reports: worthless or inferior to others
+4. Inferiority reaches delusional level, e.g., "I am useless" or similar
+
+
+Total score
+
+
+Total score analysis
+Total score: the lighter the condition, the lower the total; the more severe the condition, the higher the total.
+Total score < 8: normal
+8-20: possible depression
+21-35: depression can be diagnosed
+> 35: severe depression
+
+Notes
+1. Applicable to adult patients with depressive symptoms.
+2. Two trained raters should conduct a joint HAMD examination.
+3. Generally use interview and observation. After the exam, two raters score independently.
+4. Time range for rating: at enrollment, rate current status or the week before enrollment; after treatment 2-6 weeks, rate again the enrolled patient in the same way to compare symptoms before and after treatment.
+5. For HAMD, items 8, 9, and 11 are rated by observation; the remaining items are rated by the patient's verbal report. Item 1 should use both. In addition, items 7 and 22 should collect information from family or ward staff; item 16 is best based on weight records, but can also use patient report and family or ward staff data.
+6. Some versions have only 21 items, omitting items 22-24; some versions score item 7 on a 0-2 scale, but this version uses 0-4. Some versions have only 17 items, omitting items 18-24.
+Results analysis
+The lighter the condition, the lower the total; the more severe the condition, the higher the total.
+2. Factor scores: HAMD can be summarized into 7 factor structures: (1) Anxiety/somatization: psychic anxiety, somatic anxiety, gastrointestinal symptoms, hypochondriasis, and insight (5 items). (2) Weight: weight loss (1 item). (3) Cognitive impairment: guilt, suicide, agitation, depersonalization and derealization, paranoid symptoms, and obsessive-compulsive symptoms (6 items). (4) Diurnal variation: only the diurnal variation item. (5) Retardation: depressed mood, work and interest, retardation, and sex symptoms (4 items). (6) Sleep disorders: difficulty falling asleep, sleep not deep, and early waking (3 items). (7) Hopelessness: decreased capacity, hopelessness, and inferiority (3 items). This more simply and clearly reflects the patient's actual characteristics.
+
+3. According to Davis JM cutoffs, total score over 35 indicates possible severe depression; over 20 indicates possible mild or moderate depression; under 8 indicates no depressive symptoms. Typical cutoffs for HAMD-17 are 24, 17, and 7.

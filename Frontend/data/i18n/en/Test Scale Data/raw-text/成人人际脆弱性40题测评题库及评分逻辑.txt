@@ -1,0 +1,95 @@
+Adult Interpersonal Vulnerability 40-Item Question Bank and Scoring Logic
+Section 1. Basic Framework
+Scale name: Adult Interpersonal Vulnerability Comprehensive Scale (40-item version)
+Core dimensions: Based on the formation mechanisms and manifestations of interpersonal vulnerability, the scale has 5 dimensions, covering three levels: "family-of-origin roots," "internal cognition," and "external behavior." Item distribution:
+| Dimension | Items | Focus |
+|---------------------------|-------|-------------------------------------------|
+| Family-of-origin imprint | 10 | Root influence of family-of-origin on interpersonal patterns |
+| Self-worth | 8 | Impact of self-cognition bias on interactions |
+| Boundary building and maintenance | 8 | Clarity of psychological boundaries and conflict coping |
+| Emotion regulation and expression | 7 | Impact of emotion management patterns on relationships |
+| Social support and help-seeking | 7 | Quality of support system and help-seeking initiative |
+Applicable population: Adults aged 18 and above, especially for those with intimacy difficulties, workplace interpersonal sensitivity, or social avoidance, and as an assessment tool for counselors.
+Section 2. Full Item Bank (with item numbers and options)
+Option notes
+All items use a 5-point scale:
+A. Never (1)  B. Rarely (2)  C. Sometimes (3)  D. Often (4)  E. Always (5)
+1. Family-of-origin imprint (10 items)
+Growing up, my parents always required me to be "obedient and sensible" and did not allow me to express disagreement.
+When I was young, my emotional needs (such as sadness or grievance) were rarely noticed or responded to by my parents.
+My parents often complained to me about how hard life was, making me feel I needed to take responsibility for the family.
+Growing up, my parents often compared me with others and emphasized that I was "not good enough."
+When conflicts happened at home, I was always treated as the "mediator" and had to soothe my parents first.
+My parents interfered too much in my choices (friends, study, etc.) and rarely respected my ideas.
+As a child, I was criticized as "immature" or "insensible" when I expressed my true thoughts.
+Growing up, my parents' quarrels and cold wars made me fearful of interpersonal conflict.
+My parents once said "no one will truly be good to you," making it hard for me to trust others.
+As a child, my privacy (such as diaries or letters) was often searched by my parents.
+2. Self-worth (8 items)
+I believe my needs are less important than others' needs.
+I am afraid of being rejected by others and worry I "didn't do well enough."
+When I achieve results, I suspect it was "just luck" rather than my ability.
+I feel it is hard for me to gain long-term affection and recognition from others.
+When facing criticism, my first reaction is to accept it fully and deny myself.
+I tend to please others to maintain relationships, even if it means wronging myself.
+I rarely actively fight for my own rights, fearing people will say I am "selfish."
+I feel my existence is "optional" to others.
+3. Boundary building and maintenance (8 items)
+When others make unreasonable requests, I find it hard to refuse directly.
+When colleagues/friends occupy my time or resources, I often choose to endure.
+I worry about offending people, so I cater to their ideas and preferences.
+When others pry too much into my privacy, I do not know how to politely stop them.
+In intimate relationships, I unconsciously over-give and ignore my own boundaries.
+When facing others' accusations, even if it is not my fault, I apologize first.
+At work, I often take on tasks that are not mine.
+I fear conflict, and when disagreements arise, I immediately compromise.
+4. Emotion regulation and expression (7 items)
+When I am misunderstood, I rarely explain and choose to silently endure.
+When I feel angry or wronged, I suppress emotions to avoid outbursts.
+In interpersonal interactions, I always worry my emotions will "bother others."
+After conflicts, I often stay in self-blame or anxiety for a long time.
+I find it hard to honestly express my true feelings and needs to others.
+Negative evaluations from others make me feel down for a long time.
+In intimate relationships, I often hide dissatisfaction for fear of conflict.
+5. Social support and help-seeking (7 items)
+When I face difficulties, I rarely ask others for help and choose to tough it out alone.
+I am not sure if I have someone I can completely trust.
+I fear showing weakness, worrying others will look down on me.
+Among my relatives and friends, few can understand my inner troubles.
+Even if treated unfairly, I will not confide in others.
+I feel that "troubling others" is something to feel guilty about.
+When facing interpersonal hurt, I do not know how to seek support from others.
+Section 3. Scoring Logic
+(1) Basic scoring rules
+Option scoring: strictly follow the 5-point scale (Never=1, Rarely=2, Sometimes=3, Often=4, Always=5). There are no reverse-scored items.
+Dimension score: sum the item scores within each dimension. Score ranges:
+| Dimension | Items | Raw score range | Max |
+|---------------------------|-------|----------------|-----|
+| Family-of-origin imprint | 10 | 10-50 | 50 |
+| Self-worth | 8 | 8-40 | 40 |
+| Boundary building and maintenance | 8 | 8-40 | 40 |
+| Emotion regulation and expression | 7 | 7-35 | 35 |
+| Social support and help-seeking | 7 | 7-35 | 35 |
+Overall total: sum of the 5 dimension raw scores. Range 40-200.
+Relative score: to show vulnerability levels more intuitively:
+Dimension relative score = (dimension raw score / dimension max) x 100%
+Overall relative score = (overall raw score / 200) x 100%
+(2) Weighting notes
+Equal weights are used within each dimension. Reasons:
+Items are representative scenarios of each dimension's core features and have equivalent discrimination after logical validation.
+Equal weighting avoids subjective bias, ensuring objectivity and stability, and is consistent with the weighting logic of the family-of-origin test.
+(3) Vulnerability level standards
+Using dimension and overall relative scores, classify three levels: low, medium, high.
+Dimension vulnerability levels
+Low (20%-40%): interpersonal ability is good in this dimension, no obvious shortfalls.
+Medium (41%-70%): some shortcomings in this dimension, causing mild interpersonal difficulties.
+High (71%-100%): significant deficit in this dimension, a core shortfall causing interpersonal problems.
+Overall vulnerability levels
+Low (40-80 points, 20%-40%): good interpersonal adaptation, only minor issues; can be improved through self-adjustment.
+Medium (81-140 points, 41%-70%): clear interpersonal vulnerability, shortfalls in boundaries, emotions, or support system, affecting relationship quality; needs active improvement.
+High (141-200 points, 71%-100%): severe interpersonal vulnerability, significant issues across multiple dimensions, prone to interpersonal harm or social avoidance; needs professional support.
+Section 4. Application Notes
+Core pain point identification: sort dimension relative scores to identify 2-3 high-vulnerability dimensions (e.g., high "Self-worth + Boundary building") to clarify root causes.
+Linking with family-of-origin test: if the family-of-origin test shows high "emotional neglect" and this scale shows high "social support and help-seeking," it suggests a causal chain: emotional neglect -> lack of help-seeking awareness -> weak social support.
+Intervention direction: match improvement suggestions based on high-vulnerability dimensions (e.g., high "Boundary building" -> focus on practicing refusal scripts and boundary setting).
+(Note: Parts of this document may be AI-generated.)

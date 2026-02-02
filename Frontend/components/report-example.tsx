@@ -17,6 +17,7 @@ import {
   PolarRadiusAxis,
   Radar,
 } from "recharts"
+import { useI18n } from "@/lib/i18n-context"
 
 interface Scale {
   id: string
@@ -33,6 +34,7 @@ interface ReportExampleProps {
 }
 
 export function ReportExample({ scale }: ReportExampleProps) {
+  const { t } = useI18n()
   // 生成模拟数据
   const chartData = scale.dimensions.map((dimension) => ({
     name: dimension.name.length > 4 ? dimension.name.slice(0, 4) + "..." : dimension.name,
@@ -50,22 +52,22 @@ export function ReportExample({ scale }: ReportExampleProps) {
   // 模拟指标数据
   const metrics = [
     {
-      label: "总分",
+      label: t("总分"),
       value: Math.floor(Math.random() * 50 + 100).toString(),
       status: "normal" as const,
-      description: "处于正常范围",
+      description: t("处于正常范围"),
     },
     {
-      label: "阳性项目数",
+      label: t("阳性项目数"),
       value: Math.floor(Math.random() * 20 + 10).toString(),
       status: "warning" as const,
-      description: "轻度偏高",
+      description: t("轻度偏高"),
     },
     {
-      label: "综合评级",
-      value: "良好",
+      label: t("综合评级"),
+      value: t("良好"),
       status: "success" as const,
-      description: "整体状态良好",
+      description: t("整体状态良好"),
     },
   ]
 
@@ -98,13 +100,15 @@ export function ReportExample({ scale }: ReportExampleProps) {
           <div className="flex items-center justify-between">
             <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
               <FileText className="h-5 w-5 text-[var(--primary-text)]" />
-              报告示例
+              {t("报告示例")}
             </CardTitle>
             <Badge variant="outline" className="rounded-md">
-              仅供参考
+              {t("仅供参考")}
             </Badge>
           </div>
-          <p className="text-sm text-muted-foreground">以下为模拟生成的报告示例，实际报告将基于您的作答结果生成。</p>
+          <p className="text-sm text-muted-foreground">
+            {t("以下为模拟生成的报告示例，实际报告将基于您的作答结果生成。")}
+          </p>
         </CardHeader>
         <CardContent className="space-y-6">
           {/* 指标卡片 */}
@@ -126,11 +130,11 @@ export function ReportExample({ scale }: ReportExampleProps) {
             <TabsList className="grid w-full grid-cols-2 rounded-lg bg-secondary">
               <TabsTrigger value="bar" className="rounded-md">
                 <BarChart className="mr-2 h-4 w-4" />
-                柱状图
+                {t("柱状图")}
               </TabsTrigger>
               <TabsTrigger value="radar" className="rounded-md">
                 <TrendingUp className="mr-2 h-4 w-4" />
-                雷达图
+                {t("雷达图")}
               </TabsTrigger>
             </TabsList>
 
@@ -146,7 +150,7 @@ export function ReportExample({ scale }: ReportExampleProps) {
                         border: "1px solid var(--border)",
                         borderRadius: "8px",
                       }}
-                      formatter={(value: number) => [value.toFixed(2), "得分"]}
+                      formatter={(value: number) => [value.toFixed(2), t("得分")]}
                       labelFormatter={(label, payload) => payload[0]?.payload?.fullName || label}
                     />
                     <Bar dataKey="score" fill="var(--primary-text)" radius={[4, 4, 0, 0]} />
@@ -163,7 +167,7 @@ export function ReportExample({ scale }: ReportExampleProps) {
                     <PolarAngleAxis dataKey="dimension" tick={{ fontSize: 11 }} />
                     <PolarRadiusAxis angle={30} domain={[0, 100]} tick={{ fontSize: 10 }} />
                     <Radar
-                      name="得分"
+                      name={t("得分")}
                       dataKey="score"
                       stroke="var(--primary-text)"
                       fill="var(--primary)"
@@ -175,7 +179,7 @@ export function ReportExample({ scale }: ReportExampleProps) {
                         border: "1px solid var(--border)",
                         borderRadius: "8px",
                       }}
-                      formatter={(value: number) => [value.toFixed(1), "得分"]}
+                      formatter={(value: number) => [value.toFixed(1), t("得分")]}
                     />
                   </RadarChart>
                 </ResponsiveContainer>
@@ -187,21 +191,22 @@ export function ReportExample({ scale }: ReportExampleProps) {
           <Tabs defaultValue="analysis" className="w-full">
             <TabsList className="w-full justify-start rounded-lg bg-secondary">
               <TabsTrigger value="analysis" className="rounded-md">
-                症状分析
+                {t("症状分析")}
               </TabsTrigger>
               <TabsTrigger value="suggestions" className="rounded-md">
-                建议措施
+                {t("建议措施")}
               </TabsTrigger>
               <TabsTrigger value="notes" className="rounded-md">
-                注意事项
+                {t("注意事项")}
               </TabsTrigger>
             </TabsList>
 
             <TabsContent value="analysis" className="mt-4">
               <div className="rounded-xl bg-secondary/50 p-4">
                 <p className="leading-relaxed text-muted-foreground">
-                  根据您的测评结果，您在各维度上的得分整体处于正常范围。部分维度略高于平均水平，
-                  这可能表明您近期面临一定的压力，建议关注自身情绪变化，适当进行放松训练。
+                  {t(
+                    "根据您的测评结果，您在各维度上的得分整体处于正常范围。部分维度略高于平均水平，这可能表明您近期面临一定的压力，建议关注自身情绪变化，适当进行放松训练。",
+                  )}
                 </p>
               </div>
             </TabsContent>
@@ -211,23 +216,23 @@ export function ReportExample({ scale }: ReportExampleProps) {
                 <ul className="space-y-2 text-muted-foreground">
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-foreground" />
-                    <span>保持规律的作息时间</span>
+                    <span>{t("保持规律的作息时间")}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-foreground" />
-                    <span>进行适度的体育锻炼</span>
+                    <span>{t("进行适度的体育锻炼")}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-foreground" />
-                    <span>学习放松技巧如深呼吸、冥想</span>
+                    <span>{t("学习放松技巧如深呼吸、冥想")}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-foreground" />
-                    <span>与亲友保持良好的社交联系</span>
+                    <span>{t("与亲友保持良好的社交联系")}</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent-foreground" />
-                    <span>如症状持续，建议寻求专业帮助</span>
+                    <span>{t("如症状持续，建议寻求专业帮助")}</span>
                   </li>
                 </ul>
               </div>
@@ -238,7 +243,7 @@ export function ReportExample({ scale }: ReportExampleProps) {
                 <div className="flex items-start gap-3">
                   <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-400" />
                   <p className="leading-relaxed text-amber-800 dark:text-amber-200">
-                    本报告仅供参考，不能作为临床诊断依据。如您有持续的心理困扰，请及时咨询专业心理咨询师或精神科医生。
+                    {t("本报告仅供参考，不能作为临床诊断依据。如您有持续的心理困扰，请及时咨询专业心理咨询师或精神科医生。")}
                   </p>
                 </div>
               </div>

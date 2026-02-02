@@ -1,26 +1,23 @@
-"use client"
-
-import { useSearchParams } from "next/navigation"
-import { Suspense } from "react"
 import { TestResult } from "@/components/test-result"
+import { getQuestionsData, getSubjectsData } from "@/lib/locale-data"
+import { isLocale, type Locale } from "@/lib/i18n"
+import { notFound } from "next/navigation"
 
-function ResultContent() {
-  const searchParams = useSearchParams()
-  const scaleId = searchParams.get("scale") || "scl-90"
+export default async function ResultPage({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ locale: string }>
+  searchParams?: { scale?: string }
+}) {
+  const { locale } = await params
+  if (!isLocale(locale)) {
+    notFound()
+  }
 
-  return <TestResult scaleId={scaleId} />
-}
+  const scaleId = searchParams?.scale || "scl-90"
+  const subjectsData = await getSubjectsData(locale as Locale)
+  const questionsData = await getQuestionsData(locale as Locale)
 
-export default function ResultPage() {
-  return (
-    <Suspense
-      fallback={
-        <div className="min-h-screen flex items-center justify-center">
-          <div className="text-muted-foreground">载入中...</div>
-        </div>
-      }
-    >
-      <ResultContent />
-    </Suspense>
-  )
+  return <TestResult scaleId={scaleId} scalesData={subjectsData} questionsData={questionsData} />
 }

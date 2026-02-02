@@ -1,0 +1,481 @@
+{
+  "id": "Complete explanation of the 115-question test on the harm and impact of the family of origin",
+  "title": "Complete 115-question test on the harm and impact of the family of origin",
+  "scaleType": "likert_1_5",
+  "items": [
+    {
+      "id": 1,
+      "text": "Parents often have intense arguments over trivial matters like money and household chores, keeping the home in a state of oppression for a long time."
+    },
+    {
+      "id": 2,
+      "text": "My parents frequently have cold wars in their marriage, not speaking to each other for days or even weeks, and I have to be careful to avoid upsetting them."
+    },
+    {
+      "id": 3,
+      "text": "When my parents argue, they mention divorce and running away from home, and I'm always worried that the family might fall apart at any moment."
+    },
+    {
+      "id": 4,
+      "text": "Parents once smashed furniture and threatened to harm themselves or each other when emotions ran high."
+    },
+    {
+      "id": 5,
+      "text": "There are almost no relaxed moments of conversation at home, and meals and gatherings are often filled with complaints and accusations."
+    },
+    {
+      "id": 6,
+      "text": "Parents and relatives have a tense relationship, often complaining about others at home and spreading negative emotions."
+    },
+    {
+      "id": 7,
+      "text": "When major family changes occur (such as a relative's serious illness or unemployment), my parents do not explain, leaving me anxious and guessing."
+    },
+    {
+      "id": 8,
+      "text": "Parents are long-term emotionally low due to work or personal reasons, indifferent to family matters and me."
+    },
+    {
+      "id": 9,
+      "text": "The atmosphere at home is completely determined by my parents' mood; when they're happy, the family is relaxed, and when they're irritable, the family is tense."
+    },
+    {
+      "id": 10,
+      "text": "Parents argue in front of guests, disregarding my feelings and the family's image in front of outsiders."
+    },
+    {
+      "id": 11,
+      "text": "There is a lack of basic respect between my parents, who often belittle and mock each other's abilities and choices."
+    },
+    {
+      "id": 12,
+      "text": "There is a clear preference for boys over girls / girls over boys in the family, and I am treated unfairly because of my gender."
+    },
+    {
+      "id": 13,
+      "text": "One parent is long-term absent from family life (such as working away from home or being obsessed with work) and hardly participates in my upbringing."
+    },
+    {
+      "id": 14,
+      "text": "One parent has a strong desire for control, wanting everything arranged according to their wishes, while the other completely complies."
+    },
+    {
+      "id": 15,
+      "text": "Conflicts often arise at home due to interference from elders, and my parents will transfer their dissatisfaction with the elders onto me."
+    },
+    {
+      "id": 16,
+      "text": "My parents have completely opposing educational philosophies; one is strict while the other is indulgent, leaving me at a loss."
+    },
+    {
+      "id": 17,
+      "text": "The family's financial situation is unstable; my parents often argue about money and complain to me about the difficulties of life."
+    },
+    {
+      "id": 18,
+      "text": "Parents talk bad about each other in front of me, trying to get me on their side."
+    },
+    {
+      "id": 19,
+      "text": "During holidays, birthdays, and other special days, there is no warm atmosphere at home, and conflicts are more likely to erupt."
+    },
+    {
+      "id": 20,
+      "text": "Parents are indifferent to each other's health, and this indifference leaves me confused about intimate relationships."
+    },
+    {
+      "id": 21,
+      "text": "My parents often say things that belittle me, like 'You're really useless' and 'Why are you so stupid.'"
+    },
+    {
+      "id": 22,
+      "text": "My parents always compare me to relatives' and friends' children, emphasizing that I am not as good as others in every way."
+    },
+    {
+      "id": 23,
+      "text": "When I achieve results, my parents rarely praise me; instead, they remind me, 'Don't be proud, there are others better than you.'"
+    },
+    {
+      "id": 24,
+      "text": "After I make a mistake, my parents don't patiently teach me, but instead blame me with humiliating language."
+    },
+    {
+      "id": 25,
+      "text": "My parents once made me feel guilty and fearful with phrases like 'We don't want you anymore' and 'It's all because of you that we're so tired.'"
+    },
+    {
+      "id": 26,
+      "text": "My parents scoff at my interests and hobbies, believing they are meaningless and a waste of time."
+    },
+    {
+      "id": 27,
+      "text": "When I share my thoughts with my parents, they impatiently interrupt, saying my ideas are 'childish'."
+    },
+    {
+      "id": 28,
+      "text": "My parents set overly high goals for me, and if I can't meet them, they criticize me harshly without considering my abilities."
+    },
+    {
+      "id": 29,
+      "text": "My parents publicly mock my flaws or embarrassing moments in front of others, making me feel extremely ashamed."
+    },
+    {
+      "id": 30,
+      "text": "My parents always deny my decisions, even for small things they think I can't do well."
+    },
+    {
+      "id": 31,
+      "text": "When I encounter difficulties and ask for help, my parents say, 'You can't even handle this small matter,' refusing to help."
+    },
+    {
+      "id": 32,
+      "text": "Parents would threaten me with 'If you don't behave, no one will like you in the future.'"
+    },
+    {
+      "id": 33,
+      "text": "Parents excessively interfere with my studies/work, even making decisions for me, not allowing me to argue."
+    },
+    {
+      "id": 34,
+      "text": "My parents often bring up old issues and repeatedly criticize me for my past mistakes."
+    },
+    {
+      "id": 35,
+      "text": "My parents don't allow me to express negative emotions; when I'm sad, I'm told I'm being 'pretentious' and have 'poor stress tolerance'."
+    },
+    {
+      "id": 36,
+      "text": "My parents control me with money, rewarding me for good grades and deducting my allowance for mistakes."
+    },
+    {
+      "id": 37,
+      "text": "My parents are gentle and polite to outsiders, but extremely harsh with me at home, showing a stark contrast in attitude."
+    },
+    {
+      "id": 38,
+      "text": "My parents belittle my dreams, saying I'm 'daydreaming' and 'unrealistic'."
+    },
+    {
+      "id": 39,
+      "text": "When I have conflicts with classmates/friends, my parents blame me without asking for the reason."
+    },
+    {
+      "id": 40,
+      "text": "Parents often say 'I'm doing this for your own good' to force me to accept their arrangements."
+    },
+    {
+      "id": 41,
+      "text": "Parents rarely listen to my explanations and, once they assume I've made a mistake, they no longer give me a chance to defend myself."
+    },
+    {
+      "id": 42,
+      "text": "My parents complain in front of me about how much energy and money it took to raise me, making me feel like a burden."
+    },
+    {
+      "id": 43,
+      "text": "My parents are picky about my appearance, saying I'm fat and ugly, hurting my self-confidence."
+    },
+    {
+      "id": 44,
+      "text": "When I want to try new things, my parents' first reaction is to stop me, saying 'It will definitely fail.'"
+    },
+    {
+      "id": 45,
+      "text": "My parents' praise is very perfunctory, mostly to make me better obey their arrangements."
+    },
+    {
+      "id": 46,
+      "text": "After I make a mistake, my parents punish me with methods like hitting, kneeling, or standing as a form of corporal punishment."
+    },
+    {
+      "id": 47,
+      "text": "My parents have hurt me in moments of emotional outburst (such as pushing causing me to fall, or hitting hard causing bruises)."
+    },
+    {
+      "id": 48,
+      "text": "My parents force me to do things I don't like (such as learning skills, doing chores), and I'll be punished if I don't."
+    },
+    {
+      "id": 49,
+      "text": "When I refuse my parents' requests, they pressure me through extreme behaviors like throwing things and getting angry."
+    },
+    {
+      "id": 50,
+      "text": "My parents used to restrict my freedom, like not letting me go out and play with friends, keeping me locked at home."
+    },
+    {
+      "id": 51,
+      "text": "Most of the household chores are taken care of by me, and my parents rarely help even when they're free, taking it for granted."
+    },
+    {
+      "id": 52,
+      "text": "When I was sick, my parents didn't take me to the doctor in time, but instead blamed me for 'not taking care of my health and causing trouble.'"
+    },
+    {
+      "id": 53,
+      "text": "My parents once vented their anger on me due to their own unhappiness, getting angry and pushing me for no reason."
+    },
+    {
+      "id": 54,
+      "text": "My parents forced me to eat food I didn't like; if I didn't, they wouldn't let me leave the table."
+    },
+    {
+      "id": 55,
+      "text": "When I was a child, I was often left alone at home for a long time without anyone to take care of me."
+    },
+    {
+      "id": 56,
+      "text": "One of my parents has bad habits like drinking / gambling, and after drinking / losing money, they will yell at me or even get physical."
+    },
+    {
+      "id": 57,
+      "text": "My parents have torn up my books, toys, and other personal belongings to vent their dissatisfaction."
+    },
+    {
+      "id": 58,
+      "text": "When I come home late, my parents don't care about my safety; instead, they scold me harshly and even resort to physical punishment."
+    },
+    {
+      "id": 59,
+      "text": "My parents require me to stay quiet at all times; when I make noise, I am harshly reprimanded and even slapped."
+    },
+    {
+      "id": 60,
+      "text": "My parents once forced me to apologize to others, even when I wasn't at fault."
+    },
+    {
+      "id": 61,
+      "text": "For social gatherings I didn't want to attend, my parents would drag me along and expect me to act 'understanding'."
+    },
+    {
+      "id": 62,
+      "text": "My parents punish me by not letting me eat or sleep."
+    },
+    {
+      "id": 63,
+      "text": "My parents once hit me in public, disregarding my face and feelings."
+    },
+    {
+      "id": 64,
+      "text": "My parents limit my allowance, making it hard to access even necessary expenses, and they question every single expenditure."
+    },
+    {
+      "id": 65,
+      "text": "My parents once severely punished me for interacting with the opposite sex, believing I was 'improper'."
+    },
+    {
+      "id": 66,
+      "text": "My parents casually flip through my diary and letters, disrespecting my privacy."
+    },
+    {
+      "id": 67,
+      "text": "My parents secretly check my phone chat history, browsing history, and more."
+    },
+    {
+      "id": 68,
+      "text": "When I lock the door to my room, my parents force it open, saying 'You have nothing to hide in this house.'"
+    },
+    {
+      "id": 69,
+      "text": "My parents inquire about my situation from my teachers and classmates, but never tell me."
+    },
+    {
+      "id": 70,
+      "text": "My parents will share my private matters (such as emotional experiences, physical condition) with relatives and friends as a topic of conversation."
+    },
+    {
+      "id": 71,
+      "text": "When I have my own little secrets, my parents will do everything they can to find out until they know."
+    },
+    {
+      "id": 72,
+      "text": "My parents don't allow me to have personal space; my room door must be open when I'm at home."
+    },
+    {
+      "id": 73,
+      "text": "The pocket money I save will be forcibly taken by my parents, saying 'I'll keep it for you,' and they never return it to me."
+    },
+    {
+      "id": 74,
+      "text": "My parents will open my packages without my consent."
+    },
+    {
+      "id": 75,
+      "text": "My parents interfere with my friendships and force me to cut ties with friends they don't like."
+    },
+    {
+      "id": 76,
+      "text": "When I grow up, my parents will still come in and out of my room without knocking."
+    },
+    {
+      "id": 77,
+      "text": "My parents will pry into my chats with friends and won't give up until they get answers."
+    },
+    {
+      "id": 78,
+      "text": "My parents randomly post my photos and videos online, disregarding my feelings."
+    },
+    {
+      "id": 79,
+      "text": "My chosen major/job is forced to change by my parents because they don't like it, ignoring my career plans."
+    },
+    {
+      "id": 80,
+      "text": "My parents interfere with my relationship, forcibly separating me from the person I like and forcing me to accept the partner they approve of."
+    },
+    {
+      "id": 81,
+      "text": "When I'm sad and crying, my parents don't comfort me; instead, they say I'm 'spoiled'."
+    },
+    {
+      "id": 82,
+      "text": "When I encounter setbacks and feel down, my parents don't care and even blame me for having a 'poor ability to cope with pressure.'"
+    },
+    {
+      "id": 83,
+      "text": "My parents rarely ask about my feelings and never pay attention to my mental state."
+    },
+    {
+      "id": 84,
+      "text": "My parents rarely remember my birthday, nor do they prepare gifts or celebrate."
+    },
+    {
+      "id": 85,
+      "text": "When I was sick in bed, my parents rarely took care of me, mostly letting me handle it on my own."
+    },
+    {
+      "id": 86,
+      "text": "When conflicts arise at home, I'm always asked to be more understanding, to take the initiative to concede, and to ignore my grievances."
+    },
+    {
+      "id": 87,
+      "text": "When I express my grievances to my parents, they say, 'What's the big deal?', dismissing my feelings."
+    },
+    {
+      "id": 88,
+      "text": "My parents care more about my grades/income and are indifferent to my inner feelings."
+    },
+    {
+      "id": 89,
+      "text": "When I achieve something significant, my parents show no reaction, as if it has nothing to do with them."
+    },
+    {
+      "id": 90,
+      "text": "I am afraid of the dark, thunder, etc., and my parents won't comfort me, but instead laugh at me for being 'cowardly'."
+    },
+    {
+      "id": 91,
+      "text": "When I am sad due to bullying at school/work, my parents won't help me solve it, but instead say 'It must be your own problem.'"
+    },
+    {
+      "id": 92,
+      "text": "Parents vent their negative emotions on me, but never care if my feelings are affected."
+    },
+    {
+      "id": 93,
+      "text": "I often played alone as a child; my parents rarely spent time with me."
+    },
+    {
+      "id": 94,
+      "text": "When I need my parents to accompany me to school events, they always refuse with the excuse of being busy."
+    },
+    {
+      "id": 95,
+      "text": "My parents make me take on all the responsibility of caring for my younger brother/sister, while they rarely participate."
+    },
+    {
+      "id": 96,
+      "text": "When my parents are feeling down, they ask me to cheer them up, shifting their emotional responsibility onto me."
+    },
+    {
+      "id": 97,
+      "text": "When the family is facing financial difficulties, my parents ask me to give up my studies/interests and take on the responsibility of supporting the family."
+    },
+    {
+      "id": 98,
+      "text": "When I have psychological troubles, my parents don't understand and say I'm 'overthinking' and 'faking illness'."
+    },
+    {
+      "id": 99,
+      "text": "The conflicts between my parents make me step in to mediate, treating me as the 'glue' of the family relationship."
+    },
+    {
+      "id": 100,
+      "text": "When I am injured or sick, my parents' first reaction is to complain that I 'cause trouble' instead of caring about my health."
+    },
+    {
+      "id": 101,
+      "text": "I always lack a sense of security in intimate relationships, fearing abandonment by the other person."
+    },
+    {
+      "id": 102,
+      "text": "I find it hard to trust others, always feeling that they will treat me poorly."
+    },
+    {
+      "id": 103,
+      "text": "I always hesitate when making decisions, afraid of making mistakes, and need to repeatedly seek others' opinions."
+    },
+    {
+      "id": 104,
+      "text": "I feel anxious when I succeed, worried that I don't deserve this achievement, afraid of being exposed as a 'fraud'."
+    },
+    {
+      "id": 105,
+      "text": "I always unconsciously please others, neglecting my own needs."
+    },
+    {
+      "id": 106,
+      "text": "I dare not express my true thoughts in social interactions for fear of being rejected by others."
+    },
+    {
+      "id": 107,
+      "text": "I have very high expectations for myself; I am a perfectionist and will feel guilty for a long time over even a small mistake."
+    },
+    {
+      "id": 108,
+      "text": "I find it hard to relax, always feeling that 'playing is a waste of time,' and I'm constantly on edge."
+    },
+    {
+      "id": 109,
+      "text": "I sometimes feel angry or sad for no reason, but I can't pinpoint why."
+    },
+    {
+      "id": 110,
+      "text": "I unconsciously mimic my parents' interaction patterns in relationships, hurting my partner."
+    },
+    {
+      "id": 111,
+      "text": "I fear being too close to others, worrying that the closer the relationship, the deeper the hurt."
+    },
+    {
+      "id": 112,
+      "text": "I find it hard to clearly understand myself, uncertain about my true preferences and life goals."
+    },
+    {
+      "id": 113,
+      "text": "I dare not fight for my rights in the workplace, always passively accepting arrangements."
+    },
+    {
+      "id": 114,
+      "text": "I fear marriage/family, worried that I will repeat my parents' marital tragedy."
+    },
+    {
+      "id": 115,
+      "text": "I often feel lonely, even with friends around, feeling that no one can truly understand me."
+    }
+  ],
+  "sourceText": "Complete description of the 115 questions test on the impact and harm of the family of origin.txt",
+  "scoringNotes": [
+    "This assessment is used to evaluate the long-term effects of the family of origin on emotions and interpersonal relationships.",
+    "There are a total of 115 questions, please answer based on your real experiences.",
+    "Select only one option for each question.",
+    "Options correspond to: Never 1 point, Rarely 2 points, Sometimes 3 points, Often 4 points, Always 5 points.",
+    "Accumulate the raw total scores of each subscale by dimension.",
+    "The overall score is the sum of 6 dimensions (115-575 points).",
+    "A higher score indicates a more significant impact.",
+    "Relative score of dimension = Dimension score / Full score × 100%.",
+    "Overall relative score = Total score / 575 × 100%.",
+    "It is recommended to interpret in conjunction with real-life experiences and professional support."
+  ],
+  "needsItems": true
+}

@@ -1,0 +1,510 @@
+{
+  "id": "Wang Jisheng Mental Health Scale",
+  "title": "Wang Jisheng Mental Health Scale",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "I don't like participating in school extracurricular activities             （ ）"
+    },
+    {
+      "id": 2,
+      "text": "My mood is sometimes good and sometimes bad                         （ ）"
+    },
+    {
+      "id": 3,
+      "text": "Homework must be checked repeatedly                     （ ）"
+    },
+    {
+      "id": 4,
+      "text": "I feel that people are unfriendly to me and don't like me           （ ）"
+    },
+    {
+      "id": 5,
+      "text": "I feel depressed                             ( )"
+    },
+    {
+      "id": 6,
+      "text": "I feel anxious or easily anxious                   ( )"
+    },
+    {
+      "id": 7,
+      "text": "My motivation for studying fluctuates ( )"
+    },
+    {
+      "id": 8,
+      "text": "I feel out of place in my current school life ( )"
+    },
+    {
+      "id": 9,
+      "text": "I can't stand the current social atmosphere                 （ ）"
+    },
+    {
+      "id": 10,
+      "text": "To ensure accuracy, work must be done very slowly          （ ）"
+    },
+    {
+      "id": 11,
+      "text": "My thoughts are always different from others                （ ）"
+    },
+    {
+      "id": 12,
+      "text": "Always worried if my clothes are neat              （ ）"
+    },
+    {
+      "id": 13,
+      "text": "Easy to cry                              ( )"
+    },
+    {
+      "id": 14,
+      "text": "I feel hopeless about the future                    ( )"
+    },
+    {
+      "id": 15,
+      "text": "I feel restless and anxious              （ ）"
+    },
+    {
+      "id": 16,
+      "text": "I often blame myself                          （ ）"
+    },
+    {
+      "id": 17,
+      "text": "I feel uncomfortable when others look at me or talk about me ( )"
+    },
+    {
+      "id": 18,
+      "text": "I feel that others do not understand me or sympathize with me ( )"
+    },
+    {
+      "id": 19,
+      "text": "I often lose my temper and can't control it        （ ）"
+    },
+    {
+      "id": 20,
+      "text": "I feel that others want to take advantage of me                    （ ）"
+    },
+    {
+      "id": 21,
+      "text": "Yelling or throwing things                          （ ）"
+    },
+    {
+      "id": 22,
+      "text": "Always thinking about unnecessary things                （ ）"
+    },
+    {
+      "id": 23,
+      "text": "Must wash hands repeatedly or count repeatedly                （ ）"
+    },
+    {
+      "id": 24,
+      "text": "Always feel someone is talking about me behind my back                （ ）"
+    },
+    {
+      "id": 25,
+      "text": "Often argue and bicker with others ( )"
+    },
+    {
+      "id": 26,
+      "text": "I feel that most people are untrustworthy ( )"
+    },
+    {
+      "id": 27,
+      "text": "My enthusiasm for doing homework fluctuates              （ ）"
+    },
+    {
+      "id": 28,
+      "text": "My classmates' exam scores are higher than mine, and I feel sad        （ ）"
+    },
+    {
+      "id": 29,
+      "text": "I don't adapt to the teacher's teaching style                （ ）"
+    },
+    {
+      "id": 30,
+      "text": "The teacher is unfair to me                        （ ）"
+    },
+    {
+      "id": 31,
+      "text": "I feel a heavy burden of study                    （ ）"
+    },
+    {
+      "id": 32,
+      "text": "I am inconsistent with my classmates                      （ ）"
+    },
+    {
+      "id": 33,
+      "text": "During class, I'm always worried the teacher will call on me          （ ）"
+    },
+    {
+      "id": 34,
+      "text": "I suddenly feel scared for no reason              （ ）"
+    },
+    {
+      "id": 35,
+      "text": "I am sometimes close to the teacher, sometimes distant            （ ）"
+    },
+    {
+      "id": 36,
+      "text": "As soon as I hear about an exam, I feel nervous          （ ）"
+    },
+    {
+      "id": 37,
+      "text": "Other students dress better and are wealthier than me, which makes me uncomfortable  （ ）"
+    },
+    {
+      "id": 38,
+      "text": "I hate doing homework                          （ ）"
+    },
+    {
+      "id": 39,
+      "text": "The home environment interferes with my studies                  （ ）"
+    },
+    {
+      "id": 40,
+      "text": "I hate going to school                            （ ）"
+    },
+    {
+      "id": 41,
+      "text": "I don't like the atmosphere in the class                    （ ）"
+    },
+    {
+      "id": 42,
+      "text": "My parents are unfair to me                        （ ）"
+    },
+    {
+      "id": 43,
+      "text": "Feeling restless inside ( )"
+    },
+    {
+      "id": 44,
+      "text": "I often feel listless and lack motivation ( )"
+    },
+    {
+      "id": 45,
+      "text": "I am easily hurt by others' feelings              （ ）"
+    },
+    {
+      "id": 46,
+      "text": "I feel uneasy inside                        （ ）"
+    },
+    {
+      "id": 47,
+      "text": "Others' evaluations of my performance are inappropriate              （ ）"
+    },
+    {
+      "id": 48,
+      "text": "I know worrying is useless, but I'm always afraid of not doing well on the exam        （ ）"
+    },
+    {
+      "id": 49,
+      "text": "I always feel like others are against me                  （ ）"
+    },
+    {
+      "id": 50,
+      "text": "I get easily excited and annoyed                      （ ）"
+    },
+    {
+      "id": 51,
+      "text": "Feeling shy and uncomfortable when with the same or opposite sex ( )"
+    },
+    {
+      "id": 52,
+      "text": "Having the urge to harm others or hit someone ( )"
+    },
+    {
+      "id": 53,
+      "text": "I am sometimes affectionate and sometimes indifferent to my parents            （ ）"
+    },
+    {
+      "id": 54,
+      "text": "I am not convinced by classmates who are stronger than me              （ ）"
+    },
+    {
+      "id": 55,
+      "text": "I hate exams                            （ ）"
+    },
+    {
+      "id": 56,
+      "text": "I always feel like something is wrong                        （ ）"
+    },
+    {
+      "id": 57,
+      "text": "Often have suicidal thoughts                      （ ）"
+    },
+    {
+      "id": 58,
+      "text": "Have the urge to throw things                      （ ）"
+    },
+    {
+      "id": 59,
+      "text": "Expecting others to be perfect                      （ ）"
+    },
+    {
+      "id": 60,
+      "text": "Classmates score higher than me in exams, but their abilities are not stronger than mine  （ ）Thank you for your cooperation! Wishing you success in your studies! The Chinese middle school student mental health scale consists of 60 items, each scored on a 5-point scale. Each item has a total of 5 levels with dozens of choices, ranging from none, mild, moderate, heavy, to severe. The levels are represented by 1, 2, 3, 4, and 5 respectively. ① None, indicating no awareness of issues with the item. ② Mild, indicating awareness of mild issues with the item. ③ Moderate, indicating awareness of moderate issues with the item. ④ Heavy, indicating awareness of more serious issues with the item. ⑤ Severe, indicating awareness of very serious issues with the item."
+    },
+    {
+      "id": 61,
+      "text": "The total average score of the Chinese middle school students' mental health scale is obtained by adding the scores of 60 items together and dividing by 60, resulting in the total average score of the subjects' mental health, indicating the overall mental health status. The scale is divided into 10 subscales, each consisting of 6 items. The average score of each subscale is calculated by dividing the sum of the 6 item scores by 6. The scale uses a five-point scoring method: 1 point for no symptoms, 2 points for mild symptoms, 3 points for moderate symptoms, 4 points for severe symptoms, and 5 points for very severe symptoms."
+    },
+    {
+      "id": 62,
+      "text": "To simplify the assessment of mental health, we set a standard score line of 2 points based on a large number of tests on middle school students. If the total score is below 2 points, it indicates overall good mental health. If the total score exceeds 2 points, it indicates some mental health issues. A total average score between 2 and 2.9 indicates mild issues. A total average score between 3 and 3.99 indicates moderate issues. A total average score between 4 and 4.99 indicates serious issues. A total average score of 5 indicates very serious issues. Judging mental health based on the total average score is an important indicator. However, a total average score without issues does not mean that every subscale has no problems. A student may have issues in the anxiety subscale that may not be reflected in the total average score. Therefore, we need to assess students' mental health based on both the average score and the specific conditions of the 10 subscales. Combining the overall assessment of the total average score with the specific assessment of the subscales allows for a comprehensive and detailed evaluation of students' mental health levels."
+    },
+    {
+      "id": 63,
+      "text": "I don't like participating in school extracurricular activities             （ ）"
+    },
+    {
+      "id": 64,
+      "text": "My mood is sometimes good and sometimes bad                         （ ）"
+    },
+    {
+      "id": 65,
+      "text": "Homework must be checked repeatedly                     （ ）"
+    },
+    {
+      "id": 66,
+      "text": "I feel that people are unfriendly to me and don't like me           （ ）"
+    },
+    {
+      "id": 67,
+      "text": "I feel depressed                             ( )"
+    },
+    {
+      "id": 68,
+      "text": "I feel anxious or easily anxious                   ( )"
+    },
+    {
+      "id": 69,
+      "text": "My motivation for studying fluctuates ( )"
+    },
+    {
+      "id": 70,
+      "text": "I feel out of place in my current school life ( )"
+    },
+    {
+      "id": 71,
+      "text": "I can't stand the current social atmosphere                 （ ）"
+    },
+    {
+      "id": 72,
+      "text": "To ensure accuracy, work must be done very slowly          （ ）"
+    },
+    {
+      "id": 73,
+      "text": "My thoughts are always different from others                （ ）"
+    },
+    {
+      "id": 74,
+      "text": "Always worried if my clothes are neat              （ ）"
+    },
+    {
+      "id": 75,
+      "text": "Easy to cry                              ( )"
+    },
+    {
+      "id": 76,
+      "text": "I feel hopeless about the future                    ( )"
+    },
+    {
+      "id": 77,
+      "text": "I feel restless and anxious              （ ）"
+    },
+    {
+      "id": 78,
+      "text": "I often blame myself                          （ ）"
+    },
+    {
+      "id": 79,
+      "text": "I feel uncomfortable when others look at me or talk about me ( )"
+    },
+    {
+      "id": 80,
+      "text": "I feel that others do not understand me or sympathize with me ( )"
+    },
+    {
+      "id": 81,
+      "text": "I often lose my temper and can't control it        （ ）"
+    },
+    {
+      "id": 82,
+      "text": "I feel that others want to take advantage of me                    （ ）"
+    },
+    {
+      "id": 83,
+      "text": "Yelling or throwing things                          （ ）"
+    },
+    {
+      "id": 84,
+      "text": "Always thinking about unnecessary things                （ ）"
+    },
+    {
+      "id": 85,
+      "text": "Must wash hands repeatedly or count repeatedly                （ ）"
+    },
+    {
+      "id": 86,
+      "text": "Always feel someone is talking about me behind my back                （ ）"
+    },
+    {
+      "id": 87,
+      "text": "Often argue and bicker with others ( )"
+    },
+    {
+      "id": 88,
+      "text": "I feel that most people are untrustworthy ( )"
+    },
+    {
+      "id": 89,
+      "text": "My enthusiasm for doing homework fluctuates              （ ）"
+    },
+    {
+      "id": 90,
+      "text": "My classmate's exam score is higher than mine, and I feel sad        ( )1        2       3         4       5Never    Mild     Moderate      Heavy    Severe"
+    },
+    {
+      "id": 91,
+      "text": "I don't adapt to the teacher's teaching style                （ ）"
+    },
+    {
+      "id": 92,
+      "text": "The teacher is unfair to me                        （ ）"
+    },
+    {
+      "id": 93,
+      "text": "I feel a heavy burden of study                    （ ）"
+    },
+    {
+      "id": 94,
+      "text": "I am inconsistent with my classmates                      （ ）"
+    },
+    {
+      "id": 95,
+      "text": "During class, I'm always worried the teacher will call on me          （ ）"
+    },
+    {
+      "id": 96,
+      "text": "I suddenly feel scared for no reason              （ ）"
+    },
+    {
+      "id": 97,
+      "text": "I am sometimes close to the teacher, sometimes distant            （ ）"
+    },
+    {
+      "id": 98,
+      "text": "As soon as I hear about an exam, I feel nervous          （ ）"
+    },
+    {
+      "id": 99,
+      "text": "Other students dress better and are wealthier than me, which makes me uncomfortable  （ ）"
+    },
+    {
+      "id": 100,
+      "text": "I hate doing homework                          （ ）"
+    },
+    {
+      "id": 101,
+      "text": "The home environment interferes with my studies                  （ ）"
+    },
+    {
+      "id": 102,
+      "text": "I hate going to school                            （ ）"
+    },
+    {
+      "id": 103,
+      "text": "I don't like the atmosphere in the class                    （ ）"
+    },
+    {
+      "id": 104,
+      "text": "My parents are unfair to me                        （ ）"
+    },
+    {
+      "id": 105,
+      "text": "Feeling restless inside ( )"
+    },
+    {
+      "id": 106,
+      "text": "I often feel listless and lack motivation ( )"
+    },
+    {
+      "id": 107,
+      "text": "I am easily hurt by others' feelings              （ ）"
+    },
+    {
+      "id": 108,
+      "text": "I feel uneasy inside                        （ ）"
+    },
+    {
+      "id": 109,
+      "text": "Others' evaluations of my performance are inappropriate              （ ）"
+    },
+    {
+      "id": 110,
+      "text": "I know worrying is useless, but I'm always afraid of not doing well on the exam        （ ）"
+    },
+    {
+      "id": 111,
+      "text": "I always feel like others are against me                  （ ）"
+    },
+    {
+      "id": 112,
+      "text": "I get easily excited and annoyed                      （ ）"
+    },
+    {
+      "id": 113,
+      "text": "Feeling shy and uncomfortable when with the same or opposite sex ( )"
+    },
+    {
+      "id": 114,
+      "text": "Having the urge to harm others or hit someone ( )"
+    },
+    {
+      "id": 115,
+      "text": "I am sometimes affectionate and sometimes indifferent to my parents            （ ）"
+    },
+    {
+      "id": 116,
+      "text": "I am not convinced by classmates who are stronger than me              （ ）"
+    },
+    {
+      "id": 117,
+      "text": "I hate exams                            （ ）"
+    },
+    {
+      "id": 118,
+      "text": "I always feel like something is wrong                        （ ）"
+    },
+    {
+      "id": 119,
+      "text": "Often have suicidal thoughts                      （ ）"
+    },
+    {
+      "id": 120,
+      "text": "Have the urge to throw things                      （ ）"
+    },
+    {
+      "id": 121,
+      "text": "Expecting others to be perfect                      （ ）"
+    },
+    {
+      "id": 122,
+      "text": "My classmate's exam score is higher than mine, but their ability is not stronger than mine  ( )Thank you for your cooperation!  Wishing you progress in your studies!PAGEPAGE  6"
+    }
+  ],
+  "sourceText": "Wang Jisheng Mental Health Scale.txt",
+  "scoringNotes": [
+    "The Chinese Middle School Students' Mental Health Scale consists of 60 items, each scored on a 5-point scale. Each item has 5 levels with dozens of options, ranging from none, mild, moderate, heavy, to severe. The levels are represented by the numbers 1, 2, 3, 4, and 5 according to their degree.",
+    "1. The total average score of the Chinese middle school students' mental health scale is obtained by adding the scores of 60 items and dividing by 60, which reflects the overall mental health status of the subjects. The scale is divided into 10 subscales, each consisting of 6 items. The average score of each subscale is the sum of the scores of its 6 items divided by 6.",
+    "The Chinese middle school students' mental health scale is divided into 10 subscales, each consisting of 6 items. The average score of each subscale is the sum of the scores of its 6 items divided by 6. The scale uses a five-point scoring method: 1 point for none, 2 points for mild, 3 points for moderate, 4 points for heavy, and 5 points for severe. 2. Criteria for judging mental health scores.",
+    "The Chinese middle school student mental health scale uses a five-level scoring method: 1 point for no issues, 2 points for mild issues, 3 points for moderate issues, 4 points for significant issues, and 5 points for severe issues. 2. The scoring standard for judging mental health: To simplify the assessment of mental health levels, we set the score of 2 points as the standard line for determining whether there are issues with mental health based on a large number of tests of middle school students.",
+    "2. The scoring standard for judging mental health: To simplify the assessment of mental health levels, we set the score of 2 points as the standard line for determining whether there are issues with mental health based on a large number of tests of middle school students. If the total mental health score is below 2 points, it indicates that overall mental health is good.",
+    "To simplify the assessment of mental health, we use a score of 2 as the threshold for determining whether there are issues based on the results of numerous tests on middle school students. If the total mental health score is below 2, it indicates that mental health is generally good. If the total mental health score exceeds 2, it indicates that there are certain issues with mental health.",
+    "The Chinese middle school student mental health scale consists of 60 items. The scale is made up of 10 subscales. These 10 subscales are obsessive-compulsive symptoms, paranoia, hostility, interpersonal sensitivity, depression, anxiety, academic stress, maladjustment, emotional instability, and psychological imbalance. The scores of the 60 items are summed and divided by 60 to obtain the overall average score of the scale, which measures the mental health status of the subjects as a whole. Below, we explain the items included in each of the 10 subscales. ① Obsessive-compulsive symptoms reflect the psychological state of the examinee, such as repeatedly checking homework, constantly washing hands, obsessively thinking about unnecessary things, worrying about whether their clothes are neat, and being concerned about performing poorly on exams. The obsessive-compulsive symptoms consist of 6 items: 3, 10, 12, 22, 23, and 48.",
+    "Professor Wang Jisheng, the author of the scale, conducted a large sample test (20,000 subjects). The results indicate that the correlation between the 60 items of the scale and the total score ranges from 0.4 to 0.76, indicating good item discrimination; the test-retest reliability of the 10 subscales ranges from 0.716 to 0.905, homogeneity reliability ranges from 0.601 to 0.8577, and split-half reliability ranges from 0.6341 to 0.8726; the correlation between the subscales and the total scale ranges from 0.7652 to 0.8726, with content validity being relatively ideal. The following points should be noted during the scale administration: 1. Respondents should fill out the questionnaire carefully based on their true situation, as there are no right or wrong answers for each question, and they should answer as quickly as possible without overthinking. 2. Implement confidentiality principles to ensure that respondents have no concerns while answering. Scoring criteria:",
+    "Scoring criteria: Based on the scores of the 10 factors assessed after completing the scale, one can initially determine which factors indicate symptoms of mental health issues. 2 points - 2.99 points indicate that the factor has mild problems.",
+    "Based on the factor scores of the 10 factors after completing the scale, a preliminary judgment can be made about which factors show symptoms of mental health issues. 2 points - 2.99 points indicate mild problems in that factor. 3 points - 3.99 points indicate moderate symptoms in that factor.",
+    "The Chinese Middle School Student Health Scale tests the mental health status of middle school students. In addition to using the scores of the 10 factors for judgment, it also uses the overall average score for overall assessment. The calculation method for the overall average score: the sum of the scores of the 60 items in the scale divided by 60 gives the overall average score of the subject's mental health. Using the overall average score to assess the mental health status of middle school students: 2 points - 2.99 points indicate mild mental health issues."
+  ],
+  "needsOptions": true
+}

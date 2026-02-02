@@ -10,6 +10,7 @@ import { Label } from "@/components/ui/label"
 import { ChevronLeft, ChevronRight, CheckCircle2 } from "lucide-react"
 import { LoginCodeModal } from "@/components/login-code-modal"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { useI18n } from "@/lib/i18n-context"
 
 interface Scale {
   id: string
@@ -53,6 +54,7 @@ interface TestPageProps {
 }
 
 export function TestPage({ scale, questionsData }: TestPageProps) {
+  const { t } = useI18n()
   const router = useRouter()
   const params = useParams()
   const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
@@ -163,7 +165,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         localStorage.setItem(`test-result:${scale.id}`, JSON.stringify(payload))
         localStorage.setItem("test-result:last", JSON.stringify(payload))
       } catch (error) {
-        console.error("保存测评结果失败:", error)
+        console.error(t("保存测评结果失败:"), error)
       }
     }
     // 模拟提交延迟
@@ -187,29 +189,29 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         <div className="container mx-auto max-w-2xl px-4">
           <Card className="card-shadow border-0 bg-card rounded-xl">
             <CardContent className="p-6 md:p-8 space-y-4">
-              <h2 className="text-lg font-medium text-foreground">请先完成适配信息</h2>
+              <h2 className="text-lg font-medium text-foreground">{t("请先完成适配信息")}</h2>
               <p className="text-sm text-muted-foreground">
-                为保证题目适配度，需要根据年龄、关系状态与性经验筛选题目范围。
+                {t("为保证题目适配度，需要根据年龄、关系状态与性经验筛选题目范围。")}
               </p>
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="space-y-2">
-                  <Label className="text-sm text-muted-foreground">年龄段</Label>
+                  <Label className="text-sm text-muted-foreground">{t("年龄段")}</Label>
                   <Select
                     value={srlProfile.ageGroup}
                     onValueChange={(value) => setSrlProfile((prev) => ({ ...prev, ageGroup: value as typeof prev.ageGroup }))}
                   >
                     <SelectTrigger className="rounded-lg">
-                      <SelectValue placeholder="选择年龄段" />
+                      <SelectValue placeholder={t("选择年龄段")} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="14-17">14-17 岁</SelectItem>
-                      <SelectItem value="18-25">18-25 岁</SelectItem>
-                      <SelectItem value="26-45">26-45 岁</SelectItem>
+                      <SelectItem value="14-17">{t("14-17 岁")}</SelectItem>
+                      <SelectItem value="18-25">{t("18-25 岁")}</SelectItem>
+                      <SelectItem value="26-45">{t("26-45 岁")}</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm text-muted-foreground">关系状态</Label>
+                  <Label className="text-sm text-muted-foreground">{t("关系状态")}</Label>
                   <Select
                     value={srlProfile.relationship}
                     onValueChange={(value) =>
@@ -217,17 +219,17 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                     }
                   >
                     <SelectTrigger className="rounded-lg">
-                      <SelectValue placeholder="选择关系状态" />
+                      <SelectValue placeholder={t("选择关系状态")} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="single">单身</SelectItem>
-                      <SelectItem value="partner">有伴侣</SelectItem>
-                      <SelectItem value="married">已婚</SelectItem>
+                      <SelectItem value="single">{t("单身")}</SelectItem>
+                      <SelectItem value="partner">{t("有伴侣")}</SelectItem>
+                      <SelectItem value="married">{t("已婚")}</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm text-muted-foreground">性经验</Label>
+                  <Label className="text-sm text-muted-foreground">{t("性经验")}</Label>
                   <Select
                     value={srlProfile.sexExperience}
                     onValueChange={(value) =>
@@ -235,28 +237,28 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                     }
                   >
                     <SelectTrigger className="rounded-lg">
-                      <SelectValue placeholder="是否有性经验" />
+                      <SelectValue placeholder={t("是否有性经验")} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="yes">有</SelectItem>
-                      <SelectItem value="no">无</SelectItem>
+                      <SelectItem value="yes">{t("有")}</SelectItem>
+                      <SelectItem value="no">{t("无")}</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm text-muted-foreground">性别（可选）</Label>
+                  <Label className="text-sm text-muted-foreground">{t("性别（可选）")}</Label>
                   <Select
                     value={srlProfile.gender}
                     onValueChange={(value) => setSrlProfile((prev) => ({ ...prev, gender: value as typeof prev.gender }))}
                   >
                     <SelectTrigger className="rounded-lg">
-                      <SelectValue placeholder="选择性别" />
+                      <SelectValue placeholder={t("选择性别")} />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="female">女性</SelectItem>
-                      <SelectItem value="male">男性</SelectItem>
-                      <SelectItem value="nonbinary">非二元性别</SelectItem>
-                      <SelectItem value="unknown">不便透露</SelectItem>
+                      <SelectItem value="female">{t("女性")}</SelectItem>
+                      <SelectItem value="male">{t("男性")}</SelectItem>
+                      <SelectItem value="nonbinary">{t("非二元性别")}</SelectItem>
+                      <SelectItem value="unknown">{t("不便透露")}</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -266,7 +268,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
                 disabled={!srlProfile.ageGroup || !srlProfile.relationship || !srlProfile.sexExperience}
                 className="w-full rounded-xl bg-primary py-6 text-primary-foreground hover:bg-primary/90"
               >
-                开始测评
+                {t("开始测评")}
               </Button>
             </CardContent>
           </Card>
@@ -279,7 +281,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
     return (
       <div className="min-h-screen bg-background py-8">
         <div className="container mx-auto max-w-2xl px-4 text-center text-muted-foreground">
-          暂无可作答题目，请检查筛选条件。
+          {t("暂无可作答题目，请检查筛选条件。")}
         </div>
       </div>
     )
@@ -298,9 +300,14 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         <div className="mb-6">
           <div className="mb-2 flex items-center justify-between text-sm">
             <span className="text-muted-foreground">
-              第 {currentIndex + 1} / {activeQuestions.length} 题
+              {t("第 {{current}} / {{total}} 题", {
+                current: currentIndex + 1,
+                total: activeQuestions.length,
+              })}
             </span>
-            <span className="text-muted-foreground">已完成 {answeredCount} 题</span>
+            <span className="text-muted-foreground">
+              {t("已完成 {{count}} 题", { count: answeredCount })}
+            </span>
           </div>
           <Progress value={progress} className="h-2" />
         </div>
@@ -312,7 +319,10 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
           </div>
           <CardContent className="p-6 md:p-8">
             <h2 className="mb-6 text-lg font-medium text-foreground md:text-xl">
-              第 {currentIndex + 1} 题：{resolveQuestionText(currentQuestion)}
+              {t("第 {{index}} 题：{{question}}", {
+                index: currentIndex + 1,
+                question: resolveQuestionText(currentQuestion),
+              })}
             </h2>
 
             {/* MBTI 特殊选项格式 */}
@@ -351,7 +361,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               </RadioGroup>
             ) : currentQuestion.answerType === "time" ? (
               <div className="rounded-xl border-2 border-border p-4">
-                <Label className="mb-2 block text-sm text-muted-foreground">请输入时间（24小时制）</Label>
+                <Label className="mb-2 block text-sm text-muted-foreground">{t("请输入时间（24小时制）")}</Label>
                 <input
                   type="time"
                   className="w-full rounded-lg border border-border bg-background px-3 py-2 text-base"
@@ -361,7 +371,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               </div>
             ) : currentQuestion.answerType === "number_minutes" ? (
               <div className="rounded-xl border-2 border-border p-4">
-                <Label className="mb-2 block text-sm text-muted-foreground">请输入分钟数</Label>
+                <Label className="mb-2 block text-sm text-muted-foreground">{t("请输入分钟数")}</Label>
                 <input
                   type="number"
                   min={0}
@@ -372,7 +382,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               </div>
             ) : currentQuestion.answerType === "number_hours" ? (
               <div className="rounded-xl border-2 border-border p-4">
-                <Label className="mb-2 block text-sm text-muted-foreground">请输入小时数</Label>
+                <Label className="mb-2 block text-sm text-muted-foreground">{t("请输入小时数")}</Label>
                 <input
                   type="number"
                   min={0}
@@ -422,7 +432,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
             className="flex-1 rounded-xl py-6 bg-transparent"
           >
             <ChevronLeft className="mr-2 h-5 w-5" />
-            上一题
+            {t("上一题")}
           </Button>
 
           {currentIndex === activeQuestions.length - 1 ? (
@@ -434,12 +444,15 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               {isSubmitting ? (
                 <>
                   <span className="mr-2 h-5 w-5 animate-spin rounded-full border-2 border-current border-t-transparent" />
-                  提交中...
+                  {t("提交中...")}
                 </>
               ) : (
                 <>
                   <CheckCircle2 className="mr-2 h-5 w-5" />
-                  提交答卷 ({answeredCount}/{activeQuestions.length})
+                  {t("提交答卷 ({{answered}}/{{total}})", {
+                    answered: answeredCount,
+                    total: activeQuestions.length,
+                  })}
                 </>
               )}
             </Button>
@@ -448,7 +461,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
               onClick={handleNext}
               className="flex-1 rounded-xl bg-primary py-6 text-primary-foreground hover:bg-primary/90"
             >
-              下一题
+              {t("下一题")}
               <ChevronRight className="ml-2 h-5 w-5" />
             </Button>
           )}
@@ -457,7 +470,7 @@ export function TestPage({ scale, questionsData }: TestPageProps) {
         {/* 题目导航网格 */}
         <Card className="mt-6 border-0 bg-card rounded-xl">
           <CardContent className="p-4">
-            <p className="mb-3 text-sm font-medium text-muted-foreground">题目导航</p>
+            <p className="mb-3 text-sm font-medium text-muted-foreground">{t("题目导航")}</p>
             <div className="flex flex-wrap gap-2">
               {activeQuestions.map((q, index) => (
                 <button

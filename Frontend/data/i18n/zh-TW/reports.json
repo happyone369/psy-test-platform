@@ -1,0 +1,114 @@
+{
+  "templates": [
+    {
+      "slug": "心理健康報告",
+      "title": "心理健康綜合報告",
+      "sections": [
+        {
+          "type": "英雄",
+          "title": "心理健康評估報告",
+          "subtitle": "基於SCL-90量表的專業評估",
+          "date": "2024年3月15日"
+        },
+        {
+          "type": "指標卡片",
+          "metrics": [
+            {
+              "label": "總分",
+              "value": "145",
+              "status": "正常",
+              "description": "處於正常範圍"
+            },
+            {
+              "label": "陽性項目數",
+              "value": "23",
+              "status": "警告",
+              "description": "輕度偏高"
+            },
+            {
+              "label": "陽性症狀均分",
+              "value": "2.1",
+              "status": "正常",
+              "description": "處於正常範圍"
+            }
+          ]
+        },
+        {
+          "type": "雷達圖",
+          "title": "各維度得分分布",
+          "data": [
+            {
+              "dimension": "軀體化",
+              "score": 1.5,
+              "fullMark": 5
+            },
+            {
+              "dimension": "強迫症狀",
+              "score": 2.1,
+              "fullMark": 5
+            },
+            {
+              "dimension": "人際敏感",
+              "score": 1.8,
+              "fullMark": 5
+            },
+            {
+              "dimension": "抑郁",
+              "score": 1.6,
+              "fullMark": 5
+            },
+            {
+              "dimension": "焦慮",
+              "score": 2.3,
+              "fullMark": 5
+            },
+            {
+              "dimension": "敵對",
+              "score": 1.2,
+              "fullMark": 5
+            },
+            {
+              "dimension": "恐怖",
+              "score": 1.1,
+              "fullMark": 5
+            },
+            {
+              "dimension": "偏執",
+              "score": 1.4,
+              "fullMark": 5
+            },
+            {
+              "dimension": "精神病性",
+              "score": 1.3,
+              "fullMark": 5
+            }
+          ]
+        },
+        {
+          "type": "標籤",
+          "title": "詳細分析",
+          "tabs": [
+            {
+              "label": "症狀分析",
+              "content": "根據您的測評結果，您在焦慮和強迫症狀維度上的得分略高於平均水平。這可能表明您近期面臨一定的壓力，建議關注自身情緒變化，適當進行放鬆訓練。"
+            },
+            {
+              "label": "建議措施",
+              "content": "1. 保持規律的作息時間\n2. 進行適度的體育鍛煉\n3. 學習放鬆技巧如深呼吸、冥想\n4. 與親友保持良好的社交聯繫\n5. 如症狀持續，建議尋求專業幫助"
+            },
+            {
+              "label": "注意事項",
+              "content": "本報告僅供參考，不能作為臨床診斷依據。如您有持續的心理困擾，請及時諮詢專業心理諮詢師或精神科醫生。"
+            }
+          ]
+        },
+        {
+          "type": "呼叫",
+          "variant": "資訊",
+          "title": "溫馨提示",
+          "content": "心理健康是整體健康的重要組成部分。定期進行心理評估，有助於及早發現問題並採取措施。"
+        }
+      ]
+    }
+  ]
+}

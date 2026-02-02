@@ -1,0 +1,2069 @@
+{
+  "id": "gallup_strengths_test",
+  "title": "Gallup Strengths Test (including test standards, scoring criteria, and report analysis)",
+  "scaleType": "single_choice",
+  "items": [
+    {
+      "id": 1,
+      "text": "A. I like to lead projects and drive the team towards clear goals",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy listening to team members' ideas and coordinating everyone to reach a consensus."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "A. I excel at identifying the key logic in problems and finding core solutions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at observing others' emotional changes and providing timely support"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "A. I enjoy making detailed plans and strictly following them to move things forward.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy being flexible in responding to unexpected situations and finding new opportunities in change."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "A. I tend to make quick decisions to avoid procrastination",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to gather sufficient information before making a sound decision"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "A. I enjoy sharing my views with others, trying to influence their thoughts",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to understand others' perspectives and draw new inspiration from them"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "A. I excel at breaking down complex tasks into specific steps and completing them one by one.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at integrating different resources to form an efficient collaboration model."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "A. I enjoy being the focus in the team, leading the direction of discussions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy contributing quietly in the team, ensuring things progress smoothly"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "A. I tend to focus on the results and work in a results-oriented manner",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on the experience of the process and value the feelings of team members"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "A. I excel at discovering new opportunities and possibilities, and I am brave enough to try new things.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at optimizing existing processes to enhance efficiency and stability."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "A. I enjoy interacting with different people to expand my network.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to build deep connections with familiar people to maintain stable relationships."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "A. I focus on the accuracy of details when completing tasks",
+      "options": [
+        {
+          "label": "B",
+          "text": "I focus on the overall efficiency and progress when completing tasks"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "A. I excel at motivating others and keeping the team in a positive atmosphere",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at analyzing data and facts to provide a basis for decision-making"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "A. I like to challenge authority and present unique viewpoints",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to follow established rules to ensure orderliness"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "A. I prefer to take on a coordinating role in the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to take on a professional execution role in the team"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "A. I tend to think about problems from a long-term perspective and make long-term plans",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on current issues and prioritize immediate needs"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "A. I enjoy helping others grow and seeing them progress",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy achieving personal goals through my own efforts"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "A. I excel at transforming abstract ideas into concrete action plans",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at extracting abstract principles from concrete phenomena"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "A. I like to work in an environment with clear rules",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to work in a free and flexible environment"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "A. I express my views directly when communicating with others",
+      "options": [
+        {
+          "label": "B",
+          "text": "I consider others' feelings before expressing myself when communicating with others"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "A. I excel at quickly learning new knowledge and skills",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at delving deeply into a specific field to become an expert in the third part"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "A. I enjoy organizing various activities for everyone to participate in an orderly manner",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like participating in activities and enjoying the process of interacting with everyone"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "A. I tend to question existing practices and look for better ways",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to acknowledge effective existing practices and maintain stability"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "A. I excel at handling conflicts and disputes in interpersonal relationships",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at focusing on specific work tasks, avoiding interpersonal disputes"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "A. I enjoy the process of setting goals, clarifying the direction of my efforts",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy the process of achieving goals, experiencing the sense of accomplishment afterwards"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "A. I prefer to work independently, avoiding interference from others",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to collaborate with others to leverage team strengths"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "A. I excel at discovering others' strengths and providing timely affirmation",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at pointing out others' shortcomings and helping them improve"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "A. I enjoy exploring the unknown, full of curiosity",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to delve into familiar areas, maintaining a sense of security"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "A. I focus on innovation in my work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I focus on reliability in my work"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "A. I excel at summarizing lessons learned to avoid repeating mistakes",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at looking forward and not dwelling on past errors"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "A. I enjoy helping others and solving their difficulties",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to focus on my own matters and get my own things done first in part four"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "A. I like to set clear rules in the team to ensure orderly operation",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to be flexible in the team and adjust the pace according to everyone's status"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "A. I excel at using data to support my views, making them more persuasive",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at using stories to move others, making my points more impactful"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "A. I prefer to finish tasks first and then enjoy leisure time",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to balance work and leisure, avoiding overexertion"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "A. I enjoy proactively meeting strangers to expand my social boundaries",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to maintain deep communication with familiar people to strengthen relationships"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "A. I excel at identifying flaws in plans and correcting them promptly",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at driving plans to execution, accepting minor flaws"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "A. I enjoy the feeling of being recognized and noticed by others",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy the sense of achievement after quietly contributing and seeing things succeed"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "A. I tend to think about problems from multiple angles to avoid being one-sided.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on a core direction and delve deeply into it."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "A. I excel at encouraging others to participate in discussions, giving everyone a voice.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at quickly integrating everyone's viewpoints to form a unified conclusion."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "A. I enjoy challenging tasks to prove my abilities",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to complete moderately difficult tasks to ensure efficiency and quality"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "A. I excel at remembering others' preferences and needs, maintaining relationships",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at remembering important tasks and milestones, ensuring nothing is overlooked"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "A. I tend to complete tasks step by step and don't like to skip steps",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to find shortcuts to complete tasks and improve efficiency"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "A. I enjoy conveying positive emotions to others and uplifting the atmosphere",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to calmly analyze problems and provide rational advice for the team"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "A. I excel at breaking down large goals into smaller ones, achieving them step by step.",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at grasping the overall direction and driving the team towards the big goal."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "A. I tend to trust my own judgment and stick to my views",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to consider others' opinions and make decisions after synthesizing them"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "A. I enjoy exploring new work methods to enhance innovation",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer using established work methods to ensure stability"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "A. I excel at comforting people who are feeling down, providing emotional support",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at helping others analyze problems and offering solutions"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "A. I tend to complete tasks ahead of the deadline to avoid last-minute rush",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on completing tasks before the deadline for higher efficiency"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "A. I enjoy playing the role of a 'coordinator' in the team, resolving conflicts",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy playing the role of a 'decision-maker' in the team, leading the direction"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "A. I excel at summarizing patterns from historical experiences to guide future work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at predicting future trends to develop long-term plans for the team"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "A. I like to focus on one task and start the next one after completing it",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to handle multiple tasks simultaneously, switching flexibly to the fifth part"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "A. I excel at conveying core messages in concise language",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at using detailed explanations to help others understand complex content"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "A. I tend to prioritize meeting others' needs before considering my own",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to prioritize meeting my own needs while also taking others into account"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "A. I like to set challenging goals to inspire potential",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to set achievable goals to ensure success rate"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "A. I excel at identifying issues within the team and driving solutions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at identifying strengths within the team and amplifying team value"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "A. I tend to work in familiar environments for a sense of security",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to work in unfamiliar environments to seek new breakthroughs"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "A. I excel at adhering to established rules and regulations to ensure order",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at adjusting rules based on actual circumstances to enhance flexibility"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "A. I enjoy collaborating with others to complete creative work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to complete creative work independently, keeping my thoughts coherent"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "A. I excel at summarizing work results to form reusable experiences",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at continuously exploring new possibilities, not limited to existing results"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "A. I tend to act quickly and adjust direction in practice",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to think carefully and act only after determining the direction"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "A. I enjoy helping others solve specific problems",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like guiding others to find solutions to problems"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "text": "A. I excel at building trust within a team to enhance cohesion",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at establishing a competitive mechanism within a team to improve efficiency"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "text": "A. I tend to focus on the details of the task to ensure accuracy",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on the overall task to ensure direction"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "text": "A. I enjoy learning new knowledge to enrich my understanding",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to apply existing knowledge to solve practical problems"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "text": "A. I excel at finding a balance in conflicts and reaching a consensus",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at standing my ground in conflicts and upholding principles"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "text": "A. I tend to proceed with work as planned, not easily changing it",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to adjust plans based on unexpected situations, responding flexibly"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "text": "A. I enjoy sharing my experiences in the team to help others grow",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like learning from others in the team to improve myself"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "text": "A. I excel at identifying others' potential and assigning suitable tasks for them",
+      "options": [
+        {
+          "label": "B",
+          "text": "I am skilled at assessing task difficulty and allocating appropriate resources for the team"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "text": "A. I tend to pursue perfection in my work and do not accept flaws",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to pursue the completion of my work and appropriately tolerate flaws"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "text": "A. I enjoy exploring the essence of things and finding the root cause",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to focus on the surface phenomena of things and solve immediate problems"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "text": "A. I excel at fostering a positive work atmosphere in a team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at maintaining a stable work order in the team, part six"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "text": "A. I tend to think independently and form my own judgments",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to refer to others' thoughts to refine my own judgments"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "text": "A. I enjoy providing emotional companionship and support to others",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy providing practical help and resources to others"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "text": "A. I excel at setting clear work priorities and allocating time effectively",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at responding quickly to various needs and flexibly allocating time"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "text": "A. I tend to challenge traditional ideas and propose new ones",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to respect traditional experiences and draw on existing practices"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "text": "A. I enjoy completing specific operational tasks",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy completing abstract thinking tasks"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "text": "A. I excel at building good relationships with different types of people",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at collaborating deeply with like-minded individuals"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "text": "A. I tend to pursue innovative breakthroughs at work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to pursue stability and reliability at work"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "text": "A. I excel at distilling core points from complex information",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at integrating fragmented information into a complete system"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "text": "A. I like to take on responsibilities proactively in the team, without shirking",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to clarify responsibility boundaries in the team, with each person performing their role"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "text": "A. I tend to quickly adapt to new work environments and tasks",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on one job for a long time, delving deep into it"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "text": "A. I excel at using logic to persuade others to accept my viewpoint",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at using emotion to move others to agree with my viewpoint"
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "text": "A. I like to set short-term goals to see results quickly",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to set long-term goals to achieve steadily"
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "text": "A. I excel at identifying risks in the workplace and avoiding them in advance",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at dealing with unexpected risks at work and resolving them promptly"
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "text": "A. I tend to trust others and am willing to cooperate sincerely",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to be cautious and prefer to understand before cooperating"
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "text": "A. I enjoy participating in team discussions and contributing my ideas",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to listen to team discussions and absorb useful information"
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "text": "A. I excel at optimizing workflows to enhance work efficiency",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at innovating work models to expand work boundaries"
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "text": "A. I tend to keep a low profile at work, contributing quietly",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to showcase myself at work and gain recognition"
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "text": "A. I excel at helping others clarify their thoughts and define their direction",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at providing others with concrete action guidance"
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "text": "A. I enjoy exploring different solutions and comparing options",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to find a viable solution and implement it quickly"
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "text": "A. I excel at establishing good communication mechanisms within a team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at driving efficient execution in the team, part seven"
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "text": "A. I tend to choose work content based on my interests",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to choose work content based on job requirements"
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "text": "A. I like to set common goals for the team to unite our strength",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to focus on the personal goals of team members and help them achieve"
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "text": "A. I excel at discovering patterns from data to support decision-making",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at summarizing patterns from experience to guide practice"
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "text": "A. I prefer flexible work hours to enhance comfort",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer fixed work hours to ensure efficiency"
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "text": "A. I like to actively help others without expecting anything in return",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to receive corresponding rewards while helping others"
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "text": "A. I excel at sticking to my principles at work, without compromise",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at being flexible and considering the bigger picture at work"
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "text": "A. I enjoy studying in-depth knowledge in my field to become an expert",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy learning broad knowledge across multiple fields to become a generalist"
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "text": "A. I excel at summarizing lessons from failures to avoid making the same mistakes again",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at forgetting the unpleasantness of failures and starting anew"
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "text": "A. I tend to take on a leadership role in the team, guiding the direction",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to play a supportive role in the team, collaborating with others"
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "text": "A. I like to complete work with clear results",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to complete work that has meaningful processes"
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "text": "A. I excel at identifying others' shortcomings and helping to improve them",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at amplifying others' strengths and mitigating shortcomings"
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "text": "A. I tend to delve deeply into familiar work content",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to constantly try new work content and challenge myself"
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "text": "A. I excel at keeping time commitments, never arriving late or leaving early",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at managing my time effectively, even if I'm late I can make up for it"
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "text": "A. I like to make plans together with others and reach a consensus",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to make plans myself and then seek others' opinions"
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "text": "A. I tend to pursue the quantity of work, increasing output",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to pursue the quality of work, ensuring effectiveness"
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "text": "A. I excel at thinking about problems from a future perspective, planning ahead",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at thinking about problems from the present perspective, solving immediate issues"
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "text": "A. I like to create a relaxed atmosphere in the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to create a rigorous atmosphere in the team"
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "text": "A. I excel at providing resource support to others, aiding their success",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at providing method guidance to others, enhancing their abilities"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "text": "A. I tend to make quick decisions to seize opportunities",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to make cautious decisions to reduce risks"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "text": "A. I enjoy exploring the connections between things and finding patterns",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to focus on the independent attributes of things and understand the characteristics of part eight"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "text": "A. I tend to make judgments based on facts",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to make judgments based on intuition"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "text": "A. I enjoy helping others build confidence and be brave in trying new things",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to encourage others to stay grounded and make steady progress"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "text": "A. I excel at innovating methods in my work to enhance efficiency",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at upholding principles in my work to ensure the bottom line"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "text": "A. I tend to communicate proactively in the team to avoid misunderstandings",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to communicate passively in the team, responding as needed"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "text": "A. I like to set clear reward and punishment mechanisms to motivate the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to motivate the team with emotions to enhance cohesion"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "text": "A. I excel at finding simple solutions to complex problems",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at considering simple problems thoroughly to avoid omissions"
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "text": "A. I prefer to work in a team long-term to build rapport",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to work in different teams to gain experience"
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "text": "A. I like to follow established workflows and not change them arbitrarily",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to optimize workflows based on actual conditions to improve effectiveness"
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "text": "A. I excel at providing clear direction for the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at providing specific execution support for the team"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "text": "A. I tend to prioritize important but not urgent tasks",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to prioritize urgent but not important tasks"
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "text": "A. I enjoy learning from others' successful experiences and applying them",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to summarize my own successful experiences to form a unique style"
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "text": "A. I excel at remaining neutral in interpersonal conflicts and mediating disputes",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at taking a stand in interpersonal conflicts and upholding justice"
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "text": "A. I tend to stay focused at work, without distractions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to be flexible in dealing with distractions at work, without affecting progress"
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "text": "A. I like to make long-term development plans for the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to make short-term work plans for the team"
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "text": "A. I tend to pursue job diversity to avoid monotony",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to pursue job stability to avoid changes"
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "text": "A. I excel at attracting others' attention with innovative perspectives",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at gaining others' trust with a pragmatic attitude"
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "text": "A. I enjoy helping others with emotional troubles",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy helping others with practical difficulties"
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "text": "A. I tend to fully seek others' opinions before making a decision",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to inform others after making a decision to gain understanding"
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "text": "A. I excel at paying attention to detail in my work, ensuring quality",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at grasping the big picture in my work, ensuring direction"
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "text": "A. I enjoy exploring new fields to satisfy my curiosity",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to deepen my expertise in existing fields, enhancing professionalism in part nine"
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "text": "A. I tend to allocate energy based on the importance of the work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to allocate energy based on the difficulty of the work"
+        }
+      ]
+    },
+    {
+      "id": 132,
+      "text": "A. I like to share my thoughts in the team to spark discussions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy listening to others' ideas in the team and adding my own"
+        }
+      ]
+    },
+    {
+      "id": 133,
+      "text": "A. I excel at maintaining innovation in my work, not sticking to the old ways",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at maintaining stability in my work, not being reckless"
+        }
+      ]
+    },
+    {
+      "id": 134,
+      "text": "A. I tend to quickly adapt to others' work styles",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to make others adapt to my work style"
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "text": "A. I like to set clear goals for others to support their growth",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy accompanying others in exploring goals for independent growth"
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "text": "A. I excel at drawing conclusions from data and facts",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at gaining insights from emotions and feelings"
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "text": "A. I tend to remain independent at work, not relying on others",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to rely on the team at work, collaborating together"
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "text": "A. I enjoy completing work that requires creativity",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy completing work that requires execution"
+        }
+      ]
+    },
+    {
+      "id": 139,
+      "text": "A. I excel at summarizing experiences in work to form methodologies",
+      "options": [
+        {
+          "label": "B",
+          "text": "I am skilled at using methodologies to solve problems in work"
+        }
+      ]
+    },
+    {
+      "id": 140,
+      "text": "A. I tend to consider others' feelings when making decisions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to consider the outcomes when making decisions"
+        }
+      ]
+    },
+    {
+      "id": 141,
+      "text": "A. I enjoy exploring different career paths to find the optimal solution",
+      "options": [
+        {
+          "label": "B",
+          "text": "I prefer to steadily advance along a predetermined career path"
+        }
+      ]
+    },
+    {
+      "id": 142,
+      "text": "A. I excel at building trust in a team and fostering collaboration",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at creating competition in a team to enhance motivation"
+        }
+      ]
+    },
+    {
+      "id": 143,
+      "text": "A. I tend to pursue perfection and strive for excellence at work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to focus on completion and timely wrap-up at work"
+        }
+      ]
+    },
+    {
+      "id": 144,
+      "text": "A. I enjoy learning new skills to enhance my competitiveness",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to apply my existing skills to improve my proficiency"
+        }
+      ]
+    },
+    {
+      "id": 145,
+      "text": "A. I excel at adjusting my mindset at work to stay positive",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at adjusting my work methods to improve efficiency"
+        }
+      ]
+    },
+    {
+      "id": 146,
+      "text": "A. I tend to play a core role in the team, leading the work",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to play a supportive role in the team, collaborating on the work"
+        }
+      ]
+    },
+    {
+      "id": 147,
+      "text": "A. I like to set quantifiable goals for evaluation",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to set qualitative goals that focus on feelings"
+        }
+      ]
+    },
+    {
+      "id": 148,
+      "text": "A. I excel at finding opportunities from future trends",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at finding opportunities from current demands"
+        }
+      ]
+    },
+    {
+      "id": 149,
+      "text": "A. I tend to be meticulous at work, avoiding mistakes",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to be flexible at work, accepting imperfection"
+        }
+      ]
+    },
+    {
+      "id": 150,
+      "text": "A. I enjoy helping others integrate resources to achieve goals",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy helping others clarify their thoughts and define direction in part ten"
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "text": "A. I tend to make judgments based on my own experience",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to make judgments based on others' advice"
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "text": "A. I like to create a collaborative atmosphere in the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to create a competitive atmosphere in the team"
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "text": "A. I excel at innovating ideas in my work, breaking through bottlenecks",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at staying true to my original intention in my work, not deviating from the direction"
+        }
+      ]
+    },
+    {
+      "id": 154,
+      "text": "A. I tend to finish work quickly to leave more time for leisure",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to complete work meticulously, even if it takes more time"
+        }
+      ]
+    },
+    {
+      "id": 155,
+      "text": "A. I enjoy providing emotional support to others, alleviating stress",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy providing practical solutions to others, solving problems"
+        }
+      ]
+    },
+    {
+      "id": 156,
+      "text": "A. I excel at clarifying responsibilities in the workplace, with each person performing their role",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at flexibly allocating manpower in the workplace for collaborative efforts"
+        }
+      ]
+    },
+    {
+      "id": 157,
+      "text": "A. I tend to focus on one field for a long time and become an expert",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to dabble in multiple fields and become a versatile talent"
+        }
+      ]
+    },
+    {
+      "id": 158,
+      "text": "A. I like to follow established rules to ensure order",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to challenge unreasonable rules to drive improvement"
+        }
+      ]
+    },
+    {
+      "id": 159,
+      "text": "A. I excel at providing strategic guidance to the team, setting the direction",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at providing execution support to the team, implementing tasks"
+        }
+      ]
+    },
+    {
+      "id": 160,
+      "text": "A. I tend to prioritize urgent tasks before important ones",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to prioritize important tasks before urgent ones"
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "text": "A. I like studying successful cases to learn from experience",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like analyzing failed cases to draw lessons"
+        }
+      ]
+    },
+    {
+      "id": 162,
+      "text": "A. I excel at resolving conflicts in interpersonal disputes and achieving reconciliation",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at standing my ground in interpersonal conflicts and protecting my interests"
+        }
+      ]
+    },
+    {
+      "id": 163,
+      "text": "A. I tend to stay focused at work and complete tasks efficiently",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to balance work and rest to enhance the experience"
+        }
+      ]
+    },
+    {
+      "id": 164,
+      "text": "A. I like to create detailed work plans for the team",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to set macro work directions for the team"
+        }
+      ]
+    },
+    {
+      "id": 165,
+      "text": "A. I tend to pursue job stability and avoid changes",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to pursue job innovation and embrace challenges"
+        }
+      ]
+    },
+    {
+      "id": 166,
+      "text": "A. I excel at gaining recognition from others through pragmatic actions",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at gaining attention from others through compelling expression"
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "text": "A. I enjoy helping others improve their abilities and achieve growth",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy helping others complete tasks and obtain results"
+        }
+      ]
+    },
+    {
+      "id": 168,
+      "text": "A. I tend to firmly execute decisions after making them, not easily changing them",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to adjust decisions based on feedback during execution"
+        }
+      ]
+    },
+    {
+      "id": 169,
+      "text": "A. I excel at paying attention to detail in my work, ensuring precision",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at grasping the big picture in my work, ensuring efficiency"
+        }
+      ]
+    },
+    {
+      "id": 170,
+      "text": "A. I enjoy exploring the unknown to satisfy my curiosity",
+      "options": [
+        {
+          "label": "B",
+          "text": "I like to consolidate known knowledge to enhance my sense of security, Part Eleven"
+        }
+      ]
+    },
+    {
+      "id": 171,
+      "text": "A. I tend to allocate resources based on work objectives",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to adjust work objectives based on resource availability"
+        }
+      ]
+    },
+    {
+      "id": 172,
+      "text": "A. I enjoy sharing knowledge in the team and growing together",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy learning knowledge in the team and improving myself"
+        }
+      ]
+    },
+    {
+      "id": 173,
+      "text": "A. I excel at maintaining innovative vitality in my work, constantly breaking through",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at maintaining stability in my work, developing steadily"
+        }
+      ]
+    },
+    {
+      "id": 174,
+      "text": "A. I tend to adapt to others' communication styles to improve efficiency",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to make others adapt to my communication style to reduce hassle"
+        }
+      ]
+    },
+    {
+      "id": 175,
+      "text": "A. I enjoy helping others clarify their development direction and make plans",
+      "options": [
+        {
+          "label": "B",
+          "text": "I enjoy accompanying others in exploring development paths and growing together"
+        }
+      ]
+    },
+    {
+      "id": 176,
+      "text": "A. I excel at inspiring others by listing past achievements",
+      "options": [
+        {
+          "label": "B",
+          "text": "I excel at encouraging others by painting a vision of the future"
+        }
+      ]
+    },
+    {
+      "id": 177,
+      "text": "A. I tend to take responsibility independently at work, not shirk it",
+      "options": [
+        {
+          "label": "B",
+          "text": "I tend to share responsibility with others at work, facing challenges together"
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "text": "Age range: 16 years and older, no upper limit; adolescents under 16 are advised to use the Gallup StrengthsExplorer."
+    },
+    {
+      "id": 179,
+      "text": "Target group: Suitable for professionals (career planning, team collaboration, leadership enhancement), students (academic planning, major selection, club development), entrepreneurs (team building, business model optimization), and individuals with self-awareness and development needs; not suitable for those with severe cognitive impairments or those unable to independently complete a two-choice response. (2) Testing process standards"
+    },
+    {
+      "id": 180,
+      "text": "Preparation before testing: Choose a quiet, distraction-free environment, ensure a stable internet connection (for online testing) or prepare paper testing materials (for offline testing); clarify the purpose of the test (e.g., 'career planning', 'self-awareness'), adjust your mindset, and avoid answering based on 'ideal state' rather than 'real state'; prepare recording tools (if paper answers are needed) or ensure electronic devices are fully charged."
+    },
+    {
+      "id": 181,
+      "text": "Standard instructions: The core instruction is 'This test aims to discover your innate strengths and potentials. Please read each question's two options carefully and choose based on the 'real you' in daily life. There is no need to pursue the 'correct answer'; just answer intuitively. You must choose one option for each question without omission, and it is recommended to complete it in one go while maintaining focus.' No additional explanation of the questions' meanings is needed to avoid guiding the answers."
+    },
+    {
+      "id": 182,
+      "text": "Official testing standards: Online testing is conducted through the Gallup official platform or authorized platforms, with the system automatically recording answer results; offline testing requires standardized paper questionnaires, distributed and collected uniformly by the tester, with no communication, reference materials, or inquiries allowed during the answering process; there is no strict time limit, but it is recommended to complete within 30 minutes to avoid prolonged thinking leading to distorted answers."
+    },
+    {
+      "id": 183,
+      "text": "Testing completion standards: After online testing is completed, the system automatically generates raw data; offline testing requires the collection of all questionnaires, checking for any missed answers, and organizing raw data after confirming accuracy; inform testers of the report generation time and how to obtain it, reminding that test results are for personal development reference only and not for evaluating performance."
+    },
+    {
+      "id": 184,
+      "text": "Single theme scoring: Each question corresponds to 2 different strength themes. Choosing an option adds 1 point to the corresponding strength theme, while unselected options do not add points; each strength theme corresponds to 5-6 questions, with a maximum score of 5 points (selecting options related to that theme for all corresponding questions) and a minimum score of 1 point (selecting options related to that theme for only 1 corresponding question)."
+    },
+    {
+      "id": 185,
+      "text": "Strength ranking rules: The 34 strength themes are ranked from high to low based on scores. The top 5 strength themes are the individual's 'core strength combination' (referred to as 'Top 5 Strength Themes' by Gallup), representing the individual's most prominent innate potential; scores of 6-15 are 'potential strength themes' that can be further activated through deliberate practice; scores of 16-34 are 'areas for development' that do not require forced improvement, and collaboration is recommended to compensate."
+    },
+    {
+      "id": 186,
+      "text": "Domain score conversion: Based on the scores of the four major domains' advantage themes, calculate the average score for each domain (score of a domain = total score of all advantage themes in that domain ÷ number of themes in that domain). The higher the average score, the more evident the overall advantages of that domain. The advantage themes included in the four major domains are as follows: Execution Domain (10): Achievement, Coordination, Belief, Discipline, Focus, Responsibility, Prudence, Action, Consistency, Perfection; Influence Domain (8): Pleasing, Commanding, Competition, Communication, Activation, Leadership, Confidence, Pursuit; Relationship Building Domain (10): Adaptation, Harmony, Understanding, Inclusion, Individuality, Interaction, Connection, Empathy, Responsibility, Talent Spotting; Strategic Thinking Domain (6): Analysis, Review, Foresight, Concept, Collection, Thinking."
+    },
+    {
+      "id": 187,
+      "text": "Verify basic information: Confirm the test taker's name, test time, duration of answering, testing environment, and other information in the report to ensure the reliability of the data source and provide a foundation for analysis."
+    },
+    {
+      "id": 188,
+      "text": "Extract core results: Clarify the 'five major advantage themes' and their rankings, the specific scores of each advantage theme, and the average scores of the four major fields, which are the core basis for analysis."
+    },
+    {
+      "id": 189,
+      "text": "Interpret the core advantages: Analyze the core characteristics of the five major advantage themes one by one, understanding the specific manifestations of the inherent potential behind each theme."
+    },
+    {
+      "id": 190,
+      "text": "Analyze the advantages of the combination logic: Explore the connections between the five major advantage themes and clarify the overall characteristics of the combination (e.g., a combination of 'high execution + high influence' is suitable for leadership positions)."
+    },
+    {
+      "id": 191,
+      "text": "Provide suggestions based on application scenarios: Give specific performance suggestions based on the test taker's core needs (career planning, academic development, team collaboration, etc.) in conjunction with the advantage characteristics. (II) Interpretation of core advantage themes (full version)"
+    },
+    {
+      "id": 192,
+      "text": "Core themes in the field of execution - Achievement: A natural desire to complete tasks, enjoying the sense of accomplishment from achieving goals, energetic, skilled at efficient execution, always looking for the next goal to prove self-worth. - Coordination: Skilled at integrating resources and planning processes, able to quickly clarify the logical relationships of complex tasks, prioritize each link, and promote orderly and efficient progress, being the 'operator' in the team. - Discipline: Enjoys rules and order, skilled at making detailed plans and executing them strictly, focusing on the accuracy of details and the standardization of processes, able to create a stable and orderly work environment for the team."
+    },
+    {
+      "id": 193,
+      "text": "Core themes in the field of influence - Command: Naturally possesses leadership, skilled at making decisions and leading direction, able to quickly clarify goals and coordinate the overall situation in complex environments, willing to take on decision-making responsibilities, driving the team towards goals. - Communication: Skilled at expressing and conveying information, able to simplify complex ideas into easily understandable language, easily establishing communication connections with others, effectively conveying personal thoughts whether in speeches or one-on-one conversations. - Competition: Enjoys challenges and comparisons, skilled at stimulating personal potential in competitive environments, pursuing to surpass others and become excellent, able to transform competitive pressure into motivation for progress, enhancing the overall performance of the team."
+    },
+    {
+      "id": 194,
+      "text": "Core themes in relationship building - Empathy: Skilled at perceiving others' emotions and needs, able to keenly capture emotional changes in others, thinking from others' perspectives, highly empathetic, and capable of providing precise emotional support. - Harmony: Enjoys creating a harmonious, conflict-free interpersonal atmosphere, adept at resolving conflicts and differences within teams, tends to seek common ground rather than emphasize differences, enhancing team cohesion and collaboration. - Talent Scout: Skilled at discovering others' strengths and potential, eager to focus on others' growth and progress, proactively providing growth opportunities and guidance, able to help team members activate their potential for mutual development."
+    },
+    {
+      "id": 195,
+      "text": "Core themes in strategic thinking - Analysis: Skilled at breaking down complex problems and uncovering the essence of things, able to identify core causes through data and logical reasoning, proposing precise solutions without being misled by surface phenomena. - Foresight: Naturally possesses vision and insight, adept at predicting future trends and potential possibilities, able to think long-term beyond current limitations, formulating forward-looking plans and layouts for the team. - Ideation: Full of curiosity and creativity, skilled at generating new ideas and perspectives, enjoys exploring unknown fields and possibilities, able to inject innovative vitality into the team, proposing breakthrough ideas and solutions. (3) Advantage combinations and application scenario matching"
+    },
+    {
+      "id": 196,
+      "text": "High execution + high influence combination (e.g., 'Achievement + Command + Coordination'): Suitable positions: Project Manager, Department Head, Entrepreneur; Suggestions for play: Lead the overall promotion of core projects, use influence to drive the team to efficiently achieve goals."
+    },
+    {
+      "id": 197,
+      "text": "High relationship building + high influence combination (e.g., 'Empathy + Communication + Talent Scout'): Suitable positions: Human Resources, Psychologist, Sales, Lecturer; Suggestions for play: Build trust through empathy and communication, leverage talent scout advantages to empower others, enhance team cohesion or customer satisfaction."
+    },
+    {
+      "id": 198,
+      "text": "High strategic thinking + high execution combination (e.g., 'analysis + foresight + discipline'): Suitable positions: strategic planner, product manager, data analyst; Suggestions: Develop scientific plans through analysis and foresight, using discipline to ensure orderly implementation of plans."
+    },
+    {
+      "id": 199,
+      "text": "High strategic thinking + high relationship building combination (e.g., 'concept + empathy + harmony'): Suitable positions: brand planner, user researcher, team coordinator; Suggestions: Propose solutions by combining innovative concepts and user needs, leveraging harmony to promote cross-team collaboration. (IV) Notes"
+    },
+    {
+      "id": 200,
+      "text": "The core of the Gallup Strengths Test is to 'discover potential,' not to 'label.' The five strength themes represent the core potential directions of individuals, not their entire abilities; subsequent deliberate practice and application are key to activating strengths."
+    },
+    {
+      "id": 201,
+      "text": "Test results have no 'good or bad' distinction; each strength combination has its unique value. For example, while the 'High Relationship Building' combination may not excel at leading decisions, its value in team cohesion is irreplaceable."
+    },
+    {
+      "id": 202,
+      "text": "Analysis should be combined with the individual's actual scenarios (career, study, life) to avoid discussing advantages in a detached manner. For precise career matching or team-building suggestions, further analysis can be refined based on specific needs."
+    },
+    {
+      "id": 203,
+      "text": "Test results are stable but not unchanging. With life experiences and deliberate practice, the expression of advantages may optimize, so it is recommended to retest every 1-2 years to track the development and changes of advantages. 6. User interaction and data storage fields (1) Customer information fields"
+    },
+    {
+      "id": 204,
+      "text": "Basic identity information: Name (required, string type), Gender (optional, enum type: Male/Female/Other), Age (required, numeric type), Contact information (optional, string type, for receiving reports)."
+    },
+    {
+      "id": 205,
+      "text": "Test-related information: Test time (system generated, date-time type, format: 'YYYY-MM-DD HH:MM:SS'), Requirement type (required, enum type: Career planning/Academic development/Team collaboration/Self-improvement/Other), Test scenario (optional, enum type: Online self-test/Corporate group test/School evaluation), Answer time (system calculated, numeric type, unit: minutes). (2) Answer data storage fields"
+    },
+    {
+      "id": 206,
+      "text": "Core answering data: Stores the results of 177 questions in an array format, with field names from \"answer_1\" to \"answer_177\" and field values as \"A\", \"B\", or empty (empty indicates unanswered); Example: {\"answer_1\":\"A\",\"answer_2\":\"B\",...,\"answer_177\":\"A\"}."
+    },
+    {
+      "id": 207,
+      "text": "Answering status data: Answering completeness (automatically calculated by the system, percentage type, formula is \"number of answered questions ÷ 177 × 100%\"), answering device information (automatically recorded by the system, string type, e.g., \"PC/Mobile\"), answering IP address (optional, string type, used for identity verification during group tests). (3) Report output fields."
+    },
+    {
+      "id": 208,
+      "text": "Scoring result fields: Specific scores for 34 advantage themes (field names are theme names, such as 'Achievement Score' and 'Overall Score', numeric type), ranking results for 34 advantage themes (field name is 'theme_ranking', array type, sorted by score from high to low), average scores and rankings for four major fields (field names are 'execution_score', 'influence_score', 'relationship_score', 'strategy_score', numeric type; ranking field is 'field_ranking', array type)."
+    },
+    {
+      "id": 209,
+      "text": "Core advantage fields: List of core advantage themes (field name is 'core_themes', array type, storing the top 5 themes), core advantage performance characteristics (field name is 'core_features', string type, personalized description)."
+    },
+    {
+      "id": 210,
+      "text": "Application suggestion fields: Career adaptation suggestion (field name: \"career_suggestion\", string type), Ability performance suggestion (field name: \"ability_suggestion\", string type), Cooperation optimization suggestion (field name: \"cooperation_suggestion\", string type)."
+    },
+    {
+      "id": 211,
+      "text": "Basic report fields: Report generation time (automatically generated by the system, date-time type), Report number (automatically generated by the system, unique identifier, string type), Report output format (field name: \"report_format\", enumeration type: PDF/Word/Online document). (4) Field association rules"
+    },
+    {
+      "id": 212,
+      "text": "The customer information fields are associated with the answering data fields through 'test time + name' to ensure unique data ownership; 2. The answering data fields and scoring result fields have an automatic mapping relationship, and the system automatically calculates the scoring results based on the answering data; 3. The scoring result fields and report output fields are generated in relation, and the system automatically fills in the report content based on the scoring results. 7. Instructions for using the answering record table: Please fill in 'A' or 'B' in the 'selection' column corresponding to each question to ensure consistency with the answering results for easier subsequent scoring verification. Question number selection (A/B) Question number selection (A/B) Question number selection (A/B) Question number selection (A/B) 145891332469013434791135448921365499313765094138751951398529614095397141105498142115599143125610014413571011451458102146155910314716601041481761105149186210615019631071512064108152216510915322661101542367111155246811215625691131572670114158277111515928721161602973117161307411816231751191633276120164337712116534781221663579123167368012416837811251693882126170398312717140841281724185129173428613017443871311754488132176177---8. Instructions for the Advantage Themes - Question Correspondence Table (for scoring use): 1. First, extract all results of 'A' or 'B' from the answering record table; 2. Refer to the table below, each option for each question corresponds to a specific advantage theme, selecting that option adds 1 point to the corresponding theme; 3. Count the total score for each advantage theme, and finally sort them from high to low based on the scores, with the top 5 being the core advantage themes. Advantage theme corresponding questions and options (1 point for selecting this option) Achievement Execution 3A, 8A, 24B, 34B, 53A, 60B Overall Execution 1A, 14A, 43B, 64B, 90B, 119A Faith Execution 22B, 46A, 63B, 83B, 106B, 123B Discipline Execution 3A, 18A, 22B, 41A, 56A, 72A Focus Execution 11A, 25A, 50A, 62B, 80B, 100A Responsibility Execution 17A, 47A, 79A, 109A, 145A, 177A Cautious Execution 4B, 19B, 49B, 74B, 109B, 139B Action Execution 4A, 39A, 59A, 89A, 119B, 149A Consistent Execution 13B, 22B, 46A, 63B, 83B, 106B Perfect Execution 20B, 58A, 88A, 118B, 148A, 169A Pleasing Influence 10A, 30A, 52A, 74A, 94A, 114A Command Influence 1A, 15A, 48B, 76A, 108A, 138A Competitive Influence 7A, 36B, 61B, 91A, 121A, 151A Communication Influence 5A, 28A, 51A, 81A, 111A, 141A Activation Influence 7A, 32A, 57A, 87A, 117A, 147A Leadership Influence 1A, 15A, 48B, 76A, 108A, 138A Confidence Influence 4A, 28A, 50A, 72A, 100A, 130A Pursuit Influence 6A, 35A, 64A, 93A, 122A, 152A Adaptation Relationship Building 3B, 18B, 35B, 55B, 84B, 114B Harmonious Relationship Building 1B, 12A, 33A, 57B, 82B, 112A| (Note: Some content of the document may be generated by AI)"
+    }
+  ],
+  "scoringNotes": [
+    "Gallup Strengths Test (including test standards, scoring standards, and report analysis) 1. Test Instructions The Gallup Strengths Test (Gallup StrengthsFinder) is a talent trait assessment tool developed by the Gallup Organization based on positive psychology theory, with the core purpose of helping individuals discover their innate strengths rather than focusing on weaknesses. The test is based on the core assumption that 'everyone has a unique combination of strengths, and leveraging these strengths is key to achieving personal value and career success.' It identifies the most prominent strength themes by assessing individuals' thinking, emotional, and behavioral tendencies in specific situations.",
+    "8. A. I tend to focus on the results and work in a results-oriented manner. B. I tend to focus on the experience of the process and value the feelings of team members. 9. A. I excel at discovering new opportunities and possibilities, and I am willing to try new things. B. I excel at optimizing existing processes to improve efficiency and stability. 10. A. I enjoy interacting with different people to expand my network. B. I prefer to deepen relationships with familiar people to maintain stable interpersonal connections.",
+    "17. A. I excel at transforming abstract ideas into concrete action plans. B. I excel at extracting abstract principles from concrete phenomena. 18. A. I prefer to work in environments with clear rules. B. I prefer to work in free and flexible environments. 19. A. When communicating with others, I express my views directly. B. When communicating with others, I consider their feelings before expressing myself.",
+    "100. A. I like completing work with clear results   B. I like completing work that has meaningful processes 101. A. I excel at identifying others' shortcomings and helping improve them   B. I excel at amplifying others' strengths and avoiding shortcomings 102. A. I tend to delve deeply into familiar work content   B. I tend to continuously try new work content and challenge myself",
+    "140. A. I tend to consider others' feelings when making decisions   B. I tend to consider the outcomes when making decisions 141. A. I enjoy exploring different work paths to find the optimal solution   B. I prefer to steadily progress along established work paths 142. A. I excel at building trust in teams to promote collaboration   B. I excel at fostering competition in teams to enhance motivation",
+    "3. Testing Standards (1) Scope of Application 1. Age Range: 16 years and older, with no upper limit; for those under 16, it is recommended to use the Gallup StrengthsExplorer for youth.",
+    "(2) Testing Process Standards 1. Preparation Before Testing: Choose a quiet, distraction-free environment, ensure stable internet (for online testing) or prepare paper testing materials (for offline testing); clarify the purpose of the test (e.g., 'career planning', 'self-awareness'), adjust mindset, and avoid answering based on 'ideal state' rather than 'real state'; prepare recording tools (if paper answers are needed) or ensure electronic devices are fully charged. 2. Instruction Standards: The core instruction is 'This test aims to discover your innate strengths, please read each question's two options carefully and choose based on the 'real you' in daily life, there is no need to pursue a 'correct answer', just answer intuitively. You must choose one option for each question, no omissions, it is recommended to complete it in one go, and maintain focus throughout.' No additional explanations of the questions' meanings are needed, avoid guiding answers.",
+    "2. Guideline Standard: The core guideline is 'This test aims to discover your innate strengths and potential. Please read each question's two options carefully and choose based on the 'real you in daily life.' There is no need to pursue a 'correct answer'; just answer intuitively. You must select one option for each question without omission. It is recommended to complete it in one go and maintain focus throughout.' No additional explanation of the questions' meanings is needed to avoid guiding responses. 3. Formal Testing Standard: Online testing is conducted through the official Gallup platform or authorized platforms, with the system automatically recording answers; offline testing requires standardized paper questionnaires, distributed and collected uniformly by the tester. During the answering process, communication, reference materials, or asking others for opinions are not allowed. There is no strict time limit, but it is recommended to complete it within 30 minutes to avoid prolonged thinking that may distort answers. 4. Testing Completion Standard: After online testing, the system automatically generates raw data; offline testing requires collecting all questionnaires, checking for any missed answers, and organizing the raw data after confirming accuracy. Inform the test taker of the report generation time and how to obtain it, reminding them that the test results are for personal development reference only and not for evaluating strengths or weaknesses.",
+    "3. Formal Testing Standard: Online testing is conducted through the official Gallup platform or authorized platforms, with the system automatically recording answers; offline testing requires standardized paper questionnaires, distributed and collected uniformly by the tester. During the answering process, communication, reference materials, or asking others for opinions are not allowed. There is no strict time limit, but it is recommended to complete it within 30 minutes to avoid prolonged thinking that may distort answers. 4. Testing Completion Standard: After online testing, the system automatically generates raw data; offline testing requires collecting all questionnaires, checking for any missed answers, and organizing the raw data after confirming accuracy. Inform the test taker of the report generation time and how to obtain it, reminding them that the test results are for personal development reference only and not for evaluating strengths or weaknesses. 4. Scoring Standard",
+    "4. Testing End Standards: After online testing is completed, the system automatically generates raw data; for offline testing, all questionnaires must be collected, check for any missed answers, and after confirming accuracy, organize the raw data; inform the tester of the report generation time and how to obtain it, reminding that test results are for personal development reference only and not for evaluating strengths and weaknesses. IV. Scoring Criteria (1) Core Logic of Scoring",
+    "IV. Scoring Criteria (1) Core Logic of Scoring The Gallup Strengths Test uses the 'Dimension Scoring Method' rather than the 'Right or Wrong Scoring Method'. The 34 strength themes correspond to several questions, with the two options for each question corresponding to different strength theme tendencies. Based on the answer choices, the system calculates the 'Strength Score' for each strength theme (score range: 1-5 points); the higher the score, the closer the theme is to the individual's innate strength potential.",
+    "(1) Scoring Core Logic: The Gallup Strengths Test uses the 'Dimension Scoring Method' instead of the 'Right or Wrong Scoring Method.' The 34 strength themes each correspond to several questions, with two options for each question corresponding to different strength theme tendencies. Based on the answer choices, the system calculates the 'Strength Score' for each theme (score range: 1-5 points). The higher the score, the closer the theme is to the individual's innate potential for strengths. (2) Specific Scoring Rules",
+    "The Gallup Strengths Test uses the 'Dimension Scoring Method' instead of the 'Right or Wrong Scoring Method.' The 34 strength themes each correspond to several questions, with two options for each question corresponding to different strength theme tendencies. Based on the answer choices, the system calculates the 'Strength Score' for each theme (score range: 1-5 points). The higher the score, the closer the theme is to the individual's innate potential for strengths. (2) Specific Scoring Rules 1. Single Theme Scoring: Each question corresponds to 2 different strength themes. Choosing one option adds 1 point to the corresponding strength theme, while the unselected option does not add points to its corresponding theme; each strength theme corresponds to 5-6 questions, with a maximum score of 5 points for a single theme (if all corresponding questions select options related to that theme) and a minimum score of 1 point (if only 1 corresponding question selects an option related to that theme).",
+    "1. Single theme scoring: Each question corresponds to 2 different strength themes. Choosing a certain option adds 1 point to the corresponding strength theme, while the unselected option does not add points; each strength theme corresponds to 5-6 questions, with a maximum score of 5 points (if all corresponding questions select options related to that theme) and a minimum score of 1 point (if only 1 corresponding question selects an option related to that theme). 2. Strength ranking rules: The 34 strength themes are ranked from high to low based on scores, with the top 5 strength themes being the individual's 'core strength combination' (referred to as the 'Five Strength Themes' by Gallup), representing the individual's most prominent innate potential; scores of 6-15 are 'potential strength themes' that can be further activated through deliberate practice; scores of 16-34 are 'areas for development' that do not require forced improvement, and it is recommended to compensate through collaboration.",
+    "1. Single theme scoring: Each question corresponds to 2 different strength themes. Choosing a certain option adds 1 point to the corresponding strength theme, while the unselected option does not add points; each strength theme corresponds to 5-6 questions, with a maximum score of 5 points (if all corresponding questions select options related to that theme) and a minimum score of 1 point (if only 1 corresponding question selects an option related to that theme). 2. Strength ranking rules: The 34 strength themes are ranked from high to low based on scores, with the top 5 strength themes being the individual's 'core strength combination' (referred to as the 'Five Strength Themes' by Gallup), representing the individual's most prominent innate potential; scores of 6-15 are 'potential strength themes' that can be further activated through deliberate practice; scores of 16-34 are 'areas for development' that do not require forced improvement, and it is recommended to compensate through collaboration. 3. Area score conversion: Based on the scores of the strength themes included in the four major areas, calculate the average score for each area (area score = total score of all strength themes in that area ÷ number of themes in that area). The higher the average score, the more obvious the overall strengths of that area. The strength themes included in the four major areas are as follows:",
+    "2. Advantage ranking rules: Rank the 34 advantage themes from high to low based on scores. The top 5 advantage themes are the individual's 'core advantage combination' (referred to as the 'Five Strengths' by Gallup), representing the individual's most prominent innate potential; scores 6-15 are 'potential advantage themes' that can be further activated through deliberate practice; scores 16-34 are 'areas for development' that do not require forced enhancement, and it is recommended to compensate through collaboration. 3. Domain score conversion: Calculate the average score for each domain based on the scores of the advantage themes included in the four domains (domain score = total score of all advantage themes in that domain ÷ number of themes in that domain). The higher the average score, the more evident the overall advantages of that domain. The advantage themes included in the four domains are as follows: Execution domain (10): Achievement, Coordination, Belief, Discipline, Focus, Responsibility, Prudence, Action, Consistency, Perfection.",
+    "3. Domain score conversion: Calculate the average score for each domain based on the scores of the advantage themes included in the four domains (domain score = total score of all advantage themes in that domain ÷ number of themes in that domain). The higher the average score, the more evident the overall advantages of that domain. The advantage themes included in the four domains are as follows: Execution domain (10): Achievement, Coordination, Belief, Discipline, Focus, Responsibility, Prudence, Action, Consistency, Perfection; Influence domain (8): Pleasing, Commanding, Competing, Communicating, Activating, Leading, Confidence, Pursuing.",
+    "5. Report Analysis Method (1) Analysis Steps 1. Verify Basic Information: Confirm the test taker's name, test time, answer duration, testing environment, etc., in the report to ensure reliable data sources and provide a foundation for analysis.",
+    "1. Verify Basic Information: Confirm the test taker's name, test time, answer duration, testing environment, etc., in the report to ensure reliable data sources and provide a foundation for analysis. 2. Extract Core Results: Clarify the 'Five Major Advantage Themes' and their rankings, specific scores for each advantage theme, and average scores in four major areas; this is the core basis for analysis. 3. Interpret Core Advantage Connotations: Analyze the core characteristics of the five major advantage themes one by one, understanding the specific manifestations of innate potential behind each theme.",
+    "2. Extract core results: Clarify the 'five major advantage themes' and their rankings, the specific scores of each advantage theme, and the average scores of the four major fields, which are the core basis for analysis. 3. Interpret the core connotations of advantages: Analyze the core characteristics of the five major advantage themes one by one, understanding the specific manifestations of the inherent potential behind each theme. 4. Analyze the logic of advantage combinations: Explore the connections between the five major advantage themes and clarify the overall characteristics of advantage combinations (e.g., a combination of 'high execution + high influence' is suitable for leadership positions).",
+    "- Competition: Enjoy challenges and comparisons, excel at stimulating one's potential in competitive environments, pursue surpassing others and becoming excellent, can transform competitive pressure into motivation for progress, and drive overall team performance improvement. 3. Core theme in the field of relationship building - Empathy: Skilled at perceiving others' emotions and needs, can keenly capture changes in others' emotions, think from others' perspectives, possess strong empathy, and provide precise emotional support to others.",
+    "2. The test results have no \"good or bad distinction\"; each advantage combination has its unique value. For example, while the \"high relationship building\" combination may not excel at leading decisions, its value in team cohesion is irreplaceable. 3. Analysis should consider the individual's actual context (career, studies, life) to avoid discussing advantages in a detached manner. For precise career matching or team building suggestions, further analysis can be refined based on specific needs. 4. The test results are stable but not unchanging. With life experiences and deliberate practice, the expression of advantages may optimize; it is recommended to retest every 1-2 years to track the development and changes of advantages.",
+    "4. The test results are stable but not unchanging. With life experiences and deliberate practice, the expression of advantages may optimize; it is recommended to retest every 1-2 years to track the development and changes of advantages. 6. User interaction and data storage fields (1) Customer information fields",
+    "1. Basic identity information: Name (required, string type), Gender (optional, enum type: Male/Female/Other), Age (required, numeric type), Contact information (optional, string type, for receiving reports). 2. Test-related information: Test time (system generated, datetime type, format 'YYYY-MM-DD HH:MM:SS'), Requirement type (required, enum type: Career planning/Academic development/Team collaboration/Self-improvement/Other), Test scenario (optional, enum type: Online self-test/Corporate group test/School assessment), Time taken to answer (system calculated, numeric type, unit in minutes). (2) Answer data storage fields",
+    "1. Core answer data: Store the results of 177 questions in an array format, field names from 'answer_1' to 'answer_177', field values are 'A', 'B', or empty (empty means unanswered); Example: {\"answer_1\":\"A\",\"answer_2\":\"B\",...,\"answer_177\":\"A\"}. 2. Answer status data: Answer completeness (system calculated, percentage type, formula 'Number of answered questions ÷ 177 × 100%'), Answer device information (system recorded, string type, e.g. 'PC/Mobile'), Answer IP address (optional, string type, for identity verification during group tests). (3) Report output fields",
+    "(3) Report Output Fields 1. Scoring Result Fields: Specific scores for 34 advantage themes (field names are theme names, such as 'Achievement Score', 'Overall Score', numeric type), ranking results for 34 advantage themes (field name is 'theme_ranking', array type, sorted from high to low by score), average scores and rankings for four major fields (field names are 'execution_score', 'influence_score', 'relationship_score', 'strategy_score', numeric type; ranking field is 'field_ranking', array type). 2. Core Advantage Fields: List of core advantage themes (field name is 'core_themes', array type, storing the top 5 themes), core advantage performance characteristics (field name is 'core_features', string type, personalized description).",
+    "1. Scoring Result Fields: Specific scores for 34 advantage themes (field names are theme names, such as 'Achievement Score', 'Overall Score', numeric type), ranking results for 34 advantage themes (field name is 'theme_ranking', array type, sorted from high to low by score), average scores and rankings for four major fields (field names are 'execution_score', 'influence_score', 'relationship_score', 'strategy_score', numeric type; ranking field is 'field_ranking', array type). 2. Core Advantage Fields: List of core advantage themes (field name is 'core_themes', array type, storing the top 5 themes), core advantage performance characteristics (field name is 'core_features', string type, personalized description). 3. Application Suggestion Fields: Career adaptation suggestions (field name is 'career_suggestion', string type), ability utilization suggestions (field name is 'ability_suggestion', string type), collaboration optimization suggestions (field name is 'cooperation_suggestion', string type).",
+    "4. Report basic fields: Report generation time (automatically generated by the system, date-time type), report number (automatically generated by the system, unique identifier, string type), report output format (field name is 'report_format', enumeration type: PDF/Word/Online document). (4) Field association rules 1. Customer information fields are associated with answer data fields through 'test time + name' to ensure unique data ownership; 2. Answer data fields and scoring result fields have an automatic mapping relationship, and the system automatically calculates and generates scoring results from answer data; 3. Scoring result fields and report output fields have an associated generation relationship, and the system automatically fills in report content based on scoring results.",
+    "1. Customer information fields are associated with answer data fields through 'test time + name' to ensure unique data ownership; 2. Answer data fields and scoring result fields have an automatic mapping relationship, and the system automatically calculates and generates scoring results from answer data; 3. Scoring result fields and report output fields have an associated generation relationship, and the system automatically fills in report content based on scoring results. 7. Answer record table usage instructions: Please fill in 'A' or 'B' in the 'selection' column corresponding to each question to ensure consistency with the answer results for subsequent scoring verification.",
+    "Instructions: Please fill in 'A' or 'B' in the 'Selection' column corresponding to each question, ensuring consistency with the answers for easy verification and scoring.",
+    "VIII. Advantage Themes - Question Correspondence Table (For Scoring) Instructions: 1. First, extract all results with selections 'A' or 'B' from the answer record table; 2. Refer to the table below, each option corresponds to a specific advantage theme, selecting that option adds 1 point to the corresponding theme; 3. Count the total score for each advantage theme, and finally rank them from high to low based on the scores, with the top 5 being the core advantage themes. Advantage Themes",
+    "Instructions: 1. First, extract all results that selected 'A' or 'B' from the answer record table; 2. Refer to the table below, each option corresponds to a specific strength theme, selecting that option adds 1 point to the corresponding theme; 3. Count the total score for each strength theme, and finally sort them from high to low by score, with the top 5 being the core strength themes. Strength Theme Field"
+  ],
+  "strengths": [
+    {
+      "name": "For example",
+      "description": "Interaction, communication, faith, tolerance, harmony, connection, adaptation, discipline"
+    },
+    {
+      "name": "Interaction",
+      "description": "Being sincere at heart, one can willingly be used (I think there is also a hope to establish a closer relationship with people, which is somewhat related to pleasing)"
+    },
+    {
+      "name": "Communication",
+      "description": "You can always use vivid language and examples to illustrate your situation or viewpoint, making it easy for others to understand and achieve effective two-way communication."
+    },
+    {
+      "name": "Positive",
+      "description": "Likes to praise others, not easily discouraged when encountering difficulties, tends to think positively and discover others' strengths"
+    },
+    {
+      "name": "Faith",
+      "description": "It doesn't refer to religious beliefs; a clear value system and direction, in my opinion, refers more to personal persistence or stance, like the height of barriers or the number of shields one sets between oneself and the outside world."
+    },
+    {
+      "name": "Inclusiveness",
+      "description": "Close to the literal meaning, not judgmental, expressing opinions about people with empathy, viewing everything quite lightly, believing that existence is reasonable, and hoping as many people as possible are together, rather than mutually excluding and dividing into different circles."
+    },
+    {
+      "name": "Competition",
+      "description": "Value results and have a strong desire to win, making it hard to accept failure calmly and not focusing much on the process. (This has a certain opposition to learning)"
+    },
+    {
+      "name": "Learning",
+      "description": "Curious, fond of new things, I personally value the process more than the result, and I'm not interested in winning over others; I feel happy when I make progress myself."
+    },
+    {
+      "name": "Forward-looking",
+      "description": "Focus on the future and change"
+    },
+    {
+      "name": "Harmony",
+      "description": "Focus on maintaining interpersonal atmosphere and hope to reach a consensus, often adopting a following attitude"
+    },
+    {
+      "name": "Understanding",
+      "description": "Forgive mistakes, always think of others"
+    },
+    {
+      "name": "Overcome difficulties",
+      "description": "Able to solve complex problems and have a willingness to help others solve problems"
+    },
+    {
+      "name": "Responsibility",
+      "description": "Focus on results, mission accomplished"
+    },
+    {
+      "name": "Strategy",
+      "description": "Focus on the future, able to select the best path and method from complex conditions and environments, effectively control the direction, handle complex situations, and eliminate confusion."
+    },
+    {
+      "name": "Adapt",
+      "description": "Easily influenced by the environment, low adaptability to major changes"
+    },
+    {
+      "name": "Association",
+      "description": "The difference between thinking that emphasizes causal relationships and inclusiveness, harmony, and understanding is that correlation logically represents understanding but not necessarily agreement, and it involves multiple perspectives on things, people, objects, data, etc., while inclusiveness, harmony, and understanding often pertain only to people."
+    },
+    {
+      "name": "Prudent",
+      "description": "Be cautious and serious, hoping to consider as many influencing factors as possible or act after others have practiced."
+    },
+    {
+      "name": "Analysis",
+      "description": "Strong logic, objective, personally believe in strong criticism, questioning all conclusions without factual basis, likes data or reports"
+    },
+    {
+      "name": "Collect",
+      "description": "Curiosity, unwilling to part with things"
+    },
+    {
+      "name": "Discipline",
+      "description": "Not easy to change, organized, planned, likes to do things conventionally"
+    },
+    {
+      "name": "Concept",
+      "description": "Thinking about connections and innovation, I believe it is the study of the universality of things and the establishment of one's own theoretical system."
+    },
+    {
+      "name": "Review",
+      "description": "Review"
+    },
+    {
+      "name": "Fairness",
+      "description": "Hate unfair treatment"
+    },
+    {
+      "name": "Description",
+      "description": ""
+    },
+    {
+      "name": "Suggestion",
+      "description": ""
+    },
+    {
+      "name": "Keyword",
+      "description": ""
+    },
+    {
+      "name": "for example",
+      "description": "Marketing, advertising, journalism, design, or new product development.\r\n2) You may be the type of person who gets bored easily, so there should be some small changes in your work or life.\r\n9) Sometimes it may be difficult to capture others' interest. They can't keep up with your abstract and conceptual way of thinking. Analyze your ideas or explain concepts simply and step-by-step using diagrams, reasoning, or metaphors.\r\n8)"
+    },
+    {
+      "name": "Action",
+      "description": "The time difference between receiving instructions and taking action is short, demonstrating a practical spirit (which has a certain opposition to the concept)."
+    }
+  ],
+  "sources": {
+    "test": "Comprehensive Scale/ Gallup Strengths Test (including test standards, scoring criteria, and report analysis).docx",
+    "strengths": "Comprehensive Scale / 'Gallup StrengthsFinder 2.0' 34 Strengths Analysis.xlsx"
+  }
+}

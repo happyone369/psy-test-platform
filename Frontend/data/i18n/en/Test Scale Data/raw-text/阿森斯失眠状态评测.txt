@@ -1,0 +1,121 @@
+Athens Insomnia Status Assessment (Structured Version)
+Section 1. Basic Information
+
+Field name
+Details
+Scale name
+Athens Insomnia Scale (AIS)
+Overview
+An internationally recognized standardized insomnia screening tool. It evaluates nighttime sleep symptoms and daytime functional impairment over the past month to quickly identify insomnia tendency. Results can be used for self-screening in the general population, clinical preliminary screening, and monitoring intervention effects. It does not have independent diagnostic validity.
+Applicable population
+1. Adults aged 18 and above; 2. People suspected of sleep problems (e.g., difficulty falling asleep, early waking); 3. Patients receiving insomnia treatment who need to monitor symptom changes; 4. Children and adolescents should complete a simplified version with parental assistance (clinical practice commonly uses the adult version).
+Estimated time
+3-5 minutes
+Number of items
+8 items (fixed items, all single-choice)
+Core dimensions
+1. Nighttime sleep disturbance (difficulty falling asleep, difficulty maintaining sleep, early waking, sleep duration, sleep quality); 2. Daytime functional impairment (emotional state, cognitive and physical function, daytime sleepiness).
+Score range
+0-24 points (each item 0-3 points, total score = sum of 8 items)
+Section 2. Items and Options (with item numbers and option text)
+
+Item No.
+Item text (answer based on experiences at least 3 times per week in the past month)
+Option A (0 points, no problem)
+Option B (1 point, mild impact)
+Option C (2 points, significant impact)
+Option D (3 points, severe impact)
+1
+Difficulty falling asleep (delay from lights off to falling asleep)
+Fall asleep within 30 minutes
+Fall asleep in 31-60 minutes
+Fall asleep in 61-90 minutes
+Not asleep after more than 90 minutes
+2
+Difficulty maintaining sleep (nighttime awakenings and impact)
+No awakenings or fall back asleep immediately
+Occasional awakenings, total awake time < 30 minutes
+Frequent awakenings, total awake time 30-60 minutes
+Frequent awakenings, total awake time > 60 minutes
+3
+Early waking (waking earlier than desired)
+No early waking or able to fall back asleep
+Early waking within 30 minutes
+Early waking 31-60 minutes
+Early waking more than 60 minutes and unable to fall back asleep
+4
+Sleep duration (whether actual sleep time meets needs)
+Sleep time meets individual needs (e.g., 5-10 hours, no fatigue)
+Sleep time slightly shorter (within 30 minutes less than needed)
+Sleep time significantly shorter (31-60 minutes less than needed)
+Sleep time severely insufficient (more than 60 minutes less than needed)
+5
+Sleep quality (subjective satisfaction and restorative quality)
+Deep sleep and wake up refreshed
+Sleep is lighter, but wake without obvious fatigue
+Sleep is shallow, wake with mild fatigue
+No sense of sleep, wake extremely fatigued
+6
+Daytime emotional state (emotional changes caused by sleep problems)
+Mood stable, no irritability / low mood
+Occasional mild irritability / low mood
+Frequent significant irritability / low mood
+Persistent severe irritability / low mood
+7
+Daytime cognitive and physical function (memory, attention, physical energy)
+Clear cognition, full energy
+Mild inattention, does not affect tasks
+Significant memory decline, low energy, affects some tasks
+Severe cognitive impairment, exhaustion, unable to complete daily tasks
+8
+Daytime sleepiness (daytime drowsiness)
+No sleepiness
+Occasional yawning, does not affect activities
+Frequent sleepiness, need to stay awake intentionally
+Severe sleepiness, frequent nodding off or brief sleep during activities
+Section 3. Scoring Standard / Weights
+Basic scoring rules:
+Each item has 4 options. Options A through D are scored 0, 1, 2, 3 respectively. There are no reverse-scored items and no weight adjustments (all items contribute equally to the insomnia severity assessment).
+Score calculation:
+Single item score = score for the selected option (e.g., choosing option B on item 1 yields 1 point);
+Nighttime sleep disturbance dimension score = item 1 + item 2 + item 3 + item 4 + item 5 (range 0-15);
+Daytime functional impairment dimension score = item 6 + item 7 + item 8 (range 0-9);
+Total score = nighttime sleep disturbance score + daytime functional impairment score (range 0-24).
+Weighting notes:
+All items have weight 1 (scores are summed directly). AIS focuses on the core link between nighttime symptoms and daytime impact, so item weighting is not needed. This ensures results reflect overall insomnia severity directly.
+Section 4. Report Notes (score ranges, warning levels)
+(1) Total score interpretation
+
+Score range
+Insomnia severity
+Core features and suggestions
+Warning level
+0-3
+No insomnia tendency
+Normal nighttime sleep and no daytime functional impairment. No intervention needed; keep regular routines and good sleep habits.
+Green (safe)
+4-6
+Suspected insomnia
+Mild nighttime sleep problems (e.g., occasional sleep onset delay) or mild daytime discomfort (e.g., occasional irritability), not yet meeting diagnostic criteria for insomnia disorder. Adjust sleep environment (e.g., reduce blue light before bed), avoid caffeine before bed, and retest in 1 month.
+Yellow (attention)
+7-14
+Mild to moderate insomnia
+Obvious nighttime symptoms (e.g., frequent early waking, poor sleep quality) with daytime impairment (e.g., poor concentration, low mood). Visit neurology or sleep medicine clinics; consider CBT-I. Retest in 1-2 weeks.
+Orange (intervention)
+15-24
+Severe insomnia
+Severe nighttime disruption (e.g., sleepless nights, no sense of sleep) and severe daytime impairment (e.g., unable to work/study, frequent sleepiness). Seek medical care immediately to rule out comorbid anxiety, depression, or physical illness (e.g., hyperthyroidism). Medication may be needed, and retest weekly to monitor effects.
+Red (urgent)
+(2) Dimension score interpretation
+Nighttime sleep disturbance dimension (0-15):
+Score < 5: Nighttime sleep is generally normal with occasional mild fluctuations (e.g., occasional early waking). No need for excessive concern.
+Score 5-10: Nighttime sleep problems are significant. Prioritize adjusting sleep rhythm (e.g., fixed bed/wake time).
+Score > 10: Severe nighttime sleep abnormality, possible primary insomnia tendency. Professional evaluation of sleep structure (e.g., polysomnography) is recommended.
+Daytime functional impairment dimension (0-9):
+Score < 3: No obvious daytime impairment; insomnia has little impact on quality of life.
+Score 3-6: Moderate daytime impairment. Watch for accident risk due to sleepiness (e.g., driving or operating machinery).
+Score > 6: Severe daytime impairment, possible comorbid psychological or physical illness. Screen for depression, anxiety, or endocrine problems.
+(3) Special notes
+Limitations: This scale is a screening tool. Total score > 6 only suggests "insomnia symptoms" and does not confirm "insomnia disorder." Clinical diagnosis requires symptom duration (>= 3 months), exclusion of physical illness / medication effects, and other clinical information by a professional.
+Special population adjustments: For older adults, a score of 7-9 without daytime impairment may reflect physiological sleep changes (e.g., lighter sleep) and may not require intervention. For children and adolescents, interpret results using age-appropriate sleep duration standards (e.g., ages 12-14 require 8-10 hours of sleep).
+(Note: Parts of this document may be AI-generated.)

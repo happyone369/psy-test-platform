@@ -1,0 +1,192 @@
+Primary School Student Mental Health Rating Scale (MHRSP)
+Scale overview:
+The MHRSP comes from Chen Yongsheng (2000), "Primary School Student Mental Health Series -- Primary School Student Psychological Diagnosis." This scale does not include intelligence test items, so when using it to measure primary school students' mental health, it should be combined with other intelligence tests.
+Note: This is not a self-report questionnaire; teachers must rate the student.
+Keywords: primary school mental health, teacher rating
+Applicable range: primary school students
+Rating time: about 20 minutes
+Guidance:
+This scale has 80 items. Please choose the appropriate option based on your daily observation and understanding of the student. Do not leave items blank.
+
+Original items
+1. Cannot correctly recognize letters or spell syllables.
+A. Often  B. Occasionally  C. None
+2. Cannot correctly recognize Chinese characters.
+A. Often  B. Occasionally  C. None
+3. Does not understand the size and sequence relationships of numbers.
+A. Often  B. Occasionally  C. None
+4. Difficulty with calculation.
+A. Often  B. Occasionally  C. None
+5. In drawing, positioning is inaccurate and coloring does not meet standards.
+A. Often  B. Occasionally  C. None
+6. In drawings, there are reversals of front/back or left/right positions.
+A. Often  B. Occasionally  C. None
+7. Becomes upset whenever learning is mentioned.
+A. Often  B. Occasionally  C. None
+8. Not interested in class discussions or talking with parents about learning.
+A. Often  B. Occasionally  C. None
+9. Cannot turn in homework on time or homework quality is poor.
+A. Often  B. Occasionally  C. None
+10. Fails exams.
+A. Often  B. Occasionally  C. None
+11. Worries even about small matters.
+A. Often  B. Occasionally  C. None
+12. Restless and fidgety.
+A. Often  B. Occasionally  C. None
+13. Poor appetite, palpitations, shortness of breath.
+A. Often  B. Occasionally  C. None
+14. Headache, insomnia, sweating, frequent urination.
+A. Often  B. Occasionally  C. None
+15. Afraid of going to school, avoids in many ways.
+A. Often  B. Occasionally  C. None
+16. Does not dare go out of the house alone.
+A. Often  B. Occasionally  C. None
+17. Panic and fear when alone.
+A. Often  B. Occasionally  C. None
+18. Feels down for no reason.
+A. Often  B. Occasionally  C. None
+19. Decreased energy, reduced activity.
+A. Often  B. Occasionally  C. None
+20. Not excited or tearful after major stimulation.
+A. Often  B. Occasionally  C. None
+21. Narrow-minded, suspicious.
+A. Often  B. Occasionally  C. None
+22. Dependent on others.
+A. Often  B. Occasionally  C. None
+23. Jealous of others.
+A. Often  B. Occasionally  C. None
+24. Timid and shy.
+A. Often  B. Occasionally  C. None
+25. Inferior and self-blaming.
+A. Often  B. Occasionally  C. None
+26. Hesitant and indecisive.
+A. Often  B. Occasionally  C. None
+27. Stubborn and willful.
+A. Often  B. Occasionally  C. None
+28. Easily angered.
+A. Often  B. Occasionally  C. None
+29. Withdrawn, not sociable.
+A. Often  B. Occasionally  C. None
+30. Oppositional.
+A. Often  B. Occasionally  C. None
+31. Difficulty making new friends.
+A. Often  B. Occasionally  C. None
+32. Difficulty adapting to group settings.
+A. Often  B. Occasionally  C. None
+33. Self-centered, does not follow group rules.
+A. Often  B. Occasionally  C. None
+34. Cannot get along harmoniously with classmates.
+A. Often  B. Occasionally  C. None
+35. Conflicts with teachers or parents.
+A. Often  B. Occasionally  C. None
+36. Broods after being misunderstood.
+A. Often  B. Occasionally  C. None
+37. Cannot interact with the opposite sex like peers.
+A. Often  B. Occasionally  C. None
+38. Reacts excessively or suppresses after setbacks.
+A. Often  B. Occasionally  C. None
+39. Easily causes trouble.
+A. Often  B. Occasionally  C. None
+40. Difficulty adapting to new environments (moving, transferring schools, etc.).
+A. Often  B. Occasionally  C. None
+41. Swearing.
+A. Often  B. Occasionally  C. None
+42. Playing pranks.
+A. Often  B. Occasionally  C. None
+43. Making disturbances or unreasonable trouble.
+A. Often  B. Occasionally  C. None
+44. Fighting.
+A. Often  B. Occasionally  C. None
+45. Deliberate destruction.
+A. Often  B. Occasionally  C. None
+46. Cheating on exams.
+A. Often  B. Occasionally  C. None
+47. Lying.
+A. Often  B. Occasionally  C. None
+48. Stealing.
+A. Often  B. Occasionally  C. None
+49. Truancy.
+A. Often  B. Occasionally  C. None
+50. Running away from home.
+A. Often  B. Occasionally  C. None
+51. Habitual blinking.
+A. Often  B. Occasionally  C. None
+52. Habitual frowning or wrinkling the forehead.
+A. Often  B. Occasionally  C. None
+53. Habitual pursing lips or sniffing.
+A. Often  B. Occasionally  C. None
+54. Habitual nodding or shaking the head.
+A. Often  B. Occasionally  C. None
+55. Habitual swallowing or hiccuping.
+A. Often  B. Occasionally  C. None
+56. Habitual coughing.
+A. Often  B. Occasionally  C. None
+57. Habitual shrugging.
+A. Often  B. Occasionally  C. None
+58. Sucking fingers, chewing clothes, or other items.
+A. Often  B. Occasionally  C. None
+59. Biting nails.
+A. Often  B. Occasionally  C. None
+60. Smoking or drinking alcohol.
+A. Often  B. Occasionally  C. None
+61. Repeatedly counts numbers of figures in textbooks or other books.
+A. Often  B. Occasionally  C. None
+62. Repeatedly checks whether homework is done correctly.
+A. Often  B. Occasionally  C. None
+63. Before sleep, repeatedly checks whether clothes and shoes are neatly placed.
+A. Often  B. Occasionally  C. None
+64. Washes hands more than ten times a day, each time lasting more than ten minutes.
+A. Often  B. Occasionally  C. None
+65. Lack of concentration, starts tasks but does not finish.
+A. Often  B. Occasionally  C. None
+66. Many small movements in class, disturbing others.
+A. Often  B. Occasionally  C. None
+67. Overactive regardless of situation.
+A. Often  B. Occasionally  C. None
+68. Plays while doing homework.
+A. Often  B. Occasionally  C. None
+69. Impulsive and reckless.
+A. Often  B. Occasionally  C. None
+70. Does not recognize danger; harms others or self.
+A. Often  B. Occasionally  C. None
+71. Bedwetting.
+A. Often  B. Occasionally  C. None
+72. Stuttering.
+A. Often  B. Occasionally  C. None
+73. Difficulty falling asleep.
+A. Often  B. Occasionally  C. None
+74. Silent, even not speaking for a long time.
+A. Often  B. Occasionally  C. None
+75. Restless sleep, talks in sleep.
+A. Often  B. Occasionally  C. None
+76. Teeth grinding during sleep.
+A. Often  B. Occasionally  C. None
+77. Sudden crying or screaming during sleep.
+A. Often  B. Occasionally  C. None
+78. Sudden rising and activity during sleep, no memory afterward.
+A. Often  B. Occasionally  C. None
+79. Anorexia, restricted eating, or refusal to eat.
+A. Often  B. Occasionally  C. None
+80. Repeated vomiting without physical illness.
+A. Often  B. Occasionally  C. None
+INCLUDEPICTURE "" \* MERGEFORMATINET Error! Filename not specified.
+Factor items and calculation method
+1. Option scores
+A=2, B=1, C=0
+2. Factor items
+A Learning disorder
+<1>+<2>+<3>+<4>+<5>+<6>+<7>+<8>+<9>+<10>
+B Emotional disorders
+<11>+<12>+<13>+<14>+<15>+<16>+<17>+<18>+<19>+<20>
+C Personality defects
+<21>+<22>+<23>+<24>+<25>+<26>+<27>+<28>+<29>+<30>
+D Social adaptation disorders
+<31>+<32>+<33>+<34>+<35>+<36>+<37>+<38>+<39>+<40>
+E Moral defects
+<41>+<42>+<43>+<44>+<45>+<46>+<47>+<48>+<49>+<50>
+F Bad habits
+<51>+<52>+<53>+<54>+<55>+<56>+<57>+<58>+<59>+<60>
+G Behavior disorders
+<61>+<62>+<63>+<64>+<65>+<66>+<67>+<68>+<69>+<70>
+H Special disorders
+<71>+<72>+<73>+<74>+<75>+<76>+<77>+<78>+<79>+<80>

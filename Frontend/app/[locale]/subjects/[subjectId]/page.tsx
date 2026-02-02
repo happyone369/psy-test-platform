@@ -4,16 +4,21 @@ import { Footer } from "@/components/footer"
 import { ScaleInfo } from "@/components/scale-info"
 import { ScaleDimensions } from "@/components/scale-dimensions"
 import { ReportExample } from "@/components/report-example"
-import subjectsData from "@/data/subjects-data.json"
+import baseSubjectsData from "@/data/i18n/zh-CN/subjects-data.json"
+import { getSubjectsData } from "@/lib/locale-data"
+import { isLocale, locales, type Locale } from "@/lib/i18n"
 
 interface PageProps {
-  params: { locale: string; subjectId: string }
+  params: Promise<{ locale: string; subjectId: string }>
 }
 
-const locales = ["zh-CN", "zh-TW", "en"] as const
+export default async function SubjectPage({ params }: PageProps) {
+  const { locale, subjectId } = await params
+  if (!isLocale(locale)) {
+    notFound()
+  }
 
-export default function SubjectPage({ params }: PageProps) {
-  const { subjectId } = params
+  const subjectsData = await getSubjectsData(locale as Locale)
   const scale = subjectsData.scales.find((s) => s.id === subjectId)
 
   if (!scale) {
@@ -37,7 +42,7 @@ export default function SubjectPage({ params }: PageProps) {
 
 export async function generateStaticParams() {
   return locales.flatMap((locale) =>
-    subjectsData.scales.map((scale) => ({
+    baseSubjectsData.scales.map((scale) => ({
       locale,
       subjectId: scale.id,
     })),

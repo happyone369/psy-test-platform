@@ -1,0 +1,32 @@
+Brief Description of the Middle School Students Mental Health Scale
+The Chinese Academy of Sciences Institute of Psychology's Wang Jisheng compiled the "Middle School Students Mental Health Scale" (MSSMHS) in 1997. The scale has 60 items and includes 10 subscales: obsessive-compulsive symptoms, paranoia, hostility, interpersonal sensitivity, depression, anxiety, learning pressure, maladjustment, emotional instability, and psychological imbalance. It uses a 5-point rating system. The correlations between the subscales and the total scale are between 0.7652 and 0.8726, and the content validity is relatively ideal. In addition to the above commonly used scale, tools such as the "Family Environment Scale (Chinese version)," "Children's 14 Personality Factors (Chinese revision)" (CPQ), and "Children's Behavior Questionnaire" are also used for assessment.
+
+The items included in each factor are as follows:
+1) Obsessive-compulsive symptoms: includes items 3, 10, 12, 22, 23, 48 (6 items). This factor reflects symptoms such as repeatedly checking homework, repeatedly counting, always thinking about unnecessary things, and always fearing poor exam results.
+2) Paranoia: includes items 11, 20, 24, 26, 47, 49 (6 items). This factor reflects paranoid problems such as feeling that others take advantage, others talk about you behind your back, distrust of most people, feeling others' evaluations are inappropriate, and others opposing you.
+3) Hostility: includes items 19, 21, 25, 50, 52, 58 (6 items). This factor reflects inability to control temper, frequent arguing, easy agitation, and impulses to throw things.
+4) Interpersonal tension and sensitivity: includes items 4, 17, 18, 45, 51, 59 (6 items). This factor reflects feeling misunderstood, others being unfriendly, feelings easily hurt by others, being demanding of others, and feeling uncomfortable with the opposite sex.
+5) Depression: includes items 5, 13, 14, 16, 44, 57 (6 items). This factor reflects feelings of a monotonous life, feeling no future, easy crying, self-blame, and listlessness.
+6) Anxiety: includes items 6, 15, 34, 43, 46, 56 (6 items). This factor reflects feeling tense, restless, fearful for no reason, irritable, and uneasy.
+7) Learning pressure: includes items 31, 33, 36, 38, 40, 55 (6 items). This factor reflects feeling a heavy study burden, fear of being questioned by teachers, dislike of homework, dislike of school, and fear/dislike of exams.
+8) Maladjustment: includes items 1, 8, 9, 29, 39, 41 (6 items). This factor reflects maladjustment to school life, unwillingness to participate in extracurricular activities, maladjustment to teaching methods, maladjustment to the study environment at home, and emotional imbalance.
+9) Emotional instability: includes items 2, 7, 27, 32, 35, 53 (6 items). This factor reflects unstable emotions toward teachers, classmates, and parents, and fluctuating learning performance.
+10) Psychological imbalance: includes items 28, 30, 37, 42, 54, 60 (6 items). This factor reflects feeling that teachers and parents are unfair, and feeling upset and unconvinced when classmates get better grades.
+
+Based on the factor scores of the 10 factors after completing the scale, you can preliminarily judge which factors show symptoms of mental health problems.
+2.00-2.99: mild problems in that factor.
+3.00-3.99: moderate symptoms in that factor.
+4.00-4.99: relatively severe symptoms in that factor.
+If 5.00: severe psychological symptoms in that factor.
+
+For the Chinese Middle School Students Mental Health Scale, if a factor has mild problems, it can be improved and eliminated through self-regulation.
+If a factor score exceeds 3 but does not exceed 4, it can also be reduced gradually through self-adjustment. If self-adjustment for over one month has not improved, it is best to consult a psychologist.
+If a factor score exceeds 4, try self-adjustment. Test again after one week. If the factor score is still above 4, please consult a psychologist.
+
+The Chinese Middle School Students Mental Health Scale assesses middle school students' mental health status. In addition to judging by the 10 factor scores, it also uses the overall average score for overall evaluation. The overall average score is calculated by summing the scores of the 60 items and dividing by 60. The resulting score is the respondent's overall mental health average.
+
+Using the overall average score to evaluate mental health status:
+2.00-2.99: mild mental health problems.
+3.00-3.99: moderate mental health problems.
+4.00-4.99: relatively severe mental health problems.
+If 5.00: very severe mental health problems. It is recommended that respondents with an overall average above 2 consult a psychologist.

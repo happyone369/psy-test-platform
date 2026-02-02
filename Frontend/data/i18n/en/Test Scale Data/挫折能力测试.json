@@ -1,0 +1,74 @@
+{
+  "id": "Resilience Test",
+  "title": "Resilience Test",
+  "scaleType": "likert_a_b_c",
+  "items": [
+    {
+      "id": 1,
+      "text": "In the past year, how many times do you think you have faced setbacks?"
+    },
+    {
+      "id": 2,
+      "text": "Every time you encounter a setback"
+    },
+    {
+      "id": 3,
+      "text": "How confident are you in your talents and abilities?"
+    },
+    {
+      "id": 4,
+      "text": "What methods do you often use to address problems?"
+    },
+    {
+      "id": 5,
+      "text": "When there are very concerning things, you"
+    },
+    {
+      "id": 6,
+      "text": "When you encounter annoying opponents, you"
+    },
+    {
+      "id": 7,
+      "text": "When facing failure, you"
+    },
+    {
+      "id": 8,
+      "text": "When your learning progress is slow, you"
+    },
+    {
+      "id": 9,
+      "text": "When you encounter difficulties, you"
+    },
+    {
+      "id": 10,
+      "text": "When you feel fatigued while studying, you"
+    },
+    {
+      "id": 11,
+      "text": "When the learning conditions are harsh, you"
+    },
+    {
+      "id": 12,
+      "text": "When you feel inferior, you"
+    },
+    {
+      "id": 13,
+      "text": "When the teacher assigns you a task that's hard to complete, you will"
+    },
+    {
+      "id": 14,
+      "text": "When difficulties fall upon you, you"
+    }
+  ],
+  "sourceText": "Resilience Test.txt",
+  "scoringNotes": [
+    "Questions 1–4: A=2 points, B=1 point, C=0 points.",
+    "Questions 5–14: A=0 points, B=2 points, C=1 point.",
+    "The total score is the sum of the scores for each question.",
+    "19 points and above: Strong resilience.",
+    "9–18 points: Average resilience.",
+    "8 points or below: resilience is relatively weak.",
+    "A higher score indicates stronger resilience."
+  ],
+  "needsItems": true
+}

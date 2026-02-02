@@ -1,0 +1,150 @@
+{
+  "id": "Exam Anxiety Test",
+  "title": "Exam Anxiety Test",
+  "scaleType": "likert_0_3",
+  "items": [
+    {
+      "id": 1,
+      "text": "I get restless a few days before an important exam."
+    },
+    {
+      "id": 2,
+      "text": "I get diarrhea as the exam approaches."
+    },
+    {
+      "id": 3,
+      "text": "Just thinking about the upcoming exam makes my body stiff."
+    },
+    {
+      "id": 4,
+      "text": "I always feel distressed before the exam."
+    },
+    {
+      "id": 5,
+      "text": "I feel irritable and my temper worsens before the exam."
+    },
+    {
+      "id": 6,
+      "text": "During the stressful review period, I keep thinking, 'What if I get a low score on this exam?'"
+    },
+    {
+      "id": 7,
+      "text": "The closer the exam gets, the harder it is to concentrate."
+    },
+    {
+      "id": 8,
+      "text": "Just thinking about the upcoming exam makes me lose interest in any recreational activities."
+    },
+    {
+      "id": 9,
+      "text": "Before the exam, I always have a feeling that I will mess up this time."
+    },
+    {
+      "id": 10,
+      "text": "Before the exam, I often dream about the exam."
+    },
+    {
+      "id": 11,
+      "text": "On the day of the exam, I became anxious."
+    },
+    {
+      "id": 12,
+      "text": "When I heard the exam bell ring, my heart immediately tensed up."
+    },
+    {
+      "id": 13,
+      "text": "When facing important exams, my mind becomes slower than usual."
+    },
+    {
+      "id": 14,
+      "text": "Seeing many difficult exam questions makes me feel very anxious."
+    },
+    {
+      "id": 15,
+      "text": "My hands get cold during the exam."
+    },
+    {
+      "id": 16,
+      "text": "I feel very nervous during the exam."
+    },
+    {
+      "id": 17,
+      "text": "Whenever I encounter a difficult exam, I worry that I will fail."
+    },
+    {
+      "id": 18,
+      "text": "During tense exams, I often think of things unrelated to the exam, and I can't concentrate."
+    },
+    {
+      "id": 19,
+      "text": "During the exam, I get so nervous that I can't recall the knowledge I usually remember perfectly."
+    },
+    {
+      "id": 20,
+      "text": "During the exam, I get lost in daydreams and momentarily forget that I'm taking the exam."
+    },
+    {
+      "id": 21,
+      "text": "I want to go to the bathroom more times than usual during the exam."
+    },
+    {
+      "id": 22,
+      "text": "Even if it's not hot, I will still sweat all over during the exam."
+    },
+    {
+      "id": 23,
+      "text": "During the exam, I get so nervous that my hands become stiff or shake, making it hard to write."
+    },
+    {
+      "id": 24,
+      "text": "During the exam, I often misread the questions."
+    },
+    {
+      "id": 25,
+      "text": "My head hurts during important exams."
+    },
+    {
+      "id": 26,
+      "text": "If I find that there isn't enough time left to finish all the questions, I will be flustered and sweating all over."
+    },
+    {
+      "id": 27,
+      "text": "I'm worried that if I don't perform well, my parents or teachers will criticize me harshly."
+    },
+    {
+      "id": 28,
+      "text": "After the exam, realizing I got questions I originally understood wrong makes me feel very frustrated."
+    },
+    {
+      "id": 29,
+      "text": "I had diarrhea after several important exams."
+    },
+    {
+      "id": 30,
+      "text": "I am very annoyed by the exams."
+    },
+    {
+      "id": 31,
+      "text": "As long as the exam doesn't record scores, I will like the exam."
+    },
+    {
+      "id": 32,
+      "text": "Exams should not be conducted in a tense state like they are now."
+    },
+    {
+      "id": 33,
+      "text": "I can learn more without taking exams."
+    }
+  ],
+  "sourceText": "Exam Anxiety Test.txt",
+  "scoringNotes": [
+    "Option correspondence: Very applicable 3 points, somewhat applicable 2 points, somewhat not applicable 1 point, not applicable 0 points.",
+    "The total score is the sum of the scores for each question.",
+    "0–12 points: Calm.",
+    "25–49 points: Mild anxiety.",
+    "50–74 points: Moderate anxiety.",
+    "75–99 points: Severe anxiety.",
+    "Moderate or above is recommended to seek professional support."
+  ],
+  "needsItems": true
+}

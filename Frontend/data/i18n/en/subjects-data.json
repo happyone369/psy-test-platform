@@ -1,0 +1,1308 @@
+{
+  "scales": [
+    {
+      "id": "sas",
+      "name": "Self-Rating Anxiety Scale (SAS)",
+      "description": "Pain Point: If you are feeling tense, anxious, or unable to relax, you can use this test to quickly clarify your level of anxiety.\nPurpose: To assess anxiety symptoms and physical responses over the past week.\nTime: About 5 minutes, 20 questions.\nResult: Obtain a total score and graded interpretation, along with suggestions.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: The SAS was developed by Zung in 1971 and is widely used for clinical screening.\nGuidance: Please respond based on your true feelings from the past week, using your first reaction.",
+      "total_items": 20,
+      "expect_finish_time": 5,
+      "category": "Emotional Assessment",
+      "dimensions": [
+        {
+          "name": "Psychotic symptoms",
+          "items": 5
+        },
+        {
+          "name": "Somatic symptoms",
+          "items": 15
+        }
+      ]
+    },
+    {
+      "id": "phq-9",
+      "name": "Patient Health Questionnaire (PHQ-9)",
+      "description": "The PHQ-9 is a brief and effective depression screening tool widely used in clinical and research settings to quickly assess the severity of depressive symptoms.",
+      "total_items": 9,
+      "expect_finish_time": 3,
+      "category": "Emotional Assessment",
+      "dimensions": [
+        {
+          "name": "Depressive symptoms",
+          "items": 9
+        }
+      ]
+    },
+    {
+      "id": "gad-7",
+      "name": "Generalized Anxiety Disorder Scale (GAD-7)",
+      "description": "The GAD-7 is a brief tool for screening and assessing generalized anxiety disorder, widely used in clinical practice.",
+      "total_items": 7,
+      "expect_finish_time": 2,
+      "category": "Emotional Assessment",
+      "dimensions": [
+        {
+          "name": "Anxiety symptoms",
+          "items": 7
+        }
+      ]
+    },
+    {
+      "id": "psqi",
+      "name": "Pittsburgh Sleep Quality Index (PSQI)",
+      "description": "Pain Point: If your sleep quality has declined or you feel more fatigued during the day, you can use this test to quickly identify the problem.\nPurpose: To assess sleep quality, sleep disorders, and daytime functioning impacts over the past month.\nTime: Approximately 8-12 minutes, 18 self-assessment questions.\nResults: Obtain dimension scores and overall sleep risk interpretation.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: PSQI is a classic sleep scale widely used in clinical and research settings.\nGuidance: Please respond based on your true feelings over the past month, using your first reaction.",
+      "total_items": 18,
+      "expect_finish_time": 12,
+      "category": "Sleep Assessment",
+      "dimensions": [
+        {
+          "name": "Subjective Sleep Quality",
+          "items": 1
+        },
+        {
+          "name": "Sleep Onset Time",
+          "items": 1
+        },
+        {
+          "name": "Sleep duration",
+          "items": 2
+        },
+        {
+          "name": "Sleep disorders",
+          "items": 9
+        },
+        {
+          "name": "Hypnotic drugs",
+          "items": 1
+        },
+        {
+          "name": "Daytime dysfunction",
+          "items": 2
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "name": "60-item BEM Sex-Role Inventory Professional Full Version Scale",
+      "description": "Pain Point: If you're unsure whether you lean more towards rationality or empathy, this test can provide a clear picture.\nPurpose: To assess masculine, feminine, and socially expected traits, and understand psychological gender tendencies.\nTime: Approximately 15-20 minutes, 60 questions.\nResults: Obtain scores across three dimensions and type classification, along with a brief interpretation.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: BSRI developed by Sandra Bem in 1974.\nGuidance: Please respond based on your genuine feelings from the recent past, relying on your first instinct.",
+      "total_items": 60,
+      "expect_finish_time": 18,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Masculine traits",
+          "items": 20
+        },
+        {
+          "name": "Feminine traits",
+          "items": 20
+        },
+        {
+          "name": "Social Expectations",
+          "items": 20
+        }
+      ]
+    },
+    {
+      "id": "abo-40",
+      "name": "ABO Psychological Gender Test (40 Questions Deep Expansion Version)",
+      "description": "Pain Point: If you often struggle with whether you lean more towards being dominant or more dependent in intimate relationships or social situations, this test can help clarify your tendencies.\nPurpose: To assess dominance, social adaptability, emotional dependence, and intimacy pattern traits.\nTime: Approximately 12-15 minutes, 40 questions.\nResults: Obtain scores and type tendency interpretations across four dimensions.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Based on ABO subculture settings and personality trait scales.\nGuidance: Please answer based on your genuine feelings from the recent past, using your first reaction.",
+      "total_items": 40,
+      "expect_finish_time": 12,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Dominance",
+          "items": 10
+        },
+        {
+          "name": "Social Adaptability",
+          "items": 10
+        },
+        {
+          "name": "Emotional dependence",
+          "items": 10
+        },
+        {
+          "name": "Intimacy mode",
+          "items": 10
+        }
+      ]
+    },
+    {
+      "id": "disc",
+      "name": "DISC Personality Test (Full Version)",
+      "description": "Pain Point: Use this quiz to quickly identify your communication and decision-making style when you're unsure.\nPurpose: Assess the four dimensions of Dominance (D), Influence (I), Steadiness (S), and Conscientiousness (C).\nTime: Approximately 8-10 minutes, 40 questions.\nResults: Obtain scores for the four dimensions and an interpretation of your dominant style.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: DISC Personality Model.\nGuidance: Select only one option that best fits for each question.",
+      "total_items": 40,
+      "expect_finish_time": 10,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Dominance (D)",
+          "items": 40
+        },
+        {
+          "name": "Impact (I)",
+          "items": 40
+        },
+        {
+          "name": "Stability (S)",
+          "items": 40
+        },
+        {
+          "name": "Obey (C)",
+          "items": 40
+        }
+      ]
+    },
+    {
+      "id": "mbti",
+      "name": "MBTI Career Personality Test (Best Complete Version) All",
+      "description": "1. Participants in the test must answer questions honestly and independently; only then can valid results be obtained. 2. The 'Personality Analysis Report' shows your personality tendencies, not your knowledge, skills, or experience. 3. The personality type descriptions provided by MBTI are for testers to determine their personality type; there are no good or bad personality types, only different ones...",
+      "total_items": 93,
+      "expect_finish_time": 18,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Extroverted (E) - Introverted (I)",
+          "items": 21
+        },
+        {
+          "name": "Sensing (S) - Intuition (N)",
+          "items": 27
+        },
+        {
+          "name": "Thinking (T) - Feeling (F)",
+          "items": 23
+        },
+        {
+          "name": "Judging (J) - Perceiving (P)",
+          "items": 22
+        }
+      ]
+    },
+    {
+      "id": "srl-58-126",
+      "name": "SRL Sexual Repression Psychological Measurement (58-126 Deep Assessment Version · Full Dimension Complete)",
+      "description": "This assessment is used to evaluate cognitive, emotional, and behavioral patterns related to sexual repression.\nThe number of questions will automatically adjust based on age/relationship/sexual experience (58-126 questions).\nPlease answer based on your true situation in the past 6 months.\nOptions correspond to: 1 not at all applicable, 2 somewhat not applicable, 3 uncertain, 4 somewhat applicable, 5 fully applicable.\nThe system will automatically skip inapplicable questions and score accordingly.\nDimension scores are the sum of the questions answered in that dimension.\nThe total score is the sum of the scores from each dimension.\nA higher score indicates a more significant degree of repression.\nIt is recommended to interpret the results in conjunction with life experiences and professional support.\nIf you feel uncomfortable during the answering process, you may pause and seek help.",
+      "total_items": 126,
+      "expect_finish_time": 30,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Sexual cognitive bias",
+          "items": 18
+        },
+        {
+          "name": "Sexual mood disorder",
+          "items": 20
+        },
+        {
+          "name": "Sexual behavior inhibition",
+          "items": 22
+        },
+        {
+          "name": "Physiological Association",
+          "items": 12
+        },
+        {
+          "name": "Trauma Traceability",
+          "items": 16
+        },
+        {
+          "name": "Gender communication / conflict in marriage",
+          "items": 38
+        }
+      ]
+    },
+    {
+      "id": "animal_plasticity_fun",
+      "name": "Animal Plasticity Personality Assessment",
+      "description": "Pain Point: If you want to understand your aesthetic and expressive style, this fun test can provide intuitive feedback.\nPurpose: Through 10 preference questions, it presents your shaping style tendencies.\nTime: About 3-5 minutes, 10 questions.\nResult: Obtain a description of your style type and traits, for entertainment reference only.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Adapted version of the fun personality assessment.\nGuidance: Choose the option you like the most based on your intuition.",
+      "total_items": 10,
+      "expect_finish_time": 3,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Soft Type",
+          "items": 0
+        },
+        {
+          "name": "Sharp Type",
+          "items": 0
+        },
+        {
+          "name": "Dream Type",
+          "items": 0
+        },
+        {
+          "name": "Minimalist Type",
+          "items": 0
+        }
+      ]
+    },
+    {
+      "id": "age_preference_30",
+      "name": "AYP Age Preference Assessment (30 Questions Authoritative General Version)",
+      "description": "30 questions, level 6 rating; output the mean preference for upper/lower year and age preference typology, and provide interference validation tips.",
+      "total_items": 30,
+      "expect_finish_time": 8,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 30
+        }
+      ]
+    },
+    {
+      "id": "college_mental_health_self_test",
+      "name": "College Student Mental Health Self-Test",
+      "description": "This assessment is used to understand the mental health status of college students.\nPlease answer based on your recent true feelings.\nSelect only one option for each question.\nOptions correspond to: Completely agree 2 points, Mostly agree 1 point, Disagree or unclear 0 points.\nThe total score is the sum of the scores for each question.\nA higher score indicates better mental health.\nIf some questions have high scores, it is advisable to pay attention to the corresponding state.\nThe results are for reference only and do not replace professional diagnosis.\nIf you have persistent concerns, seek professional support.\nIt is recommended to interpret comprehensively in conjunction with daily experiences.",
+      "total_items": 70,
+      "expect_finish_time": 8,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 70
+        }
+      ]
+    },
+    {
+      "id": "epq_child",
+      "name": "Children's Personality Questionnaire (EPQ)",
+      "description": "Question 74 is a true/false question, scored according to the scoring rules for each dimension and converted to T-scores.",
+      "total_items": 74,
+      "expect_finish_time": 19,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 74
+        }
+      ]
+    },
+    {
+      "id": "mssmhs",
+      "name": "Middle School Student Mental Health Scale (MSSMHS)",
+      "description": "Middle School Student Mental Health Scale (MSSMHS)",
+      "total_items": 60,
+      "expect_finish_time": 15,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 60
+        }
+      ]
+    },
+    {
+      "id": "tcm_constitution",
+      "name": "Traditional Chinese Medicine Constitution Table (9 Types)",
+      "description": "Pain points: If you have been feeling fatigued, cold, or experiencing digestive instability for a long time, you can use this test to clarify your body constitution direction.\nPurpose: Identify nine types of body constitution and imbalanced tendencies, and locate key points for health preservation.\nTime: About 15-20 minutes, 67 questions.\nResults: Obtain scores for each body constitution transformation, dominant constitution, and tendency hints.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Based on the standards of 'Classification and Determination of Body Constitution in Traditional Chinese Medicine'.\nGuidance: Please answer based on your true feelings over the past year, responding with your first reaction.",
+      "total_items": 67,
+      "expect_finish_time": 17,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Balanced constitution",
+          "items": 8
+        },
+        {
+          "name": "Qi Deficiency Constitution",
+          "items": 8
+        },
+        {
+          "name": "Yang Deficiency Constitution",
+          "items": 7
+        },
+        {
+          "name": "Yin Deficiency Constitution",
+          "items": 8
+        },
+        {
+          "name": "Phlegm-Damp Constitution",
+          "items": 8
+        },
+        {
+          "name": "Damp-Heat Constitution",
+          "items": 7
+        },
+        {
+          "name": "Blood Stasis Constitution",
+          "items": 7
+        },
+        {
+          "name": "Liver Qi Stagnation Constitution",
+          "items": 7
+        },
+        {
+          "name": "Special Constitution",
+          "items": 7
+        }
+      ]
+    },
+    {
+      "id": "yale_brown_ocd",
+      "name": "Yale-Brown Obsessive-Compulsive Scale (Items)",
+      "description": "Pain Point: If you are troubled by repetitive thoughts or behaviors, this quiz can quantify the intensity of the impact.\nPurpose: To assess the severity of obsessive thoughts and compulsive behaviors.\nTime: About 3-5 minutes, 10 questions.\nResults: Obtain subscale scores and overall score interpretation.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Y-BOCS is a commonly used clinical scale for obsession.\nGuidance: Please answer based on your true feelings from the past week, using your first reaction.",
+      "total_items": 10,
+      "expect_finish_time": 3,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Obsessive Thoughts",
+          "items": 5
+        },
+        {
+          "name": "Compulsive behavior",
+          "items": 5
+        }
+      ]
+    },
+    {
+      "id": "msmt",
+      "name": "Middle School Student Motivation Scale (MSMT)",
+      "description": "Pain Point: When your learning motivation is unstable or it's hard to stick to your goals, this test can help clarify the issues.\nPurpose: To assess four dimensions: motivation strength, learning interest, and goal-related concerns.\nTime: About 3-5 minutes, 20 questions.\nResults: Obtain scores for the four dimensions and hints on concerns, along with suggestions.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Based on the Middle School Student Motivation Scale (MSMT).\nGuidance: Please select 'Agree/Disagree' based on your first reaction.",
+      "total_items": 20,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Motivation too weak",
+          "items": 5
+        },
+        {
+          "name": "Motivation too strong",
+          "items": 5
+        },
+        {
+          "name": "Learning Interest",
+          "items": 5
+        },
+        {
+          "name": "Learning Goals",
+          "items": 5
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "name": "Child and Adolescent Mental Health Scale",
+      "description": "Pain points: When you're concerned about your child's emotions, attention, or interpersonal status, you can quickly screen using this scale.\nPurpose: Covers 24 aspects including cognition, thinking language, emotions, will behavior, and personality traits.\nTime: About 15-20 minutes, 24 questions.\nResults: Obtain health status for each dimension and overall reference.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Child and Adolescent Mental Health Scale (MHS-CA).\nGuidance: Choose the level description that best fits for each question, responding with your first instinct.",
+      "total_items": 24,
+      "expect_finish_time": 15,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Perception",
+          "items": 1
+        },
+        {
+          "name": "Note",
+          "items": 1
+        },
+        {
+          "name": "Memory",
+          "items": 1
+        },
+        {
+          "name": "Thinking process",
+          "items": 1
+        },
+        {
+          "name": "Thinking content",
+          "items": 1
+        },
+        {
+          "name": "Autonomy of thought",
+          "items": 1
+        },
+        {
+          "name": "Language expression",
+          "items": 1
+        },
+        {
+          "name": "Language Understanding",
+          "items": 1
+        },
+        {
+          "name": "Intelligence",
+          "items": 1
+        },
+        {
+          "name": "Confidence and self-esteem",
+          "items": 1
+        },
+        {
+          "name": "Safety and trust",
+          "items": 1
+        },
+        {
+          "name": "Sense of responsibility",
+          "items": 1
+        },
+        {
+          "name": "Vivacity",
+          "items": 1
+        },
+        {
+          "name": "Mercy",
+          "items": 1
+        },
+        {
+          "name": "Needs to be met",
+          "items": 1
+        },
+        {
+          "name": "Anxiety Experience",
+          "items": 1
+        },
+        {
+          "name": "Pleasant Experience",
+          "items": 1
+        },
+        {
+          "name": "Emotional response",
+          "items": 1
+        },
+        {
+          "name": "Behavior",
+          "items": 1
+        },
+        {
+          "name": "Activity",
+          "items": 1
+        },
+        {
+          "name": "Interest",
+          "items": 1
+        },
+        {
+          "name": "Interpersonal communication",
+          "items": 1
+        },
+        {
+          "name": "Learning and work",
+          "items": 1
+        },
+        {
+          "name": "Health concerns",
+          "items": 1
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "name": "Emotional Exhaustion Assessment (50 Questions, 5 Dimensions Professional Version)",
+      "description": "Pain Point: When you feel torn inside and increasingly exhausted, use this scale to quickly locate the source of your exhaustion.\nPurpose: Assess fear and cowardice, passive rumination, misaligned goals, intrinsic motivation, and self-perception links and responses.\nTime: About 8-10 minutes, a total of 50 questions.\nResults: Obtain scores for each dimension and an interpretation of overall exhaustion level.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Exhaustion Scale (Five-Dimension Version).\nGuidance: Please answer based on your true state in the recent period.",
+      "total_items": 50,
+      "expect_finish_time": 10,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Fear and cowardice",
+          "items": 10
+        },
+        {
+          "name": "Passive rumination",
+          "items": 10
+        },
+        {
+          "name": "Misaligned goals",
+          "items": 10
+        },
+        {
+          "name": "Intrinsic motivation",
+          "items": 10
+        },
+        {
+          "name": "Self-perception link and response",
+          "items": 10
+        }
+      ]
+    },
+    {
+      "id": "pcl-5_dsm-5",
+      "name": "Post-Traumatic Stress Disorder Scale (PCL-5, DSM-5 version)",
+      "description": "Assessment format: Supports both paper-and-pencil and electronic assessments, using a “1-5 point Likert scale” for scoring. Questions are arranged in the order of “Intrusion → Avoidance → Negative Cognition and Emotion → Heightened Arousal” for dimensional analysis. 2. Questions and Options Assessment Instructions",
+      "total_items": 1,
+      "expect_finish_time": 2,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 1
+        }
+      ]
+    },
+    {
+      "id": "scale-2",
+      "name": "Self-assessment of junior high school students' study habits",
+      "description": "Pain Point: When learning efficiency fluctuates, use this quiz to quickly identify habit issues.\nPurpose: Assess time management, focus, review, and self-discipline.\nDuration: About 5 minutes, a total of 16 questions.\nResult: Obtain a total score and level interpretation of learning habits.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Self-assessment questions on learning habits.\nGuidance: Answer based on recent real learning conditions.",
+      "total_items": 16,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 16
+        }
+      ]
+    },
+    {
+      "id": "115",
+      "name": "115 Questions on the Impact and Harm of the Family of Origin",
+      "description": "This assessment is used to evaluate the long-term impact of the family of origin on emotions and interpersonal relationships.\nThere are a total of 115 questions; please answer based on your true experiences.\nSelect only one option for each question.\nOptions correspond to: Never 1 point, Rarely 2 points, Sometimes 3 points, Often 4 points, Always 5 points.\nThe raw total score for each dimension is accumulated.\nThe overall total score is the sum of the 6 dimensions (115-575 points).\nA higher score indicates a more significant level of impact.\nRelative dimension score = Dimension score / Maximum score × 100%.\nOverall relative score = Total score / 575 × 100%.\nIt is recommended to interpret the results in conjunction with real-life experiences and professional support.",
+      "total_items": 115,
+      "expect_finish_time": 25,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Family atmosphere and parent relationships",
+          "items": 20
+        },
+        {
+          "name": "Parenting styles and verbal treatment",
+          "items": 25
+        },
+        {
+          "name": "Body and behavior treatment",
+          "items": 20
+        },
+        {
+          "name": "Privacy and boundary invasion",
+          "items": 15
+        },
+        {
+          "name": "Emotional neglect and imposed responsibility",
+          "items": 20
+        },
+        {
+          "name": "Personal growth and interpersonal influence",
+          "items": 15
+        }
+      ]
+    },
+    {
+      "id": "word-_-_epq",
+      "name": "(Complete) Eysenck Personality Questionnaire (EPQ)",
+      "description": "Pain Point: If you want to understand your long-term tendencies in extraversion, emotional stability, and behavioral style, this test can provide a clear picture.\nPurpose: To assess the four dimensions of Extraversion (E), Neuroticism (N), Psychoticism (P), and Lie (L) to understand the structure of personality traits.\nTime: About 15 minutes, 88 questions.\nResults: Obtain scores and interpretations for the four dimensions to aid self-awareness and development suggestions.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: The EPQ was developed by Eysenck and is widely used in medicine, education, and psychological counseling.\nGuidance: Please answer based on your true situation and choose “Yes/No” based on your first reaction.",
+      "total_items": 88,
+      "expect_finish_time": 15,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Extraversion (E)",
+          "items": 21
+        },
+        {
+          "name": "Neurotic (N)",
+          "items": 24
+        },
+        {
+          "name": "Psychotic (P)",
+          "items": 20
+        },
+        {
+          "name": "Conceal (L)",
+          "items": 20
+        }
+      ]
+    },
+    {
+      "id": "scl-90-full",
+      "name": "(Full version) SCL-90 scale",
+      "description": "The self-report symptom inventory (Symptom checklist, 90, abbreviated as SCL90) has 90 assessment items, each rated on a five-point scale, covering a wide range of psychopathological symptoms, including sensation, emotion, thought...",
+      "total_items": 90,
+      "expect_finish_time": 15,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Somatization",
+          "items": 12
+        },
+        {
+          "name": "Compulsive symptoms",
+          "items": 10
+        },
+        {
+          "name": "Interpersonal sensitivity",
+          "items": 9
+        },
+        {
+          "name": "Depression",
+          "items": 13
+        },
+        {
+          "name": "Anxiety",
+          "items": 10
+        },
+        {
+          "name": "Hostility",
+          "items": 6
+        },
+        {
+          "name": "Horror",
+          "items": 7
+        },
+        {
+          "name": "Paranoia",
+          "items": 6
+        },
+        {
+          "name": "Psychotic",
+          "items": 10
+        }
+      ]
+    },
+    {
+      "id": "scale-3",
+      "name": "(Complete) International Standard Resilience Quotient Test Questions",
+      "description": "Pain Point: When you are often disrupted by setbacks or find it hard to recover, this test can help you identify your adaptability.\nPurpose: To assess the strength of your adversity coping and psychological recovery abilities.\nTime: Approximately 10-15 minutes, 20 questions.\nResults: Obtain total score and intensity level interpretation.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: International Standard AQ (Adversity Quotient) Test Questions.\nGuidance: Please choose the option that best reflects your true situation.",
+      "total_items": 20,
+      "expect_finish_time": 12,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 20
+        }
+      ]
+    },
+    {
+      "id": "scale-4",
+      "name": "(Complete) Subject Interest Assessment Criteria",
+      "description": "This assessment is used to understand your interest tendencies in 12 subjects.\nThere are a total of 108 questions, please answer based on your true feelings.\nSelect only one option for each question.\nOptions correspond to: A very applicable, B somewhat applicable, C hard to say, D somewhat not applicable, E very not applicable.\nScoring rules: A=5 points, B=4 points, C=3 points, D=2 points, E=1 point.\nTotal scores for each subject are calculated based on the question numbers (9 questions per subject, full score 45).\nThe higher the score, the stronger the interest in that subject.\nBy comparing scores across subjects, you can see interest strengths and relative weaknesses.\nIf most scores are high, it indicates overall good learning interest.\nIf there are significant differences or the overall score is low, further judgment can be made in conjunction with classroom experiences and communication with teachers.",
+      "total_items": 108,
+      "expect_finish_time": 18,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Geography",
+          "items": 9
+        },
+        {
+          "name": "Foreign Language",
+          "items": 9
+        },
+        {
+          "name": "History",
+          "items": 9
+        },
+        {
+          "name": "Mathematics",
+          "items": 9
+        },
+        {
+          "name": "Politics",
+          "items": 9
+        },
+        {
+          "name": "Art",
+          "items": 9
+        },
+        {
+          "name": "Music",
+          "items": 9
+        },
+        {
+          "name": "Chinese",
+          "items": 9
+        },
+        {
+          "name": "Biology",
+          "items": 9
+        },
+        {
+          "name": "Physics",
+          "items": 9
+        },
+        {
+          "name": "Physical Education",
+          "items": 9
+        },
+        {
+          "name": "Chemistry",
+          "items": 9
+        }
+      ]
+    },
+    {
+      "id": "hama",
+      "name": "(Full Version) Hamilton Anxiety Scale (HAMA)",
+      "description": "Pain Point: Use this scale to assess anxiety levels when you feel persistently tense, worried, or physically unwell.\nPurpose: To evaluate levels of mental and physical anxiety.\nTime: Approximately 5-8 minutes, with a total of 14 questions.\nResults: Obtain a total score and graded interpretation, distinguishing between two types of anxiety manifestations.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Hamilton Anxiety Scale (1959).\nGuidance: Please answer based on your true feelings over the past week.",
+      "total_items": 14,
+      "expect_finish_time": 8,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Mental anxiety",
+          "items": 7
+        },
+        {
+          "name": "Somatic anxiety",
+          "items": 7
+        }
+      ]
+    },
+    {
+      "id": "mhrsp",
+      "name": "Elementary School Student Mental Health Assessment Scale MHRSP",
+      "description": "Pain Point: This scale can be used for quick screening when students exhibit abnormalities in learning, emotions, or behavior.\nPurpose: To assess learning disabilities, emotional disorders, personality defects, social adaptation, moral deficiencies, bad habits, behavioral disorders, and special disorders.\nTime: Approximately 15-20 minutes, 80 questions.\nResults: Obtain scores for 8 subscales and risk alerts.\nPrivacy: Results are generated locally and will not be uploaded or saved.\nSource: Primary School Mental Health Assessment Scale MHRSP.\nGuidance: Please select the frequency that best matches based on daily observations.",
+      "total_items": 80,
+      "expect_finish_time": 20,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Learning Disabilities",
+          "items": 10
+        },
+        {
+          "name": "Emotional disorder",
+          "items": 10
+        },
+        {
+          "name": "Personality defect",
+          "items": 10
+        },
+        {
+          "name": "Social Adaptation Disorder",
+          "items": 10
+        },
+        {
+          "name": "Moral Deficiency",
+          "items": 10
+        },
+        {
+          "name": "Bad habits",
+          "items": 10
+        },
+        {
+          "name": "Behavioral disorders",
+          "items": 10
+        },
+        {
+          "name": "Special obstacle",
+          "items": 10
+        }
+      ]
+    },
+    {
+      "id": "scale-5",
+      "name": "Mental Health Self-Assessment",
+      "description": "Pain Point: Quickly understand your mental health status when experiencing emotional fluctuations or stress.\nPurpose: Assess general mental health, concerns, and tendencies towards delusions.\nTime: About 5 minutes, 20 questions in total.\nResults: Obtain scores and risk alerts in categories A/B/C.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Mental Health Self-Assessment.\nGuidance: Answer based on recent genuine feelings.",
+      "total_items": 20,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Class A",
+          "items": 11
+        },
+        {
+          "name": "Class B",
+          "items": 6
+        },
+        {
+          "name": "Class C",
+          "items": 3
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "name": "Love Possessiveness Assessment (37 Questions Professional Version)",
+      "description": "Pain Point: Use this assessment to identify risks when you're worried about excessive control or extreme jealousy from yourself or your partner.\nPurpose: Evaluate the intensity of possessiveness and its main performance dimensions.\nTime: Approximately 12-15 minutes, 37 questions.\nResults: Obtain scores in four dimensions and an overall risk level interpretation.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Love Possessiveness Assessment (LPAS) Professional Version.\nGuidance: Choose the option that best fits on a scale of 1-7.",
+      "total_items": 37,
+      "expect_finish_time": 13,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Control Desire",
+          "items": 10
+        },
+        {
+          "name": "Jealousy Intensity",
+          "items": 10
+        },
+        {
+          "name": "Emotional dependence",
+          "items": 8
+        },
+        {
+          "name": "Insecurity in relationships",
+          "items": 9
+        }
+      ]
+    },
+    {
+      "id": "scale-6",
+      "name": "Emotional Intelligence Scale",
+      "description": "This assessment is used to understand personal emotional perception and emotional management abilities.\nThere are a total of 33 questions, please answer according to your true feelings.\nSelect only one option for each question.\nOptions are scored from 1 to 5, with scores ranging from 'very untrue' to 'very true'.\nQuestions 5, 28, and 33 are reverse-scoring questions.\nScores are accumulated by dimension and a total score is calculated.\nTotal score ranges: 0–89 Low, 90–124 Average, 125–144 High, 145 and above Very High.\nA higher score indicates a higher emotional intelligence level.\nResults are for reference only and do not replace professional diagnosis.\nIt is recommended to interpret in conjunction with real situations and daily performance.",
+      "total_items": 33,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Emotional perception",
+          "items": 12
+        },
+        {
+          "name": "Self-emotion management",
+          "items": 8
+        },
+        {
+          "name": "Others' emotion management",
+          "items": 6
+        },
+        {
+          "name": "Emotion application and expression",
+          "items": 7
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "name": "Adult Interpersonal Vulnerability Assessment with 40 Questions",
+      "description": "This assessment is used to understand adults' vulnerability tendencies in interpersonal relationships.\nThere are a total of 40 questions; please answer based on your true situation.\nSelect only one option for each question.\nOptions correspond to: Never 1 point, Rarely 2 points, Sometimes 3 points, Often 4 points, Always 5 points.\nDimension score is the sum of the scores for that dimension's questions.\nThe overall total score ranges from 40 to 200 points.\nRelative score = Dimension score/Dimension full score × 100%.\nOverall relative score = Total score/200 × 100%.\nA higher score indicates stronger interpersonal vulnerability.\nIt is recommended to interpret the results in conjunction with life experiences and support systems.",
+      "total_items": 40,
+      "expect_finish_time": 12,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Family of origin imprint",
+          "items": 10
+        },
+        {
+          "name": "Sense of self-worth",
+          "items": 8
+        },
+        {
+          "name": "Boundary establishment and maintenance",
+          "items": 8
+        },
+        {
+          "name": "Emotion regulation and expression",
+          "items": 7
+        },
+        {
+          "name": "Social support and help",
+          "items": 7
+        }
+      ]
+    },
+    {
+      "id": "80",
+      "name": "Adult Psychological Age Professional Depth Version 80 Questions Assessment Scale",
+      "description": "Pain Point: If you are confused about your maturity, interpersonal adaptation, or emotional control, you can use this test to quickly clarify.\nPurpose: To assess self-awareness, emotional regulation, social adaptation, and future planning across four dimensions.\nTime: Approximately 30-40 minutes, 80 questions.\nResults: Obtain module scores, overall maturity, and improvement suggestions.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Based on the SAFE model and referencing research on psychological maturity.\nGuidance: Please respond based on your true feelings from the recent period, using your first reaction.",
+      "total_items": 80,
+      "expect_finish_time": 35,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Self-awareness",
+          "items": 15
+        },
+        {
+          "name": "Emotional regulation",
+          "items": 20
+        },
+        {
+          "name": "Social Adaptation",
+          "items": 25
+        },
+        {
+          "name": "Future Planning",
+          "items": 20
+        }
+      ]
+    },
+    {
+      "id": "sds-2",
+      "name": "Professional full version of the Self-Rating Depression Scale (SDS)",
+      "description": "Pain Point: If you've been feeling down, unmotivated, or have sleep issues recently, this quiz can help you quickly assess your situation.\nPurpose: To evaluate changes in mood, cognition, physical state, and motivation over the past week, and understand the level of depressive symptoms.\nTime: Approximately 5-8 minutes, 20 questions.\nResults: Obtain total score, standard score classification, and interpretation suggestions.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: The SDS was developed by W.K. Zung in 1965 and is widely used for clinical screening.\nGuidance: Please answer based on your true feelings from the past week, using your first reaction.",
+      "total_items": 20,
+      "expect_finish_time": 6,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Emotional Dimension",
+          "items": 5
+        },
+        {
+          "name": "Cognitive Dimension",
+          "items": 7
+        },
+        {
+          "name": "Physical Dimension",
+          "items": 5
+        },
+        {
+          "name": "Power Dimension",
+          "items": 3
+        }
+      ]
+    },
+    {
+      "id": "scale-7",
+      "name": "Resilience Ability Test",
+      "description": "This assessment is used to understand your ability to cope with setbacks and your recovery speed.\nThere are a total of 14 questions, please answer based on your true situation.\nSelect only one option for each question.\nOptions are A/B/C, and the scoring rules differ for different questions.\nQuestions 1–4: A=2 points, B=1 point, C=0 points.\nQuestions 5–14: A=0 points, B=2 points, C=1 point.\nThe total score is the sum of the scores from each question.\nAbove 19 points: Strong resilience.\n9–18 points: Average resilience.\n8 points or below: Weak resilience.",
+      "total_items": 14,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 14
+        }
+      ]
+    },
+    {
+      "id": "scale-8",
+      "name": "Hamilton Depression Scale",
+      "description": "Pain point: This scale helps quantify severity when low mood affects sleep and functioning.\nPurpose: To assess levels of depressive mood, somatic symptoms, and functional impairment.\nTime: Approximately 10-15 minutes, 24 questions.\nResults: Obtain total score classification and factor dimension scores.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Hamilton Depression Scale (HAMD-24).\nGuidance: Choose on a scale of 0-4 or 0-2, and try to describe as objectively as possible.",
+      "total_items": 24,
+      "expect_finish_time": 12,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Anxiety/Somatization",
+          "items": 5
+        },
+        {
+          "name": "Weight",
+          "items": 1
+        },
+        {
+          "name": "Cognitive impairment",
+          "items": 6
+        },
+        {
+          "name": "Day and night changes",
+          "items": 1
+        },
+        {
+          "name": "Obstruction",
+          "items": 4
+        },
+        {
+          "name": "Sleep disorders",
+          "items": 3
+        },
+        {
+          "name": "Despair",
+          "items": 3
+        }
+      ]
+    },
+    {
+      "id": "scale-9",
+      "name": "Love Type Scale",
+      "description": "Pain Point: Use this scale to identify which type of relationship style you lean towards when you're unsure in love.\nPurpose: Assess six types of love: devotion, passion, realism, friendship, playfulness, and desire.\nTime: Approximately 8-10 minutes, with a total of 42 questions.\nResult: Obtain scores for the six types and an interpretation of your dominant love type.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Love Type Scale (Theory of Six Love Types).\nGuidance: Answer based on your true feelings or recent romantic experiences.",
+      "total_items": 42,
+      "expect_finish_time": 10,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Love of Dedication",
+          "items": 7
+        },
+        {
+          "name": "Love of Passion",
+          "items": 7
+        },
+        {
+          "name": "Love of Reality",
+          "items": 7
+        },
+        {
+          "name": "Love of Friendship",
+          "items": 7
+        },
+        {
+          "name": "Love of Games",
+          "items": 7
+        },
+        {
+          "name": "Love of Passion",
+          "items": 7
+        }
+      ]
+    },
+    {
+      "id": "scale-10",
+      "name": "Wang Jisheng Mental Health Scale",
+      "description": "Pain Point: Use this scale to screen for issues when you often feel tense, down, or have difficulty interacting with classmates.\nPurpose: Assess compulsiveness, paranoia, hostility, interpersonal sensitivity, depression, anxiety, academic stress, maladjustment, emotional instability, and psychological imbalance.\nTime: About 12-15 minutes, 60 questions.\nResults: Obtain graded interpretations of 10 factor averages and overall average.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Wang Jisheng's Psychological Health Scale for Middle School Students.\nGuidance: Choose the option that best fits on a scale of 1-5.",
+      "total_items": 60,
+      "expect_finish_time": 12,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Compulsive symptoms",
+          "items": 6
+        },
+        {
+          "name": "Paranoia",
+          "items": 6
+        },
+        {
+          "name": "Hostility",
+          "items": 6
+        },
+        {
+          "name": "Interpersonal Sensitivity",
+          "items": 6
+        },
+        {
+          "name": "Depression",
+          "items": 6
+        },
+        {
+          "name": "Anxiety",
+          "items": 6
+        },
+        {
+          "name": "Learning pressure",
+          "items": 6
+        },
+        {
+          "name": "Poor adaptation",
+          "items": 6
+        },
+        {
+          "name": "Emotional instability",
+          "items": 6
+        },
+        {
+          "name": "Psychological imbalance",
+          "items": 6
+        }
+      ]
+    },
+    {
+      "id": "scale-11",
+      "name": "Kohlberg: Learning Style Test",
+      "description": "Pain Point: When you're unsure about which learning style suits you, this quiz can quickly help you identify it.\nPurpose: To assess four preferences: concrete experience, reflective observation, abstract conceptualization, and active experimentation.\nTime: About 5 minutes, 12 questions.\nResult: Obtain scores in four dimensions and learning style types.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Adapted questionnaire from Kolb's Learning Style Model.\nGuidance: Choose the option that best reflects your learning situation over the past two weeks.",
+      "total_items": 12,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Concrete Experience",
+          "items": 12
+        },
+        {
+          "name": "Reflective Observation",
+          "items": 12
+        },
+        {
+          "name": "Abstract Concept",
+          "items": 12
+        },
+        {
+          "name": "Active Experiment",
+          "items": 12
+        }
+      ]
+    },
+    {
+      "id": "scale-12",
+      "name": "Exam Anxiety Test",
+      "description": "This assessment is used to understand the intensity of anxiety before and during the exam.\nThere are a total of 33 questions, please answer based on your true feelings.\nSelect only one option for each question.\nOptions correspond to: Very applicable 3 points, Somewhat applicable 2 points, Somewhat not applicable 1 point, Not applicable at all 0 points.\nThe total score is the sum of the scores for each question.\n0–12 points: Calm.\n25–49 points: Mild anxiety.\n50–74 points: Moderate anxiety.\n75–99 points: Severe anxiety.\nModerate and above are advised to seek professional support.",
+      "total_items": 33,
+      "expect_finish_time": 5,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Comprehensive assessment",
+          "items": 33
+        }
+      ]
+    },
+    {
+      "id": "0129",
+      "name": "Compatibility scale for my romantic partner",
+      "description": "Pain points: Use this scale to quickly identify what kind of partner you need when you're unsure in a relationship.\nPurpose: Assess attachment avoidance/anxiety, mate selection motives, and criteria.\nTime: About 12-15 minutes, a total of 57 questions.\nResults: Output attachment type and keyword interpretation (motives/criteria).\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Comprehensive Scale of Romantic Attachment and Mate Preferences.\nGuidance: Answer based on recent genuine feelings.",
+      "total_items": 57,
+      "expect_finish_time": 15,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Romantic attachment avoidance",
+          "items": 15
+        },
+        {
+          "name": "Relationship attachment anxiety",
+          "items": 15
+        },
+        {
+          "name": "Emotional type",
+          "items": 3
+        },
+        {
+          "name": "Desire Type",
+          "items": 3
+        },
+        {
+          "name": "Marriage Type",
+          "items": 3
+        },
+        {
+          "name": "Social type",
+          "items": 3
+        },
+        {
+          "name": "Game type",
+          "items": 3
+        },
+        {
+          "name": "Intelligence",
+          "items": 3
+        },
+        {
+          "name": "Appearance",
+          "items": 3
+        },
+        {
+          "name": "Family Background",
+          "items": 3
+        },
+        {
+          "name": "Personality Traits",
+          "items": 3
+        }
+      ]
+    },
+    {
+      "id": "scale-13",
+      "name": "Asens insomnia status assessment",
+      "description": "Pain point: When sleep quality declines and affects daytime status, this scale can quickly locate the severity.\nPurpose: To assess two dimensions of nighttime sleep disorders and daytime functional impairment.\nTime: About 3-5 minutes, 8 questions.\nResults: Obtain total score and graded interpretation, and provide risk alerts.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Athens Insomnia Scale (AIS).\nGuidance: Select the option that best fits on a scale of 0-3.",
+      "total_items": 8,
+      "expect_finish_time": 4,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Nighttime sleep disorders",
+          "items": 5
+        },
+        {
+          "name": "Daytime functional impairment",
+          "items": 3
+        }
+      ]
+    },
+    {
+      "id": "scale-14",
+      "name": "Adolescent Time Management Tendency Scale",
+      "description": "Pain Point: Use this scale to quickly identify the reasons when learning efficiency fluctuates or procrastination occurs frequently.\nPurpose: Assess the sense of time value, time monitoring perspective, and time effectiveness.\nTime: About 8-10 minutes, a total of 44 questions.\nResults: Obtain scores for three major subscales and interpretations of time management tendencies.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Adolescent Time Management Tendency Scale (ATMD).\nGuidance: Answer based on recent real situations.",
+      "total_items": 44,
+      "expect_finish_time": 10,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Sense of Time Value",
+          "items": 10
+        },
+        {
+          "name": "Time Monitoring Perspective",
+          "items": 24
+        },
+        {
+          "name": "Sense of Time Efficiency",
+          "items": 10
+        }
+      ]
+    },
+    {
+      "id": "scale-15",
+      "name": "Youth Temperament Questionnaire",
+      "description": "Pain Point: When you want to understand your temperament tendencies in emotions and behaviors, you can use this scale for assessment.\nPurpose: To assess the four types of temperament characteristics: choleric, sanguine, phlegmatic, and melancholic.\nTime: Approximately 12-15 minutes, with a total of 60 questions.\nResult: Obtain scores for the four types of temperament and indications of the dominant temperament.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Youth Temperament Questionnaire.\nGuidance: Answer based on your true performance over the past six months.",
+      "total_items": 60,
+      "expect_finish_time": 15,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Biliary quality",
+          "items": 15
+        },
+        {
+          "name": "Sanguine quality",
+          "items": 15
+        },
+        {
+          "name": "Mucous type",
+          "items": 15
+        },
+        {
+          "name": "Melancholic type",
+          "items": 15
+        }
+      ]
+    },
+    {
+      "id": "scale-16",
+      "name": "College Entrance Examination Major Selection Test",
+      "description": "Pain Point: When you don't know which major suits you, use this quiz to quickly identify your interest direction.\nPurpose: Assess Holland's Six Types of Career Interests (R/I/A/S/E/C).\nTime: About 8-10 minutes, a total of 48 questions.\nResult: Obtain six-dimensional scores and dominant interest codes.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Holland's Career Interest Theory.\nGuidance: Choose 'Yes/No' based on first impressions.",
+      "total_items": 48,
+      "expect_finish_time": 10,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Realistic (R)",
+          "items": 8
+        },
+        {
+          "name": "Research Type (I)",
+          "items": 8
+        },
+        {
+          "name": "Art Type (A)",
+          "items": 8
+        },
+        {
+          "name": "Social Type (S)",
+          "items": 8
+        },
+        {
+          "name": "Management Type (E)",
+          "items": 8
+        },
+        {
+          "name": "Traditional Type (C)",
+          "items": 8
+        }
+      ]
+    },
+    {
+      "id": "60-2",
+      "name": "Dark Triad Personality Professional Depth Version 60-Item Assessment Scale",
+      "description": "Pain Point: If you're concerned about tendencies in interpersonal manipulation, coldness, or self-centeredness, this test can quickly clarify.\nPurpose: To assess the three dimensions of Machiavellianism, narcissism, and psychopathy, and understand the level of dark traits.\nTime: Approximately 25-30 minutes, 60 items.\nResults: Obtain scores for the three dimensions, intensity levels, and risk alerts.\nPrivacy: Results are generated only on this device and will not be uploaded or saved.\nSource: Based on the Dark Triad theory and referencing MACH-IV, NPI-16, and PCL-R items.\nGuidance: Please respond based on your genuine feelings from the recent past, using your first instinct.",
+      "total_items": 60,
+      "expect_finish_time": 28,
+      "category": "Other scales",
+      "dimensions": [
+        {
+          "name": "Machiavellianism",
+          "items": 20
+        },
+        {
+          "name": "Narcissism",
+          "items": 16
+        },
+        {
+          "name": "Psychopathy",
+          "items": 24
+        }
+      ]
+    }
+  ],
+  "categories": [
+    "All",
+    "Mental Health",
+    "Emotional Assessment",
+    "Personality Assessment",
+    "Sleep Assessment",
+    "Other scales"
+  ]
+}

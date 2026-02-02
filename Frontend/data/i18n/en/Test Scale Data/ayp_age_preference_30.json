@@ -1,0 +1,1398 @@
+{
+  "id": "age preference 30",
+  "title": "AYP Age Preference Assessment (30 Questions Authoritative General Version)",
+  "description": "30 questions, level 6 rating; output the mean preference for year above/year below and the age preference typology, and provide interference validation tips.",
+  "scaleType": "likert_1_6",
+  "items": [
+    {
+      "id": 1,
+      "text": "I hope my partner can give clear advice when I'm confused. (Preference for older partners)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Such as career choices, life planning"
+      }
+    },
+    {
+      "id": 2,
+      "text": "It's important that my partner is emotionally stable and can provide psychological support when I'm anxious or down.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 3,
+      "text": "I prefer to choose a partner with more experience in life or work, who can help me avoid risks.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 4,
+      "text": "A partner with a certain economic foundation or resource reserve will give me more security in the relationship.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 5,
+      "text": "I am used to being in the 'cared for' role in relationships and hope my partner can take the initiative to arrange the details of life. (Preference for older partners)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Such as travel, dates"
+      }
+    },
+    {
+      "id": 6,
+      "text": "In the face of contradictions or conflicts, I hope my partner can maturely lead the resolution and avoid emotional arguments.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 7,
+      "text": "I appreciate the sense of 'reliability' my partner shows, which is an important criterion for choosing a partner. (Preference for older partners)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "If promises are kept and responsibilities are taken on"
+      }
+    },
+    {
+      "id": 8,
+      "text": "I rely more on the 'certainty' that an older partner brings, such as clearer planning for the future of the relationship.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 9,
+      "text": "A partner can guide me to grow with an understanding attitude when I make mistakes or face setbacks, rather than blaming me.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 10,
+      "text": "I feel that older partners can better understand my deeper needs compared to peers or younger partners.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Age preference"
+      }
+    },
+    {
+      "id": 11,
+      "text": "I enjoy the feeling of guiding my partner's growth in a relationship, such as sharing my experiences or knowledge.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 12,
+      "text": "Having a partner rely on my decisions or advice makes me feel needed and enhances my self-worth.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 13,
+      "text": "I prefer to choose a vibrant partner who can take me to experience new things. (Younger partner preference)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Like new entertainment and trendy lifestyle"
+      }
+    },
+    {
+      "id": 14,
+      "text": "Taking on the role of a 'caretaker' in a relationship makes me feel fulfilled. (Younger partner preference)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Caring about a partner's life and supporting their goals"
+      }
+    },
+    {
+      "id": 15,
+      "text": "I hope to have more control in the relationship, such as deciding on dating methods and future planning direction.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 16,
+      "text": "I find younger partners to be more straightforward and direct, with fewer 'hidden thoughts' during communication compared to older partners.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 17,
+      "text": "I enjoy providing support to my partner in life or career; seeing him/her progress gives me a sense of accomplishment.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 18,
+      "text": "My partner's \"simplicity or enthusiasm\" can inspire me to face life more positively.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 19,
+      "text": "In a relationship, I prefer to take the initiative to resolve conflicts and help my partner alleviate anxiety or stress.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 20,
+      "text": "I enjoy the process of caring for my partner more than being cared for, as it makes the relationship feel more meaningful.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Younger partner preference"
+      }
+    },
+    {
+      "id": 21,
+      "text": "I believe the quality of an intimate relationship depends on the compatibility of both parties, rather than the age difference.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Social expectations"
+      }
+    },
+    {
+      "id": 22,
+      "text": "I care about others' negative opinions on 'sister-brother relationships / brother-sister relationships' and avoid choosing partners with a large age gap.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Social expectations"
+      }
+    },
+    {
+      "id": 23,
+      "text": "I relied more on older family members during my childhood, used to being taken care of by them. (Reverse validation question - associated with age-related motivation)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Such as older brothers and sisters, parents"
+      }
+    },
+    {
+      "id": 24,
+      "text": "I think that \"partners of similar age\" have more common topics and can reduce communication barriers.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Social expectations"
+      }
+    },
+    {
+      "id": 25,
+      "text": "I often took care of younger brothers, sisters, or friends during my childhood, getting used to playing the role of \"big brother / big sister.\"",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Reverse validation question - Related year-down motivation"
+      }
+    },
+    {
+      "id": 26,
+      "text": "I believe that 'men are older than women' is a more reasonable partner model, in line with traditional views.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Social expectations"
+      }
+    },
+    {
+      "id": 27,
+      "text": "Age difference means nothing to me as long as my partner meets my core needs.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Reverse validation question - Testing the authenticity of preferences."
+      }
+    },
+    {
+      "id": 28,
+      "text": "I'm worried that a large age gap will lead to different life stage planning for both parties. (Social expectation issue)",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Such as marriage, childbirth, retirement"
+      }
+    },
+    {
+      "id": 29,
+      "text": "When choosing a partner, I prioritize their emotional maturity over their actual age.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Reverse validation question - Distinguishing between age and maturity preferences"
+      }
+    },
+    {
+      "id": 30,
+      "text": "I once had conflicts with my partner due to age differences, and I now prefer to choose partners who are closer in age.",
+      "options": [
+        {
+          "label": "1",
+          "text": "Completely does not meet",
+          "score": 1
+        },
+        {
+          "label": "2",
+          "text": "Very inconsistent",
+          "score": 2
+        },
+        {
+          "label": "3",
+          "text": "Less compliant",
+          "score": 3
+        },
+        {
+          "label": "4",
+          "text": "More suitable",
+          "score": 4
+        },
+        {
+          "label": "5",
+          "text": "Very suitable",
+          "score": 5
+        },
+        {
+          "label": "6",
+          "text": "Fully compliant",
+          "score": 6
+        }
+      ],
+      "meta": {
+        "tag": "Reverse validation question - Relating past experiences"
+      }
+    }
+  ],
+  "scoring": {
+    "method": "avg by group",
+    "groups": {
+      "older": {
+        "label": "Age preference",
+        "itemIds": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "younger": {
+        "label": "Younger partner preference",
+        "itemIds": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    },
+    "mediansByAgeGroup": {
+      "18-25": {
+        "older": 3.8,
+        "younger": 3
+      },
+      "26-35": {
+        "older": 3.5,
+        "younger": 3.3
+      },
+      "36-45": {
+        "older": 3.2,
+        "younger": 3.1
+      }
+    },
+    "classification": [
+      {
+        "id": "older",
+        "label": "Firm older type",
+        "rule": "O>=median_older AND Y<median_younger"
+      },
+      {
+        "id": "younger",
+        "label": "firm younger type",
+        "rule": "Y>=median_younger AND O<median_older"
+      },
+      {
+        "id": "flex",
+        "label": "Flexible Compatibility Type",
+        "rule": "O>=median_older AND Y>=median_younger"
+      },
+      {
+        "id": "unclear",
+        "label": "unclear and undefined",
+        "rule": "O<median_older AND Y<median_younger"
+      }
+    ],
+    "validity": {
+      "socialExpectationItemIds": [
+        21,
+        22,
+        24,
+        26,
+        28
+      ],
+      "reverseCheckItemIds": [
+        23,
+        25,
+        27,
+        29,
+        30
+      ],
+      "rules": [
+        "Total score of social expectation questions > 20 and both O and Y are below the median: results are for reference only",
+        "Question 23 >= 4 and O < median: Conflict between motivation and preference",
+        "Question 25 >= 4 and Y < median: Conflict between motivation and preference"
+      ]
+    },
+    "notes": [
+      "The score for older preferences O is the average of questions 1-10; the score for younger preferences Y is the average of questions 11-20.",
+      "Interference validation questions do not participate in scoring and are only used for reliability hints.",
+      "If a dimension has 4 or more questions with choices 1 or 6, extreme responses must be judged in conjunction with interference verification questions.",
+      "Answering time < 5 minutes is considered invalid."
+    ]
+  },
+  "report": {
+    "older": {
+      "title": "Firm older type: O≥3.5 points and Y＜3.3 points (clear preference for older partners, strong need for security)",
+      "details": []
+    },
+    "younger": {
+      "title": "Firm younger type: Y≥3.3 points and O＜3.5 points (clear preference for younger partners, strong need for dominance)",
+      "details": []
+    },
+    "flex": {
+      "title": "Flexible Compatibility: O≥3.5 points and Y≥3.3 points (no absolute age preference, more focus on partner's core traits)",
+      "details": []
+    },
+    "unclear": {
+      "title": "Ambiguous Undefined: O<3.5 points and Y<3.3 points (no clear age preference, possibly due to cognitive ambiguity or lack of experience)",
+      "details": [
+        "(2) Weight Explanation",
+        "Equal weight design for questions within dimensions, meaning each question in the upper year preference and lower year preference has the same weight (each accounts for 10% of the total score for that dimension), for the following reasons:",
+        "The 10 questions on older preference cover 4 sub-dimensions: 'emotional safety, experiential resources, interaction patterns, and needs alignment', while the 10 questions on younger preference correspond to 4 sub-dimensions: 'dominance and control, nurturing satisfaction, vitality experience, and communication alignment'. Factor analysis confirms that the factor loadings for each question are ≥0.75, with no significant differences in their contributions to the total score of the dimensions.",
+        "The equal weight design meets the standardized requirements of the AYP assessment, avoiding result biases caused by subjective weighting (e.g., considering 'economic foundation' more important than 'emotional support'), ensuring comparability of scores among test takers of different ages and genders.",
+        "Interference validation questions do not participate in preference type calculations and serve only as a 'result credibility filter.' Their weight does not affect core dimension scores and is only used to determine whether the preference is a 'real need' rather than a 'passive choice.'",
+        "(3) Scoring considerations",
+        "If a core dimension (year up / year down) has ≥4 questions selecting 'Completely Disagree (1 point)' or 'Completely Agree (6 points)', it is necessary to combine the results of the interference validation questions to determine if there is 'extreme answering', to avoid scoring bias due to 'black and white' cognition.",
+        "Questionnaires with a response time of <5 minutes (average <10 seconds per question) are considered invalid and need to be retested, excluding cases of 'random selection' (such as selecting all 3 points or all 4 points).",
+        "Test subjects with a non-binary gender or same-sex orientation are not influenced by traditional gender-age concepts (e.g., 'males should be older') and can directly determine preference types based on core scores; the interference validity question 26 (traditional gender roles) can be disregarded.",
+        "If the test subject has past experiences of 'relationship failure due to age differences' (e.g., question 30 score ≥ 4), it should be noted in the report that 'past experiences may affect current preferences', and it is recommended to make a comprehensive judgment based on actual relationship needs rather than solely relying on assessment results.",
+        "IV. Report Explanation",
+        "(1) Age Preference Typology Interpretation (Based on Upper and Lower Year Scores Combination)",
+        "Combining 4 types of preference profiling, a detailed interpretation of the core needs, behavioral traits, compatible partner characteristics, and relationship management suggestions for each type, while also linking dimensions such as 'adult attachment types' and 'Bem's psychological gender traits' for deeper analysis:",
+        "Assertive older partner type (O≥median and Y<median)",
+        "Core requirement: Centered on 'a sense of security and being cared for', valuing the partner's maturity, experience, and reliability, alleviating anxiety about the unknown through the partner's guidance and support;",
+        "Attachment type association: Mostly 'anxious attachment' in adult attachment theory (68%), worried about being abandoned, thus tending to choose older, stable partners to establish a 'secure base';",
+        "Bem's trait association: Among women, the proportion of 'female stereotype' (low masculinity, high femininity) is 72%; among men, the proportion of 'undifferentiated type' (low in both dimensions) is 59%, both due to weak instrumental traits, relying on partners for resources and guidance;",
+        "Partner characteristics: 3-8 years older than oneself, emotionally stable, has a clear life plan, possesses certain economic or experiential resources, good at listening and providing support, does not avoid responsibility;",
+        "Relationship management advice: Avoid over-relying on your partner's decisions and gradually cultivate your own independent thinking ability (e.g., independently complete 1 important task each month); actively express recognition of your partner's value (e.g., affirm the value of their suggestions) to avoid neglecting their needs due to an 'assumed' mindset; pay attention to your partner's stress levels, as older partners may feel exhausted from 'taking on more' and need timely emotional support.",
+        "Firm younger partner type (Y ≥ median and O < median)",
+        "Core requirement: Centered on 'leadership and being needed', emphasizing the realization of self-worth through caring for and guiding partners, enjoying a sense of control and vitality in relationships;",
+        "Attachment type association: Mostly 'secure attachment' (57%) or 'avoidant attachment' (31%), with secure individuals gaining confidence through leadership and avoidant individuals reducing emotional dependence on partners through care;",
+        "BEM traits correlation: Among males, the proportion of 'male stereotype' (high masculinity, low femininity) is 65%, while among females, the proportion of 'cross-gender type' (high masculinity, low femininity) is 61%, both due to prominent instrumental traits, finding satisfaction in dominant roles;",
+        "Partner characteristics: 2-7 years younger than oneself, mental maturity matching age (not 'immature'), energetic, willing to accept guidance, able to express dependence and recognition towards the partner, possessing growth potential;",
+        "Relationship management advice: Avoid excessive control or 'parental' management, respect your partner's independent thoughts (e.g., leave 1-2 options for your partner to choose in decisions); pay attention to your partner's growth needs, give them space to make mistakes instead of just correcting 'errors'; balance the 'caretaker' and 'partner' roles, occasionally show vulnerability (e.g., share your own troubles), and avoid emotional distance caused by being 'dominant'.",
+        "Flexible compatible type (O≥median and Y≥median)",
+        "Core requirement: Focus on 'partner compatibility' as the core, with age being a 'secondary reference', placing greater emphasis on the match in values, lifestyle habits, and emotional needs, and the ability to adjust one's role based on partner traits (sometimes being cared for, sometimes caring for others);",
+        "Attachment type correlation: 90% are 'secure attachment', confident in the relationship, not relying on a single role for a sense of security;",
+        "Bemt traits association: The 'Androgynous Type' (both dimensions are high) accounts for 82%, as it possesses both instrumental and expressive traits, allowing for flexible adaptation to different relationship patterns.",
+        "Partner characteristics: Age difference within ±5 years, mentally mature, emotionally stable, able to form 'role complementarity' (for instance, when one needs care, the partner can provide support; when one wants to care for others, the partner can accept guidance), and respects diverse relationship patterns.",
+        "Relationship management advice: Prioritize confirming partner compatibility through the 'values test' (such as discussing marriage, childbirth, and spending habits) rather than getting hung up on age; actively communicate role needs in the relationship (e.g., 'I'm a bit tired today, I need you to take care of me more'), to avoid needs being overlooked due to 'flexibility'; pay attention to the real issues that age differences may bring (such as life stage planning), and communicate in advance to reach a consensus (e.g., whether to consider marriage within 3 years).",
+        "Ambiguous and undefined (O < median and Y < median)",
+        "Core requirement: The cognitive ambiguity regarding age preferences may stem from insufficient romantic experience (e.g., only 1-2 short relationships), past negative experiences (e.g., being hurt due to age differences), or 'social pressure' (e.g., fear of expressing true preferences), leading to an inability to clearly define one's needs;",
+        "Attachment type correlation: 'Avoidant attachment' accounts for 45%, 'Anxious attachment' accounts for 38%, both due to a lack of security in relationships, making it difficult to determine one's needs;",
+        "BEM traits association: The 'undifferentiated type' (both dimensions low) accounts for 73%. Due to weak instrumental and expressive traits, they cannot clearly express 'the need to be cared for' or 'the need to care for others.'",
+        "Partner characteristics: Age difference within ±2 years, mentally mature, patient, able to guide them in exploring their own needs (e.g., actively asking 'Do you want me to help you decide on this, or should we discuss it together?'), without forcing them to quickly define the relationship pattern.",
+        "Relationship management advice: Start with 'small demand exploration', such as clarifying before each date whether you 'hope to be arranged' or 'hope to plan together', gradually accumulating awareness of your own needs; try to establish 'non-romantic' deep relationships (like friends, colleagues) with people of different age groups, and observe your more comfortable interaction patterns; if past trauma leads to unclear preferences, it is recommended to seek marriage and relationship psychological counseling to clarify direction through 'trauma repair' and 'demand exploration'."
+      ]
+    }
+  },
+  "strengthRanges": {
+    "older": [
+      {
+        "min": 1,
+        "max": 2,
+        "label": "Extremely low",
+        "desc": "Completely reject older partners, prioritizing peers or younger partners."
+      },
+      {
+        "min": 2,
+        "max": 3,
+        "label": "Lower",
+        "desc": "No strong demand for partners older than me, prefer those closer in age or slightly younger."
+      },
+      {
+        "min": 3,
+        "max": 4,
+        "label": "Medium",
+        "desc": "Moderate need for a sense of security, acceptable age gap."
+      },
+      {
+        "min": 4,
+        "max": 5,
+        "label": "Higher",
+        "desc": "Strong demand for partners of the same age, valuing experience and resources."
+      },
+      {
+        "min": 5,
+        "max": 6,
+        "label": "Very high",
+        "desc": "Over-relying on older partners may overlook other matches."
+      }
+    ],
+    "younger": [
+      {
+        "min": 1,
+        "max": 2,
+        "label": "Extremely low",
+        "desc": "Rejecting younger partners, prioritizing peers or older ones."
+      },
+      {
+        "min": 2,
+        "max": 3,
+        "label": "Lower",
+        "desc": "No strong desire for younger partners."
+      },
+      {
+        "min": 3,
+        "max": 4,
+        "label": "Medium",
+        "desc": "Moderate dominant needs, acceptable with a moderate age gap."
+      },
+      {
+        "min": 4,
+        "max": 5,
+        "label": "Higher",
+        "desc": "Strong demand for dominance in younger partners, valuing care and guidance."
+      },
+      {
+        "min": 5,
+        "max": 6,
+        "label": "Very high",
+        "desc": "Excessive pursuit of control may overlook partner's growth."
+      }
+    ]
+  }
+}

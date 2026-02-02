@@ -1,0 +1,232 @@
+[
+  {
+    "oldId": "sas",
+    "newId": "sas",
+    "name": "焦慮自評量表（SAS）"
+  },
+  {
+    "oldId": "phq-9",
+    "newId": "phq-9",
+    "name": "患者健康問卷（PHQ-9）"
+  },
+  {
+    "oldId": "gad-7",
+    "newId": "gad-7",
+    "name": "廣泛性焦慮障礙量表（GAD-7）"
+  },
+  {
+    "oldId": "psqi",
+    "newId": "psqi",
+    "name": "匹茲堡睡眠品質指數（PSQI）"
+  },
+  {
+    "oldId": "60題貝姆心理性別測試專業完整版量表",
+    "newId": "60",
+    "name": "60題貝姆心理性別測試專業完整版量表"
+  },
+  {
+    "oldId": "ABO心理性別測試（40題深度拓展版）",
+    "newId": "abo-40",
+    "name": "ABO心理性別測試（40題深度拓展版）"
+  },
+  {
+    "oldId": "DISC性格測試題_完整版",
+    "newId": "disc",
+    "name": "DISC性格測試題(完整版)"
+  },
+  {
+    "oldId": "MBTI職業性格測試_最佳完整版_全",
+    "newId": "mbti",
+    "name": "MBTI職業性格測試(最佳完整版)全"
+  },
+  {
+    "oldId": "SRL性壓抑心理測量（58-126題深度評估版·全維度完整版）",
+    "newId": "srl-58-126",
+    "name": "SRL性壓抑心理測量（58-126題深度評估版·全維度完整版）"
+  },
+  {
+    "oldId": "animal_plasticity_fun",
+    "newId": "animal_plasticity_fun",
+    "name": "動物塑性趣味人格測評"
+  },
+  {
+    "oldId": "ayp_age_preference_30",
+    "newId": "ayp_age_preference_30",
+    "name": "AYP 年上年下傾向測評（30 題權威通用版本）"
+  },
+  {
+    "oldId": "college_mental_health_self_test",
+    "newId": "college_mental_health_self_test",
+    "name": "大學生心理健康自測表"
+  },
+  {
+    "oldId": "epq_child",
+    "newId": "epq_child",
+    "name": "兒童個性問卷（EPQ）"
+  },
+  {
+    "oldId": "mssmhs",
+    "newId": "mssmhs",
+    "name": "中學生心理健康量表（MSSMHS）"
+  },
+  {
+    "oldId": "tcm_constitution",
+    "newId": "tcm_constitution",
+    "name": "中醫體質量表（9種體質）"
+  },
+  {
+    "oldId": "yale_brown_ocd",
+    "newId": "yale_brown_ocd",
+    "name": "耶魯-布朗強迫量表（題目）"
+  },
+  {
+    "oldId": "中學生學習動機量表_MSMT",
+    "newId": "msmt",
+    "name": "中學生學習動機量表(MSMT)"
+  },
+  {
+    "oldId": "兒少心理健康量表",
+    "newId": "量表",
+    "name": "兒少心理健康量表"
+  },
+  {
+    "oldId": "內耗量表-題目及計分_1",
+    "newId": "1",
+    "name": "內耗量表-題目及計分(1)"
+  },
+  {
+    "oldId": "創傷後應激障礙量表（PCL-5_DSM-5版）",
+    "newId": "pcl-5_dsm-5",
+    "name": "創傷後應激障礙量表（PCL-5，DSM-5版）"
+  },
+  {
+    "oldId": "初中生學習習慣自測",
+    "newId": "scale-2",
+    "name": "初中生學習習慣自測"
+  },
+  {
+    "oldId": "原生家庭傷害及影響115題測試完整說明",
+    "newId": "115",
+    "name": "原生家庭傷害及影響115題測試完整"
+  },
+  {
+    "oldId": "完整word版_艾森克人格問卷_EPQ_及說明",
+    "newId": "word-_-_epq",
+    "name": "(完整版)艾森克人格問卷(EPQ)"
+  },
+  {
+    "oldId": "scl-90-full",
+    "newId": "scl-90-full",
+    "name": "(完整版)SCL-90量表"
+  },
+  {
+    "oldId": "完整版_國際標準逆商測試題",
+    "newId": "scale-3",
+    "name": "(完整版)國際標準逆商測試題"
+  },
+  {
+    "oldId": "完整版_學科興趣測評標準",
+    "newId": "scale-4",
+    "name": "(完整版)學科興趣測評標準"
+  },
+  {
+    "oldId": "完整版_漢密爾頓焦慮量表_HAMA",
+    "newId": "hama",
+    "name": "(完整版)漢密爾頓焦慮量表(HAMA)"
+  },
+  {
+    "oldId": "小學生心理健康評定量表MHRSP",
+    "newId": "mhrsp",
+    "name": "小學生心理健康評定量表MHRSP"
+  },
+  {
+    "oldId": "心理健康自測表",
+    "newId": "scale-5",
+    "name": "心理健康自測表"
+  },
+  {
+    "oldId": "戀愛佔有欲測評（37題專業精簡版）",
+    "newId": "37",
+    "name": "戀愛佔有欲測評（37題專業版）"
+  },
+  {
+    "oldId": "情商量表",
+    "newId": "scale-6",
+    "name": "情商量表"
+  },
+  {
+    "oldId": "成人人際脆弱性40題測評題庫及評分邏輯",
+    "newId": "40",
+    "name": "成人人際脆弱性40題測評"
+  },
+  {
+    "oldId": "成人心理年齡專業深度版80題測評量表",
+    "newId": "80",
+    "name": "成人心理年齡專業深度版80題測評量表"
+  },
+  {
+    "oldId": "抑鬱自評量表（SDS）專業完整版",
+    "newId": "sds-2",
+    "name": "抑鬱自評量表（SDS）專業完整版"
+  },
+  {
+    "oldId": "挫折能力測試",
+    "newId": "scale-7",
+    "name": "挫折能力測試"
+  },
+  {
+    "oldId": "漢密爾頓抑鬱量表",
+    "newId": "scale-8",
+    "name": "漢密爾頓抑鬱量表"
+  },
+  {
+    "oldId": "愛情類型量表",
+    "newId": "scale-9",
+    "name": "愛情類型量表"
+  },
+  {
+    "oldId": "王極盛心理健康量表",
+    "newId": "scale-10",
+    "name": "王極盛心理健康量表"
+  },
+  {
+    "oldId": "科爾伯格_學習風格測試",
+    "newId": "scale-11",
+    "name": "科爾伯格：學習風格測試"
+  },
+  {
+    "oldId": "考試焦慮測試",
+    "newId": "scale-12",
+    "name": "考試焦慮測試"
+  },
+  {
+    "oldId": "適合我的戀愛伴侶量表-0129",
+    "newId": "0129",
+    "name": "適合我的戀愛伴侶量表"
+  },
+  {
+    "oldId": "阿森斯失眠狀態評測",
+    "newId": "scale-13",
+    "name": "阿森斯失眠狀態評測"
+  },
+  {
+    "oldId": "青少年時間管理傾向量表",
+    "newId": "scale-14",
+    "name": "青少年時間管理傾向量表"
+  },
+  {
+    "oldId": "青少年空氣質量表",
+    "newId": "scale-15",
+    "name": "青少年空氣質量表"
+  },
+  {
+    "oldId": "高考專業選擇測試",
+    "newId": "scale-16",
+    "name": "高考專業選擇測試"
+  },
+  {
+    "oldId": "黑暗三角人格專業深度版60題測評量表",
+    "newId": "60-2",
+    "name": "黑暗三角人格專業深度版60題測評量表"
+  }
+]

@@ -1,0 +1,1499 @@
+{
+  "id": "Elementary School Student Mental Health Assessment Scale MHRSP",
+  "title": "Elementary School Student Mental Health Assessment Scale MHRSP",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "Cannot correctly recognize letters or syllables.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "Not available"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Cannot correctly recognize Chinese characters.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Do not understand the size and sequence relationship of numbers.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Calculation difficulty.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Inaccurate positioning while painting, coloring does not meet standards.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "There are phenomena of reversed front and back, left and right in the artwork.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Just thinking about studying makes me anxious.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Not interested in classroom discussions or talking to parents about study issues.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "Not available"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Cannot submit homework on time or the quality of homework is poor.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Failing the exam.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Worried about a small issue.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Restless and uneasy.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Loss of appetite, palpitations.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Headache, insomnia, excessive sweating, frequent urination.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Afraid of going to school, avoiding it in many ways.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Dare not go out alone.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Panic and fear when alone.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Feeling down for no reason.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Decreased energy, reduced activity.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Not excited or tearful after significant stimulation.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Narrow-minded, suspicious.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Depend on others.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Jealous of others.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "Timid, shy.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Inferior and self-blaming.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Hesitant in decision-making.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Stubborn and willful.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Easily gets angry.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Reclusive, not sociable.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Opposed to others.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "It's hard to make new friends.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "It's difficult to adapt in group settings.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Self-centered, not following collective rules.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Cannot get along harmoniously with classmates.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Conflict with teachers or parents.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Feeling troubled after being misunderstood by others.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Cannot interact with the opposite sex like an ordinary person.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Reacting too strongly or repressively after setbacks.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Easy to get into trouble.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "Difficulty adapting to new environments (moving, transferring schools, etc.).",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Curse at someone.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "Pull a prank.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Making a scene, causing trouble.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Fighting and brawling.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Intentional destruction.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Exam cheating.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "Lie.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "Steal.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "Skip school.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "Run away from home.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "Habitual blinking.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "Habitual frowning or furrowing of the brow.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "Habitually pouting or sniffing.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "Habitually nodding or shaking head.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "Habitual swallowing or choking.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "Habitual coughing.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "Habitual shrugging.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "Sucking fingers, chewing on clothes or other objects.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "Bite nails.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "Smoking or drinking.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "text": "Repeatedly count the number of characters in the textbook or other books.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "text": "Repeatedly check if the homework is done correctly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "text": "Check personal clothes, shoes, and socks for neatness repeatedly before sleeping.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "text": "Wash hands dozens of times a day, each time lasting for several minutes.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "text": "Lack of focus, starting tasks without finishing them.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "text": "Fidgeting during class, disturbing others.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "text": "No matter the occasion, especially active.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "text": "Playing while doing homework.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "text": "Impulsive, acting recklessly.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "text": "Unaware of danger, hurting others or oneself.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "text": "Bedwetting.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "text": "Stuttering.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "text": "Difficulty falling asleep.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "text": "So silent and uncommunicative, even for long periods without a word.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "text": "Sleep is unstable, talks in dreams.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "text": "Grinds teeth while sleeping.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "text": "Sudden crying or shouting during sleep.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "text": "Suddenly getting up and moving during sleep, with no memory of it upon waking.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "None"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "text": "Anorexia, restricted eating, or refusal to eat.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "No"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "text": "Repeated vomiting despite having no illness.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Often"
+        },
+        {
+          "label": "B",
+          "text": "Occasionally"
+        },
+        {
+          "label": "C",
+          "text": "Error! Filename not specified for INCLUDEPICTURE \"\" \\* MERGEFORMATINET. Factor items and calculation methods: 1. Option scores A=2, B=1, C=0 2. Factor items A Learning Disabilities&lt;1&gt;+&lt;2&gt;+&lt;3&gt;+&lt;4&gt;+&lt;5&gt;+&lt;6&gt;+&lt;7&gt;+&lt;8&gt;+&lt;9&gt;+&lt;10&gt; B Emotional Disorders&lt;11&gt;+&lt;12&gt;+&lt;13&gt;+&lt;14&gt;+&lt;15&gt;+&lt;16&gt;+&lt;17&gt;+&lt;18&gt;+&lt;19&gt;+&lt;20&gt; C Personality Defects&lt;21&gt;+&lt;22&gt;+&lt;23&gt;+&lt;24&gt;+&lt;25&gt;+&lt;26&gt;+&lt;27&gt;+&lt;28&gt;+&lt;29&gt;+&lt;30&gt; D Social Adaptation Disorders&lt;31&gt;+&lt;32&gt;+&lt;33&gt;+&lt;34&gt;+&lt;35&gt;+&lt;36&gt;+&lt;37&gt;+&lt;38&gt;+&lt;39&gt;+&lt;40&gt; E Moral Defects&lt;41&gt;+&lt;42&gt;+&lt;43&gt;+&lt;44&gt;+&lt;45&gt;+&lt;46&gt;+&lt;47&gt;+&lt;48&gt;+&lt;49&gt;+&lt;50&gt; F Bad Habits&lt;51&gt;+&lt;52&gt;+&lt;53&gt;+&lt;54&gt;+&lt;55&gt;+&lt;56&gt;+&lt;57&gt;+&lt;58&gt;+&lt;59&gt;+&lt;60&gt; G Behavioral Disorders&lt;61&gt;+&lt;62&gt;+&lt;63&gt;+&lt;64&gt;+&lt;65&gt;+&lt;66&gt;+&lt;67&gt;+&lt;68&gt;+&lt;69&gt;+&lt;70&gt; H Special Disorders&lt;71&gt;+&lt;72&gt;+&lt;73&gt;+&lt;74&gt;+&lt;75&gt;+&lt;76&gt;+&lt;77&gt;+&lt;78&gt;+&lt;79&gt;+&lt;80&gt; Result interpretation and counseling suggestions ● A Learning Disabilities"
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "text": ".9 Result Explanation: The subject has no significant learning difficulties. Counseling Suggestion: Hope to maintain interest in learning. ≥10 Result Explanation: The subject has a certain degree of learning difficulties. Counseling Suggestion: First, clarify the underlying reasons for the subject's learning difficulties or aversion to study, whether they are due to family environment factors, personality factors, inherent intelligence factors, or other reasons, and address them accordingly. ●B Emotional Disorders"
+    },
+    {
+      "id": 82,
+      "text": ".9 Result Explanation: The subject has no significant emotional disturbances. Counseling Suggestion: Hope the subject maintains a good and normal emotional experience, keeping a positive mindset. ≥10 Result Explanation: The subject has a certain degree of emotional disturbances. Counseling Suggestion: Understand the aspects of emotional disturbances based on the subject's answers to questions 11-20, and analyze the underlying reasons in depth. ●C Character Flaws"
+    },
+    {
+      "id": 83,
+      "text": ".9 Result Explanation: The subject has no significant character flaws. Counseling Suggestion: It is recommended to maintain a good way of interacting with others, thereby forming a positive outlook on life and values. ≥10 Result Explanation: The subject has a certain degree of character flaws. Counseling Suggestion: Character itself is neither good nor bad; the key is to understand one's strengths and weaknesses, to promote strengths and avoid weaknesses. Further testing with EPQ or MBTI is suggested to understand one's personality traits. ●D Social Adaptation Disorders"
+    },
+    {
+      "id": 84,
+      "text": ".9 Result Explanation: The subject shows no significant social adaptation issues. Counseling Suggestion: Hope to maintain. ≥10 Result Explanation: The subject has a certain degree of social adaptation issues. Counseling Suggestion: Recommend further testing of the social adaptation scale. ●E Moral Deficiency"
+    },
+    {
+      "id": 85,
+      "text": ".9 Result Explanation: The subject shows no significant moral deficiency. Counseling Suggestion: Hope to maintain and gradually establish a positive outlook on life and values. ≥10 Result Explanation: The subject has a certain degree of moral deficiency. Counseling Suggestion: This factor includes questions related to compliance with rules and regulations; the subject may have antisocial personality tendencies. It is necessary to understand their family situation, and if needed, psychological counseling or family therapy may be conducted. ●F Bad Habits"
+    },
+    {
+      "id": 86,
+      "text": ".9 Result Explanation: The subject has no obvious bad habits. Counseling Suggestion: Hope to maintain. ≥10 Result Explanation: The subject has a certain degree of bad habits. Counseling Suggestion: This factor item includes questions 51-60. First, understand the external forms of the subject's bad habits, and delve into the reasons behind them. Positive reinforcement methods can be tried. If various bad habits are quite obvious or emerge one after another, consider tic disorders and seek treatment as soon as possible. ●G Behavioral Disorders"
+    },
+    {
+      "id": 87,
+      "text": ".9 Result Explanation: The subject has no obvious behavioral disorders. Counseling Suggestion: Hope to maintain. ≥10 Result Explanation: The subject has a certain degree of behavioral disorders. Counseling Suggestion: The subject may have compulsive tendencies or hyperactivity. Identify and summarize the reasons behind the external behavioral manifestations, such as: Is compulsive handwashing due to a need for cleanliness? What does cleanliness mean? What is cleanliness like; is it a fear of dirt? What does dirt mean? If compulsive behaviors are prolonged, frequent, and cause inner distress, it is recommended to seek diagnosis and treatment at a professional clinic. ●H Special Disorders"
+    },
+    {
+      "id": 88,
+      "text": ".9 Result Explanation: The subject shows no significant special disorders. Counseling Suggestion: Hope to maintain; if the subject has individual behaviors that are quite distressing, psychological counseling may be initiated.  ≥10 Result Explanation: The subject has a certain degree of special disorders. Counseling Suggestion: Depending on the type and degree of the subject's disorder, it may be suggested to seek medical treatment or initiate psychological counseling."
+    }
+  ],
+  "sourceText": "Elementary School Student Mental Health Assessment Scale MHRSP.txt",
+  "scoringNotes": [
+    "Result explanation and guidance suggestions ● A learning disability 0..9",
+    "Result explanation: The subject shows no obvious learning disabilities. Guidance suggestion: Hope to maintain interest in learning.",
+    "Result explanation: The subject has a certain degree of learning difficulties. Counseling suggestion: It is necessary to first clarify the reasons behind the subject's learning difficulties or aversion to study, whether they are due to family environment factors, personality factors, inherent intelligence factors, or other reasons, and address them accordingly.",
+    "Result explanation: The subject has no obvious emotional disorders. Counseling suggestion: It is hoped that the subject maintains a good, normal emotional experience and keeps a positive mindset.",
+    "Result explanation: The subject has a certain degree of emotional disturbance. Counseling suggestion: Understand the aspects of emotional disturbance based on the subject's answers to questions 11-20, and analyze the underlying reasons in depth.",
+    "Result explanation: The subject has no obvious personality defects. Counseling suggestion: It is recommended to maintain a good way of interacting with others, thereby forming a positive outlook on life and values.",
+    "Result explanation: The subject has a certain degree of personality flaws. Counseling suggestion: Personality is neither good nor bad; the key is to understand one's strengths and weaknesses, to promote strengths, and to avoid weaknesses. Further testing of EPQ or MBTI is recommended to understand one's personality temperament.",
+    "Result explanation: The subject has no obvious social adaptation disorders. Counseling suggestion: Hope to maintain.",
+    "Result explanation: The subject has a certain degree of social adaptation disorder. Counseling suggestion: Further testing of the social adaptation scale is recommended.",
+    "Result explanation: The subject shows no obvious moral defects. Counseling suggestion: Hope to maintain and gradually establish a positive outlook on life and values.",
+    "Result explanation: The subject has a certain degree of moral deficiency. Counseling suggestion: This factor includes questions regarding adherence to discipline and regulations; the subject may have antisocial personality tendencies. It is necessary to understand their family situation, and psychological counseling or family therapy may be needed.",
+    "Result explanation: The subject has no obvious bad habits. Counseling suggestion: Hope to maintain.",
+    "Result explanation: The subject has a certain degree of bad habits. Counseling suggestion: This factor item includes questions 51-60. First, understand the external forms of the subject's bad habits and delve into the underlying reasons. Positive reinforcement methods can be tried. If various bad habits are quite obvious or emerging one after another, consider tic disorders and seek treatment promptly.",
+    "Result explanation: The subject shows no obvious behavioral disorders. Counseling suggestion: Hope to maintain.",
+    "Result explanation: The subject has a certain degree of behavioral impairment. Counseling suggestion: The subject may have compulsive tendencies or hyperactivity. Identify and summarize the underlying reasons behind external behavioral manifestations, such as: Is compulsive handwashing due to a need for cleanliness? What does cleanliness mean? What is cleanliness like; is it a fear of dirt? What does dirt mean? If compulsive behaviors are prolonged, frequent, and cause inner distress, it is recommended to seek diagnosis and treatment at a professional clinic.",
+    "Result explanation: The subject shows no obvious special disorders. Counseling suggestion: It is hoped to maintain this; if the subject has individual behaviors that are quite distressing, psychological counseling work can be initiated.",
+    "Result interpretation: The subject has a certain degree of special disorder. Counseling advice: Based on the type and degree of the subject's disorder, it is recommended to seek medical treatment or engage in psychological counseling."
+  ]
+}

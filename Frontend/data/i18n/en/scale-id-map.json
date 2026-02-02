@@ -1,0 +1,232 @@
+[
+  {
+    "oldId": "sas",
+    "newId": "sas",
+    "name": "Self-Rating Anxiety Scale (SAS)"
+  },
+  {
+    "oldId": "phq-9",
+    "newId": "phq-9",
+    "name": "Patient Health Questionnaire (PHQ-9)"
+  },
+  {
+    "oldId": "gad-7",
+    "newId": "gad-7",
+    "name": "Generalized Anxiety Disorder Scale (GAD-7)"
+  },
+  {
+    "oldId": "psqi",
+    "newId": "psqi",
+    "name": "Pittsburgh Sleep Quality Index (PSQI)"
+  },
+  {
+    "oldId": "60-item Bem Sex-Role Inventory Professional Full Version Scale",
+    "newId": "60",
+    "name": "60-item Bem Sex-Role Inventory Professional Full Version Scale"
+  },
+  {
+    "oldId": "ABO Psychological Gender Test (40 Questions Deep Expansion Version)",
+    "newId": "abo-40",
+    "name": "ABO Psychological Gender Test (40 Questions Deep Expansion Version)"
+  },
+  {
+    "oldId": "DISC Personality Test Questions_Full Version",
+    "newId": "disc",
+    "name": "DISC Personality Test (Full Version)"
+  },
+  {
+    "oldId": "MBTI Career Personality Test_Best Full Version_All",
+    "newId": "mbti",
+    "name": "Full MBTI Career Personality Test (Best Version)"
+  },
+  {
+    "oldId": "SRL Sexual Repression Psychological Measurement (58-126 Deep Assessment Version · Full Dimension Complete)",
+    "newId": "srl-58-126",
+    "name": "SRL Sexual Repression Psychological Measurement (58-126 Deep Assessment Version · Full Dimension Complete)"
+  },
+  {
+    "oldId": "Animal Plasticity Fun",
+    "newId": "Animal Plasticity Fun",
+    "name": "Animal Plasticity Personality Assessment"
+  },
+  {
+    "oldId": "age_preference_30",
+    "newId": "age_preference_30",
+    "name": "AYP Age Preference Assessment (30 Questions Authoritative General Version)"
+  },
+  {
+    "oldId": "college_mental_health_self_test",
+    "newId": "college_mental_health_self_test",
+    "name": "College Student Mental Health Self-Test"
+  },
+  {
+    "oldId": "epq_child",
+    "newId": "epq_child",
+    "name": "Children's Personality Questionnaire (EPQ)"
+  },
+  {
+    "oldId": "mssmhs",
+    "newId": "mssmhs",
+    "name": "Middle School Student Mental Health Scale (MSSMHS)"
+  },
+  {
+    "oldId": "tcm_constitution",
+    "newId": "tcm_constitution",
+    "name": "Traditional Chinese Medicine Constitution Table (9 Types)"
+  },
+  {
+    "oldId": "yale_brown_ocd",
+    "newId": "yale_brown_ocd",
+    "name": "Yale-Brown Obsessive Compulsive Scale (Items)"
+  },
+  {
+    "oldId": "Middle School Students' Learning Motivation Scale_MSMT",
+    "newId": "msmt",
+    "name": "Middle School Student Motivation Scale (MSMT)"
+  },
+  {
+    "oldId": "Child and Adolescent Mental Health Scale",
+    "newId": "scale",
+    "name": "Child and Adolescent Mental Health Scale"
+  },
+  {
+    "oldId": "Internal Consumption Scale - Questions and Scoring_1",
+    "newId": "1",
+    "name": "Internal Conflict Scale - Questions and Scoring (1)"
+  },
+  {
+    "oldId": "Post-Traumatic Stress Disorder Scale (PCL-5_DSM-5 version)",
+    "newId": "pcl-5_dsm-5",
+    "name": "Post-Traumatic Stress Disorder Scale (PCL-5, DSM-5 version)"
+  },
+  {
+    "oldId": "Self-Assessment of Study Habits for Middle School Students",
+    "newId": "scale-2",
+    "name": "Self-Assessment of Study Habits for Middle School Students"
+  },
+  {
+    "oldId": "Complete description of the 115 questions test on the harm and impact of the family of origin",
+    "newId": "115",
+    "name": "Complete test on the harm and impact of the family of origin: 115 questions"
+  },
+  {
+    "oldId": "Complete Word Version_Eysenck Personality Questionnaire_EPQ_and Instructions",
+    "newId": "word-_-_epq",
+    "name": "(Full Version) Eysenck Personality Questionnaire (EPQ)"
+  },
+  {
+    "oldId": "scl-90-full",
+    "newId": "scl-90-full",
+    "name": "(Complete) SCL-90 Scale"
+  },
+  {
+    "oldId": "Complete_International Standard Adversity Quotient Test Questions",
+    "newId": "scale-3",
+    "name": "(Complete) International Standard AQ Test Questions"
+  },
+  {
+    "oldId": "Complete Subject Interest Assessment Criteria",
+    "newId": "scale-4",
+    "name": "(Complete) Subject Interest Assessment Criteria"
+  },
+  {
+    "oldId": "Complete_Hamilton Anxiety Scale_HAMA",
+    "newId": "HAMA",
+    "name": "(Full Version) Hamilton Anxiety Scale (HAMA)"
+  },
+  {
+    "oldId": "Elementary School Student Mental Health Assessment Scale MHRSP",
+    "newId": "mhrsp",
+    "name": "Elementary School Student Mental Health Assessment Scale MHRSP"
+  },
+  {
+    "oldId": "Mental Health Self-Assessment",
+    "newId": "scale-5",
+    "name": "Mental Health Self-Assessment"
+  },
+  {
+    "oldId": "Love Possessiveness Assessment (37 Questions Professional Concise Version)",
+    "newId": "37",
+    "name": "Love Possession Desire Assessment (37 Questions Professional Version)"
+  },
+  {
+    "oldId": "Emotional Intelligence Scale",
+    "newId": "scale-6",
+    "name": "Emotional Intelligence Scale"
+  },
+  {
+    "oldId": "Adult Interpersonal Vulnerability 40-question Assessment Question Bank and Scoring Logic",
+    "newId": "40",
+    "name": "40 Questions on Adult Interpersonal Vulnerability Assessment"
+  },
+  {
+    "oldId": "Adult Psychological Age Professional Deep Version 80 Questions Assessment Scale",
+    "newId": "80",
+    "name": "Adult Psychological Age Professional Deep Version 80 Questions Assessment Scale"
+  },
+  {
+    "oldId": "Self-Rating Depression Scale (SDS) Professional Full Version",
+    "newId": "sds-2",
+    "name": "Self-Rating Depression Scale (SDS) Professional Full Version"
+  },
+  {
+    "oldId": "Resilience Test",
+    "newId": "scale-7",
+    "name": "Resilience Test"
+  },
+  {
+    "oldId": "Hamilton Depression Scale",
+    "newId": "scale-8",
+    "name": "Hamilton Depression Scale"
+  },
+  {
+    "oldId": "Love Type Scale",
+    "newId": "scale-9",
+    "name": "Love Type Scale"
+  },
+  {
+    "oldId": "Wang Jisheng Mental Health Scale",
+    "newId": "scale-10",
+    "name": "Wang Jisheng Mental Health Scale"
+  },
+  {
+    "oldId": "Kolberg_Learning Style Test",
+    "newId": "scale-11",
+    "name": "Kolberg: Learning Style Test"
+  },
+  {
+    "oldId": "Exam Anxiety Test",
+    "newId": "scale-12",
+    "name": "Exam Anxiety Test"
+  },
+  {
+    "oldId": "Suitable Love Partner Scale - 0129",
+    "newId": "0129",
+    "name": "Compatibility scale for my romantic partner"
+  },
+  {
+    "oldId": "Assessment of Insomnia Status in Athens",
+    "newId": "scale-13",
+    "name": "Assessment of Insomnia Status in Athens"
+  },
+  {
+    "oldId": "Adolescent Time Management Tendency Scale",
+    "newId": "scale-14",
+    "name": "Adolescent Time Management Tendency Scale"
+  },
+  {
+    "oldId": "Youth Air Quality Table",
+    "newId": "scale-15",
+    "name": "Youth Air Quality Table"
+  },
+  {
+    "oldId": "College Entrance Examination Major Selection Test",
+    "newId": "scale-16",
+    "name": "College Entrance Examination Major Selection Test"
+  },
+  {
+    "oldId": "Dark Triad Personality Professional Depth Version 60-Item Assessment Scale",
+    "newId": "60-2",
+    "name": "Dark Triad Personality Professional Depth Version 60-Item Assessment Scale"
+  }
+]

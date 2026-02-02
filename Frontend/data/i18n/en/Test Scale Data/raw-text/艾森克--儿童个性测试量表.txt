@@ -1,0 +1,140 @@
+Children's Personality Questionnaire
+Eysenck Personality Questionnaire
+
+Name ________  Gender ____  Age ____  Grade ______
+
+There are 74 questions below. Please answer according to your actual situation, without overthinking. Do not write words; put a "V" in the ( ) if it matches you, and an "X" if it does not. Do not guess what is the correct answer, because there are no right or wrong answers, and there are no trick questions. Read the question and answer quickly. Do not delay too long or answer before you understand the question.
+
+1. ( ) Do you like having lots of lively things happening around you?
+2. ( ) Are you someone who gets angry easily?
+3. ( ) With people you like, are you willing to hurt them?
+4. ( ) Do you get bored easily?
+5. ( ) Do you like to play jokes that sometimes really hurt others?
+6. ( ) Do you always do things immediately when others tell you to?
+7. ( ) Would you rather be alone than be with other children?
+8. ( ) Do some thoughts bother you so you cannot sleep?
+9. ( ) Have you ever broken school rules (such as fidgeting in class)?
+10. ( ) Do you like making other children afraid of you?
+11. ( ) Are you very lively?
+12. ( ) Do many things trouble you?
+13. ( ) Have you ever taken other people's things (even a needle and thread or a pencil or a piece of eraser)?
+14. ( ) Do you have many friends?
+15. ( ) Have you ever felt miserable for no reason?
+16. ( ) Do you sometimes like to tease animals?
+17. ( ) When others call you, have you pretended not to hear?
+18. ( ) Do you like to take risks in "haunted" caves?
+19. ( ) Do you often feel life is very monotonous?
+20. ( ) Are you more likely to argue and fight than most children?
+21. ( ) Do you always finish homework before playing?
+22. ( ) Do you like doing tense, fast-paced work?
+23. ( ) Do you worry that something terrible might happen?
+24. ( ) When you hear other children swear, do you stop them?
+25. ( ) Can you make a party go very well?
+26. ( ) When someone points out mistakes in you or your work, are you easily hurt?
+27. ( ) If you are rude to others, do you always say "sorry"?
+28. ( ) Does someone think you have wronged them and want revenge?
+29. ( ) Do you often feel tired for no reason?
+30. ( ) Do you like to make fun of other children?
+31. ( ) When adults are speaking, do you always stay quiet?
+32. ( ) When making new friends, are you always the proactive one?
+33. ( ) Are you angry about certain things?
+34. ( ) Do you seem to get into fights often?
+35. ( ) Do you like telling jokes or funny stories to friends?
+36. ( ) Do you usually pick up paper and trash thrown on the classroom floor?
+37. ( ) Do you have many different hobbies and interests?
+38. ( ) Do you like to tease other people?
+39. ( ) Do you always wash your hands before meals?
+40. ( ) At a party, would you rather sit and watch than play?
+41. ( ) Do you often feel very bored?
+42. ( ) When you see a group teasing or bullying a child, do you sometimes think it is funny?
+43. ( ) In class are you always quiet (even when the teacher is not in the room)?
+44. ( ) Do you sometimes find it hard to sit quietly in a chair for long?
+45. ( ) Do you like to mix with other children?
+46. ( ) Are your parents too strict with you?
+47. ( ) Do you like skydiving?
+48. ( ) If you think you did something silly, do you worry about it for a long time?
+49. ( ) At a happy gathering, can you usually have great fun?
+50. ( ) Do you sometimes feel life is meaningless?
+51. ( ) When an animal falls into a trap, do you feel sad?
+52. ( ) Have you ever been rude to your parents?
+53. ( ) When you are doing something, do you often get distracted?
+54. ( ) Do you like diving or jumping into the sea or a pond?
+55. ( ) Do you sometimes have trouble sleeping at night because you worry about things?
+56. ( ) Have you ever scribbled in school or in other people's books?
+57. ( ) Do others think you are very lively?
+58. ( ) Do you often feel lonely?
+59. ( ) Are you always very careful with other people's things?
+60. ( ) Do you always share your candy with everyone?
+61. ( ) Do you like going out to play often?
+62. ( ) Have you ever cheated in games?
+63. ( ) Do you sometimes find it hard to enjoy yourself even at a happy party?
+64. ( ) Do you sometimes feel especially happy, and at other times feel sad for no reason?
+65. ( ) If there is no trash can nearby, do you throw trash on the ground?
+66. ( ) Do you think you are a carefree person?
+67. ( ) Do you like riding very fast motorcycles?
+68. ( ) Do bad people want to harm you?
+69. ( ) Have you ever damaged or lost other people's things?
+70. ( ) Do you feel that most things are indifferent to you?
+71. ( ) Are there a few people who often avoid you?
+72. ( ) Have you ever been late to school?
+73. ( ) Have others told you many lies?
+74. ( ) If you make a mistake, are you willing to admit it?
+
+
+Dimension
+Scored items
+Total items
+"Yes" scoring
+"No" scoring
+
+E
+1, 11, 14, 18, 22, 25, 32, 35, 37, 45, 47, 49, 54, 57, 61, 66, 67
+7, 40, 63
+Total 20 items
+N
+2, 4, 8, 12, 15, 19, 23, 26, 29, 33, 41, 44, 48, 50, 53, 55, 58, 64
+None
+Total 18 items
+P
+3, 5, 10, 16, 20, 28, 30, 34, 38, 42, 46, 68, 70, 71, 73
+51, 59
+Total 17 items
+L
+6, 21, 24, 27, 31, 36, 39, 43, 60, 74
+9, 13, 17, 52, 56, 62, 65, 69, 72
+Total 19 items
+
+Norms
+
+P
+M         SD
+E
+M         SD
+N
+M         SD
+L
+M         SD
+Male
+4.02         2.75
+13.49        3.02
+5.98         3.51
+12.48       3.35
+Female
+3.08         2.27
+12.48        3.45
+6.08         3.80
+13.52       3.32
+
+Scoring method: T (standard score) = 50 + 10 (score - mean) / SD
+Result interpretation: T < 40 or > 60 indicates tendency; < 30 or > 70 indicates typical tendency.
+E scale: Extraversion - Introversion, reflecting personality orientation. 
+High scores: extroverted, may crave stimulation and risk; emotions easily expressed, impulsive; likes lively gatherings, sociable; cheerful and lively.
+Low scores: introverted, likes quiet, withdrawn, introspective; reserved and indifferent to most people except close friends; does not like stimulation, risk, or impulsiveness; prefers ordered lifestyle; rarely aggressive; emotionally stable.
+N scale: Neuroticism or emotional stability. Reflects normal behavior, not illness.
+High scores: may often be anxious, tense, worried, depressed; emotions fluctuate, strong reactions to stimuli, may act irrationally.
+Low scores: emotional responses are slow and mild. Even when aroused, can quickly regain calm, usually steady, gentle, and good at self-control.
+P scale: Psychoticism, also called stubbornness. It does not imply mental illness. It exists in everyone but at different levels. If someone shows high levels, they may develop abnormal behavior.
+High scores: may be lonely, prefer being alone, unconcerned about others, hard to adapt, lack empathy, dull emotions, hostile, unfriendly, stubborn, like provoking, aggressive, disregard danger.
+Low scores: able to get along with others, adapt well, gentle, not rude, considerate.
+(4) L scale: measures disguising, pretending, or self-concealment, or measures social naivety. High scores indicate defensiveness or maturity; it represents stable personality function.
+Relationship with traditional temperament types: Melancholic is introverted-unstable; phlegmatic is introverted-stable; sanguine is extroverted-stable; choleric is extroverted-unstable.

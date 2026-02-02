@@ -1,0 +1,183 @@
+Items (30 items total, 15 items per dimension)
+Scoring (Likert 7-point)
+Scoring standard
+Dimension result interpretation
+Love attachment avoidance
+Overall, I do not like to let my partner know my deepest feelings.
+1 = Not at all true
+2 = Mostly not true
+3 = Somewhat not true
+4 = Not sure
+5 = Somewhat true
+6 = Mostly true
+7 = Very true
+15-68: Low love attachment avoidance
+68-105: High love attachment avoidance
+I feel it is comfortable to be close to my partner.
+When my partner starts to get close to me, I find myself pulling back.
+When my partner wants to be very close to me, I feel uncomfortable.
+I feel that being open and honest with my partner is not very comfortable.
+I want to be close to my partner, but I always hold back.
+I am willing to tell my partner my inner thoughts and feelings, and I feel comfortable doing so.
+I try to avoid becoming too close to my partner.
+I feel it is relatively easy to be close to my partner.
+I find it difficult to depend on my partner.
+I tell my partner everything.
+I often discuss my problems and concerns with my partner.
+I feel it is comfortable to rely on my partner.
+When I need help, asking my partner for help is useful.
+I seek help from my partner in many matters, including comfort and reassurance.
+Love attachment anxiety
+I worry that I will be abandoned.
+15-68: Low love attachment anxiety
+68-105: High love attachment anxiety
+I worry about my relationship with my partner.
+I worry that my partner does not care about me as much as I care about him/her.
+I am a little worried about losing my partner.
+I often hope my partner's feelings for me are as strong as my feelings for my partner.
+I often want to be inseparable from my partner, but sometimes this drives my partner away.
+My desire to be very close to my partner sometimes scares my partner away.
+I need my partner to reassure me repeatedly that he/she loves me.
+I feel I am asking my partner to show more feelings and family involvement.
+I do not often worry about being abandoned by my partner.
+I feel my partner does not show the closeness I want.
+When I have no one to be close to (no one to accompany me or take care of me), I feel anxious and uneasy.
+If my partner is not with me when I need him/her, I feel frustrated.
+When my partner does not agree with me, I feel it really is my fault.
+When my partner does not spend time with me, I feel resentment.
+Emotional type
+Love is to seek love and a sense of belonging.
+1 = Completely disagree
+2 = Somewhat disagree
+3 = Hard to say
+4 = Somewhat agree
+5 = Completely agree
+0-15
+These five dimensions measure mate selection motivation. Higher scores indicate stronger motivation in that dimension. Use the highest score as the keyword for the report. If there is a tie for first, report two keywords. If three or more motivations tie for highest, report as a mixed mate selection motivation.
+Love can give me emotional support.
+Love is to pursue pure and romantic love.
+Erotic type
+Love can relieve my sexual repression.
+Love is to find a sexual partner.
+Love can release my sexual desire.
+Marriage type
+Love is to find the other half of life for family life.
+Love is to find a marriage partner and prepare for marriage.
+The final destination of love should be marriage.
+Social type
+Friends around me all have partners; having none makes me feel less attractive.
+When friends start dating, I should find a partner too.
+If I have no partner at my age, people will look down on me.
+Game type
+Work and life are too boring; love can provide new stimulation.
+Love can relieve the pressure from my stressful work.
+Love can fill my lonely time and drive away inner emptiness.
+Ability and intelligence
+When choosing a partner, I value his/her ability.
+These four dimensions measure mate selection standards. Higher scores indicate higher priority. Use the highest score as the keyword for the report. If there is a tie for first, report two keywords. If three or more standards tie for highest, report as a mixed mate selection standard.
+When choosing a partner, I value his/her knowledge and talent.
+When choosing a partner, I value his/her intelligence.
+Appearance
+When choosing a partner, I value his/her looks and appearance.
+When choosing a partner, I value his/her height and weight.
+When choosing a partner, I value his/her dress and style.
+Family background
+When choosing a partner, I value his/her family economic condition.
+When choosing a partner, I value his/her family origin.
+When choosing a partner, I value the social status and occupation of his/her parents.
+Personality qualities
+When choosing a partner, I value his/her personality.
+When choosing a partner, I value his/her values.
+When choosing a partner, I value his/her interests and hobbies.
+ps
+Analysis
+Suggestion
+(Avoidance <= 68, Anxiety <= 68)
+Emotional type mate selection motivation
+These five dimensions measure mate selection motivation. Higher scores indicate stronger motivation. Use the highest score as the keyword for the report. If there is a tie for first, report two keywords. If three or more motivations tie for highest, report as a mixed mate selection motivation.
+Erotic type mate selection motivation
+Marriage type love motivation
+Social type mate selection motivation
+Game type mate selection motivation
+Ability and intelligence mate selection standard
+These four dimensions measure mate selection standards. Higher scores indicate higher priority. Use the highest score as the keyword for the report. If there is a tie for first, report two keywords. If three or more standards tie for highest, report as a mixed mate selection standard.
+No suggestion needed for this item
+Appearance mate selection standard
+Family background mate selection standard
+Personality qualities mate selection standard
+ps:
+Overall conclusion
+An emotionally mature, communicative, and trustworthy person is the most suitable love partner for you.
+Also, a partner who pursues romance and passion but can balance sensitivity and responsibility, is willing to carry commitments in love, and respects your feelings can create a passionate and stable relationship with you.
+Also, a partner who aims for marriage, values stability and responsibility, and is willing to grow together and manage a long-term relationship is suitable for you.
+Also, your partner should be able to help you think about life goals, resist outside interference, understand each other deeply, and pursue stable and harmonious relationships together.
+Also, your partner should understand your emotional needs, provide emotional support without overburdening you, and enjoy love with you. More importantly, your partner should encourage and help you enrich your inner world and truly get rid of deep loneliness.
+Also, your partner should meet your needs in multiple aspects, understand your complex emotional motivations, grow with you, and find balance between sensitivity and rationality, stability and passion. Such a partner can flexibly handle relationship challenges and build a rich and stable relationship with you.
+Emotional and marriage type: your partner should both establish deep emotional connection and satisfy your desire for love and belonging, while also having the determination and stability to move toward marriage and take family responsibility. Such a partner can provide emotional support and security, and plan the future with you to build a happy marriage.
+Emotional and erotic type: your partner should satisfy your desire for deep emotion and share strong sexual attraction and passion. Such a partner provides emotional support and understanding and brings physical and emotional satisfaction and pleasure.
+Emotional and social type: your partner should satisfy your pursuit of true emotion while moving forward with you under social expectations and pressure. Such a partner provides emotional support and understanding and adapts to the social environment to face life challenges together.
+Emotional and game type: your partner should provide a relaxed and pleasant love atmosphere while building deep emotional connection with you. Such a partner meets your desire for romance and passion and provides stability and security, letting love grow in play and deepen in emotion.
+Erotic and marriage type: your partner should satisfy your desire for long-term stable relationships and share passion and romance with you. Such a partner has responsibility, commitment, and future planning ability, and brings strong sexual attraction and emotional satisfaction, achieving a win-win for love and marriage.
+Marriage and game type: your partner should provide a relaxed and pleasant dating experience while seriously treating marriage commitments and planning the future together. Such a partner meets your need for romance and life enjoyment while bringing stability and long-term companionship, balancing lightness and responsibility.
+Erotic and social type: your partner should satisfy needs for sexual attraction and passion and move forward with you under social expectations and pressure. Such a partner brings physical and emotional satisfaction and adapts to the social environment to face life challenges together, achieving harmony between love and society.
+Erotic and game type: your partner should satisfy sexual attraction and passion and enjoy playful, relaxed love with you to explore and grow. Such a partner provides physical and emotional satisfaction and offers fun and stimulation, letting love blossom with passion and laughter.
+Social and game type: your partner should adapt to social expectations while providing a relaxed and pleasant dating experience. Such a partner can balance stability and freedom, keeping love responsible yet fun.
+Highlighted in yellow are reverse-scored items.
+(Avoidance > 68, Anxiety > 68)
+(Avoidance <= 68, Anxiety > 68)
+(Avoidance > 68, Anxiety <= 68)
+These two dimensions measure attachment type in love: avoidance and anxiety. Combining the two dimensions yields four attachment types: Secure (avoidance <= 68, anxiety <= 68); Anxious (avoidance <= 68, anxiety > 68); Dismissive (avoidance > 68, anxiety <= 68); Fearful (avoidance > 68, anxiety > 68).
+When reporting results, output the keyword first, then provide analysis and suggestions in the order: attachment type, mate selection standard, mate selection motivation.
+Keywords
+Professional love assessment (Suitable Love Partner - subtitle) - items and scoring
+Best partner profile: An emotionally mature, communicative, and trustworthy person is the most suitable love partner for you.
+Love dimension analysis: Attachment style, Mate selection standard, Mate selection motivation
+Below is the output format:
+Also, a partner who values emotion, can provide stable emotional support and belonging, understands your romance, encourages your self-worth and confidence, and is willing to face real-life love issues with you can bring a better love experience.
+Source: keywords
+Dimension
+Attachment style
+Mate selection standard
+Mate selection motivation
+Source: overall conclusion (attachment style)
+Source: overall conclusion (mate selection motivation)
+Love keywords: Attachment style: Secure; Mate selection standard: highly talented person; Mate selection motivation: Social type.
+Congratulations on having a healthy attachment pattern. Continued self-growth is important. Focus on inner needs and develop interests and skills, which will help you build a balanced relationship. Trusting others is your strength, but remain cautious when choosing a partner. Do not rush in; take time to get to know the other person through communication, interaction, and shared experiences.
+A love relationship is built on mutual respect and understanding. A partner cannot be your whole life. Each person needs independent space. Clarify emotional boundaries and respect each other's space and privacy to reduce overdependence and anxiety. Discuss and set relationship boundaries together so both feel comfortable and respected. Changing old attachment patterns takes time and effort. Be patient, believe you can overcome difficulties, and build a stable, healthy relationship. Continuous self-growth will help you become more mature and independent in love.
+Anxious attachment: you often show over-involvement, over-dependence, and high expectations. You strongly desire deep intimacy and have strong emotional needs. You also worry about losing your partner and become anxious about changes, which can cause emotional fluctuations and conflicts. Sometimes you may struggle to express your needs and feelings, or be overly sensitive to your partner's needs.
+Understanding why you keep distance in love helps you find coping strategies. When you habitually resist and distance, ask yourself: are you truly comfortable, or are you building walls to avoid being hurt? If the latter, be careful not to ignore your real needs while defending against harm. If you feel contradiction and discomfort in resistance, try to trust your judgment and your partner. Trust is key to lasting relationships. Maintain independence while seeking common interests and goals with your partner to increase understanding and gradually build trust through shared difficulties and secrets.
+Avoidant attachment: you often show strong independence and autonomy. You tend to keep emotional distance and feel uncomfortable with too much intimacy. You find it hard to fully trust others, believing relying on others means losing independence and control. You value independence and freedom and may resent dependence or control from a partner. Due to past experiences or doubts, you avoid overly close relationships and may not share true feelings and needs.
+Fearful attachment: you often show hesitation, resistance, and worry in intimacy. Deep down you desire closeness but fear being hurt or rejected, leading to anxiety, distrust, and overprotection. You want intimacy but fear being constrained or losing freedom, causing inner conflict. To prevent harm, you may set many defenses, making it hard for a partner to approach. Fear of rejection or misunderstanding may prevent sharing true feelings, leading to communication problems.
+In your past, you may have had emotional issues, such as unmet childhood needs or traumatic experiences that created fear of intimacy. To address this, you need to understand your attachment pattern and its roots. When problems arise, do not avoid or over-worry; learn to express true feelings and needs. This helps emotion regulation. For fearful attachment, building intimate relationships is a challenge and a key part of growth. With continued effort, you can overcome fear and build healthy, stable relationships.
+A partner who understands your inner fears, is patient, and is willing to face emotional challenges with you, while providing security and emotional support, is most suitable for you.
+A partner who understands your emotional needs, is willing to set boundaries together, patiently supports your growth, and provides stable emotional support is most suitable for you.
+Keyword: Highly talented. When choosing an ideal partner, you value wisdom, thinking ability, and inner qualities. You want intellectual resonance, deeper discussions, and expanded understanding. You hope your partner can support you with wisdom and grow together through challenges.
+Keyword: Appearance star. You have a strong pursuit of beauty. You want a partner who is visually attractive, which may come from aesthetic preferences. A partner whose appearance and taste match yours can enhance self-image and self-esteem.
+Keyword: Matching families. You believe a partner with similar family background is more likely to provide stable support because family background affects attitudes toward family, marriage, and children, and is linked to culture, values, and environment. You want a partner with similar or complementary background to ensure compatibility.
+Keyword: Soulmate. You value spiritual compatibility. Interests, values, and personality shape daily choices and decisions and are the basis for deep communication. You want a partner who resonates with you spiritually for deeper communication and understanding.
+Keyword: Indispensable. You want a partner who is well-rounded. You believe a partner with multiple attractions is more likely to create deep emotional connection and stable happiness. Only when the other person meets your standards in family background, talent, values, and more will you start the relationship. You want a partner who meets multiple needs to ensure overall security.
+Love includes romance and beauty, but also difficulties and real-world issues. If romance and passion are the flowers of life, rationality is the soil that lets them last. Maintain self-worth and confidence, avoid overdependence, do not let a partner's attitude shake your feelings. Respect the partner's personality and choices. Forcing change or giving up yourself to please them can cause the flower to wither sooner.
+Also, a partner who values emotion, provides stable emotional support and belonging, understands your romance, encourages your self-worth and confidence, and is willing to face real-life love issues can bring a better love experience.
+Marriage and social type: your partner should meet social expectations and face life pressures together, while having long-term commitment and stability, willing to move toward marriage and build a family. Such a partner adapts to social environment and provides emotional support and future planning, integrating marriage and society.
+Multi-faceted mate selection motivation
+Multi-faceted mate selection standard
+A longing for sincere and beautiful love drives you to start a relationship. Through love, you hope to gain emotional support and seek love and belonging. You try to find pure, romantic love to enrich your inner life. Mutual affection and being cared for are important. You have high expectations and want wholehearted love, and you are willing to give. But over-immersion in emotional needs can bring problems. You may overdepend on the partner's love and approval, often shaken by their attitudes, lacking self-worth and confidence, blindly pursuing romance and passion, ignoring real difficulties, and lacking self-protection.
+You gain beauty in passion, but while enjoying sensory stimulation, you may seek more love and stimulation to fill inner emptiness, yet still feel unsatisfied. You treat the partner's charm as a primary standard, fall in love at first sight easily, and are tempted by novelty and stimulation, lacking deep understanding and communication. If you find a partner whose external beauty matches yours, your love may be passionate and romantic, but you may show weak initiative in maintaining the relationship and be easily influenced by external factors.
+Liking beautiful things is human nature, and a relationship starting with sexual attraction can be a great beginning. But if you indulge too much in physical pleasure, you may overlook details in love. While pursuing romance and passion, also consider long-term responsibility and commitment. Responsibility and commitment help romance and passion last. While satisfying sexual impulses and desire to conquer, respect the other's feelings and willingness. Sexual impulse and conquest are selfish; feelings and willingness are mutual.
+You believe love should aim at marriage and hope to find a lifelong partner. You are cautious, rational, and loyal, and do not easily change feelings or attitude. In love, you value alignment in lifestyle and future planning, which helps stability and happiness. You tend to choose a responsible, emotionally stable, growth-oriented partner. But do you ignore some of your own feelings while pursuing "life together"?
+Maybe because you have very high expectations and hopes for love, you are very rational and cautious in choosing a partner, and may miss potential partners or miss romance and passion. Expectations for a marriage-oriented partner may make you invest too much effort to maintain the relationship, ignoring your own needs. You can be bolder in choices; even mistakes can bring new opportunities. Also distinguish love and marriage, do not neglect your own development and interests, or idealize marriage too much.
+Your love may be driven by external factors. You view love as a task to complete at a certain stage. You are easily influenced by others and go with the flow, lacking deep understanding of yourself and the other. You have weak initiative and positivity in maintaining and developing love, are easily influenced by external troubles, and may give up easily. If you find a partner who understands and respects you, your love can be stable and harmonious. But if the partner is not suitable or if conflicts arise, the relationship can bring more troubles and pain.
+In choosing a partner, everyone faces social pressure and emotional choice. Ask yourself: is the impulse to date driven by society or family, or by your own inner desire? If influenced by social pressure, beware of going with the flow and lacking deep thought about love, which can bring high life costs. Ask yourself what life you want. If you can think clearly, it will help your partner selection. Finally ask: if I start a relationship, am I meeting a "socially guided" goal, or placing myself in a relationship full of real-world problems? If you have thought these through, congratulations, the best partner is waiting ahead.
+For you, love is a large real-life game to fill inner emptiness. When lonely, you may seek love for emotional support. Love is a "shelter"; when under pressure, you feel love can provide support and comfort, and become a support system.
+A good relationship can be a way to relax under stress and add flavor to life. But be cautious whether it brings mismatched burdens. Intimacy can relieve tension and fill emotional gaps when lonely. But consider whether this is truly what you need. While entering love, enrich your inner world to truly escape deep loneliness.
+You pursue love with both rational consideration and emotional impulse; you balance reality and ideals. You look for ideals in reality and try to integrate ideals into reality. You are more adaptive and flexible in handling relationship challenges and changes, adjusting expectations and strategies to maintain and promote stability and development.
+Be careful that on the path to finding a partner, you may feel confused about what matters most. Perhaps each flower in a garden is unique, but only the flowerbed most suitable for you is worth cultivating.
+Mate selection standard
+Mate selection motivation
+Type
+Anxious attachment personality
+Avoidant attachment personality
+Fearful attachment personality
+Secure attachment personality
+With secure attachment, you usually trust others, have a positive attitude toward intimacy, and can handle emotional conflicts. You can build stable, healthy intimate relationships and have good self-worth and emotion management. You are good at open and honest communication and are willing to share feelings and needs. You also listen to and understand your partner. When conflicts and disagreements arise, you stay calm and rational, and find solutions acceptable to both sides.
+A partner who respects your independence, patiently builds trust, and seeks balance while maintaining personal space and gradually increasing intimacy is most suitable for you.

@@ -2,16 +2,21 @@ import { notFound } from "next/navigation"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
 import { ReportRenderer } from "@/components/report-renderer"
-import reportsData from "@/data/reports.json"
+import baseReportsData from "@/data/i18n/zh-CN/reports.json"
+import { getReportsData } from "@/lib/locale-data"
+import { isLocale, locales, type Locale } from "@/lib/i18n"
 
 interface PageProps {
-  params: { locale: string; slug: string }
+  params: Promise<{ locale: string; slug: string }>
 }
 
-const locales = ["zh-CN", "zh-TW", "en"] as const
+export default async function ReportPage({ params }: PageProps) {
+  const { locale, slug } = await params
+  if (!isLocale(locale)) {
+    notFound()
+  }
 
-export default function ReportPage({ params }: PageProps) {
-  const { slug } = params
+  const reportsData = await getReportsData(locale as Locale)
   const report = reportsData.templates.find((t) => t.slug === slug)
 
   if (!report) {
@@ -33,7 +38,7 @@ export default function ReportPage({ params }: PageProps) {
 
 export async function generateStaticParams() {
   return locales.flatMap((locale) =>
-    reportsData.templates.map((template) => ({
+    baseReportsData.templates.map((template) => ({
       locale,
       slug: template.slug,
     })),

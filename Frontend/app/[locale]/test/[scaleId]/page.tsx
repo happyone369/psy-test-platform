@@ -1,16 +1,21 @@
 import { notFound } from "next/navigation"
-import subjectsData from "@/data/subjects-data.json"
-import questionsData from "@/data/questions-data.json"
+import baseSubjectsData from "@/data/i18n/zh-CN/subjects-data.json"
 import { TestPage } from "@/components/test-page"
+import { getQuestionsData, getSubjectsData } from "@/lib/locale-data"
+import { isLocale, locales, type Locale } from "@/lib/i18n"
 
 interface Props {
-  params: { locale: string; scaleId: string }
+  params: Promise<{ locale: string; scaleId: string }>
 }
 
-const locales = ["zh-CN", "zh-TW", "en"] as const
+export default async function TestPageRoute({ params }: Props) {
+  const { locale, scaleId } = await params
+  if (!isLocale(locale)) {
+    notFound()
+  }
 
-export default function TestPageRoute({ params }: Props) {
-  const { scaleId } = params
+  const subjectsData = await getSubjectsData(locale as Locale)
+  const questionsData = await getQuestionsData(locale as Locale)
 
   const scale = subjectsData.scales.find((s) => s.id === scaleId)
   const questions = questionsData[scaleId as keyof typeof questionsData]
@@ -24,7 +29,7 @@ export default function TestPageRoute({ params }: Props) {
 
 export async function generateStaticParams() {
   return locales.flatMap((locale) =>
-    subjectsData.scales.map((scale) => ({
+    baseSubjectsData.scales.map((scale) => ({
       locale,
       scaleId: scale.id,
     })),

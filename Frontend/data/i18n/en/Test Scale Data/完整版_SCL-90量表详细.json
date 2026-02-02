@@ -1,0 +1,607 @@
+{
+  "id": "Full Version_SCL-90 Scale Details",
+  "title": "(Full Version) SCL-90 Scale",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "The Self-Report Symptom Inventory (Symptom Checklist 90, abbreviated as SCL-90) consists of 90 assessment items, each rated on a five-point scale. It covers a wide range of psychopathological symptoms, including sensations, emotions, thoughts, consciousness, behaviors, as well as lifestyle habits, interpersonal relationships, and diet. It accurately depicts the subject's self-reported symptoms and reflects the issues and their severity and changes effectively. It is currently the most commonly used self-assessment scale in research on neuroses and among hospitalized patients in general hospitals or in psychological counseling outpatient clinics. Symptom Self-Assessment Scale (SCL-90) No.________ Name________ Gender____ Age____ Test Date_________ Instructions: The following lists some issues that some people may experience. Please read each item carefully and indicate the degree of impact on your actual feelings in the past week after each question. Among them, 'None' is rated as 1, 'Very Mild' as 2, 'Moderate' as 3, 'Severe' as 4, and 'Very Severe' as 5._________________________________________________________________ Question                                    Choice_________________________________________________________________"
+    },
+    {
+      "id": 2,
+      "text": "Headache.                                              1-2-3-4-5"
+    },
+    {
+      "id": 3,
+      "text": "Nervousness, feeling unsettled.                              1-2-3-4-5"
+    },
+    {
+      "id": 4,
+      "text": "Unnecessary thoughts or phrases are swirling in the mind.                    1-2-3-4-5"
+    },
+    {
+      "id": 5,
+      "text": "Dizziness or fainting.                                        1-2-3-4-5"
+    },
+    {
+      "id": 6,
+      "text": "Decreased interest in the opposite sex. 1-2-3-4-5"
+    },
+    {
+      "id": 7,
+      "text": "Blaming others for perfectionism. 1-2-3-4-5"
+    },
+    {
+      "id": 8,
+      "text": "Feel that others can control your thoughts.                            1-2-3-4-5"
+    },
+    {
+      "id": 9,
+      "text": "Blame others for causing trouble.                                  1-2-3-4-5"
+    },
+    {
+      "id": 10,
+      "text": "Forgetfulness is significant.                                          1-2-3-4-5"
+    },
+    {
+      "id": 11,
+      "text": "Worried about the neatness of my attire and the correctness of my posture.                    1-2-3-4-5"
+    },
+    {
+      "id": 12,
+      "text": "Easily worried and excited.                                    1-2-3-4-5"
+    },
+    {
+      "id": 13,
+      "text": "Chest pain.                                              1-2-3-4-5"
+    },
+    {
+      "id": 14,
+      "text": "Fear of open spaces or streets. 1-2-3-4-5"
+    },
+    {
+      "id": 15,
+      "text": "Feeling a decrease in energy and slowed activity. 1-2-3-4-5"
+    },
+    {
+      "id": 16,
+      "text": "Want to end my life.                                  1-2-3-4-5"
+    },
+    {
+      "id": 17,
+      "text": "Hearing voices that others cannot hear.                              1-2-3-4-5"
+    },
+    {
+      "id": 18,
+      "text": "Shaking. 1-2-3-4-5"
+    },
+    {
+      "id": 19,
+      "text": "Feeling that most people are untrustworthy. 1-2-3-4-5"
+    },
+    {
+      "id": 20,
+      "text": "Poor appetite.                                          1-2-3-4-5"
+    },
+    {
+      "id": 21,
+      "text": "Easily cry.                                          1-2-3-4-5"
+    },
+    {
+      "id": 22,
+      "text": "Feel shy and uncomfortable when interacting with the same or opposite sex. 1-2-3-4-5"
+    },
+    {
+      "id": 23,
+      "text": "Feel deceived, trapped, or that someone wants to catch you. 1-2-3-4-5"
+    },
+    {
+      "id": 24,
+      "text": "Suddenly feeling scared for no reason.                            1-2-3-4-5"
+    },
+    {
+      "id": 25,
+      "text": "Uncontrollably losing my temper.                            1-2-3-4-5"
+    },
+    {
+      "id": 26,
+      "text": "Afraid to go out alone. {{count}}"
+    },
+    {
+      "id": 27,
+      "text": "Often blame myself. {{count}}"
+    },
+    {
+      "id": 28,
+      "text": "Back pain. 1-2-3-4-5"
+    },
+    {
+      "id": 29,
+      "text": "Feeling unable to complete tasks. 1-2-3-4-5"
+    },
+    {
+      "id": 30,
+      "text": "Feeling lonely.                                          1-2-3-4-5"
+    },
+    {
+      "id": 31,
+      "text": "Feeling distressed.                                          1-2-3-4-5"
+    },
+    {
+      "id": 32,
+      "text": "Overly worried.                                          1-2-3-4-5"
+    },
+    {
+      "id": 33,
+      "text": "Not interested in things.                                    1-2-3-4-5"
+    },
+    {
+      "id": 34,
+      "text": "Feeling scared.                                          1-2-3-4-5"
+    },
+    {
+      "id": 35,
+      "text": "Your feelings are easily hurt.                              1-2-3-4-5"
+    },
+    {
+      "id": 36,
+      "text": "Others can know your private thoughts. 1-2-3-4-5"
+    },
+    {
+      "id": 37,
+      "text": "Feeling that others do not understand you, do not sympathize with you. 1-2-3-4-5"
+    },
+    {
+      "id": 38,
+      "text": "Feel that people are unfriendly to you and dislike you.                      1-2-3-4-5"
+    },
+    {
+      "id": 39,
+      "text": "Work must be done very slowly to ensure it is done correctly.                    1-2-3-4-5"
+    },
+    {
+      "id": 40,
+      "text": "The heartbeat is very strong.                                      1-2-3-4-5"
+    },
+    {
+      "id": 41,
+      "text": "Nausea or discomfort in the stomach.                                  1-2-3-4-5"
+    },
+    {
+      "id": 42,
+      "text": "Feel inferior to others. 1-2-3-4-5"
+    },
+    {
+      "id": 43,
+      "text": "Muscle soreness. 1-2-3-4-5"
+    },
+    {
+      "id": 44,
+      "text": "Feel like someone is watching you, talking about you.                          1-2-3-4-5"
+    },
+    {
+      "id": 45,
+      "text": "Difficulty falling asleep.                                          1-2-3-4-5"
+    },
+    {
+      "id": 46,
+      "text": "Work must be checked repeatedly.                                  1-2-3-4-5"
+    },
+    {
+      "id": 47,
+      "text": "Difficult to make a decision.                                      1-2-3-4-5"
+    },
+    {
+      "id": 48,
+      "text": "Afraid of taking trams, buses, subways, or trains.                    1-2-3-4-5"
+    },
+    {
+      "id": 49,
+      "text": "Difficulty breathing.                                        1-2-3-4-5"
+    },
+    {
+      "id": 50,
+      "text": "A series of chills or warmth. 1-2-3-4-5"
+    },
+    {
+      "id": 51,
+      "text": "Avoiding certain things, situations, or activities due to fear. 1-2-3-4-5"
+    },
+    {
+      "id": 52,
+      "text": "The mind has gone blank. 1-2-3-4-5"
+    },
+    {
+      "id": 53,
+      "text": "The body feels numb or tingling. 1-2-3-4-5"
+    },
+    {
+      "id": 54,
+      "text": "Feeling of obstruction in the throat.                                      1-2-3-4-5"
+    },
+    {
+      "id": 55,
+      "text": "Feeling hopeless about the future.                                  1-2-3-4-5"
+    },
+    {
+      "id": 56,
+      "text": "Cannot concentrate.                                      1-2-3-4-5"
+    },
+    {
+      "id": 57,
+      "text": "Feel weakness in a certain part of the body.                        1-2-3-4-5"
+    },
+    {
+      "id": 58,
+      "text": "Feel tense or easily stressed. 1-2-3-4-5"
+    },
+    {
+      "id": 59,
+      "text": "Feel heaviness in hands or feet. 1-2-3-4-5"
+    },
+    {
+      "id": 60,
+      "text": "Thinking about death.                                      1-2-3-4-5"
+    },
+    {
+      "id": 61,
+      "text": "Eating too much.                                          1-2-3-4-5"
+    },
+    {
+      "id": 62,
+      "text": "Feel uncomfortable when others look at or talk about you.                  1-2-3-4-5"
+    },
+    {
+      "id": 63,
+      "text": "Have some thoughts that don't belong to you.                          1-2-3-4-5"
+    },
+    {
+      "id": 64,
+      "text": "Have the urge to hit or harm others.                          1-2-3-4-5"
+    },
+    {
+      "id": 65,
+      "text": "Woke up too early.                                          1-2-3-4-5"
+    },
+    {
+      "id": 66,
+      "text": "Must wash hands repeatedly, count or touch certain things. 1-2-3-4-5"
+    },
+    {
+      "id": 67,
+      "text": "Sleep is unstable and not deep. 1-2-3-4-5"
+    },
+    {
+      "id": 68,
+      "text": "Have the urge to break or destroy things.                          1-2-3-4-5"
+    },
+    {
+      "id": 69,
+      "text": "Have some thoughts or ideas that others don't have.                        1-2-3-4-5"
+    },
+    {
+      "id": 70,
+      "text": "Feel overly sensitive to others. 1-2-3-4-5"
+    },
+    {
+      "id": 71,
+      "text": "Feel uncomfortable in crowded places like stores or cinemas. 1-2-3-4-5"
+    },
+    {
+      "id": 72,
+      "text": "Everything feels very difficult."
+    },
+    {
+      "id": 73,
+      "text": "A wave of fear or panic."
+    },
+    {
+      "id": 74,
+      "text": "Feel uncomfortable eating in public.                      1-2-3-4-5"
+    },
+    {
+      "id": 75,
+      "text": "Often argue with others.                                      1-2-3-4-5"
+    },
+    {
+      "id": 76,
+      "text": "Nervous when alone. 1-2-3-4-5"
+    },
+    {
+      "id": 77,
+      "text": "Others haven't given an appropriate evaluation of your performance. 1-2-3-4-5"
+    },
+    {
+      "id": 78,
+      "text": "Feeling lonely even when being with others.                        1-2-3-4-5"
+    },
+    {
+      "id": 79,
+      "text": "Feeling restless and unsettled.                              1-2-3-4-5"
+    },
+    {
+      "id": 80,
+      "text": "Feel like you have no value.                              1-2-3-4-5"
+    },
+    {
+      "id": 81,
+      "text": "Feel like familiar things have become strange or unreal.                1-2-3-4-5"
+    },
+    {
+      "id": 82,
+      "text": "Yell or throw things.                                      1-2-3-4-5"
+    },
+    {
+      "id": 83,
+      "text": "Fear of fainting in public.                              1-2-3-4-5"
+    },
+    {
+      "id": 84,
+      "text": "Feel that others want to take advantage of you. 1-2-3-4-5"
+    },
+    {
+      "id": 85,
+      "text": "Distressed by some sexual thoughts. 1-2-3-4-5"
+    },
+    {
+      "id": 86,
+      "text": "You think you should be punished for your own mistakes.                1-2-3-4-5"
+    },
+    {
+      "id": 87,
+      "text": "Feel the need to get things done quickly.                              1-2-3-4-5"
+    },
+    {
+      "id": 88,
+      "text": "Feel that there is a serious problem with my body.                          1-2-3-4-5"
+    },
+    {
+      "id": 89,
+      "text": "Have never felt close to others.                            1-2-3-4-5"
+    },
+    {
+      "id": 90,
+      "text": "Feel guilty. 1-2-3-4-5"
+    },
+    {
+      "id": 91,
+      "text": "Feel like there's something wrong with my mind. 1-2-3-4-5_________________________________________________________________Symptom Checklist-90 (SCL-90) Standard Interpretation SCL-90 has a total of 10 factors, each reflecting a certain aspect of the subject's condition. The factor scores can reveal the distribution characteristics of the subject's symptoms and the specific evolution of the problems. Below are the definitions of the 10 factors:"
+    },
+    {
+      "id": 92,
+      "text": "Somatization factor: This factor mainly reflects subjective physical discomfort, including cardiovascular, gastrointestinal, respiratory system complaints, headaches, back pain, muscle soreness, and other physical manifestations of anxiety."
+    },
+    {
+      "id": 93,
+      "text": "Obsessive symptoms: This factor mainly refers to those meaningless thoughts, impulses, and behaviors that one knows are unnecessary but cannot get rid of, as well as some more general perceptual disturbances (such as feeling blank, 'poor memory', etc.) reflected in this factor."
+    },
+    {
+      "id": 94,
+      "text": "Interpersonal sensitivity: This factor mainly reflects certain individuals' discomfort and inferiority, especially prominent when compared to others. Individuals with feelings of inferiority, frustration, and poor interpersonal relationships often score high on this factor."
+    },
+    {
+      "id": 95,
+      "text": "Depressive factor: This reflects a broad concept associated with clinical depressive symptoms. Feelings of melancholy and a depressed mood are representative symptoms, characterized by a loss of interest in life, lack of desire for activity, and loss of vitality, including disappointment, lamentation, and other perceptions and physical issues related to depression."
+    },
+    {
+      "id": 96,
+      "text": "Anxiety factor: Includes symptoms and experiences that are typically clinically associated with anxiety symptoms. Generally refers to those who cannot rest, are irritable, tense, and exhibit physical signs (such as tremors). The main content of this factor is the fluctuating anxiety and panic attacks, which also includes an item reflecting 'dissociation.'"
+    },
+    {
+      "id": 97,
+      "text": "Hostility factor: Mainly reflects the patient's hostile manifestations, thoughts, feelings, and behaviors in three aspects. Includes everything from annoyance, arguments, throwing objects, to fighting and uncontrollable impulsive outbursts."
+    },
+    {
+      "id": 98,
+      "text": "The terror factor: Consistent with the content reflected in traditional states of fear, the objects of fear include traveling, open spaces, crowds, public places, and transportation. Additionally, there are items reflecting social anxiety."
+    },
+    {
+      "id": 99,
+      "text": "The paranoid factor: Paranoia is a very complex concept; this factor only includes some of its basic content, mainly referring to cognitive aspects, such as projective thinking, hostility, suspicion, relational delusions, forgetfulness, passive experiences, and exaggeration."
+    },
+    {
+      "id": 100,
+      "text": "Psychotic: Among them are delusions, thought disorganization, feelings of being controlled, and thought insertion, reflecting the selected items of schizophrenia."
+    },
+    {
+      "id": 101,
+      "text": "Others: This factor reflects sleep and dietary conditions. [Scoring Rules] If A is selected, it counts as 1 point; if B is selected, it counts as 2 points; if C is selected, it counts as 3 points; if D is selected, it counts as 4 points; if E is selected, it counts as 5 points. The scores of the items contained in factor F1 (Somatization), F2 (Obsessiveness), F3 (Interpersonal Sensitivity), F4 (Depression), F5 (Anxiety), F6 (Hostility), F7 (Phobia), F8 (Delusion), F9 (Psychoticism), F10 (Others) are accumulated separately to obtain the cumulative scores for each factor; the cumulative scores of each factor are divided by the corresponding number of items to obtain the factor scores—T scores. For example, if the total score for Somatization is 8 and the number of items is 8, then the factor score is 1. The SCL-90 mainly provides the following analytical indicators: Total score and average score: The total score is the sum of the scores of the 90 items, with a minimum score of 90 and a maximum score of 450. Average score = Total score ÷ 90, indicating the overall self-perception of the subject falls within which range of 1-5. Number of negative items: Indicates how many items the subject has \"no symptoms.\" Number of positive items: Indicates how many items the subject presents \"with symptoms.\" Average score of positive items: Indicates the average score of the \"with symptoms\" items. It can be seen how poor the subject's self-perception is within a certain range. Table 6-8 SCL-90 Test Score Conversion Table Factor Item Numbers Cumulative Score (S) T Score (S/Number of Items) F11,4,12,27,40,42,48,49,52,53,56,58 F23,9,10,28,38,45,46,51,55,65 F36,21,34,36,37,41,61,69,73 F45,14,15,20,22,26,29,30,31,32,54,71,79 F52,17,23,33,39,57,72,78,80,86 F611,24,63,67,74,81 F713,25,47,50,70,75,82 F88,18,43,68,76,83 F97,16,35,62,77,84,85,87,88,90 F1019,44,59,60,64,66,89 Total number of positive items: (=90 - Number of items selected A) Total cumulative score: Total factor score: [Result Interpretation] The interpretation of the SCL-90 results can be approached from many angles. It can be macro-evaluated based on the breadth of positive symptoms in the entire scale (90 items) and the total factor score, or evaluated based on statistical principles regarding the degree to which a subject's score on a certain factor deviates from the normative group mean. The SCL-90 has a national norm for ages 18-29, as shown in Table 6-9. This norm provides the average X and standard deviation SD for various factors. Generally speaking, if a certain factor score deviates from the normative group average by two standard deviations (SD), it can be considered abnormal. In the process of psychological health assessment and counseling for college students, a relatively rough, simple, and intuitive judgment method is to see if the factor score exceeds 3 points (1-5 scoring system); if it exceeds 3 points, it indicates that the symptoms of that factor have reached a moderate or higher severity. In a 0-4 scoring system, if it exceeds 2 points, it indicates that the symptoms of that factor have reached a moderate or higher severity. At this point, necessary psychological treatment measures should be taken for the tested college students. Table 6-9 Factor Distribution of Normal People Aged 18-29 in SCL-90 Item X+SD Item X+SD Somatization Obsessiveness Interpersonal Sensitivity Depression Anxiety"
+    },
+    {
+      "id": 102,
+      "text": "34+0.45"
+    },
+    {
+      "id": 103,
+      "text": "69+0.61"
+    },
+    {
+      "id": 104,
+      "text": "76+0.67"
+    },
+    {
+      "id": 105,
+      "text": "57+0.61"
+    },
+    {
+      "id": 106,
+      "text": "42+0.43 hostile terror delusional psychotic positive item count"
+    },
+    {
+      "id": 107,
+      "text": "50+0.57"
+    },
+    {
+      "id": 108,
+      "text": "33+0.47"
+    },
+    {
+      "id": 109,
+      "text": "52+0.60"
+    },
+    {
+      "id": 110,
+      "text": "36+0.47"
+    },
+    {
+      "id": 111,
+      "text": "45±19.32 Table 6-10   1388 normal adults in China SCL-90 statistical indicators results (1986) Statistical indicators mean ± standard deviation factor score mean ± standard deviation total score overall mean number of positive items number of negative items mean of positive symptoms"
+    },
+    {
+      "id": 112,
+      "text": "96 ± 38.76"
+    },
+    {
+      "id": 113,
+      "text": "44 ± 0.43"
+    },
+    {
+      "id": 114,
+      "text": "92 ± 18.41"
+    },
+    {
+      "id": 115,
+      "text": "08 ± 18.33"
+    },
+    {
+      "id": 116,
+      "text": "60 ± 0.59 somatization compulsive interpersonal relationship depression anxiety hostility terror paranoia psychosis"
+    },
+    {
+      "id": 117,
+      "text": "37 ± 0.48"
+    },
+    {
+      "id": 118,
+      "text": "62 ± 0.58"
+    },
+    {
+      "id": 119,
+      "text": "65 ± 0.51"
+    },
+    {
+      "id": 120,
+      "text": "50 ± 0.59"
+    },
+    {
+      "id": 121,
+      "text": "39 ± 0.43"
+    },
+    {
+      "id": 122,
+      "text": "48 ± 0.56"
+    },
+    {
+      "id": 123,
+      "text": "23 ± 0.41"
+    },
+    {
+      "id": 124,
+      "text": "43 ± 0.57"
+    },
+    {
+      "id": 125,
+      "text": "29 ± 0.42 National College Student Norm Mean Norm Standard Deviation"
+    },
+    {
+      "id": 126,
+      "text": "44"
+    },
+    {
+      "id": 127,
+      "text": "51 Forced"
+    },
+    {
+      "id": 128,
+      "text": "92"
+    },
+    {
+      "id": 129,
+      "text": "64 Interpersonal Sensitivity"
+    },
+    {
+      "id": 130,
+      "text": "85"
+    },
+    {
+      "id": 131,
+      "text": "64 depression"
+    },
+    {
+      "id": 132,
+      "text": "76"
+    },
+    {
+      "id": 133,
+      "text": "64 anxiety"
+    },
+    {
+      "id": 134,
+      "text": "59"
+    },
+    {
+      "id": 135,
+      "text": "57 hostile"
+    },
+    {
+      "id": 136,
+      "text": "68"
+    },
+    {
+      "id": 137,
+      "text": "65 horror"
+    },
+    {
+      "id": 138,
+      "text": "42"
+    },
+    {
+      "id": 139,
+      "text": "51 Paranoid"
+    },
+    {
+      "id": 140,
+      "text": "78"
+    },
+    {
+      "id": 141,
+      "text": "65 psychotic"
+    },
+    {
+      "id": 142,
+      "text": "58"
+    },
+    {
+      "id": 143,
+      "text": "The standard capacity of 54 is 238911998, the national revised standard."
+    }
+  ],
+  "sourceText": "Complete_SCL-90_Scale_Details.txt",
+  "scoringNotes": [
+    "The self-report symptom inventory (Symptom checklist, 90, abbreviated as SCL90) has 90 assessment items, each rated on a five-point scale, covering a wide range of psychopathological symptoms, including sensations, emotions, thoughts, consciousness, behaviors, as well as lifestyle habits, interpersonal relationships, and diet. It accurately depicts the subject's self-reported symptoms and reflects the subject's issues, severity, and changes well. It is currently the most widely used self-report scale in research on neuroses and among hospitalized patients in general hospitals or in psychological counseling outpatient clinics. Self-report symptom inventory (SCL-90) Number________ Name________ Gender____ Age____ Test Date_________",
+    "Score of the degree. Among them, select 1 for 'None', 2 for 'Very Light', 3 for 'Moderate', 4 for 'Heavy', and 5 for 'Severe'. _________________________________________________________________",
+    "Symptom Self-Assessment Scale (SCL-90) Standard Interpretation SCL-90 has a total of 10 factors, each reflecting a certain aspect of the subject's condition. The factors can help understand the distribution characteristics of the subject's symptoms and the specific evolution process of the problems. Below are the 10 factors",
+    "[Scoring Rules] If A is selected, it counts as 1 point, B as 2 points, C as 3 points, D as 4 points, and E as 5 points. The scores of items contained in factors F1 (Somatization), F2 (Obsessiveness), F3 (Interpersonal Sensitivity), F4 (Depression), F5 (Anxiety), F6 (Hostility), F7 (Phobia), F8 (Delusion), F9 (Psychoticism), and F10 (Others) are summed separately to obtain the cumulative scores for each factor; dividing the cumulative scores of each factor by the corresponding number of items gives the factor scores—T scores. For example, if the total score for somatization is 8 and the number of items is 8, the factor score is 1. SCL-90 mainly provides the following analysis indicators:",
+    "If A is selected, it counts as 1 point, B as 2 points, C as 3 points, D as 4 points, and E as 5 points. The scores of items contained in factors F1 (Somatization), F2 (Obsessiveness), F3 (Interpersonal Sensitivity), F4 (Depression), F5 (Anxiety), F6 (Hostility), F7 (Phobia), F8 (Delusion), F9 (Psychoticism), and F10 (Others) are summed separately to obtain the cumulative scores for each factor; dividing the cumulative scores of each factor by the corresponding number of items gives the factor scores—T scores. For example, if the total score for somatization is 8 and the number of items is 8, the factor score is 1. SCL-90 mainly provides the following analysis indicators: Total score and average score: The total score is the sum of the scores of 90 items, with a minimum score of 90 and a maximum score of 450. Average score = Total score ÷ 90, indicating the overall self-perception of the subjects falls within which range of 1-5.",
+    "Total score and average score: The total score is the sum of scores from 90 individual items, with a minimum score of 90 and a maximum score of 450. Average score = total score ÷ 90, indicating the overall self-perception of the subjects falls within which range of 1-5. Number of negative items: indicates how many items the subjects report as 'asymptomatic'. Number of positive items: indicates how many items the subjects present as 'symptomatic'.",
+    "Average score of positive items: indicates the average score of 'symptomatic' items. It shows the extent to which the subjects feel unwell within a certain range. Table 6-8 SCL-90 test score conversion table factor.",
+    "Table 6-8   SCL-90 Test Score Conversion Table Factor Item Number of the Belonging Factor",
+    "Cumulative Score (S) T Score",
+    "T score (S/Number of items) F1",
+    "Total cumulative score: Total factor score: [Result explanation]",
+    "Total factor score: [Result Interpretation] The interpretation of SCL-90 results can be approached from many angles. It can macro-assess the general condition of the subject's psychological disorders based on the breadth of positive symptoms and the total factor score from the entire scale (90 items), or evaluate the degree to which a subject's score on a specific factor deviates from the normative group mean based on statistical principles.",
+    "[Result Interpretation] The interpretation of SCL-90 results can be approached from many angles. It can macro-assess the general condition of the subject's psychological disorders based on the breadth of positive symptoms and the total factor score from the entire scale (90 items), or evaluate the degree to which a subject's score on a specific factor deviates from the normative group mean based on statistical principles. SCL-90 has a national norm for ages 18-29 in China, see Table 6-9. This norm provides the mean X and standard deviation SD for various factors. Generally, if a factor score deviates from the normative group mean by two standard deviations (SD), it can be considered abnormal. In the process of psychological health assessment and counseling for college students, a relatively rough, simple, and intuitive judgment method is to see if the factor score exceeds 3 points (1-5 rating scale). If it exceeds 3 points, it indicates that the symptoms of that factor have reached a moderate to severe level. In a 0-4 rating scale, if it exceeds 2 points, it indicates that the symptoms of that factor have reached a moderate to severe level. At this point, necessary psychological treatment measures should be taken for the tested college students.",
+    "The interpretation of SCL-90 test results can be approached from many angles. One can macro-assess the general condition of the subjects' psychological disorders based on the breadth of positive symptoms and total factor scores from the entire scale (90 items), or evaluate the degree to which a subject's score on a certain factor deviates from the normative group mean based on statistical principles. A national norm for ages 18-29 for SCL-90 is available in Table 6-9. This norm provides the mean X and standard deviation SD for various factors. Generally, if a factor score deviates from the normative group mean by two standard deviations (SD), it can be considered abnormal. In the process of psychological health assessment and counseling for college students, a relatively rough, simple, and intuitive judgment method is to see if the factor score exceeds 3 points (1-5 rating scale). If it exceeds 3 points, it indicates that the symptoms of that factor have reached a moderate or higher severity. In a 0-4 rating scale, if it exceeds 2 points, it indicates that the symptoms of that factor have reached a moderate or higher severity. At this point, necessary psychological treatment measures should be taken for the tested college students. Table 6-9 Factor distribution of SCL-90 for normal individuals aged 18-29.",
+    "A national norm for ages 18-29 for SCL-90 is available in Table 6-9. This norm provides the mean X and standard deviation SD for various factors. Generally, if a factor score deviates from the normative group mean by two standard deviations (SD), it can be considered abnormal. In the process of psychological health assessment and counseling for college students, a relatively rough, simple, and intuitive judgment method is to see if the factor score exceeds 3 points (1-5 rating scale). If it exceeds 3 points, it indicates that the symptoms of that factor have reached a moderate or higher severity. In a 0-4 rating scale, if it exceeds 2 points, it indicates that the symptoms of that factor have reached a moderate or higher severity. At this point, necessary psychological treatment measures should be taken for the tested college students. Table 6-9 Factor distribution of SCL-90 for normal individuals aged 18-29.",
+    "Table 6-10   Statistical indicators results of 1388 normal Chinese adults SCL-90 (1986) Statistical indicators Mean ± Standard Deviation",
+    "Mean ± Standard Deviation Factor Score Mean ± Standard Deviation",
+    "Mean ± Standard Deviation Total Score Overall Mean",
+    "National College Student Norm Norm Mean Norm Standard Deviation",
+    "Norm Mean / Norm Standard Deviation: Somatization",
+    "Norm Standard Deviation: Somatization 1.44",
+    "HYPERLINK \"file:///F:\\\\hhz\\\\hhz\\\\data\\\\Comparison of Psychological Health Norms for Land-expropriated Farmers.files\\\\sheet001.htm\" \\l \"_msocom_1\" Somatization 1.44 0.51",
+    "The norm capacity is 23891, revised nationwide in 1998",
+    "1998 National Revised Norms"
+  ],
+  "needsOptions": true
+}

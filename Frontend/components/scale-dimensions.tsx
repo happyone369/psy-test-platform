@@ -4,6 +4,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion"
 import { Progress } from "@/components/ui/progress"
 import { Layers } from "lucide-react"
+import { useI18n } from "@/lib/i18n-context"
 
 interface Scale {
   id: string
@@ -20,6 +21,7 @@ interface ScaleDimensionsProps {
 }
 
 export function ScaleDimensions({ scale }: ScaleDimensionsProps) {
+  const { t } = useI18n()
   const hasDimensions = scale.total_items > 0 && scale.dimensions.length > 0 && scale.dimensions.some((d) => d.items > 0)
   const maxItems = hasDimensions ? Math.max(...scale.dimensions.map((d) => d.items)) : 0
 
@@ -30,11 +32,11 @@ export function ScaleDimensions({ scale }: ScaleDimensionsProps) {
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
               <Layers className="h-5 w-5 text-[var(--primary-text)]" />
-              评估维度
+              {t("评估维度")}
             </CardTitle>
           </CardHeader>
           <CardContent>
-            <p className="text-sm leading-relaxed text-muted-foreground">题库维度信息尚未补齐。</p>
+            <p className="text-sm leading-relaxed text-muted-foreground">{t("题库维度信息尚未补齐。")}</p>
           </CardContent>
         </Card>
       </section>
@@ -47,7 +49,7 @@ export function ScaleDimensions({ scale }: ScaleDimensionsProps) {
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
             <Layers className="h-5 w-5 text-[var(--primary-text)]" />
-            评估维度
+            {t("评估维度")}
           </CardTitle>
         </CardHeader>
         <CardContent>
@@ -57,7 +59,7 @@ export function ScaleDimensions({ scale }: ScaleDimensionsProps) {
                 <AccordionTrigger className="hover:no-underline py-4">
                   <div className="flex flex-1 items-center justify-between pr-4">
                     <span className="font-medium text-foreground">{dimension.name}</span>
-                    <span className="text-sm text-muted-foreground">{dimension.items} 题</span>
+                    <span className="text-sm text-muted-foreground">{t("{{count}} 题", { count: dimension.items })}</span>
                   </div>
                 </AccordionTrigger>
                 <AccordionContent>
@@ -69,8 +71,10 @@ export function ScaleDimensions({ scale }: ScaleDimensionsProps) {
                       </span>
                     </div>
                     <p className="text-sm leading-relaxed text-muted-foreground">
-                      该维度包含 {dimension.items} 道题目，占总题目的{" "}
-                      {((dimension.items / scale.total_items) * 100).toFixed(1)}%。 通过这些题目评估您在该维度上的表现。
+                      {t("该维度包含 {{count}} 道题目，占总题目的 {{percent}}%。 通过这些题目评估您在该维度上的表现。", {
+                        count: dimension.items,
+                        percent: ((dimension.items / scale.total_items) * 100).toFixed(1),
+                      })}
                     </p>
                   </div>
                 </AccordionContent>

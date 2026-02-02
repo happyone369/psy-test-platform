@@ -1,0 +1,181 @@
+{
+  "id": "Adult Interpersonal Vulnerability 40-Item Assessment Question Bank and Scoring Logic",
+  "title": "Adult Interpersonal Vulnerability 40-Item Assessment",
+  "scaleType": "likert_1_5",
+  "items": [
+    {
+      "id": 1,
+      "text": "Growing up, my parents always asked me to be \"obedient and sensible,\" not allowing me to express dissent."
+    },
+    {
+      "id": 2,
+      "text": "When I was young, my emotional needs (like sadness and feeling wronged) were rarely noticed or responded to by my parents."
+    },
+    {
+      "id": 3,
+      "text": "My parents often complained to me about the difficulties of life, making me feel like I needed to take on family responsibilities."
+    },
+    {
+      "id": 4,
+      "text": "During my growth, my parents often compared me to others, emphasizing that I was 'not good enough.'"
+    },
+    {
+      "id": 5,
+      "text": "When conflicts arise at home, I am always seen as the 'peacemaker' and need to prioritize calming my parents' emotions."
+    },
+    {
+      "id": 6,
+      "text": "My parents interfere too much in my choices regarding friendships and studies, rarely respecting my thoughts."
+    },
+    {
+      "id": 7,
+      "text": "When I was a child, I was criticized by my parents for expressing my true thoughts as 'immature' or 'inconsiderate'."
+    },
+    {
+      "id": 8,
+      "text": "During my growth, the arguments and cold wars between my parents filled me with fear of interpersonal conflicts."
+    },
+    {
+      "id": 9,
+      "text": "My parents once said, 'No one will truly treat you well,' which made me have a very low level of trust in others."
+    },
+    {
+      "id": 10,
+      "text": "When I was young, my privacy (like diaries and letters) was often casually browsed by my parents."
+    },
+    {
+      "id": 11,
+      "text": "I think my needs are not as important as others' needs."
+    },
+    {
+      "id": 12,
+      "text": "I fear being rejected by others and always worry that I 'don't do well enough'."
+    },
+    {
+      "id": 13,
+      "text": "When I achieve results, I doubt it's 'just luck' rather than my own ability."
+    },
+    {
+      "id": 14,
+      "text": "I find it hard to gain long-term liking and recognition from others."
+    },
+    {
+      "id": 15,
+      "text": "In the face of criticism from others, my first reaction is to fully accept it and self-deny."
+    },
+    {
+      "id": 16,
+      "text": "I tend to please others to maintain relationships, even at the expense of myself."
+    },
+    {
+      "id": 17,
+      "text": "I rarely actively fight for my rights, fearing being called 'selfish'."
+    },
+    {
+      "id": 18,
+      "text": "I feel that my existence is 'optional' for others."
+    },
+    {
+      "id": 19,
+      "text": "I find it hard to directly refuse unreasonable requests from others."
+    },
+    {
+      "id": 20,
+      "text": "When colleagues/friends take up my time or resources, I often choose to endure."
+    },
+    {
+      "id": 21,
+      "text": "I tend to cater to others' thoughts and preferences out of fear of offending them."
+    },
+    {
+      "id": 22,
+      "text": "I don't know how to politely stop others from prying into my privacy."
+    },
+    {
+      "id": 23,
+      "text": "In intimate relationships, I tend to unconsciously overgive and neglect my own boundaries."
+    },
+    {
+      "id": 24,
+      "text": "In the face of others' accusations, even if I'm not at fault, I will apologize first."
+    },
+    {
+      "id": 25,
+      "text": "At work, I am often forced to take on tasks that don't belong to me."
+    },
+    {
+      "id": 26,
+      "text": "I fear conflict and immediately compromise when faced with disagreements."
+    },
+    {
+      "id": 27,
+      "text": "When misunderstood by others, I rarely explain and choose to silently endure."
+    },
+    {
+      "id": 28,
+      "text": "When I feel angry or wronged, I suppress my emotions to avoid an outburst."
+    },
+    {
+      "id": 29,
+      "text": "In interpersonal interactions, I always worry that my emotions will 'trouble others'."
+    },
+    {
+      "id": 30,
+      "text": "After conflicts with others, I often fall into long-term self-blame or anxiety."
+    },
+    {
+      "id": 31,
+      "text": "I find it difficult to honestly express my true feelings and needs to others."
+    },
+    {
+      "id": 32,
+      "text": "Others' negative comments can make me feel down for a long time."
+    },
+    {
+      "id": 33,
+      "text": "In close relationships, I often hide my dissatisfaction out of fear of conflict."
+    },
+    {
+      "id": 34,
+      "text": "I rarely ask others for help when I encounter difficulties, as I'm used to toughing it out alone."
+    },
+    {
+      "id": 35,
+      "text": "I'm not sure if I have someone I can completely trust."
+    },
+    {
+      "id": 36,
+      "text": "I fear showing weakness to others, worried about being looked down upon."
+    },
+    {
+      "id": 37,
+      "text": "Among my friends and family, few can understand my inner struggles."
+    },
+    {
+      "id": 38,
+      "text": "Even if treated unfairly by others, I won't confide in anyone."
+    },
+    {
+      "id": 39,
+      "text": "I feel that 'bothering others' is something very guilt-inducing."
+    },
+    {
+      "id": 40,
+      "text": "I don't know how to seek support from others when facing interpersonal harm."
+    }
+  ],
+  "sourceText": "Adult Interpersonal Vulnerability 40 Questions Assessment Question Bank and Scoring Logic.txt",
+  "scoringNotes": [
+    "This assessment is used to understand adults' vulnerability tendencies in interpersonal relationships.",
+    "There are a total of 40 questions, please answer based on your true situation.",
+    "Select only one option for each question.",
+    "Options correspond to: Never 1 point, Rarely 2 points, Sometimes 3 points, Often 4 points, Always 5 points.",
+    "The dimension score is the sum of the scores for the questions in that dimension.",
+    "The overall total score ranges from 40 to 200 points.",
+    "Relative score = Dimension score/Dimension full score × 100%.",
+    "Overall relative score = Total score/200 × 100%.",
+    "A higher score indicates stronger interpersonal vulnerability.",
+    "It is recommended to interpret in conjunction with life experiences and support systems."
+  ],
+  "needsItems": true
+}

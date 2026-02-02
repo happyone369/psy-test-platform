@@ -1,0 +1,77 @@
+Test Anxiety Test
+Examinations are a stressful stimulus for students, easily causing anxiety and certain psychological pressure, which is normal. However, excessive anxiety not only harms cognitive processes and prevents normal performance, but also damages physical and mental health. The test anxiety test can determine the degree of test anxiety. This test consists of 33 questions. Based on the score, test takers are classified into four levels: calm, mild anxiety, moderate anxiety, and severe anxiety. Those with moderate or higher anxiety should receive guidance to improve their unhealthy psychological state.
+Please answer the following questions according to your actual situation. For each item, "very consistent" scores 3 points, "somewhat consistent" scores 2 points, "somewhat inconsistent" scores 1 point, and "very inconsistent" scores 0 points. The sum of all item scores is the total score.
+
+Test Anxiety Test (TAT)
+
+In the days before an important exam, I feel restless.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+2. As the exam approaches, I have diarrhea.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+3. When I think about the exam coming soon, my body feels stiff.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+4. Before the exam, I always feel distressed.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+5. Before the exam, I feel irritable and my temper worsens.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+6. During tense review periods, I keep thinking, "What if I get a low score on this exam?"
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+7. The closer the exam is, the harder it is to concentrate.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+8. When I think I am about to take an exam, I am not interested in any cultural or recreational activities.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+9. Before the exam, I often have a feeling that I will fail this exam.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+10. Before the exam, I often have dreams about the exam.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+11. On the day of the exam, I become uneasy.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+12. When I hear the exam bell, my heart immediately becomes tense.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+13. When I face an important exam, my brain becomes slower than usual.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+14. Seeing that the exam questions are many and difficult, I feel very uneasy.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+15. During the exam, my hands become cold.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+16. During the exam, I feel very nervous.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+17. When I encounter a difficult exam, I worry that I will fail.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+18. During a tense exam, I often think about things unrelated to the exam and cannot concentrate.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+19. During the exam, I get so nervous that I cannot recall even the knowledge I usually know very well.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+20. During the exam, I get lost in daydreams and forget I am taking an exam.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+21. During the exam, I need to go to the restroom more often than usual.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+22. During the exam, I sweat all over even if it is not hot.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+23. During the exam, I get so nervous that my hands become stiff or tremble, making writing difficult.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+24. During the exam, I often misread questions.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+25. During an important exam, my head hurts.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+26. If I find there is not enough time left to finish all the questions, I get flustered and sweat all over.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+27. I worry that if I do poorly, parents or teachers will severely criticize me.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+28. After the exam, when I find that questions I actually understood were answered incorrectly, I feel very depressed.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+29. After a few important exams, I had diarrhea.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+30. I am very tired of exams.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+31. If exam scores are not recorded, I would like exams.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+32. Exams should not be conducted in such a tense state as now.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+33. Without exams, I can learn more knowledge.
+Very consistent    Somewhat consistent    Somewhat inconsistent    Very inconsistent
+Evaluation method and standards: Add up the scores of each item to obtain the total score.
+1. Calm (score 0-12): You can generally face exams with a relatively relaxed attitude. If the score is very low, it indicates you do not care about exams.
+2. Mild anxiety (score 25-49): You feel a little uneasy when facing exams, but it is within the normal range. Mild anxiety can help improve exam performance.
+3. Moderate anxiety (score 50-74): You become overly agitated when facing exams. Anxiety is too high, making it difficult to perform at your actual level, and it harms physical and mental health.
+4. Severe anxiety (score 75-99): This reflects "test anxiety disorder." Whenever exams approach, you develop an inexplicable fear. During exams, you often experience "stage fright," severely affecting normal performance and harming physical and mental health. You should relieve anxiety through psychological counseling and therapy.

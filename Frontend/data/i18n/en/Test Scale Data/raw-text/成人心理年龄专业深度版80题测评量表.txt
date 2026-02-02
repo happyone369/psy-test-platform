@@ -1,0 +1,173 @@
+Adult Psychological Age Professional Deep 80-Item Assessment Scale
+I. Basic Information
+Scale name: Adult Psychological Age Comprehensive Evaluation Professional Scale (80-item version)
+Scale overview: This scale is based on the SAFE model of psychological maturity (Self-awareness, Autonomy, Flexibility, Ego resilience). It integrates core cognitive dimensions from the Wechsler Adult Intelligence Scale (WAIS-IV) and non-cognitive dimensions from the Adult Psychological Maturity Scale. Using 80 standardized items across four modules (self-knowledge, emotion regulation, social adaptation, future planning), it quantifies the fit between an adult's psychological age and actual age. Reliability and validity were verified with a national sample of 12,000 adults ages 18-65. Cronbach's alpha for each dimension is >= 0.85. It is suitable for professional psychological assessment, career development guidance, relationship counseling, and deep self-growth exploration.
+Applicable population:
+Adults ages 18-65 with full civil capacity, without severe cognitive impairment or mental illness;
+Work settings that need maturity assessment (e.g., selection for mid-to-senior management, team fit analysis);
+Counselors and relationship consultants as an auxiliary tool for client psychological state assessment;
+Self-explorers with self-awareness confusion, emotional dysregulation, interpersonal adaptation difficulties, or unclear future plans;
+Not suitable for minors under 18 (use child-specific psychological age scales), acute schizophrenia, or severe brain injury with impaired cognition.
+Test duration: 30-40 minutes recommended. Complete independently in a quiet, distraction-free environment, avoid hints or proxy answering, ensure honest and objective responses.
+Test format: Paper-and-pencil or electronic questionnaire (phone or computer). Items are randomized by module to reduce order effects and response fatigue.
+II. Items and Options
+Option description
+All items use a 5-point scale (1 = completely not true, 2 = somewhat not true, 3 = unsure, 4 = somewhat true, 5 = completely true). There are no reverse-scored items; calculate dimension scores directly from the chosen values.
+1. Self-knowledge module (15 items)
+I can clearly state my 3 core strengths and 2 areas for improvement.
+When facing others' evaluations, I can distinguish "objective facts" from "subjective bias".
+I understand the fit between my interests, values, and career goals.
+When I fail to finish something, I first analyze my own reasons rather than blaming external factors.
+I can notice my emotional changes and behavioral response patterns under stress.
+I understand my interpersonal boundaries and know what makes me feel uncomfortable.
+I view my abilities objectively, neither blindly confident nor overly inferior.
+I know the 3 needs I value most in intimate relationships (e.g., security, respect).
+When others point out my mistakes, I listen first and reflect rather than rebutting immediately.
+I can identify my "comfort zone" and am willing to try to break through when needed.
+I understand my emotional triggers (e.g., being rejected or ignored).
+I can choose reasonable goals based on my abilities and avoid "over-ambitious" targets.
+I can accept my imperfections and do not over-criticize myself for small flaws.
+I know my role position in a team (e.g., decision maker, executor, coordinator).
+I can summarize my growth and shortcomings through daily reflection.
+2. Emotion regulation module (20 items)
+When misunderstood by others, I can calm down and then explain, rather than exploding immediately.
+When work or life stress is high, I have more than 3 effective stress relief methods (e.g., exercise, meditation).
+When facing criticism, I can control negative emotions and not take it out on others.
+Even after major setbacks (e.g., job loss, breakup), I can adjust within 1 month.
+I can notice others' emotional changes and avoid letting my mood affect them.
+When happy, I can share joy appropriately without excessive bragging that makes others uncomfortable.
+When angry, I pause actions first (e.g., deep breathe for 10 seconds) to avoid impulsive behavior.
+I can distinguish "emotion" from "fact" and not let emotion drive judgment.
+In long periods of routine life, I can proactively create small pleasures (e.g., hobbies) to regulate emotions.
+When others vent negative emotions to me, I can empathize without being "infected" by their mood.
+I rarely become overly irritable or anxious over small matters (e.g., traffic, lines).
+When facing uncertainty (e.g., unknown work tasks), I can control anxiety and move forward step by step.
+I can proactively express positive emotions (e.g., gratitude, appreciation) to enhance interpersonal interaction.
+When disappointed, I accept the emotion first and then seek solutions instead of falling into complaint.
+I can adjust emotional expression according to the situation (e.g., stay professional at work, relax in private).
+I do not remain depressed or fearful for a long time due to past negative experiences (e.g., being deceived).
+When feeling low, I actively seek support (e.g., talk to friends).
+I can allocate time reasonably to avoid anxiety caused by procrastination.
+I rarely bring negative work emotions into family life.
+When facing provocation, I can stay calm and not be angered into conflict.
+3. Social adaptation module (25 items)
+When entering a new environment (e.g., a new company or group), I can adapt to new relationships and rules within 1 month.
+When interacting with people with different values, I can respect differences without trying to force them to agree.
+At work, I can balance "cooperation" and "competition" without harming colleague relationships due to competition.
+When talking with elders, I can listen patiently even if I disagree, without directly rebutting.
+When others ask for help, I can respond reasonably based on my ability, not blindly agree or refuse.
+I can clearly express my needs and boundaries while respecting others' boundaries.
+In teamwork, when opinions differ, I can propose constructive solutions instead of being stubborn.
+When meeting strangers for the first time, I can naturally start a conversation without excessive nervousness.
+When others misunderstand me and explanations are ineffective, I can accept "not being understood" and not get stuck in inner wear.
+At work, I can get along with colleagues of different personalities (e.g., assertive, introverted).
+In social activities, I can adjust my words and behavior to the situation (e.g., proper in formal settings, relaxed in casual settings).
+When others violate my boundaries (e.g., overly probing privacy), I can stop it gently but firmly.
+When conflicts with a partner arise, I focus on "solving the problem" rather than "winning right or wrong".
+When facing workplace "hidden rules", I can uphold principles while avoiding unnecessary conflict.
+I can remember important people's preferences (e.g., friends' food dislikes, coworkers' birthdays) to strengthen connection.
+When a team task fails, I can take responsibility rather than shifting blame to others.
+When interacting with younger people, I can communicate as equals without talking down.
+When praised, I can say thank you sincerely without excessive humility or pride.
+When handling family conflicts (e.g., in-laws, siblings), I can stay neutral and not favor one side.
+I can arrange social time reasonably, not letting excessive socializing affect work and life, and not isolating for long periods.
+At work, I can accept "being criticized by leaders" and turn it into motivation for improvement.
+After disputes with friends, I can proactively break the ice and repair the relationship (if I was responsible).
+When facing others' "showing off", I can keep a calm mindset without jealousy or belittling.
+I can find a balance between "helping others" and "self-protection" and avoid being a pushover.
+In cross-cultural or cross-region exchange, I can respect others' customs and avoid offense.
+4. Future planning module (20 items)
+I have clear 3-year short-term goals (e.g., career promotion, skill development) and know how to move forward.
+I regularly (e.g., yearly) review goal progress and adjust subsequent plans.
+I have emergency savings (at least 3 months of living expenses) to handle unexpected situations (e.g., unemployment, illness).
+I proactively learn new skills (e.g., office software, foreign languages) to adapt to industry development.
+I have initial plans for retirement, medical coverage, etc. (e.g., insurance, savings).
+I can distinguish "necessary spending" from "desire spending" and manage finances rationally.
+I have long-term hobbies (persisting for over 1 year) and plan to deepen them (e.g., learning painting, practicing an instrument).
+I pay attention to industry trends and policy changes and adjust career direction in advance (e.g., avoid sunset industries).
+I have a clear vision for the long-term development of intimate relationships (e.g., marriage, family building).
+I proactively expand high-quality networks (e.g., industry exchanges, community events) to reserve resources for future development.
+I can balance "present enjoyment" and "long-term benefit" and not blindly overdraw the future (e.g., excessive debt).
+I have a health management plan (e.g., regular checkups, exercise) to prevent illness.
+I record my growth experiences (e.g., work notes, reflection diary) to support future decisions.
+When facing career bottlenecks, I can proactively find breakthrough paths (e.g., job change, transformation, further study).
+I have a clear position for my life values (e.g., "family first" or "career first").
+I will make contingency plans for sudden risks (e.g., family illness, job changes).
+I can set practical goals based on my abilities and resources, not daydream.
+I pay attention to social trends (e.g., technological progress, population changes) and adjust personal plans.
+I have a long-term self-improvement plan (e.g., part-time graduate study, professional certificates).
+I can accept the "uncertainty" of plans and adjust flexibly when changes occur, without anxiety or losing control.
+III. Scoring Standards / Weights
+(A) Basic scoring rules
+Option score mapping: strictly follow the 5-point scale. Values are fixed as:
+Completely not true = 1, somewhat not true = 2, unsure = 3, somewhat true = 4, completely true = 5.
+Module score calculation: sum item scores within each module to get raw module totals. Module ranges and maximums are:
+| Module name      | Items | Raw range | Module max |
+|------------------|-------|-----------|------------|
+| Self-knowledge   | 15    | 15-75     | 75         |
+| Emotion regulation | 20  | 20-100    | 100        |
+| Social adaptation | 25   | 25-125    | 125        |
+| Future planning  | 20    | 20-100    | 100        |
+Overall total score: sum of raw totals across four modules, range 80-400 (15+20+25+20=80 items, 75+100+125+100=400 points).
+Relative score calculation: to show maturity levels, compute relative scores:
+Module relative score = (module raw total / module max) x 100%
+Overall relative score = (overall raw total / 400) x 100%
+Psychological age conversion formula: based on national norms, Psychological Age (MA) = Actual Age (CA) + (overall relative score - 50%) x 10. Where:
+If overall relative score = 50%, psychological age approximately equals actual age (fit);
+If overall relative score > 50%, for each 10% above, psychological age is about 1 year older (e.g., CA=30, relative score=70%, MA about 30+(70%-50%)x10=32);
+If overall relative score < 50%, for each 10% below, psychological age is about 1 year younger (e.g., CA=30, relative score=30%, MA about 30-(50%-30%)x10=28);
+Psychological age results should be adjusted with module scores (e.g., if a module relative score < 30%, subtract an additional 0.5-1 year).
+(B) Weight explanation
+Equal weights within modules plus weighting across modules by item count:
+Within-module equal weights: all items in the same module have equal weight, as each item represents core traits (e.g., emotion regulation items cover awareness, expression, management). Factor analysis shows loadings >= 0.70, no additional weighting needed.
+Across modules: weights in the overall total are determined by item count:
+Self-knowledge (75/400=18.75%), emotion regulation (100/400=25%), social adaptation (125/400=31.25%), future planning (100/400=25%).
+This weighting matches empirical findings (social adaptation predicts psychological age strongest, thus highest weight; self-knowledge is foundational, thus relatively lower), ensuring scientific results.
+(C) Scoring notes
+If a module has >= 4 items choose "unsure (3 points)", note in the report "module results limited" because neutral responses may mask true maturity.
+If completion time < 25 minutes (average < 19 seconds per item), the questionnaire is invalid and should be retaken to avoid random response bias.
+If the social adaptation module relative score < 30%, even if overall is adequate, note "social adaptation significantly weak" and prioritize intervention.
+Psychological age conversion is for reference only; adjust by actual age stage (e.g., CA=18, MA should not be lower than 16; CA=65, MA should not exceed 70) to avoid extreme values.
+IV. Report Notes
+(A) Module maturity interpretation
+Based on module relative scores, each module is classified into low, medium, and high maturity with behaviors and development advice:
+Self-knowledge module (relative score = module score / 75 x 100%)
+Low maturity (20%-40%): unclear self-knowledge, difficulty evaluating strengths/weaknesses objectively, easily influenced by others' views, relies on others' opinions when making decisions. Advice: use weekly self-reflection diaries and 360-degree feedback to enhance self-awareness.
+Medium maturity (41%-70%): can identify strengths and weaknesses but self-doubt under stress, unclear boundary awareness. Advice: use goal decomposition exercises to strengthen self-knowledge by breaking big goals into small tasks and validating ability step by step.
+High maturity (71%-100%): clear and stable self-knowledge, objective about evaluations, clear boundaries and needs, balances self and reality in decisions. Maintain moderate reflection to avoid excessive self-criticism.
+Emotion regulation module (relative score = module score / 100 x 100%)
+Low maturity (20%-40%): large emotional swings, impulsive outbursts or suppressed inner wear, lack of effective stress relief, negative emotions last long (>1 month). Advice: learn emotion ABC theory and deep breathing relaxation; seek counseling if needed.
+Medium maturity (41%-70%): basic control but easily lose control under major stress (e.g., job loss, breakup), limited regulation methods. Advice: expand stress relief channels (exercise, meditation, art) to improve emotional flexibility.
+High maturity (71%-100%): stable emotions, quick awareness and proper expression, diverse and effective stress relief, negative emotions recover quickly (<1 week). Maintain emotional sensitivity and avoid over-rationalization that ignores emotional needs.
+Social adaptation module (relative score = module score / 125 x 100%)
+Low maturity (20%-40%): slow adaptation to new environments (>3 months), unclear boundaries (either over-compromise or overly rigid), weak conflict handling (avoid or escalate). Advice: join interpersonal communication training and learn nonviolent communication.
+Medium maturity (41%-70%): can adapt to routine environments and maintain basic harmony, but confused with value conflicts or complex disputes (e.g., family conflict), boundaries sometimes fuzzy. Advice: use role-play to practice complex interpersonal scenarios.
+High maturity (71%-100%): adapts quickly (<1 month), clear and flexible boundaries, respects differences, solves conflicts constructively, balances self and others' needs. Keep moderate socializing and avoid over-pleasing that drains self.
+Future planning module (relative score = module score / 100 x 100%)
+Low maturity (20%-40%): no clear goals, no financial planning (no emergency savings), lack long-term learning and risk awareness, passive "take it as it comes" state. Advice: start with 3-month goals and emergency savings to build planning ability.
+Medium maturity (41%-70%): has short-term goals (within 1 year) and initial financial planning (some emergency savings), but long-term goals (3+ years) are vague and risk plans insufficient. Advice: learn career planning models (e.g., SWOT) to improve long-term planning and contingencies.
+High maturity (71%-100%): clear goals (short and long term), reasonable financial planning (adequate emergency savings + protection), proactive learning, complete risk contingencies, flexible adjustment. Review goals regularly and avoid over-planning that ignores present experience.
+(B) Overall psychological age fit assessment
+Based on overall relative score and converted psychological age, classify fit into three levels and define interventions:
+Overly immature (overall relative score < 40%, psychological age < actual age - 2 years)
+Core traits: unclear self-knowledge, emotional instability, slow social adaptation, lack of future plans, behavior patterns skew young (e.g., relying on others' decisions, avoiding responsibility, impulsive consumption).
+Typical groups: recent graduates with limited social experience, adults from over-protective families.
+Advice: prioritize social adaptation and future planning, build maturity through workplace mentors and independent living practice (e.g., renting alone, managing finances).
+Basic fit (overall relative score 40%-60%, psychological age = actual age +/- 2 years)
+Core traits: basic self-knowledge, good emotion regulation, normal social adaptation, clear future planning, behaviors match age stage, occasional immaturity in complex situations (e.g., major conflicts, career transitions).
+Typical groups: most mentally healthy adults.
+Advice: improve weak modules (e.g., low emotion regulation) with case learning (analyze mature coping) and small-scope practice (e.g., proactively handle interpersonal conflicts).
+Overly mature (overall relative score > 60%, psychological age > actual age + 2 years)
+Core traits: overly clear self-knowledge (excessive self-criticism), overcontrolled emotions (suppressed expression), overly flexible social adaptation (over-compromise or calculation), overly detailed planning (anxious loss of control), behaviors skew old (e.g., giving up entertainment too early, over-worrying about risks).
+Typical groups: adults who took on family responsibility too early, people who grew rapidly after major trauma.
+Advice: focus on self-acceptance and emotional expression, balance maturity and vitality through mindfulness and moderate relaxation (cultivate hobbies) to avoid inner wear from over-maturity.
+(C) Special cases
+Module conflict interpretation: if "high self-knowledge + low social adaptation" (self-aware but poor social skills), focus on interpersonal practice (e.g., join social groups). If "high emotion regulation + low future planning" (stable emotions but no goals), use career exploration (tests, industry research) to clarify direction.
+Link with Dark Triad assessment: if the respondent also completes the Dark Triad assessment and the psychopathy dimension is high (emotional coldness), emotion regulation scores may be falsely high (misread as "stable"), and interviews should confirm whether it is emotional suppression rather than true maturity.
+Report limitations: this scale assesses psychological maturity and is not a clinical diagnosis; results are affected by response attitude (e.g., pretending to be "mature") and should be validated with daily behavior and interviews. Psychological age conversion is based on norms; individual differences (e.g., cultural background, life experience) may cause deviation and should be interpreted flexibly.
+(D) Application scenarios
+Career development: overly immature respondents should be excluded from management or client-facing roles; basic-fit respondents can choose development directions based on weak modules (e.g., strong social adaptation suits sales or PR); overly mature respondents should avoid high-pressure planning roles (e.g., strategy) and prefer balanced roles (e.g., technical R&D).
+Counseling: overly immature focus on growth interventions (skills training + practice guidance); overly mature focus on stress-reduction interventions (self-acceptance + relaxation training).
+Relationship counseling: partners with psychological age fit difference > 5 years should use communication training (understand each other's behavior patterns) and joint growth (improve weak modules) to reduce gaps and avoid conflicts due to maturity differences.
+Self-growth: respondents can choose improvement paths based on weak modules (e.g., if future planning is weak, read "Vision: Planning Three Major Career Stages"; if social adaptation is weak, read "Nonviolent Communication"); retest every 3-6 months to track progress.
+(Note: parts of this document may be AI-generated.)

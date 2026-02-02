@@ -1,0 +1,19 @@
+{
+  "id": "Adolescent Time Management Tendency Scale",
+  "title": "Adolescent Time Management Tendency Scale",
+  "scaleType": "unknown",
+  "items": [],
+  "sourceText": "Adolescent Time Management Tendency Scale.txt",
+  "scoringNotes": [
+    "Reverse Scoring Questions Time Value Personal Orientation",
+    "Using a 5-point scoring method, values are assigned from 1 to 5, ranging from 'completely disagree' to 'completely agree.' The 5 reverse-scored questions have been converted during the statistics. Youth Time Management Tendency Questionnaire Answer Sheet",
+    "The 5 reverse-scored questions have been converted during the statistics. Youth Time Management Tendency Questionnaire Answer Sheet Please fill in your personal information, then mark '√' on the appropriate option. There are no right or wrong answers, so please do not hesitate."
+  ],
+  "scoring": {
+    "reverseItemIds": [
+      5
+    ],
+    "note": "For reverse questions, please convert the scores according to the document instructions."
+  },
+  "needsItems": true
+}

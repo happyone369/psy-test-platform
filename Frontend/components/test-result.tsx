@@ -40,11 +40,22 @@ import {
   Radar as RechartsRadar,
   Cell,
 } from "recharts"
-import scalesData from "@/data/subjects-data.json"
-import questionsData from "@/data/questions-data.json"
+import { useI18n } from "@/lib/i18n-context"
 
 interface TestResultProps {
   scaleId: string
+  scalesData: {
+    scales: Array<{
+      id: string
+      name: string
+      description: string
+      total_items: number
+      expect_finish_time: number
+      category: string
+      dimensions?: Array<{ name: string; items: number }>
+    }>
+  }
+  questionsData: Record<string, { questions: Array<Record<string, unknown>> }>
 }
 
 interface DimensionResult {
@@ -55,24 +66,26 @@ interface DimensionResult {
   description: string
 }
 
-const mbtiTypeDescriptions: Record<string, { title: string; summary: string }> = {
-  ISTJ: { title: "检查员型", summary: "务实、可靠，重视秩序与规则，擅长系统化推进任务。" },
-  ISFJ: { title: "照顾者型", summary: "温和细致，注重责任与承诺，乐于守护他人需求。" },
-  INFJ: { title: "博爱型", summary: "理想主义且有洞察力，重视价值与意义，富有使命感。" },
-  INTJ: { title: "专家型", summary: "独立且有战略眼光，偏好规划与优化，追求高效与系统。" },
-  ISTP: { title: "冒险家型", summary: "冷静务实，喜欢动手解决问题，擅长即时应对与修复。" },
-  ISFP: { title: "艺术家型", summary: "温和敏感，重视当下体验与美感，追求自由与和谐。" },
-  INFP: { title: "哲学家型", summary: "内省理想，重视价值与真实感受，具强烈同理心。" },
-  INTP: { title: "学者型", summary: "逻辑严谨，喜欢探索原理与系统，偏好独立思考。" },
-  ESTP: { title: "挑战者型", summary: "行动导向，善于掌握现场节奏，敢于尝试与冒险。" },
-  ESFP: { title: "表演者型", summary: "热情开朗，重视人际互动与体验，享受即刻反馈。" },
-  ENFP: { title: "公关型", summary: "富有想象力与感染力，善于激励他人，追求可能性。" },
-  ENTP: { title: "智多星型", summary: "点子多、反应快，喜欢辩证与创新，擅长解决难题。" },
-  ESTJ: { title: "管家型", summary: "组织力强，重视效率与规则，擅长推动执行。" },
-  ESFJ: { title: "主人型", summary: "热心体贴，重视关系与秩序，善于照顾群体需要。" },
-  ENFJ: { title: "教导型", summary: "善于引导与激励他人，重视价值与共识。" },
-  ENTJ: { title: "统帅型", summary: "目标明确，擅长组织与决策，追求成果与影响力。" },
-}
+type Translator = (key: string, vars?: Record<string, string | number>) => string
+
+const getMbtiTypeDescriptions = (t: Translator): Record<string, { title: string; summary: string }> => ({
+  ISTJ: { title: t("检查员型"), summary: t("务实、可靠，重视秩序与规则，擅长系统化推进任务。") },
+  ISFJ: { title: t("照顾者型"), summary: t("温和细致，注重责任与承诺，乐于守护他人需求。") },
+  INFJ: { title: t("博爱型"), summary: t("理想主义且有洞察力，重视价值与意义，富有使命感。") },
+  INTJ: { title: t("专家型"), summary: t("独立且有战略眼光，偏好规划与优化，追求高效与系统。") },
+  ISTP: { title: t("冒险家型"), summary: t("冷静务实，喜欢动手解决问题，擅长即时应对与修复。") },
+  ISFP: { title: t("艺术家型"), summary: t("温和敏感，重视当下体验与美感，追求自由与和谐。") },
+  INFP: { title: t("哲学家型"), summary: t("内省理想，重视价值与真实感受，具强烈同理心。") },
+  INTP: { title: t("学者型"), summary: t("逻辑严谨，喜欢探索原理与系统，偏好独立思考。") },
+  ESTP: { title: t("挑战者型"), summary: t("行动导向，善于掌握现场节奏，敢于尝试与冒险。") },
+  ESFP: { title: t("表演者型"), summary: t("热情开朗，重视人际互动与体验，享受即刻反馈。") },
+  ENFP: { title: t("公关型"), summary: t("富有想象力与感染力，善于激励他人，追求可能性。") },
+  ENTP: { title: t("智多星型"), summary: t("点子多、反应快，喜欢辩证与创新，擅长解决难题。") },
+  ESTJ: { title: t("管家型"), summary: t("组织力强，重视效率与规则，擅长推动执行。") },
+  ESFJ: { title: t("主人型"), summary: t("热心体贴，重视关系与秩序，善于照顾群体需要。") },
+  ENFJ: { title: t("教导型"), summary: t("善于引导与激励他人，重视价值与共识。") },
+  ENTJ: { title: t("统帅型"), summary: t("目标明确，擅长组织与决策，追求成果与影响力。") },
+})
 
 function convertModernColorsToRgb(element: HTMLElement) {
   const allElements = element.querySelectorAll("*")
@@ -96,7 +109,8 @@ function convertModernColorsToRgb(element: HTMLElement) {
   })
 }
 
-export function TestResult({ scaleId }: TestResultProps) {
+export function TestResult({ scaleId, scalesData, questionsData }: TestResultProps) {
+  const { t, locale } = useI18n()
   const scale = scalesData.scales.find((s) => s.id === scaleId) || scalesData.scales[0]
   const [showContent, setShowContent] = useState(false)
   const [dimensionResults, setDimensionResults] = useState<DimensionResult[]>([])
@@ -355,19 +369,19 @@ export function TestResult({ scaleId }: TestResultProps) {
 
       if (score < 1.5) {
         level = "low"
-        description = "正常范围，状态良好"
+        description = t("正常范围，状态良好")
       } else if (score < 2) {
         level = "normal"
-        description = "处于正常水平"
+        description = t("处于正常水平")
       } else if (score < 2.5) {
         level = "mild"
-        description = "轻度偏高，建议关注"
+        description = t("轻度偏高，建议关注")
       } else if (score < 3.5) {
         level = "moderate"
-        description = "中度偏高，建议调整"
+        description = t("中度偏高，建议调整")
       } else {
         level = "severe"
-        description = "明显偏高，建议咨询"
+        description = t("明显偏高，建议咨询")
       }
 
       return {
@@ -382,18 +396,18 @@ export function TestResult({ scaleId }: TestResultProps) {
 
   const getLevelInfo = (score: number) => {
     if (score < 1.5) {
-      return { level: "low" as const, description: "正常范围，状态良好" }
+      return { level: "low" as const, description: t("正常范围，状态良好") }
     }
     if (score < 2) {
-      return { level: "normal" as const, description: "处于正常水平" }
+      return { level: "normal" as const, description: t("处于正常水平") }
     }
     if (score < 2.5) {
-      return { level: "mild" as const, description: "轻度偏高，建议关注" }
+      return { level: "mild" as const, description: t("轻度偏高，建议关注") }
     }
     if (score < 3.5) {
-      return { level: "moderate" as const, description: "中度偏高，建议调整" }
+      return { level: "moderate" as const, description: t("中度偏高，建议调整") }
     }
-    return { level: "severe" as const, description: "明显偏高，建议咨询" }
+    return { level: "severe" as const, description: t("明显偏高，建议咨询") }
   }
 
   type SrlProfile = {
@@ -490,7 +504,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: 0,
           maxScore: defaultMaxScore,
           level: "normal" as const,
-          description: "未作答",
+          description: t("未作答"),
         }
       }
       const sum = values.reduce((total, value) => total + value, 0)
@@ -501,7 +515,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         score: Number(avg.toFixed(2)),
         maxScore: defaultMaxScore,
         level: levelInfo.level,
-        description: `均分 ${avg.toFixed(2)}`,
+        description: t("均分 {{value}}", { value: avg.toFixed(2) }),
       }
     })
   }
@@ -567,7 +581,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: total,
           maxScore: 120,
           level: "normal",
-          description: `总分 ${total}/120`,
+          description: t("总分 {{score}}/120", { score: total }),
         },
       ]
     }
@@ -679,7 +693,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: Number(avgScore.toFixed(2)),
           maxScore: maxValue,
           level: "normal" as const,
-          description: `平均分 ${avgScore.toFixed(2)} / ${maxValue}`,
+          description: t("平均分 {{avg}} / {{max}}", { avg: avgScore.toFixed(2), max: maxValue }),
         }
       })
     }
@@ -755,10 +769,10 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
 
       return [
-        { name: "外向(E)", score: e, maxScore: 21, level: "normal", description: `E 分 ${e}/21` },
-        { name: "神经质(N)", score: n, maxScore: 24, level: "normal", description: `N 分 ${n}/24` },
-        { name: "精神质(P)", score: p, maxScore: 20, level: "normal", description: `P 分 ${p}/20` },
-        { name: "掩饰(L)", score: l, maxScore: 20, level: "normal", description: `L 分 ${l}/20` },
+        { name: "外向(E)", score: e, maxScore: 21, level: "normal", description: t("E 分 {{score}}/21", { score: e }) },
+        { name: "神经质(N)", score: n, maxScore: 24, level: "normal", description: t("N 分 {{score}}/24", { score: n }) },
+        { name: "精神质(P)", score: p, maxScore: 20, level: "normal", description: t("P 分 {{score}}/20", { score: p }) },
+        { name: "掩饰(L)", score: l, maxScore: 20, level: "normal", description: t("L 分 {{score}}/20", { score: l }) },
       ]
     }
 
@@ -845,8 +859,20 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
 
       return [
-        { name: "男性化特质", score: Number(mAvg.toFixed(2)), maxScore: 7, level: "normal", description: `平均分 ${mAvg.toFixed(2)}` },
-        { name: "女性化特质", score: Number(fAvg.toFixed(2)), maxScore: 7, level: "normal", description: `平均分 ${fAvg.toFixed(2)}` },
+        {
+          name: "男性化特质",
+          score: Number(mAvg.toFixed(2)),
+          maxScore: 7,
+          level: "normal",
+          description: t("平均分 {{avg}}", { avg: mAvg.toFixed(2) }),
+        },
+        {
+          name: "女性化特质",
+          score: Number(fAvg.toFixed(2)),
+          maxScore: 7,
+          level: "normal",
+          description: t("平均分 {{avg}}", { avg: fAvg.toFixed(2) }),
+        },
       ]
     }
 
@@ -910,10 +936,10 @@ export function TestResult({ scaleId }: TestResultProps) {
       else if (totalPercent >= 41) riskLevel = "中风险"
 
       const notes: string[] = [
-        `马基雅维利主义：${levelOf(machPercent)}强度（${mach}分）`,
-        `自恋：${levelOf(narPercent)}强度（${narcissism}分）`,
-        `精神病态：${levelOf(psyPercent)}强度（${psychopathy}分）`,
-        `整体风险：${riskLevel}（${total}分）`,
+        t("马基雅维利主义：{{level}}强度（{{score}}分）", { level: t(levelOf(machPercent)), score: mach }),
+        t("自恋：{{level}}强度（{{score}}分）", { level: t(levelOf(narPercent)), score: narcissism }),
+        t("精神病态：{{level}}强度（{{score}}分）", { level: t(levelOf(psyPercent)), score: psychopathy }),
+        t("整体风险：{{level}}（{{score}}分）", { level: t(riskLevel), score: total }),
       ]
 
       if (psychopathyRiskHits >= 3) {
@@ -930,9 +956,9 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
 
       return [
-        { name: "马基雅维利主义", score: mach, maxScore: machCount * 7, level: "normal", description: `得分 ${mach}` },
-        { name: "自恋", score: narcissism, maxScore: narCount * 7, level: "normal", description: `得分 ${narcissism}` },
-        { name: "精神病态", score: psychopathy, maxScore: psyCount * 7, level: "normal", description: `得分 ${psychopathy}` },
+        { name: "马基雅维利主义", score: mach, maxScore: machCount * 7, level: "normal", description: t("得分 {{score}}", { score: mach }) },
+        { name: "自恋", score: narcissism, maxScore: narCount * 7, level: "normal", description: t("得分 {{score}}", { score: narcissism }) },
+        { name: "精神病态", score: psychopathy, maxScore: psyCount * 7, level: "normal", description: t("得分 {{score}}", { score: psychopathy }) },
       ]
     }
 
@@ -1096,7 +1122,7 @@ export function TestResult({ scaleId }: TestResultProps) {
             score: item.score,
             maxScore: 100,
             level: "normal" as const,
-            description: `转化分 ${item.score}`,
+            description: t("转化分 {{score}}", { score: item.score }),
           }
         }
         let level: DimensionResult["level"] = "low"
@@ -1116,7 +1142,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: item.score,
           maxScore: 100,
           level,
-          description: `${label}（转化分 ${item.score}）`,
+          description: t("{{label}}（转化分 {{score}}）", { label: t(label), score: item.score }),
         }
       })
     }
@@ -1187,8 +1213,20 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
 
       return [
-        { name: "强迫思维", score: obsession, maxScore: 20, level: "normal", description: `分量表分 ${obsession}` },
-        { name: "强迫行为", score: compulsion, maxScore: 20, level: "normal", description: `分量表分 ${compulsion}` },
+        {
+          name: "强迫思维",
+          score: obsession,
+          maxScore: 20,
+          level: "normal",
+          description: t("分量表分 {{score}}", { score: obsession }),
+        },
+        {
+          name: "强迫行为",
+          score: compulsion,
+          maxScore: 20,
+          level: "normal",
+          description: t("分量表分 {{score}}", { score: compulsion }),
+        },
       ]
     }
 
@@ -1262,7 +1300,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score,
           maxScore: 5,
           level,
-          description: `得分 ${score}/5`,
+          description: t("得分 {{score}}/{{max}}", { score, max: 5 }),
         }
       })
     }
@@ -1372,7 +1410,11 @@ export function TestResult({ scaleId }: TestResultProps) {
           score,
           maxScore: 5,
           level: levelOf(score),
-          description: `${healthLabel(score)}：${healthNote(score)}（得分 ${score}）`,
+          description: t("{{label}}：{{note}}（得分 {{score}}）", {
+            label: t(healthLabel(score)),
+            note: t(healthNote(score)),
+            score,
+          }),
         }
       })
     }
@@ -1438,7 +1480,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: total,
           maxScore: 100,
           level: "normal",
-          description: `总分 ${total}/100`,
+          description: t("总分 {{score}}/100", { score: total }),
         },
       ]
     }
@@ -1495,7 +1537,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score,
           maxScore: 20,
           level,
-          description: `${description}（得分 ${score}/20）`,
+          description: t("{{desc}}（得分 {{score}}/20）", { desc: t(description), score }),
         }
       })
     }
@@ -1731,7 +1773,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score,
           maxScore,
           level,
-          description: `得分 ${score}/${maxScore}`,
+          description: t("得分 {{score}}/{{max}}", { score, max: maxScore }),
         }
       })
     }
@@ -1805,7 +1847,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: Number(avg.toFixed(2)),
           maxScore: 5,
           level,
-          description: `均分 ${avg.toFixed(2)}`,
+          description: t("均分 {{avg}}", { avg: avg.toFixed(2) }),
         }
       })
     }
@@ -1910,8 +1952,20 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
 
       return [
-        { name: "夜间睡眠障碍", score: night, maxScore: 15, level: "normal", description: `得分 ${night}/15` },
-        { name: "日间功能损害", score: day, maxScore: 9, level: "normal", description: `得分 ${day}/9` },
+        {
+          name: "夜间睡眠障碍",
+          score: night,
+          maxScore: 15,
+          level: "normal",
+          description: t("得分 {{score}}/{{max}}", { score: night, max: 15 }),
+        },
+        {
+          name: "日间功能损害",
+          score: day,
+          maxScore: 9,
+          level: "normal",
+          description: t("得分 {{score}}/{{max}}", { score: day, max: 9 }),
+        },
       ]
     }
 
@@ -1964,8 +2018,20 @@ export function TestResult({ scaleId }: TestResultProps) {
       })
 
       return [
-        { name: "精神性焦虑", score: psychic, maxScore: 28, level: "normal", description: `得分 ${psychic}/28` },
-        { name: "躯体性焦虑", score: somatic, maxScore: 28, level: "normal", description: `得分 ${somatic}/28` },
+        {
+          name: "精神性焦虑",
+          score: psychic,
+          maxScore: 28,
+          level: "normal",
+          description: t("得分 {{score}}/{{max}}", { score: psychic, max: 28 }),
+        },
+        {
+          name: "躯体性焦虑",
+          score: somatic,
+          maxScore: 28,
+          level: "normal",
+          description: t("得分 {{score}}/{{max}}", { score: somatic, max: 28 }),
+        },
       ]
     }
 
@@ -2035,21 +2101,21 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: Number(avgA.toFixed(2)),
           maxScore: 2,
           level: aInfo.level,
-          description: `得分 ${aScore}/22`,
+          description: t("得分 {{score}}/{{max}}", { score: aScore, max: 22 }),
         },
         {
           name: "B类",
           score: Number(avgB.toFixed(2)),
           maxScore: 2,
           level: bInfo.level,
-          description: `得分 ${bScore}/12`,
+          description: t("得分 {{score}}/{{max}}", { score: bScore, max: 12 }),
         },
         {
           name: "C类",
           score: Number(avgC.toFixed(2)),
           maxScore: 2,
           level: cInfo.level,
-          description: `得分 ${cScore}/6`,
+          description: t("得分 {{score}}/{{max}}", { score: cScore, max: 6 }),
         },
       ]
     }
@@ -2108,7 +2174,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         score: item.score,
         maxScore: 35,
         level: "normal",
-        description: `得分 ${item.score}/35`,
+        description: t("得分 {{score}}/{{max}}", { score: item.score, max: 35 }),
       }))
     }
 
@@ -2215,28 +2281,28 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: avoidance,
           maxScore: 105,
           level: avoidHigh ? "severe" : "normal",
-          description: `得分 ${avoidance}/105`,
+          description: t("得分 {{score}}/{{max}}", { score: avoidance, max: 105 }),
         },
         {
           name: "恋爱依恋焦虑",
           score: anxiety,
           maxScore: 105,
           level: anxHigh ? "severe" : "normal",
-          description: `得分 ${anxiety}/105`,
+          description: t("得分 {{score}}/{{max}}", { score: anxiety, max: 105 }),
         },
         ...motiveScores.map((item) => ({
           name: item.name,
           score: item.score,
           maxScore: 15,
           level: "normal" as const,
-          description: `得分 ${item.score}/15`,
+          description: t("得分 {{score}}/{{max}}", { score: item.score, max: 15 }),
         })),
         ...standardScores.map((item) => ({
           name: item.name,
           score: item.score,
           maxScore: 15,
           level: "normal" as const,
-          description: `得分 ${item.score}/15`,
+          description: t("得分 {{score}}/{{max}}", { score: item.score, max: 15 }),
         })),
       ]
     }
@@ -2323,21 +2389,21 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: Number(valueAvg.toFixed(2)),
           maxScore: maxValue,
           level: getLevelInfo(valueAvg).level,
-          description: `平均 ${valueAvg.toFixed(2)}/${maxValue}`,
+          description: t("平均 {{avg}}/{{max}}", { avg: valueAvg.toFixed(2), max: maxValue }),
         },
         {
           name: "时间监控观",
           score: Number(monitorAvg.toFixed(2)),
           maxScore: maxValue,
           level: getLevelInfo(monitorAvg).level,
-          description: `平均 ${monitorAvg.toFixed(2)}/${maxValue}`,
+          description: t("平均 {{avg}}/{{max}}", { avg: monitorAvg.toFixed(2), max: maxValue }),
         },
         {
           name: "时间效能感",
           score: Number(efficacyAvg.toFixed(2)),
           maxScore: maxValue,
           level: getLevelInfo(efficacyAvg).level,
-          description: `平均 ${efficacyAvg.toFixed(2)}/${maxValue}`,
+          description: t("平均 {{avg}}/{{max}}", { avg: efficacyAvg.toFixed(2), max: maxValue }),
         },
       ]
     }
@@ -2428,7 +2494,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         score: item.score,
         maxScore: 75,
         level: "normal" as const,
-        description: `得分 ${item.score}/75`,
+        description: t("得分 {{score}}/{{max}}", { score: item.score, max: 75 }),
       }))
     }
 
@@ -2560,7 +2626,7 @@ export function TestResult({ scaleId }: TestResultProps) {
         score: item.score,
         maxScore: 8,
         level: "normal" as const,
-        description: `得分 ${item.score}/8`,
+        description: t("得分 {{score}}/{{max}}", { score: item.score, max: 8 }),
       }))
     }
 
@@ -2638,7 +2704,11 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: item.score,
           maxScore: 45,
           level,
-          description: `${levelLabel}（${item.score}/45）`,
+          description: t("{{label}}（{{score}}/{{max}}）", {
+            label: t(levelLabel),
+            score: item.score,
+            max: 45,
+          }),
         }
       })
     }
@@ -2712,7 +2782,11 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: item.score,
           maxScore: item.maxScore,
           level: levelLabel,
-          description: `${item.level}（${item.score}/${item.maxScore}）`,
+          description: t("{{label}}（{{score}}/{{max}}）", {
+            label: t(item.level),
+            score: item.score,
+            max: item.maxScore,
+          }),
         }
       })
     }
@@ -2791,7 +2865,11 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: item.score,
           maxScore: item.maxScore,
           level: levelLabel,
-          description: `${item.level}（${item.score}/${item.maxScore}）`,
+          description: t("{{label}}（{{score}}/{{max}}）", {
+            label: t(item.level),
+            score: item.score,
+            max: item.maxScore,
+          }),
         }
       })
     }
@@ -2883,7 +2961,11 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: item.score,
           maxScore: item.maxScore || 0,
           level,
-          description: `${label}（${item.score}/${item.maxScore || 0}）`,
+          description: t("{{label}}（{{score}}/{{max}}）", {
+            label: t(label),
+            score: item.score,
+            max: item.maxScore || 0,
+          }),
         }
       })
     }
@@ -2940,7 +3022,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: normalizedScore,
           maxScore: 5,
           level: level === "非常好" ? "low" : level === "较好" ? "normal" : level === "一般" ? "mild" : "severe",
-          description: `总分 ${totalScore}/32 · ${level}`,
+          description: t("总分 {{score}}/32 · {{level}}", { score: totalScore, level: t(level) }),
         },
       ]
     }
@@ -2997,7 +3079,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: totalScore,
           maxScore: 28,
           level: level === "抗挫能力很强" ? "low" : level === "抗挫能力一般" ? "normal" : "severe",
-          description: `总分 ${totalScore}/28 · ${level}`,
+          description: t("总分 {{score}}/28 · {{level}}", { score: totalScore, level: t(level) }),
         },
       ]
     }
@@ -3057,7 +3139,7 @@ export function TestResult({ scaleId }: TestResultProps) {
               : level.includes("轻度")
                 ? "mild"
                 : "normal",
-          description: `总分 ${totalScore}/99 · ${level}`,
+          description: t("总分 {{score}}/99 · {{level}}", { score: totalScore, level: t(level) }),
         },
       ]
     }
@@ -3165,12 +3247,17 @@ export function TestResult({ scaleId }: TestResultProps) {
         const maxScore = dim.items * 5
         const avg = dim.items > 0 ? score / dim.items : 0
         const levelInfo = getLevelInfo(avg)
+        const avgLabel = avg.toFixed(2)
         return {
           name: dim.name,
-          score: Number(avg.toFixed(2)),
+          score: Number(avgLabel),
           maxScore: 5,
           level: levelInfo.level,
-          description: `均分 ${avg.toFixed(2)}（${score}/${maxScore}）`,
+          description: t("均分 {{avg}}（{{score}}/{{max}}）", {
+            avg: avgLabel,
+            score,
+            max: maxScore,
+          }),
         }
       })
     }
@@ -3229,7 +3316,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: Number(avg.toFixed(2)),
           maxScore: maxValue,
           level: sum <= 23 ? "normal" : sum <= 35 ? "mild" : "severe",
-          description: `总分 ${sum}/50 · ${band.level}`,
+          description: t("总分 {{score}}/50 · {{level}}", { score: sum, level: t(band.level) }),
         }
       })
 
@@ -3287,8 +3374,10 @@ export function TestResult({ scaleId }: TestResultProps) {
       const sorted = Object.entries(counts).sort((a, b) => b[1] - a[1])
       const dominantKey = (sorted[0]?.[0] || "D") as keyof typeof counts
       const secondaryKey = sorted[1]?.[0] as keyof typeof counts | undefined
-      const dominantLabel = `${typeNames[dominantKey]}（${dominantKey}）`
-      const secondaryLabel = secondaryKey ? `${typeNames[secondaryKey]}（${secondaryKey}）` : undefined
+      const dominantLabel = t("{{name}}（{{code}}）", { name: t(typeNames[dominantKey]), code: dominantKey })
+      const secondaryLabel = secondaryKey
+        ? t("{{name}}（{{code}}）", { name: t(typeNames[secondaryKey]), code: secondaryKey })
+        : undefined
 
       setDiscSummary({
         dominant: dominantLabel,
@@ -3305,28 +3394,28 @@ export function TestResult({ scaleId }: TestResultProps) {
           score: toScore(counts.D),
           maxScore: 5,
           level: "normal",
-          description: `选择 ${counts.D}/${totalQuestions}`,
+          description: t("选择 {{count}}/{{total}}", { count: counts.D, total: totalQuestions }),
         },
         {
           name: "影响(I)",
           score: toScore(counts.I),
           maxScore: 5,
           level: "normal",
-          description: `选择 ${counts.I}/${totalQuestions}`,
+          description: t("选择 {{count}}/{{total}}", { count: counts.I, total: totalQuestions }),
         },
         {
           name: "稳健(S)",
           score: toScore(counts.S),
           maxScore: 5,
           level: "normal",
-          description: `选择 ${counts.S}/${totalQuestions}`,
+          description: t("选择 {{count}}/{{total}}", { count: counts.S, total: totalQuestions }),
         },
         {
           name: "谨慎(C)",
           score: toScore(counts.C),
           maxScore: 5,
           level: "normal",
-          description: `选择 ${counts.C}/${totalQuestions}`,
+          description: t("选择 {{count}}/{{total}}", { count: counts.C, total: totalQuestions }),
         },
       ]
     }
@@ -3471,7 +3560,11 @@ export function TestResult({ scaleId }: TestResultProps) {
         score: counts[dominant],
         maxScore: total,
         level: "normal" as const,
-        description: `倾向 ${dominant}（${counts[a]}:${counts[b]}）`,
+        description: t("倾向 {{dominant}}（{{left}}:{{right}}）", {
+          dominant,
+          left: counts[a],
+          right: counts[b],
+        }),
       }
     }
 
@@ -4324,21 +4417,21 @@ export function TestResult({ scaleId }: TestResultProps) {
   const positiveCount = dimensionResults.filter((d) => d.score >= 2).length
   const severeCount = dimensionResults.filter((d) => d.level === "severe" || d.level === "moderate").length
   const dimensionAnnotationMap: Record<string, string> = {
-    家庭氛围与父母关系: "反映家庭互动氛围与亲密度，对情绪安全感有直接影响。",
-    父母教养方式与言语对待: "反映教养方式与语言对待对自我评价与压力感的影响。",
-    身体与行为对待: "反映身体层面的对待方式及其对安全感与防御的影响。",
-    隐私与边界侵犯: "反映边界感与隐私被尊重的程度，影响自我保护与信任感。",
-    情感忽视与责任强加: "反映情感支持缺失与责任过度，易带来内疚与过度承担。",
-    个人成长与人际影响: "反映原生经验对自我成长、人际信任与关系模式的影响。",
-    原生家庭烙印: "反映早期家庭经验对关系模式与信任感的持续影响。",
-    自我价值感: "反映自我评价与自我肯定程度，对自信与行动力有影响。",
-    边界建立与维护: "反映设定界限与表达需求的能力，影响关系质量。",
-    情绪调节与表达: "反映情绪觉察与表达能力，影响压力应对与冲突处理。",
-    社会支持与求助: "反映向外寻求支持的意愿与能力，影响恢复速度。",
-    情绪感知: "反映对自身情绪的识别与觉察能力。",
-    自我情绪管理: "反映对情绪的调节与稳定能力。",
-    他人情绪管理: "反映理解他人情绪与给予支持的能力。",
-    情绪运用与表达: "反映将情绪转化为行动与有效表达的能力。",
+    家庭氛围与父母关系: t("反映家庭互动氛围与亲密度，对情绪安全感有直接影响。"),
+    父母教养方式与言语对待: t("反映教养方式与语言对待对自我评价与压力感的影响。"),
+    身体与行为对待: t("反映身体层面的对待方式及其对安全感与防御的影响。"),
+    隐私与边界侵犯: t("反映边界感与隐私被尊重的程度，影响自我保护与信任感。"),
+    情感忽视与责任强加: t("反映情感支持缺失与责任过度，易带来内疚与过度承担。"),
+    个人成长与人际影响: t("反映原生经验对自我成长、人际信任与关系模式的影响。"),
+    原生家庭烙印: t("反映早期家庭经验对关系模式与信任感的持续影响。"),
+    自我价值感: t("反映自我评价与自我肯定程度，对自信与行动力有影响。"),
+    边界建立与维护: t("反映设定界限与表达需求的能力，影响关系质量。"),
+    情绪调节与表达: t("反映情绪觉察与表达能力，影响压力应对与冲突处理。"),
+    社会支持与求助: t("反映向外寻求支持的意愿与能力，影响恢复速度。"),
+    情绪感知: t("反映对自身情绪的识别与觉察能力。"),
+    自我情绪管理: t("反映对情绪的调节与稳定能力。"),
+    他人情绪管理: t("反映理解他人情绪与给予支持的能力。"),
+    情绪运用与表达: t("反映将情绪转化为行动与有效表达的能力。"),
   }
   const getDimensionAnnotation = (result: DimensionResult) => {
     if (dimensionAnnotationMap[result.name]) {
@@ -4346,23 +4439,23 @@ export function TestResult({ scaleId }: TestResultProps) {
     }
     const name = result.name
     const keywordRules: Array<{ match: RegExp; note: string }> = [
-      { match: /综合评估|总评|总体|整体/i, note: "反映整体状态水平，用于判断当前总体趋势与风险。" },
-      { match: /情绪|情感/i, note: "反映情绪体验与稳定性，影响压力应对与日常功能。" },
-      { match: /认知|思维|注意|记忆|学习/i, note: "反映认知加工与学习效率，影响专注与任务完成质量。" },
-      { match: /人际|社交|沟通|关系/i, note: "反映人际互动与沟通质量，影响支持系统与关系稳定性。" },
-      { match: /睡眠|作息/i, note: "反映睡眠与作息质量，影响恢复力与情绪稳定。" },
-      { match: /焦虑|压力|紧张/i, note: "反映焦虑与压力水平，影响身心反应与表现。" },
-      { match: /抑郁|低落|悲观/i, note: "反映低落情绪与动力水平，影响兴趣与行动力。" },
-      { match: /行为|行动|执行|习惯/i, note: "反映行为执行与习惯强度，影响目标达成与自控。" },
-      { match: /自我|价值|自尊/i, note: "反映自我评价与价值感，影响自信与决策能力。" },
-      { match: /动机|兴趣|目标/i, note: "反映动机与兴趣取向，影响学习与选择方向。" },
-      { match: /身体|生理|躯体/i, note: "反映躯体反应强度，可能与压力或情绪相关。" },
+      { match: /综合评估|总评|总体|整体/i, note: t("反映整体状态水平，用于判断当前总体趋势与风险。") },
+      { match: /情绪|情感/i, note: t("反映情绪体验与稳定性，影响压力应对与日常功能。") },
+      { match: /认知|思维|注意|记忆|学习/i, note: t("反映认知加工与学习效率，影响专注与任务完成质量。") },
+      { match: /人际|社交|沟通|关系/i, note: t("反映人际互动与沟通质量，影响支持系统与关系稳定性。") },
+      { match: /睡眠|作息/i, note: t("反映睡眠与作息质量，影响恢复力与情绪稳定。") },
+      { match: /焦虑|压力|紧张/i, note: t("反映焦虑与压力水平，影响身心反应与表现。") },
+      { match: /抑郁|低落|悲观/i, note: t("反映低落情绪与动力水平，影响兴趣与行动力。") },
+      { match: /行为|行动|执行|习惯/i, note: t("反映行为执行与习惯强度，影响目标达成与自控。") },
+      { match: /自我|价值|自尊/i, note: t("反映自我评价与价值感，影响自信与决策能力。") },
+      { match: /动机|兴趣|目标/i, note: t("反映动机与兴趣取向，影响学习与选择方向。") },
+      { match: /身体|生理|躯体/i, note: t("反映躯体反应强度，可能与压力或情绪相关。") },
     ]
     const matched = keywordRules.find((rule) => rule.match.test(name))
     if (matched) {
       return matched.note
     }
-    return `该维度用于观察「${name}」相关表现，帮助理解当前状态差异与调整方向。`
+    return t("该维度用于观察「{{name}}」相关表现，帮助理解当前状态差异与调整方向。", { name })
   }
   const hasHighRisk =
     severeCount > 0 ||
@@ -4379,24 +4472,27 @@ export function TestResult({ scaleId }: TestResultProps) {
     .filter((item) => item.level !== "low" && item.level !== "normal")
     .slice(0, 2)
   const focusHint =
-    focusDimensions.length > 0 ? `建议优先关注：${focusDimensions.map((item) => item.name).join("、")}。` : ""
+    focusDimensions.length > 0
+      ? t("建议优先关注：{{items}}。", { items: focusDimensions.map((item) => t(item.name)).join("、") })
+      : ""
+  const focusHintFallback = t("记录触发压力的情境与想法，找到可控的应对方式。")
 
   const adjustmentSuggestions = (() => {
     if (scaleId === "scale-12" && examAnxietySummary) {
       const base = [
         {
-          title: "考前节奏管理",
-          description: "将复习任务拆分为小段，配合固定作息与休息间隔。",
+          title: t("考前节奏管理"),
+          description: t("将复习任务拆分为小段，配合固定作息与休息间隔。"),
         },
         {
-          title: "模拟训练",
-          description: "通过小测或模拟考试降低不确定性，提高熟悉度。",
+          title: t("模拟训练"),
+          description: t("通过小测或模拟考试降低不确定性，提高熟悉度。"),
         },
       ]
       if (examAnxietySummary.level.includes("中度") || examAnxietySummary.level.includes("重度")) {
         base.push({
-          title: "重点减压",
-          description: "优先安排放松训练或短期咨询，避免焦虑累积影响发挥。",
+          title: t("重点减压"),
+          description: t("优先安排放松训练或短期咨询，避免焦虑累积影响发挥。"),
         })
       }
       return base
@@ -4405,14 +4501,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     if (scaleId === "scale-7" && resilienceSummary) {
       return [
         {
-          title: "挫折复盘",
-          description: "用“事实-感受-下一步”结构记录挫折经历，建立可复用策略。",
+          title: t("挫折复盘"),
+          description: t("用“事实-感受-下一步”结构记录挫折经历，建立可复用策略。"),
         },
         {
-          title: "行动恢复",
+          title: t("行动恢复"),
           description: resilienceSummary.level.includes("较弱")
-            ? "从小目标开始恢复行动力，逐步增加挑战强度。"
-            : "保持现有抗压方式，并定期自我复盘巩固优势。",
+            ? t("从小目标开始恢复行动力，逐步增加挑战强度。")
+            : t("保持现有抗压方式，并定期自我复盘巩固优势。"),
         },
       ]
     }
@@ -4421,18 +4517,18 @@ export function TestResult({ scaleId }: TestResultProps) {
       const topDims = eqSummary.dimensionNotes.filter((item) => item.level !== "高").slice(0, 2)
       return [
         {
-          title: "情绪觉察训练",
-          description: "每日记录 1-2 次情绪变化与触发因素，提升自我识别能力。",
+          title: t("情绪觉察训练"),
+          description: t("每日记录 1-2 次情绪变化与触发因素，提升自我识别能力。"),
         },
         ...(topDims.length > 0
           ? topDims.map((item) => ({
-              title: `${item.name}强化`,
-              description: item.note,
+              title: t("{{name}}强化", { name: t(item.name) }),
+              description: t(item.note),
             }))
           : [
               {
-                title: "优势保持",
-                description: "整体情绪能力较稳，可继续保持稳定节奏并强化人际互动。",
+                title: t("优势保持"),
+                description: t("整体情绪能力较稳，可继续保持稳定节奏并强化人际互动。"),
               },
             ]),
       ]
@@ -4441,18 +4537,18 @@ export function TestResult({ scaleId }: TestResultProps) {
     if (scaleId === "scale-2" && studyHabitSummary) {
       return [
         {
-          title: "学习计划",
-          description: "为每日任务设定固定时段与优先级，避免临时突击。",
+          title: t("学习计划"),
+          description: t("为每日任务设定固定时段与优先级，避免临时突击。"),
         },
         {
-          title: "复盘与修正",
-          description: "每周进行一次学习复盘，整理错题与薄弱环节。",
+          title: t("复盘与修正"),
+          description: t("每周进行一次学习复盘，整理错题与薄弱环节。"),
         },
         {
-          title: "专注环境",
+          title: t("专注环境"),
           description: studyHabitSummary.level.includes("一般") || studyHabitSummary.level.includes("需改进")
-            ? "减少干扰源，设定番茄钟或短时深度学习段。"
-            : "保持现有节奏，并尝试稳定作息与轻度运动。",
+            ? t("减少干扰源，设定番茄钟或短时深度学习段。")
+            : t("保持现有节奏，并尝试稳定作息与轻度运动。"),
         },
       ]
     }
@@ -4460,12 +4556,12 @@ export function TestResult({ scaleId }: TestResultProps) {
     if (scaleId === "scale-4" && subjectInterestSummary) {
       return [
         {
-          title: "兴趣验证",
-          description: "通过课程体验、社团或项目实践验证兴趣是否稳定。",
+          title: t("兴趣验证"),
+          description: t("通过课程体验、社团或项目实践验证兴趣是否稳定。"),
         },
         {
-          title: "优势对齐",
-          description: "结合高分学科维度设定下一阶段学习方向。",
+          title: t("优势对齐"),
+          description: t("结合高分学科维度设定下一阶段学习方向。"),
         },
       ]
     }
@@ -4473,14 +4569,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     if (scaleId === "115" && familyOriginSummary) {
       return [
         {
-          title: "情绪界限",
-          description: "明确个人边界与情绪责任，减少自我压抑与过度承担。",
+          title: t("情绪界限"),
+          description: t("明确个人边界与情绪责任，减少自我压抑与过度承担。"),
         },
         {
-          title: "支持系统",
+          title: t("支持系统"),
           description: familyOriginSummary.level.includes("三级") || familyOriginSummary.level.includes("四级")
-            ? "建议寻求专业支持，系统梳理原生家庭影响。"
-            : "与可信任的人沟通，建立稳定支持网络。",
+            ? t("建议寻求专业支持，系统梳理原生家庭影响。")
+            : t("与可信任的人沟通，建立稳定支持网络。"),
         },
       ]
     }
@@ -4488,12 +4584,14 @@ export function TestResult({ scaleId }: TestResultProps) {
     if (scaleId === "40" && vulnerabilitySummary) {
       return [
         {
-          title: "关系边界",
-          description: "练习清晰表达需求与拒绝，减少讨好与自我否定。",
+          title: t("关系边界"),
+          description: t("练习清晰表达需求与拒绝，减少讨好与自我否定。"),
         },
         {
-          title: "自我价值",
-          description: vulnerabilitySummary.level.includes("较高") ? "建议优先修复自我价值感与安全感。" : "持续巩固自我价值感与支持系统。",
+          title: t("自我价值"),
+          description: vulnerabilitySummary.level.includes("较高")
+            ? t("建议优先修复自我价值感与安全感。")
+            : t("持续巩固自我价值感与支持系统。"),
         },
       ]
     }
@@ -4501,97 +4599,99 @@ export function TestResult({ scaleId }: TestResultProps) {
     if (scaleId === "srl-58-126" && srlSummary) {
       return [
         {
-          title: "情绪支持",
-          description: srlSummary.level.includes("高") ? "建议尽快寻求专业支持并建立稳定沟通环境。" : "关注情绪反应与关系体验，建立安全沟通。",
+          title: t("情绪支持"),
+          description: srlSummary.level.includes("高")
+            ? t("建议尽快寻求专业支持并建立稳定沟通环境。")
+            : t("关注情绪反应与关系体验，建立安全沟通。"),
         },
         {
-          title: "自我调节",
-          description: "通过日常记录与触发点识别，减少回避与压抑行为。",
+          title: t("自我调节"),
+          description: t("通过日常记录与触发点识别，减少回避与压抑行为。"),
         },
       ]
     }
 
     return [
       {
-        title: "保持规律作息",
-        description: "建立稳定的睡眠和饮食规律，为身心健康打下基础。",
+        title: t("保持规律作息"),
+        description: t("建立稳定的睡眠和饮食规律，为身心健康打下基础。"),
       },
       {
-        title: "适度运动锻炼",
-        description: "每周进行 3-5 次中等强度运动，如快走、游泳或瑜伽。",
+        title: t("适度运动锻炼"),
+        description: t("每周进行 3-5 次中等强度运动，如快走、游泳或瑜伽。"),
       },
       {
-        title: "情绪与压力记录",
-        description: `${focusHint || "记录触发压力的情境，找到可控的应对方式。"}`,
+        title: t("情绪与压力记录"),
+        description: focusHint || t("记录触发压力的情境，找到可控的应对方式。"),
       },
       {
-        title: "支持系统",
-        description: "保持与家人朋友的联系，必要时寻求专业支持。",
+        title: t("支持系统"),
+        description: t("保持与家人朋友的联系，必要时寻求专业支持。"),
       },
       {
-        title: "复测与自我追踪",
-        description: "建议每 4-8 周进行一次复测，记录情绪、睡眠与压力变化，观察调整效果。",
+        title: t("复测与自我追踪"),
+        description: t("建议每 4-8 周进行一次复测，记录情绪、睡眠与压力变化，观察调整效果。"),
       },
     ]
   })()
 
   const clinicalAdviceSections = (() => [
     {
-      title: "即时风险提示",
+      title: t("即时风险提示"),
       items: [
         hasHighRisk
-          ? "当前存在需要重点关注的维度或分级偏高，若已影响学习/工作/睡眠/人际功能，请尽快寻求专业支持。"
-          : "若出现持续痛苦、情绪失控、睡眠明显受损或功能下降，建议尽早寻求专业支持。",
-        "如出现自伤意念、持续绝望或强烈冲动，请立即联系身边可信任的人或专业机构，避免独自承担。",
-        "若症状突然加重或伴随明显躯体反应（心悸、胸闷、惊恐等），请优先就医评估。",
+          ? t("当前存在需要重点关注的维度或分级偏高，若已影响学习/工作/睡眠/人际功能，请尽快寻求专业支持。")
+          : t("若出现持续痛苦、情绪失控、睡眠明显受损或功能下降，建议尽早寻求专业支持。"),
+        t("如出现自伤意念、持续绝望或强烈冲动，请立即联系身边可信任的人或专业机构，避免独自承担。"),
+        t("若症状突然加重或伴随明显躯体反应（心悸、胸闷、惊恐等），请优先就医评估。"),
       ],
     },
     {
-      title: "生活作息与身心调节",
+      title: t("生活作息与身心调节"),
       items: [
-        "保持固定睡眠与起床时间，优先保证 7-9 小时睡眠，避免连续熬夜。",
-        "每周安排 3-5 次中等强度运动（快走/慢跑/游泳），帮助释放压力与改善情绪。",
-        "饮食尽量规律，减少高咖啡因与高糖摄入，保证水分补充。",
+        t("保持固定睡眠与起床时间，优先保证 7-9 小时睡眠，避免连续熬夜。"),
+        t("每周安排 3-5 次中等强度运动（快走/慢跑/游泳），帮助释放压力与改善情绪。"),
+        t("饮食尽量规律，减少高咖啡因与高糖摄入，保证水分补充。"),
       ],
     },
     {
-      title: "情绪调节与压力管理",
+      title: t("情绪调节与压力管理"),
       items: [
-        "使用深呼吸、正念或渐进性肌肉放松，尤其在紧张或焦虑升高时。",
-        `${focusHint || "记录触发压力的情境与想法，找到可控的应对方式。"}可在 1-2 周内观察变化。`,
-        "将压力源拆分为可处理的小块，并为每一块设定时间窗口。",
+        t("使用深呼吸、正念或渐进性肌肉放松，尤其在紧张或焦虑升高时。"),
+        t("{{hint}}可在 1-2 周内观察变化。", { hint: focusHint || focusHintFallback }),
+        t("将压力源拆分为可处理的小块，并为每一块设定时间窗口。"),
       ],
     },
     {
-      title: "认知与行为调整",
+      title: t("认知与行为调整"),
       items: [
-        "将目标拆成可执行的小步骤，完成后给予正向反馈，降低挫败感。",
-        "练习用更客观的视角看待结果，减少“非黑即白”与灾难化想法。",
-        "在重要任务前进行 5-10 分钟预演，提高掌控感与信心。",
+        t("将目标拆成可执行的小步骤，完成后给予正向反馈，降低挫败感。"),
+        t("练习用更客观的视角看待结果，减少“非黑即白”与灾难化想法。"),
+        t("在重要任务前进行 5-10 分钟预演，提高掌控感与信心。"),
       ],
     },
     {
-      title: "人际与支持系统",
+      title: t("人际与支持系统"),
       items: [
-        "与家人、朋友或老师保持沟通，明确自己需要的支持方式（倾听/建议/陪伴）。",
-        "建立稳定支持名单（至少 2-3 人），出现压力时有可联系对象。",
-        "避免长期独自承受压力，必要时与专业人士建立定期沟通机制。",
+        t("与家人、朋友或老师保持沟通，明确自己需要的支持方式（倾听/建议/陪伴）。"),
+        t("建立稳定支持名单（至少 2-3 人），出现压力时有可联系对象。"),
+        t("避免长期独自承受压力，必要时与专业人士建立定期沟通机制。"),
       ],
     },
     {
-      title: "追踪与再测",
+      title: t("追踪与再测"),
       items: [
-        "建议每 4-8 周复测一次，观察分数变化与症状趋势。",
-        "记录睡眠、情绪波动与压力事件，形成“变化日志”以便对照。",
-        "若分数持续升高或症状恶化，应优先考虑专业支持。",
+        t("建议每 4-8 周复测一次，观察分数变化与症状趋势。"),
+        t("记录睡眠、情绪波动与压力事件，形成“变化日志”以便对照。"),
+        t("若分数持续升高或症状恶化，应优先考虑专业支持。"),
       ],
     },
     {
-      title: "专业咨询指引",
+      title: t("专业咨询指引"),
       items: [
-        "如果困扰持续 2-4 周仍未改善，可考虑心理咨询或医学评估。",
-        "出现明显功能受损（学习/工作下降、人际严重退缩）时，建议尽快咨询。",
-        "本测评不替代临床诊断，建议结合专业意见综合判断。",
+        t("如果困扰持续 2-4 周仍未改善，可考虑心理咨询或医学评估。"),
+        t("出现明显功能受损（学习/工作下降、人际严重退缩）时，建议尽快咨询。"),
+        t("本测评不替代临床诊断，建议结合专业意见综合判断。"),
       ],
     },
   ])()
@@ -4599,54 +4699,65 @@ export function TestResult({ scaleId }: TestResultProps) {
   // 获取整体评级
   const getOverallRating = () => {
     if (dimensionResults.length === 0) {
-      return { label: "暂无", color: "text-muted-foreground", bg: "bg-muted/50" }
+      return { label: t("暂无"), color: "text-muted-foreground", bg: "bg-muted/50" }
     }
     if (scaleId === "scale") {
       if (normalizedAverageScore >= 4.2)
         return {
-          label: "优秀",
+          label: t("优秀"),
           color: "text-emerald-600 dark:text-emerald-400",
           bg: "bg-emerald-100 dark:bg-emerald-900/30",
         }
       if (normalizedAverageScore >= 3.5)
-        return { label: "良好", color: "text-[var(--primary-text)]", bg: "bg-primary" }
+        return { label: t("良好"), color: "text-[var(--primary-text)]", bg: "bg-primary" }
       if (normalizedAverageScore >= 2.5)
         return {
-          label: "一般",
+          label: t("一般"),
           color: "text-amber-600 dark:text-amber-400",
           bg: "bg-amber-100 dark:bg-amber-900/30",
         }
-      return { label: "需关注", color: "text-rose-600 dark:text-rose-400", bg: "bg-rose-100 dark:bg-rose-900/30" }
+      return {
+        label: t("需关注"),
+        color: "text-rose-600 dark:text-rose-400",
+        bg: "bg-rose-100 dark:bg-rose-900/30",
+      }
     }
     if (normalizedAverageScore < 1.5)
       return {
-        label: "优秀",
+        label: t("优秀"),
         color: "text-emerald-600 dark:text-emerald-400",
         bg: "bg-emerald-100 dark:bg-emerald-900/30",
       }
-    if (normalizedAverageScore < 2) return { label: "良好", color: "text-[var(--primary-text)]", bg: "bg-primary" }
+    if (normalizedAverageScore < 2)
+      return { label: t("良好"), color: "text-[var(--primary-text)]", bg: "bg-primary" }
     if (normalizedAverageScore < 2.5)
-      return { label: "一般", color: "text-amber-600 dark:text-amber-400", bg: "bg-amber-100 dark:bg-amber-900/30" }
-    return { label: "需关注", color: "text-rose-600 dark:text-rose-400", bg: "bg-rose-100 dark:bg-rose-900/30" }
+      return { label: t("一般"), color: "text-amber-600 dark:text-amber-400", bg: "bg-amber-100 dark:bg-amber-900/30" }
+    return { label: t("需关注"), color: "text-rose-600 dark:text-rose-400", bg: "bg-rose-100 dark:bg-rose-900/30" }
   }
 
   const overallRating = getOverallRating()
 
   // 图表数据
-  const barChartData = dimensionResults.map((d) => ({
-    name: d.name.length > 4 ? d.name.slice(0, 4) + "..." : d.name,
-    fullName: d.name,
-    score: d.score,
-    level: d.level,
-  }))
+  const barChartData = dimensionResults.map((d) => {
+    const translatedName = t(d.name)
+    return {
+      name: translatedName.length > 4 ? `${translatedName.slice(0, 4)}...` : translatedName,
+      fullName: translatedName,
+      score: d.score,
+      level: d.level,
+    }
+  })
 
-  const radarChartData = dimensionResults.map((d) => ({
-    dimension: d.name.length > 4 ? d.name.slice(0, 4) : d.name,
-    score: d.maxScore ? (d.score / d.maxScore) * 100 : 0,
-    fullMark: 100,
-  }))
+  const radarChartData = dimensionResults.map((d) => {
+    const translatedName = t(d.name)
+    return {
+      dimension: translatedName.length > 4 ? translatedName.slice(0, 4) : translatedName,
+      score: d.maxScore ? (d.score / d.maxScore) * 100 : 0,
+      fullMark: 100,
+    }
+  })
 
-  const mbtiProfile = mbtiType ? mbtiTypeDescriptions[mbtiType] : null
+  const mbtiProfile = mbtiType ? getMbtiTypeDescriptions(t)[mbtiType] : null
 
   const getLevelColor = (level: string) => {
     switch (level) {
@@ -4667,14 +4778,23 @@ export function TestResult({ scaleId }: TestResultProps) {
 
   const getLevelBadge = (level: string) => {
     const config = {
-      low: { label: "正常", className: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400" },
-      normal: { label: "正常", className: "bg-primary text-[var(--primary-text)]" },
-      mild: { label: "轻度", className: "bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400" },
+      low: {
+        label: t("正常"),
+        className: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-400",
+      },
+      normal: { label: t("正常"), className: "bg-primary text-[var(--primary-text)]" },
+      mild: {
+        label: t("轻度"),
+        className: "bg-amber-100 text-amber-700 dark:bg-amber-900/30 dark:text-amber-400",
+      },
       moderate: {
-        label: "中度",
+        label: t("中度"),
         className: "bg-orange-100 text-orange-700 dark:bg-orange-900/30 dark:text-orange-400",
       },
-      severe: { label: "偏高", className: "bg-rose-100 text-rose-700 dark:bg-rose-900/30 dark:text-rose-400" },
+      severe: {
+        label: t("偏高"),
+        className: "bg-rose-100 text-rose-700 dark:bg-rose-900/30 dark:text-rose-400",
+      },
     }
     return config[level as keyof typeof config] || config.normal
   }
@@ -4708,11 +4828,11 @@ export function TestResult({ scaleId }: TestResultProps) {
       document.body.removeChild(clone)
 
       const link = document.createElement("a")
-      link.download = `${scale?.name || "测评报告"}_${new Date().toLocaleDateString()}.jpg`
+      link.download = `${scale?.name || t("测评报告")}_${new Date().toLocaleDateString(locale)}.jpg`
       link.href = canvas.toDataURL("image/jpeg", 0.9)
       link.click()
     } catch (error) {
-      console.error("下载失败:", error)
+      console.error(t("下载失败:"), error)
     }
   }
 
@@ -4732,23 +4852,23 @@ export function TestResult({ scaleId }: TestResultProps) {
               <CheckCircle2 className="h-12 w-12 text-accent-foreground" />
             </div>
           </div>
-          <h1 className="mb-2 text-3xl font-bold text-foreground">测评完成</h1>
-          <p className="text-muted-foreground">您的 {scale.name} 评估报告已生成</p>
+          <h1 className="mb-2 text-3xl font-bold text-foreground">{t("测评完成")}</h1>
+          <p className="text-muted-foreground">{t("您的 {{name}} 评估报告已生成", { name: scale.name })}</p>
           <div className="mt-4 flex items-center justify-center gap-4 text-sm text-muted-foreground">
             <span className="flex items-center gap-1">
               <Clock className="h-4 w-4" />
-              {new Date().toLocaleDateString("zh-CN")}
+              {new Date().toLocaleDateString(locale)}
             </span>
             <span className="flex items-center gap-1">
               <Target className="h-4 w-4" />
-              {scale.total_items} 题
+              {t("{{count}} 题", { count: scale.total_items })}
             </span>
             <Badge variant="secondary" className="rounded-md bg-secondary/70 text-foreground">
-              {resultSource === "computed" ? "根据作答计算" : "示例结果"}
+              {resultSource === "computed" ? t("根据作答计算") : t("示例结果")}
             </Badge>
             {mbtiType && (
               <Badge variant="secondary" className="rounded-md bg-primary text-[var(--primary-text)]">
-                MBTI 类型：{mbtiType}
+                {t("MBTI 类型：{{type}}", { type: mbtiType })}
               </Badge>
             )}
           </div>
@@ -4759,7 +4879,7 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                MBTI 类型解读
+                {t("MBTI 类型解读")}
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -4778,20 +4898,20 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <BarChart3 className="h-5 w-5 text-[var(--primary-text)]" />
-                DISC 报告摘要
+                {t("DISC 报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  主导风格：{discSummary.dominant}
-                  {discSummary.secondary ? `｜次高倾向：${discSummary.secondary}` : ""}
+                  {t("主导风格：{{value}}", { value: t(discSummary.dominant) })}
+                  {discSummary.secondary ? t("｜次高倾向：{{value}}", { value: t(discSummary.secondary) }) : ""}
                 </p>
                 <p className="text-sm text-muted-foreground">
                   D {discSummary.counts.D} · I {discSummary.counts.I} · S {discSummary.counts.S} · C {discSummary.counts.C}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {discSummary.note}
+                  {t(discSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -4803,21 +4923,28 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                内耗量表摘要
+                {t("内耗量表摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {neixaoSummary.total} · {neixaoSummary.level}
+                  {t("总分 {{total}} · {{level}}", {
+                    total: neixaoSummary.total,
+                    level: t(neixaoSummary.level),
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {neixaoSummary.note}
+                  {t(neixaoSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {neixaoSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
-                      {item.name}（{item.score}/50）：{item.level}
+                      {t("{{name}}（{{score}}/50）：{{level}}", {
+                        name: t(item.name),
+                        score: item.score,
+                        level: t(item.level),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -4831,17 +4958,22 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Target className="h-5 w-5 text-[var(--primary-text)]" />
-                学习习惯摘要
+                {t("学习习惯摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {studyHabitSummary.total}/32 · {studyHabitSummary.level}
+                  {t("总分 {{total}}/32 · {{level}}", {
+                    total: studyHabitSummary.total,
+                    level: t(studyHabitSummary.level),
+                  })}
                 </p>
-                <p className="text-sm text-muted-foreground">分级区间：≥27 非常好，22–26 较好，16–21 一般，≤15 需改进</p>
+                <p className="text-sm text-muted-foreground">
+                  {t("分级区间：≥27 非常好，22–26 较好，16–21 一般，≤15 需改进")}
+                </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {studyHabitSummary.note}
+                  {t(studyHabitSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -4853,17 +4985,20 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                抗挫能力摘要
+                {t("抗挫能力摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {resilienceSummary.total}/28 · {resilienceSummary.level}
+                  {t("总分 {{total}}/28 · {{level}}", {
+                    total: resilienceSummary.total,
+                    level: t(resilienceSummary.level),
+                  })}
                 </p>
-                <p className="text-sm text-muted-foreground">分级区间：≥19 强，9–18 一般，≤8 弱</p>
+                <p className="text-sm text-muted-foreground">{t("分级区间：≥19 强，9–18 一般，≤8 弱")}</p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {resilienceSummary.note}
+                  {t(resilienceSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -4875,17 +5010,22 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                考试焦虑摘要
+                {t("考试焦虑摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {examAnxietySummary.total}/99 · {examAnxietySummary.level}
+                  {t("总分 {{total}}/99 · {{level}}", {
+                    total: examAnxietySummary.total,
+                    level: t(examAnxietySummary.level),
+                  })}
                 </p>
-                <p className="text-sm text-muted-foreground">分级区间：0–12 镇定，25–49 轻度，50–74 中度，75–99 重度</p>
+                <p className="text-sm text-muted-foreground">
+                  {t("分级区间：0–12 镇定，25–49 轻度，50–74 中度，75–99 重度")}
+                </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {examAnxietySummary.note}
+                  {t(examAnxietySummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -4897,23 +5037,33 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
-                情商量表摘要
+                {t("情商量表摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {eqSummary.total}/165 · {eqSummary.level}
+                  {t("总分 {{total}}/165 · {{level}}", {
+                    total: eqSummary.total,
+                    level: t(eqSummary.level),
+                  })}
                 </p>
-                <p className="text-sm text-muted-foreground">分级区间：0–89 低，90–124 一般，125–144 高，145+ 极高</p>
-                <p className="text-sm text-muted-foreground">反向题：第5、28、33题（反向计分）</p>
+                <p className="text-sm text-muted-foreground">
+                  {t("分级区间：0–89 低，90–124 一般，125–144 高，145+ 极高")}
+                </p>
+                <p className="text-sm text-muted-foreground">{t("反向题：第5、28、33题（反向计分）")}</p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {eqSummary.note}
+                  {t(eqSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {eqSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score} · {item.level} · {item.note}
+                      {t("{{name}}：{{score}} · {{level}} · {{note}}", {
+                        name: t(item.name),
+                        score: item.score,
+                        level: t(item.level),
+                        note: t(item.note),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -4927,17 +5077,21 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <FileText className="h-5 w-5 text-[var(--primary-text)]" />
-                心理健康自测摘要
+                {t("心理健康自测摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  A类 {mentalSelfSummary.aScore} · B类 {mentalSelfSummary.bScore} · C类 {mentalSelfSummary.cScore}
+                  {t("A类 {{a}} · B类 {{b}} · C类 {{c}}", {
+                    a: mentalSelfSummary.aScore,
+                    b: mentalSelfSummary.bScore,
+                    c: mentalSelfSummary.cScore,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {mentalSelfSummary.notes.map((note, index) => (
-                    <p key={`${note}-${index}`}>{note}</p>
+                    <p key={`${note}-${index}`}>{t(note)}</p>
                   ))}
                 </div>
               </div>
@@ -4950,22 +5104,24 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Heart className="h-5 w-5 text-[var(--primary-text)]" />
-                爱情类型摘要
+                {t("爱情类型摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  主导类型：{loveStyleSummary.dominant}
-                  {loveStyleSummary.secondary ? `｜次高类型：${loveStyleSummary.secondary}` : ""}
+                  {t("主导类型：{{value}}", { value: t(loveStyleSummary.dominant) })}
+                  {loveStyleSummary.secondary
+                    ? t("｜次高类型：{{value}}", { value: t(loveStyleSummary.secondary) })
+                    : ""}
                 </p>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
-                  {loveStyleSummary.note}
+                  {t(loveStyleSummary.note)}
                 </div>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {loveStyleSummary.scores.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/35
+                      {t("{{name}}：{{score}}/35", { name: t(item.name), score: item.score })}
                     </p>
                   ))}
                 </div>
@@ -4979,23 +5135,30 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Heart className="h-5 w-5 text-[var(--primary-text)]" />
-                恋爱伴侣画像摘要
+                {t("恋爱伴侣画像摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  依恋类型：{partnerSummary.attachmentType}（回避 {partnerSummary.avoidance} · 焦虑 {partnerSummary.anxiety}）
+                  {t("依恋类型：{{type}}（回避 {{avoid}} · 焦虑 {{anxiety}}）", {
+                    type: t(partnerSummary.attachmentType),
+                    avoid: partnerSummary.avoidance,
+                    anxiety: partnerSummary.anxiety,
+                  })}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  择偶动机：{partnerSummary.motiveLabel}｜择偶标准：{partnerSummary.standardLabel}
+                  {t("择偶动机：{{motive}}｜择偶标准：{{standard}}", {
+                    motive: t(partnerSummary.motiveLabel),
+                    standard: t(partnerSummary.standardLabel),
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {partnerSummary.note}
+                  {t(partnerSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
-                  <p>动机建议：{partnerSummary.motiveAdvice}</p>
-                  <p>标准建议：{partnerSummary.standardAdvice}</p>
+                  <p>{t("动机建议：{{value}}", { value: t(partnerSummary.motiveAdvice) })}</p>
+                  <p>{t("标准建议：{{value}}", { value: t(partnerSummary.standardAdvice) })}</p>
                 </div>
               </div>
             </CardContent>
@@ -5007,28 +5170,32 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Clock className="h-5 w-5 text-[var(--primary-text)]" />
-                时间管理倾向摘要
+                {t("时间管理倾向摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总体均分 {timeMgmtSummary.totalAvg}
+                  {t("总体均分 {{value}}", { value: timeMgmtSummary.totalAvg })}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  时间价值感 {timeMgmtSummary.valueScore} · 时间监控观 {timeMgmtSummary.monitorScore} · 时间效能感 {timeMgmtSummary.efficacyScore}
+                  {t("时间价值感 {{value}} · 时间监控观 {{monitor}} · 时间效能感 {{efficacy}}", {
+                    value: timeMgmtSummary.valueScore,
+                    monitor: timeMgmtSummary.monitorScore,
+                    efficacy: timeMgmtSummary.efficacyScore,
+                  })}
                 </p>
                 {timeMgmtSummary.subScores.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                     {timeMgmtSummary.subScores.map((item) => (
                       <p key={item.name}>
-                        {item.name}：{item.score}
+                        {t("{{name}}：{{score}}", { name: t(item.name), score: item.score })}
                       </p>
                     ))}
                   </div>
                 )}
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {timeMgmtSummary.note}
+                  {t(timeMgmtSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -5040,29 +5207,33 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
-                气质类型摘要
+                {t("气质类型摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  主导类型：{temperamentSummary.dominant}
-                  {temperamentSummary.secondary ? `｜次高：${temperamentSummary.secondary}` : ""}
+                  {t("主导类型：{{value}}", { value: t(temperamentSummary.dominant) })}
+                  {temperamentSummary.secondary ? t("｜次高：{{value}}", { value: t(temperamentSummary.secondary) }) : ""}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {temperamentSummary.note}
+                  {t(temperamentSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {temperamentSummary.scores.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/75
+                      {t("{{name}}：{{score}}/75", { name: t(item.name), score: item.score })}
                     </p>
                   ))}
                 </div>
                 <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
                   {temperamentSummary.norms.map((item) => (
                     <p key={item.name}>
-                      {item.name} 常模：男 {item.male}｜女 {item.female}
+                      {t("{{name}} 常模：男 {{male}}｜女 {{female}}", {
+                        name: t(item.name),
+                        male: item.male,
+                        female: item.female,
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5076,31 +5247,31 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Target className="h-5 w-5 text-[var(--primary-text)]" />
-                霍兰德兴趣摘要
+                {t("霍兰德兴趣摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  兴趣代码：{hollandSummary.code}
+                  {t("兴趣代码：{{code}}", { code: hollandSummary.code })}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  主导类型：{hollandSummary.dominant}
-                  {hollandSummary.secondary ? `｜次高：${hollandSummary.secondary}` : ""}
+                  {t("主导类型：{{value}}", { value: t(hollandSummary.dominant) })}
+                  {hollandSummary.secondary ? t("｜次高：{{value}}", { value: t(hollandSummary.secondary) }) : ""}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {hollandSummary.note}
+                  {t(hollandSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {hollandSummary.scores.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/8
+                      {t("{{name}}：{{score}}/8", { name: t(item.name), score: item.score })}
                     </p>
                   ))}
                 </div>
                 {hollandSummary.majors.length > 0 && (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
-                    <p>对应专业建议：{hollandSummary.majors.join("、")}</p>
+                    <p>{t("对应专业建议：{{value}}", { value: hollandSummary.majors.map((major) => t(major)).join("、") })}</p>
                   </div>
                 )}
               </div>
@@ -5113,27 +5284,35 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Target className="h-5 w-5 text-[var(--primary-text)]" />
-                学科兴趣摘要
+                {t("学科兴趣摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-3">
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {subjectInterestSummary.note}
+                  {t(subjectInterestSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
-                  <p className="font-medium text-foreground">兴趣较高学科</p>
+                  <p className="font-medium text-foreground">{t("兴趣较高学科")}</p>
                   {subjectInterestSummary.top.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/45（{item.level}）
+                      {t("{{name}}：{{score}}/45（{{level}}）", {
+                        name: t(item.name),
+                        score: item.score,
+                        level: t(item.level),
+                      })}
                     </p>
                   ))}
                 </div>
                 <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
-                  <p className="font-medium text-foreground">兴趣较低学科</p>
+                  <p className="font-medium text-foreground">{t("兴趣较低学科")}</p>
                   {subjectInterestSummary.bottom.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/45（{item.level}）
+                      {t("{{name}}：{{score}}/45（{{level}}）", {
+                        name: t(item.name),
+                        score: item.score,
+                        level: t(item.level),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5147,21 +5326,29 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                原生家庭影响摘要
+                {t("原生家庭影响摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-3">
                 <p className="text-sm text-muted-foreground">
-                  总分 {familyOriginSummary.total} · {familyOriginSummary.level} · 相对得分 {familyOriginSummary.relativeScore}%
+                  {t("总分 {{total}} · {{level}} · 相对得分 {{score}}%", {
+                    total: familyOriginSummary.total,
+                    level: t(familyOriginSummary.level),
+                    score: familyOriginSummary.relativeScore,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {familyOriginSummary.note}
+                  {t(familyOriginSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {familyOriginSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}（{item.level}）
+                      {t("{{name}}：{{score}}（{{level}}）", {
+                        name: t(item.name),
+                        score: item.score,
+                        level: t(item.level),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5175,21 +5362,31 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                性压抑测评摘要
+                {t("性压抑测评摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-3">
                 <p className="text-sm text-muted-foreground">
-                  总分 {srlSummary.total}/{srlSummary.maxTotal} · {srlSummary.level} · 相对得分 {srlSummary.relativeScore}%
+                  {t("总分 {{total}}/{{max}} · {{level}} · 相对得分 {{score}}%", {
+                    total: srlSummary.total,
+                    max: srlSummary.maxTotal,
+                    level: t(srlSummary.level),
+                    score: srlSummary.relativeScore,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {srlSummary.note}
+                  {t(srlSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {srlSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/{item.maxScore}（{item.level}）
+                      {t("{{name}}：{{score}}/{{max}}（{{level}}）", {
+                        name: t(item.name),
+                        score: item.score,
+                        max: item.maxScore,
+                        level: t(item.level),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5203,22 +5400,30 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                人际脆弱性摘要
+                {t("人际脆弱性摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-3">
                 <p className="text-sm text-muted-foreground">
-                  总分 {vulnerabilitySummary.total} · {vulnerabilitySummary.level} · 相对得分{" "}
-                  {vulnerabilitySummary.relativeScore}%
+                  {t("总分 {{total}} · {{level}} · 相对得分 {{score}}%", {
+                    total: vulnerabilitySummary.total,
+                    level: t(vulnerabilitySummary.level),
+                    score: vulnerabilitySummary.relativeScore,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {vulnerabilitySummary.note}
+                  {t(vulnerabilitySummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {vulnerabilitySummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}/{item.maxScore}（{item.level}）
+                      {t("{{name}}：{{score}}/{{max}}（{{level}}）", {
+                        name: t(item.name),
+                        score: item.score,
+                        max: item.maxScore,
+                        level: t(item.level),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5232,25 +5437,34 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Heart className="h-5 w-5 text-[var(--primary-text)]" />
-                SDS 报告摘要
+                {t("SDS 报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <div className="text-xl font-semibold text-foreground">
-                  {sdsSummary.level}（标准分 {sdsSummary.standardScore}）
+                  {t("{{level}}（标准分 {{score}}）", {
+                    level: t(sdsSummary.level),
+                    score: sdsSummary.standardScore,
+                  })}
                 </div>
-                <p className="text-sm leading-relaxed text-muted-foreground">{sdsSummary.description}</p>
-                <p className="text-sm text-muted-foreground">总粗分 {sdsSummary.rawScore}（满分 80）</p>
+                <p className="text-sm leading-relaxed text-muted-foreground">{t(sdsSummary.description)}</p>
+                <p className="text-sm text-muted-foreground">
+                  {t("总粗分 {{score}}（满分 80）", { score: sdsSummary.rawScore })}
+                </p>
                 {sdsSummary.riskNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
-                    {sdsSummary.riskNote} 如有持续困扰或强烈冲动，请立即寻求专业帮助。
+                    {t("{{note}} 如有持续困扰或强烈冲动，请立即寻求专业帮助。", {
+                      note: t(sdsSummary.riskNote),
+                    })}
                   </div>
                 )}
                 {sdsSummary.dimensionNotes && sdsSummary.dimensionNotes.length > 0 && (
                   <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                     {sdsSummary.dimensionNotes.map((item) => (
-                      <p key={item.name}>{item.name}：{item.note}</p>
+                      <p key={item.name}>
+                        {t("{{name}}：{{note}}", { name: t(item.name), note: t(item.note) })}
+                      </p>
                     ))}
                   </div>
                 )}
@@ -5264,7 +5478,7 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                EPQ 报告摘要
+                {t("EPQ 报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -5273,18 +5487,22 @@ export function TestResult({ scaleId }: TestResultProps) {
                   E={epqSummary.e} · N={epqSummary.n} · P={epqSummary.p} · L={epqSummary.l}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  外向(E)：{epqSummary.levels.e}｜神经质(N)：{epqSummary.levels.n}｜精神质(P)：{epqSummary.levels.p}
+                  {t("外向(E)：{{e}}｜神经质(N)：{{n}}｜精神质(P)：{{p}}", {
+                    e: t(epqSummary.levels.e),
+                    n: t(epqSummary.levels.n),
+                    p: t(epqSummary.levels.p),
+                  })}
                 </p>
                 {epqSummary.notes.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                     {epqSummary.notes.map((note, index) => (
-                      <p key={`${note}-${index}`}>{note}</p>
+                      <p key={`${note}-${index}`}>{t(note)}</p>
                     ))}
                   </div>
                 )}
                 {epqSummary.validityNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
-                    {epqSummary.validityNote}
+                    {t(epqSummary.validityNote)}
                   </div>
                 )}
               </div>
@@ -5297,20 +5515,24 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
-                贝姆心理性别报告摘要
+                {t("贝姆心理性别报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  男性化 {bsriSummary.masculinity}｜女性化 {bsriSummary.femininity}｜类型：{bsriSummary.type}
+                  {t("男性化 {{mas}}｜女性化 {{fem}}｜类型：{{type}}", {
+                    mas: bsriSummary.masculinity,
+                    fem: bsriSummary.femininity,
+                    type: t(bsriSummary.type),
+                  })}
                 </p>
                 {bsriSummary.typeDescription && (
-                  <p className="text-sm leading-relaxed text-muted-foreground">{bsriSummary.typeDescription}</p>
+                  <p className="text-sm leading-relaxed text-muted-foreground">{t(bsriSummary.typeDescription)}</p>
                 )}
                 {bsriSummary.validityNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
-                    {bsriSummary.validityNote}
+                    {t(bsriSummary.validityNote)}
                   </div>
                 )}
               </div>
@@ -5323,17 +5545,20 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                黑暗三角报告摘要
+                {t("黑暗三角报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {darkTriadSummary.total} · 风险等级：{darkTriadSummary.riskLevel}
+                  {t("总分 {{total}} · 风险等级：{{level}}", {
+                    total: darkTriadSummary.total,
+                    level: t(darkTriadSummary.riskLevel),
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
                   {darkTriadSummary.notes.map((note, index) => (
-                    <p key={`${note}-${index}`}>{note}</p>
+                    <p key={`${note}-${index}`}>{t(note)}</p>
                   ))}
                 </div>
               </div>
@@ -5346,15 +5571,15 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
-                动物塑性测评摘要
+                {t("动物塑性测评摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  你的风格倾向：{animalSummary.type}
+                  {t("你的风格倾向：{{value}}", { value: t(animalSummary.type) })}
                 </p>
-                <p className="text-sm leading-relaxed text-muted-foreground">{animalSummary.description}</p>
+                <p className="text-sm leading-relaxed text-muted-foreground">{t(animalSummary.description)}</p>
               </div>
             </CardContent>
           </Card>
@@ -5365,27 +5590,29 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                中医体质报告摘要
+                {t("中医体质报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
-                <p className="text-sm text-muted-foreground">主导体质：{tcmSummary.mainType}</p>
-                <p className="text-sm leading-relaxed text-muted-foreground">{tcmSummary.mainNote}</p>
+                <p className="text-sm text-muted-foreground">
+                  {t("主导体质：{{value}}", { value: t(tcmSummary.mainType) })}
+                </p>
+                <p className="text-sm leading-relaxed text-muted-foreground">{t(tcmSummary.mainNote)}</p>
                 {tcmSummary.strong.length > 0 && (
                   <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                    偏颇体质：{tcmSummary.strong.join("、")}
+                    {t("偏颇体质：{{value}}", { value: tcmSummary.strong.map((item) => t(item)).join("、") })}
                   </div>
                 )}
                 {tcmSummary.tendencies.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
-                    倾向体质：{tcmSummary.tendencies.join("、")}
+                    {t("倾向体质：{{value}}", { value: tcmSummary.tendencies.map((item) => t(item)).join("、") })}
                   </div>
                 )}
                 {tcmSummary.advice.length > 0 && (
                   <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">
                     {tcmSummary.advice.map((item, index) => (
-                      <p key={`${item}-${index}`}>{item}</p>
+                      <p key={`${item}-${index}`}>{t(item)}</p>
                     ))}
                   </div>
                 )}
@@ -5399,20 +5626,24 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                Y-BOCS 报告摘要
+                {t("Y-BOCS 报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  强迫思维 {yaleSummary.obsession} · 强迫行为 {yaleSummary.compulsion} · 总分 {yaleSummary.total}
+                  {t("强迫思维 {{obsession}} · 强迫行为 {{compulsion}} · 总分 {{total}}", {
+                    obsession: yaleSummary.obsession,
+                    compulsion: yaleSummary.compulsion,
+                    total: yaleSummary.total,
+                  })}
                 </p>
                 <div className="rounded-lg border border-sky-200 bg-sky-50 px-3 py-2 text-sm text-sky-700">
-                  <p>强迫思维：{yaleSummary.obsessionNote}</p>
-                  <p>强迫行为：{yaleSummary.compulsionNote}</p>
+                  <p>{t("强迫思维：{{value}}", { value: t(yaleSummary.obsessionNote) })}</p>
+                  <p>{t("强迫行为：{{value}}", { value: t(yaleSummary.compulsionNote) })}</p>
                 </div>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {yaleSummary.level}：{yaleSummary.note}
+                  {t("{{level}}：{{note}}", { level: t(yaleSummary.level), note: t(yaleSummary.note) })}
                 </div>
               </div>
             </CardContent>
@@ -5424,21 +5655,28 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Target className="h-5 w-5 text-[var(--primary-text)]" />
-                MSMT 报告摘要
+                {t("MSMT 报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {msmtSummary.total} · {msmtSummary.level}
+                  {t("总分 {{total}} · {{level}}", {
+                    total: msmtSummary.total,
+                    level: t(msmtSummary.level),
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {msmtSummary.note}
+                  {t(msmtSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {msmtSummary.dimensionNotes.map((item) => (
                     <p key={item.name}>
-                      {item.name}（{item.score}/5）：{item.note}
+                      {t("{{name}}（{{score}}/5）：{{note}}", {
+                        name: t(item.name),
+                        score: item.score,
+                        note: t(item.note),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5452,21 +5690,25 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <FileText className="h-5 w-5 text-[var(--primary-text)]" />
-                儿少心理健康报告摘要
+                {t("儿少心理健康报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总评：{mhsSummary.overall}
+                  {t("总评：{{value}}", { value: t(mhsSummary.overall) })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {mhsSummary.note}
+                  {t(mhsSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {mhsSummary.domains.map((item) => (
                     <p key={item.name}>
-                      {item.name}（平均 {item.score}）：{item.note}
+                      {t("{{name}}（平均 {{score}}）：{{note}}", {
+                        name: t(item.name),
+                        score: item.score,
+                        note: t(item.note),
+                      })}
                     </p>
                   ))}
                 </div>
@@ -5480,23 +5722,27 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                大学生心理健康报告摘要
+                {t("大学生心理健康报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {collegeMhsSummary.total} · 心理症状指数 {collegeMhsSummary.index} · {collegeMhsSummary.level}
+                  {t("总分 {{total}} · 心理症状指数 {{index}} · {{level}}", {
+                    total: collegeMhsSummary.total,
+                    index: collegeMhsSummary.index,
+                    level: t(collegeMhsSummary.level),
+                  })}
                 </p>
-                <p className="text-sm text-muted-foreground">分级依据：心理症状指数（3X）</p>
+                <p className="text-sm text-muted-foreground">{t("分级依据：心理症状指数（3X）")}</p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {collegeMhsSummary.note}
+                  {t(collegeMhsSummary.note)}
                 </div>
                 <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                   {collegeMhsSummary.groups.map((item) => (
                     <p key={item.name}>
-                      {item.name}：{item.score}
-                      {item.note ? `（${item.note}）` : ""}
+                      {t("{{name}}：{{score}}", { name: t(item.name), score: item.score })}
+                      {item.note ? t("（{{note}}）", { note: t(item.note) }) : ""}
                     </p>
                   ))}
                 </div>
@@ -5510,16 +5756,16 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                逆商（AQ）报告摘要
+                {t("逆商（AQ）报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {aqSummary.total} · {aqSummary.level}
+                  {t("总分 {{total}} · {{level}}", { total: aqSummary.total, level: t(aqSummary.level) })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {aqSummary.note}
+                  {t(aqSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -5531,20 +5777,23 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                小学生心理健康评定报告摘要
+                {t("小学生心理健康评定报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {mhrspSummary.total} · 高分维度 {mhrspSummary.issues.length}
+                  {t("总分 {{total}} · 高分维度 {{count}}", {
+                    total: mhrspSummary.total,
+                    count: mhrspSummary.issues.length,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {mhrspSummary.note}
+                  {t(mhrspSummary.note)}
                 </div>
                 {mhrspSummary.issues.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
-                    需要关注：{mhrspSummary.issues.join("、")}
+                    {t("需要关注：{{value}}", { value: mhrspSummary.issues.map((item) => t(item)).join("、") })}
                   </div>
                 )}
               </div>
@@ -5557,30 +5806,34 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Heart className="h-5 w-5 text-[var(--primary-text)]" />
-                恋爱占有欲报告摘要
+                {t("恋爱占有欲报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {lpasSummary.total} · {lpasSummary.level} · {lpasSummary.type}
+                  {t("总分 {{total}} · {{level}} · {{type}}", {
+                    total: lpasSummary.total,
+                    level: t(lpasSummary.level),
+                    type: t(lpasSummary.type),
+                  })}
                 </p>
                 <p className="text-sm text-muted-foreground">
                   C {lpasSummary.control} · J {lpasSummary.jealousy} · D {lpasSummary.dependency} · I {lpasSummary.insecurity}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {lpasSummary.note}
+                  {t(lpasSummary.note)}
                 </div>
                 {lpasSummary.advice && lpasSummary.advice.length > 0 && (
                   <div className="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-sm text-emerald-700">
                     {lpasSummary.advice.map((item, index) => (
-                      <p key={`${item}-${index}`}>{item}</p>
+                      <p key={`${item}-${index}`}>{t(item)}</p>
                     ))}
                   </div>
                 )}
                 {lpasSummary.validityNote && (
                   <div className="rounded-lg border border-rose-200 bg-rose-50 px-3 py-2 text-sm text-rose-700">
-                    {lpasSummary.validityNote}
+                    {t(lpasSummary.validityNote)}
                   </div>
                 )}
               </div>
@@ -5593,20 +5846,20 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Heart className="h-5 w-5 text-[var(--primary-text)]" />
-                汉密尔顿抑郁量表摘要
+                {t("汉密尔顿抑郁量表摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {hamdSummary.total} · {hamdSummary.level}
+                  {t("总分 {{total}} · {{level}}", { total: hamdSummary.total, level: t(hamdSummary.level) })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {hamdSummary.note}
+                  {t(hamdSummary.note)}
                 </div>
                 {hamdSummary.naNote && (
                   <div className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-700">
-                    {hamdSummary.naNote}
+                    {t(hamdSummary.naNote)}
                   </div>
                 )}
               </div>
@@ -5619,19 +5872,22 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Shield className="h-5 w-5 text-[var(--primary-text)]" />
-                汉密尔顿焦虑量表摘要
+                {t("汉密尔顿焦虑量表摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {hamaSummary.total} · {hamaSummary.level}
+                  {t("总分 {{total}} · {{level}}", { total: hamaSummary.total, level: t(hamaSummary.level) })}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  精神性 {hamaSummary.psychic} · 躯体性 {hamaSummary.somatic}
+                  {t("精神性 {{psychic}} · 躯体性 {{somatic}}", {
+                    psychic: hamaSummary.psychic,
+                    somatic: hamaSummary.somatic,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {hamaSummary.note}
+                  {t(hamaSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -5643,22 +5899,25 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                王极盛心理健康量表摘要
+                {t("王极盛心理健康量表摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总均分 {wangSummary.totalAvg} · {wangSummary.level}
+                  {t("总均分 {{total}} · {{level}}", { total: wangSummary.totalAvg, level: t(wangSummary.level) })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {wangSummary.note}
+                  {t(wangSummary.note)}
                 </div>
                 {wangSummary.highlights.length > 0 && (
                   <div className="rounded-lg border border-indigo-200 bg-indigo-50 px-3 py-2 text-sm text-indigo-700">
                     {wangSummary.highlights.map((item) => (
                       <p key={item.name}>
-                        {item.name}（均分 {item.score}）：需要重点关注
+                        {t("{{name}}（均分 {{score}}）：需要重点关注", {
+                          name: t(item.name),
+                          score: item.score,
+                        })}
                       </p>
                     ))}
                   </div>
@@ -5673,16 +5932,24 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-                学习风格报告摘要
+                {t("学习风格报告摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  具体经验 {kolbSummary.ce} · 省思观察 {kolbSummary.ro} · 抽象概念 {kolbSummary.ac} · 主动实验 {kolbSummary.ae}
+                  {t("具体经验 {{ce}} · 省思观察 {{ro}} · 抽象概念 {{ac}} · 主动实验 {{ae}}", {
+                    ce: kolbSummary.ce,
+                    ro: kolbSummary.ro,
+                    ac: kolbSummary.ac,
+                    ae: kolbSummary.ae,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {kolbSummary.style}：{kolbSummary.note}
+                  {t("{{style}}：{{note}}", {
+                    style: t(kolbSummary.style),
+                    note: t(kolbSummary.note),
+                  })}
                 </div>
               </div>
             </CardContent>
@@ -5694,19 +5961,22 @@ export function TestResult({ scaleId }: TestResultProps) {
             <CardHeader>
               <CardTitle className="flex items-center gap-2 text-lg font-medium text-foreground">
                 <Moon className="h-5 w-5 text-[var(--primary-text)]" />
-                阿森斯失眠量表摘要
+                {t("阿森斯失眠量表摘要")}
               </CardTitle>
             </CardHeader>
             <CardContent>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-muted-foreground">
-                  总分 {aisSummary.total} · {aisSummary.level}
+                  {t("总分 {{total}} · {{level}}", { total: aisSummary.total, level: t(aisSummary.level) })}
                 </p>
                 <p className="text-sm text-muted-foreground">
-                  夜间睡眠 {aisSummary.night} · 日间功能 {aisSummary.day}
+                  {t("夜间睡眠 {{night}} · 日间功能 {{day}}", {
+                    night: aisSummary.night,
+                    day: aisSummary.day,
+                  })}
                 </p>
                 <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                  {aisSummary.note}
+                  {t(aisSummary.note)}
                 </div>
               </div>
             </CardContent>
@@ -5720,44 +5990,48 @@ export function TestResult({ scaleId }: TestResultProps) {
           <Card className={`card-shadow border-0 ${overallRating.bg}`}>
             <CardContent className="p-4">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-sm text-muted-foreground">综合评级</span>
+                <span className="text-sm text-muted-foreground">{t("综合评级")}</span>
                 <Award className={`h-4 w-4 ${overallRating.color}`} />
               </div>
               <p className={`text-2xl font-bold ${overallRating.color}`}>{overallRating.label}</p>
-              <p className="mt-1 text-xs text-muted-foreground">整体心理状态</p>
+              <p className="mt-1 text-xs text-muted-foreground">{t("整体心理状态")}</p>
             </CardContent>
           </Card>
 
           <Card className="card-shadow border-0 bg-primary">
             <CardContent className="p-4">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-sm text-muted-foreground">平均分</span>
+                <span className="text-sm text-muted-foreground">{t("平均分")}</span>
                 <TrendingUp className="h-4 w-4 text-[var(--primary-text)]" />
               </div>
               <p className="text-2xl font-bold text-foreground">{averageScore.toFixed(2)}</p>
-              <p className="mt-1 text-xs text-muted-foreground">满分 {maxScoreDisplay.toFixed(2)}</p>
+              <p className="mt-1 text-xs text-muted-foreground">
+                {t("满分 {{score}}", { score: maxScoreDisplay.toFixed(2) })}
+              </p>
             </CardContent>
           </Card>
 
           <Card className="card-shadow border-0 bg-card">
             <CardContent className="p-4">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-sm text-muted-foreground">阳性因子</span>
+                <span className="text-sm text-muted-foreground">{t("阳性因子")}</span>
                 <AlertCircle className="h-4 w-4 text-amber-500" />
               </div>
               <p className="text-2xl font-bold text-foreground">{positiveCount}</p>
-              <p className="mt-1 text-xs text-muted-foreground">共 {dimensionResults.length} 个因子</p>
+              <p className="mt-1 text-xs text-muted-foreground">
+                {t("共 {{count}} 个因子", { count: dimensionResults.length })}
+              </p>
             </CardContent>
           </Card>
 
           <Card className="card-shadow border-0 bg-card">
             <CardContent className="p-4">
               <div className="flex items-center justify-between mb-2">
-                <span className="text-sm text-muted-foreground">需关注</span>
+                <span className="text-sm text-muted-foreground">{t("需关注")}</span>
                 <Shield className="h-4 w-4 text-rose-500" />
               </div>
               <p className="text-2xl font-bold text-foreground">{severeCount}</p>
-              <p className="mt-1 text-xs text-muted-foreground">建议重点关注</p>
+              <p className="mt-1 text-xs text-muted-foreground">{t("建议重点关注")}</p>
             </CardContent>
           </Card>
         </div>
@@ -5769,7 +6043,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg font-medium">
               <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-              各维度评估结果
+              {t("各维度评估结果")}
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4">
@@ -5783,7 +6057,7 @@ export function TestResult({ scaleId }: TestResultProps) {
                 >
                   <div className="flex items-center justify-between mb-2">
                     <div className="flex items-center gap-3">
-                      <span className="font-medium text-foreground">{result.name}</span>
+                      <span className="font-medium text-foreground">{t(result.name)}</span>
                       <Badge variant="outline" className={`text-xs ${badgeConfig.className}`}>
                         {badgeConfig.label}
                       </Badge>
@@ -5801,8 +6075,8 @@ export function TestResult({ scaleId }: TestResultProps) {
                       } as React.CSSProperties
                     }
                   />
-                  <p className="text-sm text-muted-foreground">{result.description}</p>
-                  <p className="mt-1 text-xs text-muted-foreground">{getDimensionAnnotation(result)}</p>
+                  <p className="text-sm text-muted-foreground">{t(result.description)}</p>
+                  <p className="mt-1 text-xs text-muted-foreground">{t(getDimensionAnnotation(result))}</p>
                 </div>
               )
             })}
@@ -5816,24 +6090,24 @@ export function TestResult({ scaleId }: TestResultProps) {
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg font-medium">
               <BarChart3 className="h-5 w-5 text-[var(--primary-text)]" />
-              可视化分析
+              {t("可视化分析")}
             </CardTitle>
           </CardHeader>
           <CardContent>
             {dimensionResults.length > 0 && dimensionResults.every((item) => item.score === 0) && (
               <div className="mb-4 rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-800">
-                当前结果全部为 0 分，图表会显示为零轴状态。
+                {t("当前结果全部为 0 分，图表会显示为零轴状态。")}
               </div>
             )}
             <Tabs defaultValue="bar" className="w-full">
               <TabsList className="grid w-full grid-cols-2 rounded-lg bg-secondary mb-4">
                 <TabsTrigger value="bar" className="rounded-md">
                   <BarChart3 className="mr-2 h-4 w-4" />
-                  柱状图
+                  {t("柱状图")}
                 </TabsTrigger>
                 <TabsTrigger value="radar" className="rounded-md">
                   <Radar className="mr-2 h-4 w-4" />
-                  雷达图
+                  {t("雷达图")}
                 </TabsTrigger>
               </TabsList>
 
@@ -5849,7 +6123,7 @@ export function TestResult({ scaleId }: TestResultProps) {
                           border: "1px solid var(--border)",
                           borderRadius: "8px",
                         }}
-                        formatter={(value: number) => [value.toFixed(2), "得分"]}
+                        formatter={(value: number) => [value.toFixed(2), t("得分")]}
                         labelFormatter={(label, payload) => payload[0]?.payload?.fullName || label}
                       />
                       <Bar dataKey="score" radius={[4, 4, 0, 0]}>
@@ -5870,7 +6144,7 @@ export function TestResult({ scaleId }: TestResultProps) {
                       <PolarAngleAxis dataKey="dimension" tick={{ fontSize: 11 }} />
                       <PolarRadiusAxis angle={30} domain={[0, 100]} tick={{ fontSize: 10 }} />
                       <RechartsRadar
-                        name="得分"
+                        name={t("得分")}
                         dataKey="score"
                         stroke="var(--primary-text)"
                         fill="var(--primary)"
@@ -5882,7 +6156,7 @@ export function TestResult({ scaleId }: TestResultProps) {
                           border: "1px solid var(--border)",
                           borderRadius: "8px",
                         }}
-                        formatter={(value: number) => [`${value.toFixed(1)}%`, "得分百分比"]}
+                        formatter={(value: number) => [`${value.toFixed(1)}%`, t("得分百分比")]}
                       />
                     </RadarChart>
                   </ResponsiveContainer>
@@ -5899,7 +6173,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg font-medium">
               <Sparkles className="h-5 w-5 text-[var(--primary-text)]" />
-              专业分析与建议
+              {t("专业分析与建议")}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -5907,39 +6181,52 @@ export function TestResult({ scaleId }: TestResultProps) {
               <TabsList className="w-full justify-start rounded-lg bg-secondary mb-4">
                 <TabsTrigger value="analysis" className="rounded-md">
                   <FileText className="mr-2 h-4 w-4" />
-                  结果分析
+                  {t("结果分析")}
                 </TabsTrigger>
                 <TabsTrigger value="suggestions" className="rounded-md">
                   <Heart className="mr-2 h-4 w-4" />
-                  调整建议
+                  {t("调整建议")}
                 </TabsTrigger>
                 <TabsTrigger value="notes" className="rounded-md">
                   <AlertCircle className="mr-2 h-4 w-4" />
-                  注意事项
+                  {t("注意事项")}
                 </TabsTrigger>
               </TabsList>
 
               <TabsContent value="analysis">
                 <div className="space-y-4">
                   <div className="rounded-xl bg-secondary/50 p-4">
-                    <h4 className="font-medium text-foreground mb-2">整体评估</h4>
+                    <h4 className="font-medium text-foreground mb-2">{t("整体评估")}</h4>
                     {scaleId === "40" && vulnerabilitySummary ? (
                       <p className="text-muted-foreground leading-relaxed">
-                        根据您的测评结果，您的人际脆弱性为「{vulnerabilitySummary.level}」，总分{" "}
-                        {vulnerabilitySummary.total}/200，相对得分 {vulnerabilitySummary.relativeScore}%。
-                        {vulnerabilitySummary.note}
+                        {t("根据您的测评结果，您的人际脆弱性为「{{level}}」，总分 {{total}}/200，相对得分 {{score}}%。", {
+                          level: t(vulnerabilitySummary.level),
+                          total: vulnerabilitySummary.total,
+                          score: vulnerabilitySummary.relativeScore,
+                        })}{" "}
+                        {t(vulnerabilitySummary.note)}
                       </p>
                     ) : (
                       <p className="text-muted-foreground leading-relaxed">
-                        根据您的测评结果，您的 {scale.name} 综合评级为「{overallRating.label}」， 平均因子分为{" "}
-                        {averageScore.toFixed(2)}。在 {dimensionResults.length} 个评估维度中， 有 {positiveCount}{" "}
-                        个维度得分达到阳性标准，其中 {severeCount} 个维度需要重点关注。
+                        {t(
+                          "根据您的测评结果，您的 {{name}} 综合评级为「{{rating}}」，平均因子分为 {{score}}。在 {{count}} 个评估维度中，有 {{positive}} 个维度得分达到阳性标准，其中 {{severe}} 个维度需要重点关注。",
+                          {
+                            name: scale.name,
+                            rating: overallRating.label,
+                            score: averageScore.toFixed(2),
+                            count: dimensionResults.length,
+                            positive: positiveCount,
+                            severe: severeCount,
+                          },
+                        )}
                       </p>
                     )}
                   </div>
                   {severeCount > 0 && (
                     <div className="rounded-xl bg-amber-50 dark:bg-amber-900/20 p-4 border border-amber-200 dark:border-amber-800">
-                      <h4 className="font-medium text-amber-800 dark:text-amber-200 mb-2">重点关注维度</h4>
+                      <h4 className="font-medium text-amber-800 dark:text-amber-200 mb-2">
+                        {t("重点关注维度")}
+                      </h4>
                       <ul className="space-y-2">
                         {dimensionResults
                           .filter((d) => d.level === "severe" || d.level === "moderate")
@@ -5947,7 +6234,11 @@ export function TestResult({ scaleId }: TestResultProps) {
                             <li key={d.name} className="flex items-center gap-2 text-amber-700 dark:text-amber-300">
                               <AlertCircle className="h-4 w-4 shrink-0" />
                               <span>
-                                {d.name}（得分 {d.score}）：{d.description}
+                                {t("{{name}}（得分 {{score}}）：{{desc}}", {
+                                  name: t(d.name),
+                                  score: d.score,
+                                  desc: t(d.description),
+                                })}
                               </span>
                             </li>
                           ))}
@@ -5979,21 +6270,23 @@ export function TestResult({ scaleId }: TestResultProps) {
                     <div className="flex items-start gap-3">
                       <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-amber-600 dark:text-amber-400" />
                       <div>
-                        <h4 className="font-medium text-amber-800 dark:text-amber-200 mb-1">免责声明</h4>
+                        <h4 className="font-medium text-amber-800 dark:text-amber-200 mb-1">{t("免责声明")}</h4>
                         <p className="text-amber-700 dark:text-amber-300 text-sm leading-relaxed">
-                          本测评结果仅供参考，不能替代专业的心理咨询或医学诊断。如您有持续的心理困扰或症状明显，请及时咨询专业的心理咨询师或精神科医生。
+                          {t(
+                            "本测评结果仅供参考，不能替代专业的心理咨询或医学诊断。如您有持续的心理困扰或症状明显，请及时咨询专业的心理咨询师或精神科医生。",
+                          )}
                         </p>
                       </div>
                     </div>
                   </div>
                   <div className="rounded-xl bg-secondary/50 p-4">
-                    <h4 className="font-medium text-foreground mb-2">量表说明</h4>
+                    <h4 className="font-medium text-foreground mb-2">{t("量表说明")}</h4>
                     <p className="text-muted-foreground text-sm leading-relaxed">{scale.description}</p>
                   </div>
                   <div className="rounded-xl bg-secondary/50 p-4">
-                    <h4 className="font-medium text-foreground mb-2">沟通建议</h4>
+                    <h4 className="font-medium text-foreground mb-2">{t("沟通建议")}</h4>
                     <p className="text-muted-foreground text-sm leading-relaxed">
-                      如为在校生，建议与老师或辅导员进行更深层的沟通，结合学业与兴趣倾向做进一步规划。
+                      {t("如为在校生，建议与老师或辅导员进行更深层的沟通，结合学业与兴趣倾向做进一步规划。")}
                     </p>
                   </div>
                 </div>
@@ -6009,7 +6302,7 @@ export function TestResult({ scaleId }: TestResultProps) {
           <CardHeader>
             <CardTitle className="flex items-center gap-2 text-lg font-medium">
               <Brain className="h-5 w-5 text-[var(--primary-text)]" />
-              临床建议
+              {t("临床建议")}
             </CardTitle>
           </CardHeader>
           <CardContent>
@@ -6045,37 +6338,37 @@ export function TestResult({ scaleId }: TestResultProps) {
                 <div className="flex-1 text-center md:text-left space-y-4">
                   <div className="inline-flex items-center gap-2 bg-[var(--primary-text)]/10 text-[var(--primary-text)] px-3 py-1 rounded-full text-sm font-medium">
                     <Sparkles className="h-4 w-4" />
-                    解锁更多专属服务
+                    {t("解锁更多专属服务")}
                   </div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-foreground">添加微信【FYW3986】</h3>
+                  <h3 className="text-xl sm:text-2xl font-bold text-foreground">{t("添加微信【FYW3986】")}</h3>
                   <p className="text-muted-foreground text-sm sm:text-base leading-relaxed">
-                    备注「测验报告」，即可解锁{" "}
-                    <span className="text-[var(--primary-text)] font-medium">AI 深度解读</span> +{" "}
-                    <span className="text-[var(--primary-text)] font-medium">专属成长计划</span>
+                    {t("备注「测验报告」，即可解锁")}{" "}
+                    <span className="text-[var(--primary-text)] font-medium">{t("AI 深度解读")}</span> +{" "}
+                    <span className="text-[var(--primary-text)] font-medium">{t("专属成长计划")}</span>
                   </p>
                   <div className="flex flex-wrap gap-2 justify-center md:justify-start">
                     <span className="inline-flex items-center gap-1 bg-background/80 px-3 py-1.5 rounded-full text-xs text-muted-foreground">
                       <CheckCircle2 className="h-3 w-3 text-[var(--secondary-text)]" />
-                      1v1 私人咨询
+                      {t("1v1 私人咨询")}
                     </span>
                     <span className="inline-flex items-center gap-1 bg-background/80 px-3 py-1.5 rounded-full text-xs text-muted-foreground">
                       <CheckCircle2 className="h-3 w-3 text-[var(--secondary-text)]" />
-                      心理知识库
+                      {t("心理知识库")}
                     </span>
                     <span className="inline-flex items-center gap-1 bg-background/80 px-3 py-1.5 rounded-full text-xs text-muted-foreground">
                       <CheckCircle2 className="h-3 w-3 text-[var(--secondary-text)]" />
-                      社群福利
+                      {t("社群福利")}
                     </span>
                   </div>
-                  <p className="text-muted-foreground/80 text-xs">帮你精准实现精神成长！</p>
+                  <p className="text-muted-foreground/80 text-xs">{t("帮你精准实现精神成长！")}</p>
                 </div>
 
                 {/* 右侧二维码区域 */}
                 <div className="flex-shrink-0">
                   <div className="bg-white p-3 rounded-2xl shadow-lg">
-                    <img src="/wechat-qr-code.png" alt="微信二维码" className="w-36 h-36 sm:w-40 sm:h-40 rounded-lg" />
+                    <img src="/wechat-qr-code.png" alt={t("微信二维码")} className="w-36 h-36 sm:w-40 sm:h-40 rounded-lg" />
                   </div>
-                  <p className="text-center text-xs text-muted-foreground mt-2">扫码添加微信</p>
+                  <p className="text-center text-xs text-muted-foreground mt-2">{t("扫码添加微信")}</p>
                 </div>
               </div>
             </CardContent>
@@ -6091,7 +6384,7 @@ export function TestResult({ scaleId }: TestResultProps) {
             className="gap-2 rounded-xl bg-[var(--primary-text)] text-white hover:bg-[var(--primary-text)]/90 px-8 py-3"
           >
             <Download className="h-4 w-4" />
-            下载报告 JPG
+            {t("下载报告 JPG")}
           </Button>
         </div>
       </div>

@@ -1,0 +1,108 @@
+Self-Rating Depression Scale (SDS) Professional Full Version
+Section 1. Basic Information
+Scale name: Self-Rating Depression Scale (SDS)
+Overview: The SDS was developed in 1965 by the Chinese-American psychiatrist William W.K. Zung. It is one of the most widely used depression symptom screening tools worldwide. Through 20 standardized items, it quantifies the severity of depressive symptoms over the past week, covering four core dimensions: low mood, negative cognition, physical discomfort, and lack of drive. The Chinese Society of Mental Health has established localized norms, with a standard score cutoff of 53. Cronbach's alpha across dimensions is >= 0.82. It is suitable for rapid screening of depressive symptoms, community mental health surveys, and initial outpatient assessment support. It is simple to use, reliable, valid, and targeted.
+Applicable population:
+People aged 16 and above with independent reading and comprehension ability (including adults and adolescents);
+General public who need self-assessment of depressive symptom tendencies;
+Community health service centers and counseling institutions for screening high-risk groups;
+General hospital outpatient clinics for screening depressive symptoms in non-psychiatric patients;
+Not applicable to minors under 16 (use the Children's Depression Inventory, CDI), people with severe cognitive impairment (e.g., Alzheimer's disease), patients in the acute phase of schizophrenia, or those unable to complete the questionnaire independently.
+Estimated time: 5-8 minutes. Complete independently in a quiet environment based on real feelings from the past week. Avoid interference or intentional concealment.
+Format: Supports paper-and-pencil testing and electronic questionnaires (mobile or computer). Items are randomly ordered by symptom dimension, and options use a unified scoring standard to ensure objectivity.
+Section 2. Items and Options
+Option notes
+All items use 4-point response options corresponding to symptom frequency in the past week:
+A. None or very little of the time (<= 1 day in the past week)
+B. Some of the time (2-3 days in the past week)
+C. A good part of the time (4-5 days in the past week)
+D. Most or all of the time (6-7 days in the past week)
+Core items (20 items, including 10 positively scored items and 10 reverse-scored items; reverse items marked)
+I feel downhearted and blue. (Positive scoring)
+I feel best in the morning. (Reverse scoring)
+I have trouble sleeping at night (e.g., difficulty falling asleep, early waking, vivid dreams). (Positive scoring)
+I feel that I am a useless person and that nobody needs me. (Positive scoring)
+I have no energy or interest in doing things. (Positive scoring)
+I feel calm and at ease. (Reverse scoring)
+I feel my weight has decreased (not due to intentional dieting). (Positive scoring)
+I am bothered by constipation. (Positive scoring)
+My heart beats faster than usual, or I feel palpitations. (Positive scoring)
+I am still interested in the things I used to enjoy. (Reverse scoring)
+I feel my mind is slower than usual, or it is hard to concentrate. (Positive scoring)
+I find that the things I usually do (such as chores or work) are still easy to complete. (Reverse scoring)
+I feel uneasy and cannot calm down. (Positive scoring)
+I feel hopeful about the future. (Reverse scoring)
+I am more easily angered or irritated than usual. (Positive scoring)
+I can still keep working and doing daily activities. (Reverse scoring)
+I feel inferior to others. (Positive scoring)
+I have thought that "it would be better if I were dead" (not a specific suicide plan). (Positive scoring)
+I can make decisions easily. (Reverse scoring)
+I feel that life is meaningful. (Reverse scoring)
+Section 3. Scoring Standard / Weights
+(1) Basic scoring rules
+Positive scoring items (Items 1, 3, 4, 5, 7, 8, 9, 11, 13, 15, 17, 18; 12 items):
+A=1, B=2, C=3, D=4
+Reverse scoring items (Items 2, 6, 10, 12, 14, 16, 19, 20; 8 items):
+First convert the option in reverse, then score. Conversion:
+A=4, B=3, C=2, D=1
+Purpose of reverse items: avoid bias from habitual low-score or high-score selection and ensure results are accurate.
+Total raw score: Sum the 20 item scores (positive items scored directly + reverse items after conversion). Range 20-80 (20 items x1 = 20, 20 items x4 = 80).
+Standard score calculation: To remove differences in scoring and enable comparison, convert the total raw score to a standard score using:
+Standard score = Total raw score x 1.25 (rounded to the nearest integer)
+Standard score range is 25-100 (20 x 1.25 = 25, 80 x 1.25 = 100). Chinese norms use a standard score of 53 as the cutoff.
+(2) Weighting notes
+Equal weights are used. Each of the 20 items has the same weight (each accounts for 5% of the total raw score), for the following reasons:
+The 20 items correspond to different dimensions of depressive symptoms (emotional, cognitive, physical, and drive). Clinical validation shows no significant differences in predictive power; factor loadings are all >= 0.65.
+Equal weighting avoids subjective weighting bias and follows the standardized SDS requirements, ensuring comparability across respondents and contexts.
+Reverse-scored items only adjust response bias through scoring conversion and do not change item weight. They form a complete symptom assessment system together with positive items.
+(3) Scoring precautions
+Reverse scoring is easy to get wrong. Carefully check item numbers (2, 6, 10, 12, 14, 16, 19, 20) and ensure conversion before adding to the total raw score.
+If the respondent has no clear feeling for an item (e.g., "weight loss"), it is recommended to choose "none or very little of the time (A)" to avoid scoring bias from uncertainty.
+Questionnaires completed in less than 3 minutes (average < 9 seconds per item) are considered invalid and should be re-administered, excluding random responses (e.g., all A or all D).
+If Item 18 ("I have thought that it would be better if I were dead") is answered C or D, the report should highlight "suicidal ideation risk" and recommend immediate professional intervention.
+Section 4. Report Notes
+(1) Depression severity levels (based on Chinese norm standard scores)
+Based on the standard score, depression severity is divided into four levels: no depressive tendency, mild depression, moderate depression, and severe depression, with corresponding symptoms and intervention suggestions:
+No depressive tendency (standard score < 53)
+Core features: No obvious depressive symptoms in the past week, stable mood, few physical discomforts, interest in life and work, and sufficient drive.
+Typical population: mentally healthy general public, or those with minor emotional fluctuations that have been self-adjusted.
+Intervention suggestion: No professional intervention needed. Maintain healthy lifestyle habits (regular sleep, moderate socializing) and periodically observe emotional changes.
+Mild depression (standard score 53-62)
+Core features: Mild depressive symptoms over the past week, such as occasional low mood, slightly poor sleep, and a mild drop in interest. Basic work and life can still be maintained; social functioning is not significantly affected.
+Typical population: individuals who recently experienced negative events (e.g., work setbacks or interpersonal conflict), or those in a high-stress period.
+Intervention suggestion: Prioritize self-regulation (exercise, mindfulness, talking to friends/family). Re-test after 1 month. If symptoms persist or worsen, seek counseling (e.g., cognitive behavioral therapy, CBT).
+Moderate depression (standard score 63-72)
+Core features: Obvious depressive symptoms in the past week, such as frequent low mood, sleep disturbance (difficulty falling asleep / early waking), weight changes, significant loss of interest, decreased work and life efficiency, and some impact on social functioning.
+Typical population: individuals in long-term high-pressure environments or those whose negative events were not properly resolved.
+Intervention suggestion: Seek professional counseling immediately, 1-2 sessions per week for 4-8 weeks. If accompanied by obvious physical symptoms (e.g., persistent palpitations or constipation), visit a general hospital psychology or psychiatry department to assess whether medication is needed.
+Severe depression (standard score > 72)
+Core features: Severe depressive symptoms in the past week, such as persistent low mood, inability to sleep or early waking with inability to return to sleep, significant weight change (>5% within 1 month), complete loss of interest, suicidal ideation, inability to function normally at work and in life, and severe impairment in social functioning.
+Typical population: individuals with long-term untreated depressive symptoms or a family history of depression.
+Intervention suggestion: Immediately visit a psychiatric hospital or general hospital psychology department for comprehensive clinical assessment, and consider hospitalization if needed. Treatment should combine medication and psychotherapy (e.g., SSRIs such as sertraline + CBT). Family members should provide close support and monitor suicide risk.
+(2) Interpretation by symptom dimension (based on raw score breakdown)
+Split the 20 items into four dimensions: emotional, cognitive, physical, and drive. Use the percentage of each dimension score (dimension score / dimension max x 100%) to identify core symptom areas:
+Emotional dimension (Items 1, 2, 6, 13, 15; max 20)
+High-score profile (>= 12): frequent low mood, irritability, anxiety, poor morning mood, difficulty feeling calm.
+Intervention focus: learn emotion regulation skills (e.g., ABC model, deep breathing relaxation) and avoid emotional suppression.
+Cognitive dimension (Items 4, 10, 14, 17, 18, 19, 20; max 28)
+High-score profile (>= 16): self-denial, feeling useless, hopeless about the future, suicidal ideation, difficulty making decisions, and loss of interest in life.
+Intervention focus: use cognitive restructuring (challenge negative thoughts like "I am useless") and positive self-talk to improve negative cognition.
+Physical dimension (Items 3, 7, 8, 9, 11; max 20)
+High-score profile (>= 12): sleep disturbance, weight loss, constipation, palpitations, and slowed attention.
+Intervention focus: first rule out organic diseases (e.g., thyroid dysfunction), then improve symptoms with regular routines and moderate exercise (e.g., brisk walking, yoga), and consider medication if needed.
+Drive dimension (Items 5, 12, 16; max 12)
+High-score profile (>= 7): lack of energy, reduced interest, inability to complete daily activities.
+Intervention focus: start with small actions (e.g., a 10-minute walk, organizing the desk) to gradually restore action, and avoid a negative cycle of "no motivation."
+(3) Special considerations
+Interpretation with other scales: If the respondent also completes the "Adult Psychological Age Assessment" and the "emotion regulation module" score is < 40% (low maturity), depressive symptoms may be worsened. Improve emotion regulation ability (e.g., participate in emotion management training). If the "social adaptation module" score is < 30%, improve loneliness through social support (e.g., join interest groups) to help relieve depression.
+Distinguishing symptoms from disorder: SDS is a symptom screening tool, not a diagnostic basis for depression. Mild depression may reflect temporary depressive mood (short-term, self-adjustable), while moderate and severe depression require clinical diagnosis (history, interviews, other scales). Avoid equating symptom tendency with depressive disorder.
+Adjustments for special populations:
+Older adults: Physical decline (e.g., poor sleep, constipation) may inflate physical dimension scores; judge using emotional and cognitive dimensions to avoid overestimation.
+Postpartum women: Hormonal changes may cause temporary low mood. If standard score is 53-62, observe for 2 weeks with family support (e.g., help caring for the baby) before deciding on intervention.
+Chronic illness patients: Illness-related distress may cause emotional problems. Distinguish depressive symptoms from emotional reactions to illness. Treat the primary illness first, then provide psychological intervention as needed.
+(4) Application scenarios
+Self-screening: The general public can use SDS regularly (e.g., every 3 months) to assess mood status and detect depressive tendencies early.
+Community screening: Community health service centers can use SDS to screen high-risk groups (standard score >= 53), follow up, and recommend professional services.
+Clinical support: General hospital outpatient clinics can use SDS as an initial tool to screen non-psychiatric patients (e.g., internal medicine or gynecology) for depression to avoid missing "somatized depression."
+Treatment tracking: Patients with depression can complete SDS monthly during treatment (medication or psychotherapy) and use standard score changes to evaluate treatment effect (e.g., standard score decreases from 65 to 50).
+(Note: Parts of this document may be AI-generated.)

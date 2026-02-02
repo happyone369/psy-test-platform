@@ -1,0 +1,262 @@
+Child and Adolescent Mental Health Scale (MHS-CA)
+[Overview]
+Mental health, like physical health, is not simply the absence of mental illness. Any deficiency or excess in psychological functions and processes may indicate unhealthiness. Past mental health scales were mostly unipolar and focused on psychiatric symptoms. Mental health is multidimensional, but different scholars include different dimensions. For example, the Mental Health Survey (MHS) includes five subscales: personal well-being, anxiety factor, discomfort symptoms, interpersonal relations, and coping ability. The Behavior Assessment System for Children (BASC) includes physical condition, emotional state, adaptive skills, social skills, and other dimensions. In China there are also scales for primary and secondary students, such as SCL-90 for multiple psychiatric symptoms; the mental health scale compiled by Yu Guoliang for primary and secondary students includes learning, self, interpersonal, and adaptation dimensions.
+The Child and Adolescent Mental Health Scale (MHS-CA) is developed based on current domestic and international research and psychometric principles. It observes child and adolescent mental health from 24 aspects, reflecting both psychological processes and psychological traits.
+Scale content
+Based on structures of domestic and international mental health questionnaires and combined with clinical and practical experience, expert consultation, and a pilot test, 24 items reflecting psychological processes and traits of children were finalized. These items belong to 5 domains.
+1. Cognition: perception, attention, memory, intelligence, learning and work (5 items)
+2. Thinking and language: thinking process, thinking content, autonomy of thinking, language expression, language comprehension (5 items)
+3. Emotion: emotional experience, pleasant experience, emotional response (3 items)
+4. Volitional behavior: behavior, activity, interest, interpersonal interaction, health concern (5 items)
+5. Personality traits: confidence and self-esteem, security and trust, sense of responsibility, liveliness, kindness, need satisfaction (6 items)
+[Administration and interpretation]
+1. Administration method: This is a rating scale. For primary school students, parents and children fill it in together. Middle school students can fill it in themselves or discuss with parents. Under each item, select only one description that best matches the situation of the respondent (child). Test time is about 15-20 minutes.
+2. Scoring method: Items are scored on seven levels. The seven levels are: 1 completely not true, 2 not true, 3 somewhat not true, 4 don't know, 5 somewhat true, 6 true, 7 completely true. The meaning of each level: 7 pathological overactivity, 6 transitional neurotic behavior, 5 high health status, 4 average health status, 3 low health status, 2 deficient neurotic behavior, 1 deficient pathological behavior. Levels 1 and 7 are disease states; levels 2 and 6 are sub-health; levels 3-5 are healthy.
+2. Subscale scores and total score: When calculating subscale and total scores, use a 5-level scoring method. First convert the original 7-level scores: change 7 to 1, change 6 to 2, keep original 1 and 2 as 1 and 2, and keep other levels 3-5 unchanged. The five levels mean: 5 high health status, 4 average health status, 2 sub-health status, 1 disease status. Then sum the corresponding items to get subscale and total scores.
+
+
+Norms for five health states by dimension in the MHS-CA
+Dimension
+High health
+Good health
+Average health
+Sub-health
+Disease
+Cognition
+21-25
+17-20
+11-16
+8-10
+5-7
+Thinking
+22-25
+19-21
+13-18
+9-12
+5-8
+Personality
+22-25
+18-21
+12-17
+8-11
+5-7
+Emotion
+14-15
+11-13
+7-10
+5-6
+3-4
+Volitional behavior
+27-30
+22-26
+14-21
+10-13
+6-9
+
+
+
+
+
+
+
+
+
+
+
+Child and Adolescent Mental Health Survey
+Your name       Gender       Age       Grade (    )
+Father's age   Occupation   Education, Mother's age    Occupation   Education,
+Family type: nuclear, extended, single-parent, divorced parents, reconstituted, other
+Instructions: This is a mental health survey. It evaluates your mental health status from 24 aspects. Each aspect has 7 levels. Please read each item carefully, judge how well it matches your actual situation, and select the most suitable level. Circle the number for that level. Please be careful and fill it out seriously to reflect your true situation. The seven levels are: 1 completely not true, 2 not true, 3 somewhat not true, 4 don't know, 5 somewhat true, 6 true, 7 completely true.
+I. Perception
+1. I have special abilities and can sense things others cannot.
+2. I am somewhat hypersensitive; ordinary sound and light feel unbearable.
+3. I can clearly perceive objective things.
+4. I can accurately perceive objective things without discomfort.
+5. I sometimes have sensory discomfort or perceptual errors.
+6. I often missee things, mishear words, or experience abnormal sensations.
+7. I feel everything is unreal, and I feel I have changed.
+II. Attention
+1. I am often attracted by meaningless things and cannot study or work.
+2. I pay too much attention to details, which affects study or work efficiency.
+3. I can focus on everything I do.
+4. I can focus on what I must do.
+5. I can concentrate on things I like to do.
+6. When studying or working, I cannot concentrate.
+7. I cannot persist in anything for more than a few minutes.
+III. Memory
+1. Unpleasant past experiences intrude into my mind involuntarily and cannot be removed.
+2. I often think about unpleasant things.
+3. My memory is very good; I remember things quickly and firmly.
+4. My memory is good; I can remember most things I want to remember.
+5. My memory is average; I occasionally forget small things.
+6. I find it hard to remember; I often forget important things.
+7. My memory is very poor; I am always looking for things.
+IV. Thinking process
+1. A large number of ideas surge into my mind involuntarily and I cannot stop them.
+2. My thinking is very fast; ideas appear one after another.
+3. I think about problems quickly and smoothly.
+4. Others think I consider problems carefully and think logically.
+5. I feel I do not consider problems thoroughly or I think slowly.
+6. I feel my thinking is illogical and others do not understand my ideas.
+7. I feel my thinking is chaotic, sometimes stalled, sometimes unable to think at all.
+V. Thinking content
+1. I pay special attention to small evidence and like sophistry.
+2. I value evidence highly; if I think others' statements lack basis, I debate with them.
+3. Others think what I say is reasonable, and my analysis has evidence.
+4. Others think I consider problems realistically and practically.
+5. I sometimes like to fantasize or doubt.
+6. Others think my thinking is strange and hard to understand.
+7. Certain special things that happen to me or that I am sure of, others do not believe.
+VI. Autonomy of thinking
+1. I feel my thinking can control or predict others' words and actions.
+2. I feel I can know what others are thinking.
+3. I can think freely.
+4. I can control my thinking well.
+5. My mind sometimes does not obey and thinks meaningless things.
+6. I always think about meaningless questions and cannot escape them.
+7. I feel my thinking is not my own, and others know what I am thinking.
+VII. Language expression
+1. Others think I speak with too much detail and am redundant.
+2. Others think I speak too thoroughly and I notice they are impatient.
+3. I can express my ideas accurately.
+4. I can express my ideas clearly.
+5. I can make others understand what I mean.
+6. I find others often cannot understand what I say.
+7. Others find I often talk to myself and feel it is strange.
+VIII. Language comprehension
+1. Some things on radio or TV are aimed at me, and others often discuss me.
+2. I am sensitive to others' words and always feel they are commenting on me.
+3. I can accurately understand others' words.
+4. I can understand others' words fairly well.
+5. I occasionally misunderstand others.
+6. I have difficulty understanding others.
+7. I feel all people's words are strange and I cannot understand them.
+IX. Intelligence
+1. I have especially sharp inspiration and can foresee all things in the universe.
+2. I feel I am very smart; others' words and actions are foolish and ridiculous.
+3. I have strong comprehension, can apply knowledge flexibly, and adapt well.
+4. I learn new knowledge quickly; my flexible application is weak, but I can adapt fairly well.
+5. Others think I am honest; I learn new things slowly but can adapt.
+6. I accept new things slowly and have some difficulty adapting.
+7. My learning and comprehension ability is poor and I have difficulty adapting.
+X. Confidence and self-esteem
+1. I am better than others in all aspects and can do anything.
+2. Others think I overestimate my abilities, appearance, or knowledge.
+3. I have full trust in myself and am full of vitality.
+4. I can reasonably assess my strengths and weaknesses.
+5. I underestimate my strengths and worry about my weaknesses.
+6. I lack confidence and care a lot about others' evaluations.
+7. I feel I am worthless and inferior to others.
+XI. Security and trust
+1. I feel everyone is friendly and never doubt anyone.
+2. I trust others too much and often get deceived.
+3. I trust most people and do not worry about being cheated.
+4. I feel most people are trustworthy and feel safe and satisfied with reality.
+5. I do not easily trust others, but maintain good contact with reality.
+6. I feel others are unreliable and life is unsafe.
+7. I do not trust anyone and live in constant fear.
+XII. Sense of responsibility
+1. I always feel I do not do well enough and blame myself.
+2. I am afraid I will not do well and others will be dissatisfied.
+3. I have a strong sense of responsibility and always want to do things better.
+4. I am a responsible person and do things seriously.
+5. Others think I have poor responsibility and am a bit self-centered.
+6. Parents think I am not responsible and like to blame others.
+7. Everyone says I live lazily and complain all day.
+XIII. Liveliness
+1. Others think I act impulsively without considering consequences.
+2. Parents think I am impetuous, love to play, and make bad friends.
+3. Others think I am lively, outgoing, and sociable.
+4. Others think I am relatively steady, simple, and easy to get along with.
+5. My personality is introverted, deep, and emotional.
+6. Others think I am withdrawn, taciturn, and not sociable.
+7. Others think my personality is strange; I keep to myself and am hard to approach.
+XIV. Kindness
+1. Others think I have a bad temper and am cruel.
+2. Parents think I am irritable and lack sympathy.
+3. I do things carelessly and do not pay much attention to others' feelings.
+4. Others think I am easygoing and considerate.
+5. Parents think I am gentle and sentimental.
+6. My personality is weak, timid, and afraid of trouble.
+7. I am always submissive in front of others and have no dignity.
+XV. Need satisfaction
+1. I do everything based on "should" and never consider my own needs.
+2. I care too much about others' views and overly suppress myself.
+3. I care about others' views and rarely consider personal needs.
+4. Under social norms, I can appropriately satisfy my needs.
+5. Others think I am too profit-driven and do not care about others' views.
+6. I always consider my gains and losses and often harm others' interests.
+7. Others think I act without regard to reality and only pursue personal satisfaction.
+XVI. Anxiety experience
+1. I feel inexplicable anxiety all day or extreme fear of certain situations, severely affecting my life.
+2. I often feel nervous or anxious or fear certain situations, affecting my personal potential.
+3. I sometimes feel a bit anxious but can resolve it myself.
+4. My life is busy, but I am happy most of the time.
+5. I live fairly relaxed and never feel nervous.
+6. I have no plans for the future; I live day by day.
+7. Parents think I am lazy, idle, and loaf around all day.
+XVII. Pleasant experience
+1. I feel especially happy, with no worries.
+2. I feel very happy and do not care about difficulties.
+3. My life is fairly happy and satisfying.
+4. Although life has setbacks, most of the time I am happy.
+5. I sometimes feel sorrow and sadness but can resolve it myself.
+6. I always feel dissatisfied, regretful, complaining, depressed, and unhappy.
+7. I cannot experience any joy in life and feel life is meaningless.
+XVIII. Emotional response
+1. My emotions are very unstable; irritable, easily sad, tearful, and easily moved.
+2. My emotions are unstable and often change rapidly.
+3. My emotional reactions are strong, with clear love and hate, and I am emotional.
+4. My emotions are stable, responses moderate, and I am good at control.
+5. My emotional response is slow and weak; my expression is cold.
+6. I cannot experience joy or sadness and have no emotional communication with family.
+7. Others think my emotions are immature, indifferent, or completely unresponsive.
+XIX. Behavior
+1. I feel I am too bound by social norms and dare not do anything.
+2. I do things hesitantly, compulsively, and overly worry about others' views.
+3. I am full of energy, dare to act, and consciously obey social norms.
+4. I am proactive in life, study, and work, and follow social norms.
+5. I study and work to make a living and try to align my behavior with social norms.
+6. Others think I am a rebel, act impulsively, and refuse to take social responsibility.
+7. I am strongly against social norms and even do some rule-breaking or illegal acts.
+XX. Activity
+1. I am impulsive and adventurous and like engaging in dangerous activities.
+2. I cannot stay quiet all day, have constant small movements, or some strange, stereotyped movements.
+3. I am playful, active, and talkative, never idle.
+4. I do things with plans, have regular activities, and have strong self-control.
+5. I do not like activity and prefer quiet study and work.
+6. My activity noticeably decreases; I move slowly or sit blankly.
+7. I want to stay in bed every day and do not want to say a word all day.
+XXI. Interest
+1. I want to do everything but end up doing nothing and it affects normal life.
+2. My interests are short-lived and changeable, affecting study and work.
+3. My interests are broad and life is rich and varied.
+4. I love life, study, and work, and have some hobbies.
+5. Aside from normal life, study, and work, I have no hobbies.
+6. My interests have noticeably declined; I feel tired of life, study, and work.
+7. I have no interest in life and hate life.
+XXII. Interpersonal interaction
+1. I often make random friends, affecting normal life.
+2. I have too many friends, affecting study and work.
+3. I am good at interacting with people and experience joy from interaction.
+4. I proactively interact with people and am willing to help others.
+5. I interact with people with a purpose and can help others.
+6. I am afraid to interact with people and feel nervous in crowds.
+7. I refuse to interact with people and feel fearful of contact.
+XXIII. Study and work
+1. My expectations are too high, the pressure is huge, and my spirit is near collapse.
+2. I have high requirements for myself and cannot experience joy from study and work.
+3. I am very interested in study and work, with excellent grades or outstanding performance.
+4. I am proactive in work, study consciously, and feel satisfied with my performance.
+5. I study hard and work hard; performance is average.
+6. I am not interested in study and work, can complete tasks, but performance is poor.
+7. I hate study and work, cannot complete tasks, and performance is very poor.
+XXIV. Health concern
+1. I am sure I have an incurable disease and spend all day seeing doctors and taking medicine.
+2. I suspect I have a serious illness; even repeated checks do not reassure me.
+3. I am sensitive to physical discomfort, exaggerate illness, and overtreat.
+4. I care about my health and seek treatment promptly when ill.
+5. I do not care much about my health and do not seek treatment in time when ill.
+6. I do not care about my health and smoke excessively, abuse alcohol, or use drugs.
+7. I intentionally damage my health and have self-harm or suicide behavior.

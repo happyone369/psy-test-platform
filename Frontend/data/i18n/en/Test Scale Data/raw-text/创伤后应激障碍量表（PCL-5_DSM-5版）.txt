@@ -1,0 +1,129 @@
+Posttraumatic Stress Disorder Checklist (PCL-5, DSM-5 Version)
+Section 1. Basic Information
+Scale name: Posttraumatic Stress Disorder Checklist for DSM-5 (PCL-5)
+Overview: PCL-5 is a self-report scale based on the DSM-5. It assesses the presence and severity of the four core PTSD symptom clusters (intrusion, avoidance, negative changes in cognition and mood, and hyperarousal) in people aged 18+ who have experienced or been exposed to trauma. The scale has 20 items and covers all DSM-5 PTSD diagnostic criteria. Internal consistency (Cronbach's alpha) >= 0.90 and test-retest reliability (2-4 weeks) >= 0.80. It is a mainstream international tool for clinical diagnosis, symptom monitoring, and research assessment. Completion time is about 10-15 minutes.
+Applicable population:
+Adults 18+ who have been exposed to traumatic events (e.g., violence, traffic accidents, natural disasters, death of loved ones, abuse);
+Clinical settings (psychiatry, psychology) for PTSD diagnosis and severity assessment;
+Research settings (e.g., post-disaster studies, survivor follow-up);
+Community/enterprise screening for high-risk groups (e.g., first responders, military and police).
+Not applicable to: children and adolescents under 18 (use CPSS), those with severe cognitive impairment (e.g., dementia or severe brain injury), or those unable to understand Chinese.
+Assessment prerequisite: The respondent should confirm whether they have experienced a trauma event that meets DSM-5 criteria (involving actual or threatened death, serious injury, or threatened injury, and the individual felt fear, helplessness, or horror). Only those with such exposure should complete the assessment.
+Format: Supports paper-and-pencil and electronic administration. Uses a 1-5 Likert scale. Items are ordered by symptom clusters (intrusion -> avoidance -> negative cognition/mood -> hyperarousal) to facilitate dimensional analysis.
+Section 2. Items and Options
+Assessment instruction
+Please recall your traumatic event and rate how much the following symptoms have bothered you in the past month (symptoms refer to trauma-related thoughts, feelings, or behaviors):
+Option notes
+1: Not at all (never in the past month)
+2: A little (1-2 times in the past month)
+3: Moderately (3-4 times in the past month)
+4: Quite a bit (5-7 times in the past month)
+5: Extremely (8+ times in the past month)
+Core items (20 items by symptom cluster)
+(A) Intrusion cluster (Items 1-5)
+Repeated, involuntary, and intrusive distressing memories of the traumatic event. (Intrusion)
+Repeated distressing dreams related to the traumatic event. (Intrusion)
+Feeling or acting as if the traumatic event were happening again (e.g., flashbacks, hallucinations, reenactment). (Intrusion)
+Intense psychological distress when exposed to trauma-related cues. (Intrusion)
+Intense physiological reactions to trauma-related cues (e.g., rapid heartbeat, trembling, sweating). (Intrusion)
+(B) Avoidance cluster (Items 6-7)
+Avoiding distressing memories, thoughts, or feelings related to the traumatic event. (Avoidance)
+Avoiding external reminders (places, people, activities, objects) related to the traumatic event. (Avoidance)
+(C) Negative cognitions and mood cluster (Items 8-14)
+Inability to remember key details of the traumatic event (not due to drugs, alcohol, or brain injury). (Negative cognition)
+Persistent negative beliefs about self, others, or the world (e.g., "I am worthless," "The world is dangerous"). (Negative cognition)
+Persistent, distorted blame of self or others about the cause or consequences of the traumatic event (e.g., "It's all my fault," "I will never recover"). (Negative cognition)
+Persistent negative emotional state (e.g., sadness, anger, fear, numbness, shame). (Negative mood)
+Markedly diminished interest or participation in important activities. (Negative mood)
+Feeling detached or estranged from others (e.g., feel no one understands you, avoid being with people). (Negative mood)
+Persistent inability to experience positive emotions (e.g., unable to feel happiness, satisfaction, or love). (Negative mood)
+(D) Hyperarousal and reactivity cluster (Items 15-20)
+Exaggerated startle response (e.g., jump at sudden noises, more sensitive than before). (Hyperarousal)
+Difficulty concentrating (e.g., mind wanders at work/study, cannot complete tasks). (Hyperarousal)
+Sleep disturbance (e.g., difficulty falling asleep, light sleep, frequent waking, early waking). (Hyperarousal)
+Irritable or angry outbursts (e.g., lose temper, argue, even aggressive impulses). (Hyperarousal)
+Hypervigilance (e.g., constantly scanning for danger, unable to relax). (Hyperarousal)
+Increased self-destructive behavior (e.g., excessive drinking, risky driving, drug misuse, neglecting safety). (Hyperarousal)
+Section 3. Scoring Standards / Weights
+(1) Basic scoring rules
+Dimension score calculation:
+Intrusion (I): sum of items 1-5 (range 5-25);
+Avoidance (A): sum of items 6-7 (range 2-10);
+Negative cognition/mood (N): sum of items 8-14 (range 7-35);
+Hyperarousal (AR): sum of items 15-20 (range 6-30);
+Total score: sum of all 20 items (range 20-100).
+Positive cluster criteria:
+Each cluster is positive if at least one item in that cluster has a score >= 3 (moderate or higher). Specific criteria:
+Intrusion (I): at least one of items 1-5 >= 3;
+Avoidance (A): at least one of items 6-7 >= 3;
+Negative cognition/mood (N): at least two of items 8-14 >= 3 (DSM-5 requirement);
+Hyperarousal (AR): at least two of items 15-20 >= 3 (DSM-5 requirement).
+Weighting notes:
+All items have equal weight within their cluster (e.g., 5 intrusion items, each 20% of the cluster weight);
+Total score weights are proportional to item counts: intrusion 25%, avoidance 10%, negative cognition/mood 35%, hyperarousal 30%, matching DSM-5 symptom counts.
+(2) Clinical reference thresholds
+Based on international clinical research, total score and number of positive clusters correspond to PTSD risk levels:
+
+Total score range
+Positive clusters
+PTSD risk level
+Clinical reference meaning
+20-32
+0-2
+Low risk
+No obvious PTSD symptoms; may be mild stress response
+33-49
+3 or more
+Moderate risk
+Suspected PTSD; further clinical interview needed
+50-100
+3 or more
+High risk
+Highly consistent with PTSD criteria; immediate intervention needed
+Section 4. Report Notes
+(A) Total score and risk level interpretation
+Low risk (20-32)
+Core features: total score below clinical threshold or fewer than 3 positive clusters; symptoms have little impact on life (e.g., occasional intrusive memories without avoidance or sleep problems).
+Possible reasons: trauma severity was low (e.g., minor traffic accident) or strong resilience; stress response has naturally resolved.
+Suggestions: no professional intervention needed. Maintain mental health through self-regulation (regular routines, moderate exercise, talking to trusted people). Recheck after 1 month to monitor symptom changes.
+Moderate risk (33-49)
+Core features: total score meets the threshold and at least 3 clusters are positive; symptoms affect social, work, or study functioning (e.g., detouring to avoid trauma-related places, reduced work efficiency due to poor concentration).
+Clinical note: about 60% of moderate-risk individuals meet PTSD diagnosis after further interviews; beware of chronic symptoms (lasting > 3 months).
+Suggestions: seek psychiatric/psychological evaluation soon (e.g., combine with CAPS-5). Try mild interventions first (mindfulness-based stress reduction, short-term counseling) to avoid symptom escalation.
+High risk (50-100)
+Core features: total score far above the threshold; most or all 4 clusters are positive; symptoms severely impair functioning (e.g., inability to sleep due to hypervigilance, health risk due to self-destructive behavior, loss of intimacy due to emotional numbness).
+Clinical note: more than 85% of high-risk individuals meet PTSD criteria, possibly with comorbidities (e.g., depression, anxiety, substance misuse).
+Warning and intervention: an urgent level. Seek professional treatment immediately (e.g., CBT exposure therapy, EMDR, and medications if needed). Family members should watch for self-harm or suicide risk; if the person expresses thoughts like "life is not worth living" or "I want to hurt myself," contact crisis services immediately (e.g., National Psychological Crisis Hotline 400-161-9995).
+(B) Interpretation by cluster score
+Intrusion (I, 5-25)
+Low (5-10): occasional intrusive memories or nightmares, no obvious physiological response, little daily impact.
+High (16-25): frequent flashbacks and strong distress from trauma cues, may lead to avoiding all similar scenarios (e.g., refusing to ride in cars after an accident).
+Intervention focus: prioritize trauma memory integration training (e.g., cognitive restructuring to reinterpret the trauma and reduce intrusion frequency).
+Avoidance (A, 2-10)
+Low (2-4): avoids only a few trauma-related details (e.g., not watching related news), no major life restrictions.
+High (7-10): extensive avoidance (refuse to mention trauma, stay away from related people/places, even self-isolate), leading to social impairment.
+Intervention focus: use gradual exposure therapy (start with low-anxiety cues and reduce avoidance step by step).
+Negative cognitions and mood (N, 7-35)
+Low (7-14): mild negative emotions (e.g., occasional sadness), no significant cognitive distortion.
+High (22-35): persistent negative beliefs (e.g., "I will never get better"), inability to feel happiness, may lead to self-denial and social withdrawal.
+Intervention focus: cognitive restructuring (identify and challenge distorted thoughts, such as changing "It's all my fault" to "The trauma was an accident and I did my best"), combined with positive emotion activation (do one small enjoyable activity each day).
+Hyperarousal (AR, 6-30)
+Low (6-12): mild startle or attention issues, no major sleep or emotion control impact.
+High (19-30): severe sleep disturbance, irritability, hypervigilance, may lead to interpersonal conflict or safety risk (e.g., accidents due to inattention).
+Intervention focus: start with relaxation training (deep breathing, progressive muscle relaxation) to reduce physiological arousal, then use emotion management skills (identify anger cues and shift attention early).
+(C) Special considerations
+Differential diagnosis
+If negative cognition/mood is extremely high (>= 28) while hyperarousal is moderate, consider major depressive disorder (depression is more about persistent low mood and worthlessness, less tied to trauma).
+If hyperarousal is extremely high (>= 22) while intrusion/avoidance is low, consider generalized anxiety disorder (hyperarousal without a clear trauma link and without intrusion symptoms).
+Limitations of assessment
+This scale is a screening tool and cannot replace psychiatric diagnosis. Final judgment should combine trauma history, interview results, and other tests (e.g., physical exams to rule out medical causes).
+Reporting bias (e.g., hiding symptoms to avoid stigma, or exaggerating to seek attention) may occur; cross-check with family or friends' observations.
+Follow-up and monitoring
+Moderate/high risk: retest every 2-4 weeks to see whether symptoms improve (total score decrease >= 10 suggests effective intervention).
+During treatment: retest before each session to help adjust the treatment plan (e.g., if intrusion does not improve, intensify exposure therapy).
+(D) Application scenarios
+Clinical diagnosis: clinicians combine PCL-5 total score (>= 33), number of positive clusters (>= 3), and DSM-5 criteria to confirm PTSD.
+Treatment monitoring: track changes in total and cluster scores to evaluate treatment effect (e.g., after 8 weeks of CBT, total score drops from 55 to 28).
+Research statistics: used in trauma-related research (e.g., post-disaster follow-up) to analyze PTSD prevalence and symptom patterns across groups.
+High-risk screening: community/enterprise screening for high-risk groups (e.g., military, police, firefighters) for early detection and intervention.
+(Note: Parts of this document may be AI-generated.)

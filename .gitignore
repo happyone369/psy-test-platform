@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+.next/
+.env.local
+Frontend/node_modules/
+Frontend/.next/
+Frontend/.env.local
+
+Frontend/node_modules/
+Frontend/.next/

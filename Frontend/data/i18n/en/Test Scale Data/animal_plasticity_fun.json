@@ -1,0 +1,229 @@
+{
+  "id": "Animal Plasticity Fun",
+  "title": "Animal Plasticity Personality Assessment",
+  "description": "10 questions for single choice, options correspond to 5 dimensions; results are for entertainment reference only.",
+  "scaleType": "single_choice",
+  "items": [
+    {
+      "id": 1,
+      "text": "If you could shape a rabbit out of clay, which feature would you prioritize?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Rounded body and ears (soft lines)"
+        },
+        {
+          "label": "B",
+          "text": "Distinct facial contours (sharp lines)"
+        },
+        {
+          "label": "C",
+          "text": "Fluffy tail (details exaggerated)"
+        },
+        {
+          "label": "D",
+          "text": "Simple limbs (extremely minimalist design)"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Choose a 'habitat scene' for the sculpted animal, what will you choose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Colorful meadow surrounded by flowers"
+        },
+        {
+          "label": "B",
+          "text": "Rugged cave formed by stacked rocks"
+        },
+        {
+          "label": "C",
+          "text": "Clouds floating in the sky (dreamy abstract)"
+        },
+        {
+          "label": "D",
+          "text": "A wooden-built cabin (practical and tidy)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Add 'decorative elements' to the shaped fox, what will you choose?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Bow (cute style)"
+        },
+        {
+          "label": "B",
+          "text": "Leather Collar (Cool Style)"
+        },
+        {
+          "label": "C",
+          "text": "Feather Cloak (Flowing Style)"
+        },
+        {
+          "label": "D",
+          "text": "No decoration (minimalist style)"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "When shaping a bear, how would you design its movements?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Holding the honey jar (dynamic interaction)"
+        },
+        {
+          "label": "B",
+          "text": "Sitting upright and gazing (static calm)"
+        },
+        {
+          "label": "C",
+          "text": "Wave to greet (lively and outgoing)"
+        },
+        {
+          "label": "D",
+          "text": "Curl up to sleep (quiet and reserved)"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Choose the 'main color tone' for shaping the animal, which do you prefer?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Warm orange / Pink (soft warm tones)"
+        },
+        {
+          "label": "B",
+          "text": "Deep Black / Dark Blue (Calm and Cool)"
+        },
+        {
+          "label": "C",
+          "text": "Rainbow Gradient (Colorful and Vivid)"
+        },
+        {
+          "label": "D",
+          "text": "Off-white / Light gray (Elegant Neutral)"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "If the sculpted animal has a 'partner', how would you design it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Many little animals gather around (the group is lively)"
+        },
+        {
+          "label": "B",
+          "text": "Only 1 is snuggling closely (the duo is in sync)"
+        },
+        {
+          "label": "C",
+          "text": "Animals and plants accompany each other (nature alone)"
+        },
+        {
+          "label": "D",
+          "text": "No companions (free and easy alone)"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "When shaping a fawn, which part will you focus on?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Long antlers (unique identifier)"
+        },
+        {
+          "label": "B",
+          "text": "Expressive eyes (emotion transmission)"
+        },
+        {
+          "label": "C",
+          "text": "Delicate limbs (elegant form)"
+        },
+        {
+          "label": "D",
+          "text": "Overall ratio (balanced coordination)"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "What will you do if you find insufficient clay during shaping?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Simplify secondary areas, retain core features (flexibly adjust)"
+        },
+        {
+          "label": "B",
+          "text": "Reallocate clay, ensure each part is complete (meticulously plan)"
+        },
+        {
+          "label": "C",
+          "text": "Add other materials as substitutes (creative solution)"
+        },
+        {
+          "label": "D",
+          "text": "Abandon the current shape and switch to a simple animal (cut losses promptly)"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "How will you 'show' it after shaping it?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Place it in a prominent position at home (happy to share)"
+        },
+        {
+          "label": "B",
+          "text": "Keep it in the storage box as a treasure (subtly cherished)"
+        },
+        {
+          "label": "C",
+          "text": "Give it to a friend as a gift (emphasizing connection)"
+        },
+        {
+          "label": "D",
+          "text": "Put it on the desktop casually (easy and free)"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Looking back at the shaping process, which part did you enjoy the most?",
+      "options": [
+        {
+          "label": "A",
+          "text": "Creative stage of conceptualizing shapes (likes innovation)"
+        },
+        {
+          "label": "B",
+          "text": "Hands-on stage of refining details (focuses on practicality)"
+        },
+        {
+          "label": "C",
+          "text": "Optimization phase of adjusting the ratio (pursuing perfection)"
+        },
+        {
+          "label": "D",
+          "text": "Finalization phase of completing the work (enjoying the results)"
+        }
+      ]
+    }
+  ],
+  "scoringNotes": []
+}

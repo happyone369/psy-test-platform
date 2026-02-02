@@ -1,0 +1,17 @@
+{
+  "id": "Mental Health Self-Assessment",
+  "title": "Mental Health Self-Assessment",
+  "scaleType": "unknown",
+  "items": [],
+  "sourceText": "Mental Health Self-Assessment Form.txt",
+  "scoringNotes": [
+    "Scoring Criteria: 2 points    Uncertain: 1 point    Not: 0 points  Result Statistics",
+    "Result statistics: Questions 1-11 as category A, your total score is: (  ) Questions 12-17 as category B, your total score is: (  )",
+    "Result analysis: Scores for category A and B are both: Below 4 points: Very healthy psychologically, and very normal neurologically.",
+    "Scores for Category A and Category B are as follows: Below 4 points: very healthy psychologically and very normal neurologically. Between 5 and 7 points: your mental health is average, and you can be considered a very normal person.",
+    "Category A score above 11 points: there may be a tendency for neurosis, and you should pay attention to your health. Category B score above 11 points: you need to take precautions against schizophrenia, and it's best to seek guidance from a psychologist for early prevention. Category C score above 4 points: there is a strong tendency for delusions, and it's best to seek guidance from a teacher as soon as possible.",
+    "B class score above 11: You need to take precautions against schizophrenia, and it's best to seek guidance from a psychologist for early prevention. C class score above 4: There is a strong tendency for delusions, and it's best to seek guidance from a teacher as soon as possible.",
+    "C class score above 4: There is a strong tendency for delusions, and it's best to seek guidance from a teacher as soon as possible."
+  ],
+  "needsItems": true
+}

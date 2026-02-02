@@ -1,0 +1,169 @@
+Love Possessiveness Assessment (37-Item Professional Short Version)
+I. Basic Information
+Scale name: Love Possessiveness Assessment (LPAS), 37-Item Professional Version
+Scale overview: Based on adult attachment theory and the three-factor model of romantic jealousy. It uses four dimensions: control desire, jealousy intensity, emotional dependence, and relationship insecurity to quantify the intensity, manifestations, and risks of possessiveness in intimate relationships, while reducing social desirability bias. Each dimension has Cronbach's alpha >= 0.81. China norms are set for ages 18-25, 26-35, and 36-45. Suitable for relationship self-exploration, premarital counseling, and university research.
+Applicable population:
+Ages 18-45 with a romantic relationship (including dating or cohabiting) or 3+ relationship experiences;
+People who notice "excessive control" or "extreme jealousy" in themselves or partners and need to clarify risk;
+Tools for matchmaking agencies and university labs.
+Not suitable for: under 18, no relationship experience, borderline personality disorder, or those unable to distinguish "normal care" from "over-possessive" behavior.
+Duration: 12-15 minutes. Complete independently and avoid hiding extreme behaviors (e.g., checking a partner's phone).
+Format: Paper or electronic questionnaire. Items randomized. 7-point rating to ensure objectivity and comparability.
+II. Items and Options
+Option explanation
+1 point: completely not true (never)
+2 points: very untrue (almost none)
+3 points: somewhat untrue (occasionally, low frequency)
+4 points: unsure
+5 points: somewhat true (often, medium frequency)
+6 points: very true (most of the time, high frequency)
+7 points: completely true (always, habitual)
+Core items (37 items)
+(A) Control Desire Dimension (10 items, behavioral control and boundary intrusion)
+Unconsciously check a partner's phone chats or social activity. (control desire)
+When a partner goes out, require real-time location sharing or frequent itinerary checks. (control desire)
+Do not allow a partner to meet or chat alone with the opposite sex (including for work). (control desire)
+A partner's large expenses or transfers require my consent. (control desire)
+Interfere with a partner's career choices or social circle (e.g., keep them away from people I dislike). (control desire)
+When a partner chats with others, lean in to listen or demand a summary. (control desire)
+Set fixed daily contact time (e.g., a 1-hour video call before sleep) and do not allow changes. (control desire)
+If a partner does not reply or answer calls in time, repeatedly call and demand reasons. (control desire)
+Check a partner's spending records or delivery orders to confirm itinerary authenticity. (control desire)
+If a partner violates requirements (e.g., secretly meets someone), punish with cold treatment or blame. (control desire)
+(B) Jealousy Intensity Dimension (10 items, emotional exclusivity and negative reactions)
+When I see a partner praise others (e.g., likes or compliments a colleague), I feel angry or uncomfortable. (jealousy intensity)
+If a partner says "someone of the opposite sex is interesting," I repeatedly ask about the relationship and suspect ambiguity. (jealousy intensity)
+When a partner attends gatherings with the opposite sex, I feel anxious the whole time and worry they will be attracted. (jealousy intensity)
+Compare myself to opposite-sex people around my partner; if they are better, I fall into inferiority and jealousy. (jealousy intensity)
+If a partner shows more care for others (family or friends) than for me, I feel ignored and jealous. (jealousy intensity)
+Intentionally belittle opposite-sex people around my partner so they feel "I am the best." (jealousy intensity)
+If a partner has normal physical contact with the opposite sex (handshake, walking side by side), I cannot help getting angry or even erupt. (jealousy intensity)
+If a partner once liked someone else, I keep bringing it up to show jealousy and dissatisfaction. (jealousy intensity)
+Because of jealousy, I deliberately distance myself so the partner realizes they "need to care about me more." (jealousy intensity)
+If I find a partner focusing on someone of the opposite sex, I demand they cut off all contact. (jealousy intensity)
+(C) Emotional Dependence Dimension (8 items, psychological attachment and lack of independence)
+My mood is completely determined by my partner's attitude (happy if they are good to me, down if they are cold). (emotional dependence)
+When a partner is not around (business trip or visiting hometown), I cannot focus on work/study or even sleep. (emotional dependence)
+I feel "if I leave my partner I won't find someone better" and do not dare to have conflicts. (emotional dependence)
+I frequently ask my partner to confirm "do you still love me" and only feel at ease after a clear yes. (emotional dependence)
+I lack hobbies; my free time is all with my partner or waiting for them to contact me. (emotional dependence)
+When making major decisions (changing jobs or moving), I must rely on my partner's opinion. (emotional dependence)
+If my partner criticizes me (e.g., "too clingy"), I fall into self-doubt and change to please. (emotional dependence)
+I believe "true intimacy means we cannot be separated" and do not think I am clingy or overly dependent. (emotional dependence)
+(D) Relationship Insecurity Dimension (9 items, underlying anxiety and fear)
+I worry my partner will be attracted to someone better and leave me. (relationship insecurity)
+Even if a partner promises many times not to betray me, I still cannot fully trust. (relationship insecurity)
+I think I am not good enough for my partner and fear they will discover "I am not good enough" and give up. (relationship insecurity)
+I had experiences of "being neglected by parents / abandoned by important people" in childhood and still feel shadowed. (relationship insecurity)
+I verify loyalty by checking in and controlling social contact; otherwise I stay anxious. (relationship insecurity)
+When a partner and I disagree (e.g., future plans), I fear we are "not right" and panic. (relationship insecurity)
+I once experienced betrayal or breakup trauma, and now I am full of distrust toward love. (relationship insecurity)
+I believe "only complete control of a partner can ensure they will not leave"; otherwise I feel unsafe. (relationship insecurity)
+When a partner shows kindness to others, I interpret it as "not loyal to me" and feel abandoned. (relationship insecurity)
+III. Scoring Standards / Weights
+(A) Basic scoring rules
+Dimension scores:
+Control desire (C): items 1-10 sum / 10 (1-7 points);
+Jealousy intensity (J): items 11-20 sum / 10 (1-7 points);
+Emotional dependence (D): items 21-28 sum / 8 (1-7 points);
+Relationship insecurity (I): items 29-37 sum / 9 (1-7 points);
+Total possessiveness (LP): (C+J+D+I) / 4 (1-7 points).
+China norms and risk levels:
+Age group
+Control desire (C)
+Jealousy intensity (J)
+Emotional dependence (D)
+Relationship insecurity (I)
+Total (LP)
+18-25
+3.8
+4.0
+3.9
+4.2
+4.0
+26-35
+3.2
+3.5
+3.4
+3.6
+3.4
+36-45
+2.8
+3.0
+3.1
+3.2
+3.0
+Risk levels:
+Safe (LP < 2.5): no excessive possessiveness, relationship healthy;
+Attention (2.5 <= LP < 3.5): mild possessiveness, no obvious conflict;
+Risk (3.5 <= LP < 4.5): moderate possessiveness, one dimension stands out, likely to trigger resistance;
+High risk (LP >= 4.5): severe possessiveness, multiple dimensions high, possible emotional abuse.
+Validity item rule:
+Use items 10, 20, 28, and 36 as validity items. If >= 3 items score >= 6, even if total score does not reach high risk, upgrade to high risk (hidden extreme behavior). If dimension scores conflict with the total (e.g., total 3.0 but C=5.5), judge possible concealment and note "results limited".
+(B) Weight explanation
+Control desire and jealousy intensity: each item is 10% of that dimension (1/10);
+Emotional dependence: each item is 12.5% (1/8);
+Relationship insecurity: each item is 11.1% (1/9);
+Total score: each dimension 25% (1/4), all core components.
+(C) Scoring notes
+If a dimension has >= 4 items rated 1 or 7, use validity items to judge extreme responding and note cognitive bias;
+Completion time < 8 minutes (avg < 13 seconds per item) is invalid; exclude random ticking;
+Long-distance relationships or recent conflicts: note "special state affects score" and recommend retest after stability;
+Same-sex orientation requires no adjustment; avoid traditional gender stereotypes in interpretation.
+IV. Report Notes
+(A) Possessiveness types and risk interpretation
+Secure type (LP < 2.5)
+Features: all dimensions below norms, respect boundaries, stable emotions, trust the relationship;
+Advice: keep boundary awareness, regularly communicate "relationship comfort", balance independence and intimacy.
+Control type (3.5 <= LP < 4.5, C >= 4.5)
+Features: control desire stands out, monitors/interferes with partner, easily triggers "checking vs privacy" fights;
+Risk: 38% lead to breakup within 1 year, 15% may escalate to verbal threats;
+Advice: give partner 1 day per week of "no interference time" and use "daily 10-minute honest talk" instead of checking; trauma cases need counseling.
+Jealousy type (3.5 <= LP < 4.5, J >= 4.5)
+Features: sensitive to "potential threats", misreads normal interactions, anger or cold treatment;
+Risk: long-term leads to partner withdrawal and relationship distance;
+Advice: record 3 "personal strengths" daily to boost confidence; agree "express doubts directly, no cold treatment".
+Dependence type (3.5 <= LP < 4.5, D >= 4.5)
+Features: strong emotional attachment, clingy/people-pleasing, easily misread as "deep love";
+Risk: 45% lose self due to over-pleasing or fear leaving unhappy relationships;
+Advice: build independence through "watch a movie alone / plan a trip", learn emotional self-regulation, communicate dependency boundaries.
+Paranoid type (LP >= 4.5, multiple dimensions >= 4.5)
+Features: multiple dimensions high, monitoring/prohibiting opposite-sex contact, threats or stalking;
+Risk: 78% relationship breaks within 6 months, 22% may escalate to physical conflict;
+Advice: must seek CBT cognitive therapy; partner should take safety measures (inform family/save evidence) and temporarily leave to build independent self.
+(B) Intensity interpretation for each dimension
+Control desire (C)
+Very low (< 2.0): overly hands-off, or partner feels ignored;
+Below norm (2.0 <= C < M): occasional caring questions, no interference;
+Within norm (M <= C < 3.5): moderate attention, can communicate consensus;
+Above norm (3.5 <= C < 4.5): frequent checking/limits, partner resists;
+Very high (>= 4.5): full control, relationship oppression.
+Jealousy intensity (J)
+Very low (< 2.0): no jealousy, or partner feels insecure;
+Below norm (2.0 <= J < M): only uncomfortable when over-concerned, can self-adjust;
+Within norm (M <= J < 3.5): jealous of ambiguous signals, no extreme reaction;
+Above norm (3.5 <= J < 4.5): misreads normal interaction, partner feels wronged;
+Very high (>= 4.5): extreme jealousy, partner forced to withdraw.
+(C) Special cases
+Link with AYP assessment:
+AYP "firm younger-type" tends to be control type (r=0.67); "firm older-type" tends to be dependence type (r=0.71);
+If "AYP flexible compatible + LP high risk", check validity items for hidden possessiveness.
+Relationship stage impact:
+Honeymoon phase (within 3 months): J/D may be temporarily higher by 0.5 (normal); if still high after 3 months, watch out;
+Long-distance: C may be higher by 0.8 (distance insecurity). Distinguish "care" from "over-control".
+Partner feedback importance:
+If LP=3.0 (attention level) but partner feels controlled, upgrade to risk;
+Recommend completing a "relationship comfort questionnaire" together and adjust based on feedback.
+(D) Application scenarios
+Self-growth:
+Control type: record "control impulses and responses";
+Jealousy type: replace extreme thoughts with "partner's normal interaction != not loving me";
+Dependence type: learn 1 new skill / meet new friends weekly.
+Premarital counseling:
+Locate conflicts (e.g., "control vs being controlled"), train "I-statement expression" (e.g., "I hope you tell me if you will be late");
+High-risk cases need joint intervention with emotional abuse agencies.
+Relationship management:
+Agree on rules like "no phones on dates" and retest every 3 months.
+Matchmaking:
+Platforms can match by type (e.g., secure type with equal independent type) to reduce core conflicts.
+(Note: parts of this document may be AI-generated.)

@@ -1,0 +1,2520 @@
+{
+  "id": "MBTI Career Personality Test - Best Complete Version - All",
+  "title": "MBTI Career Personality Test (Best Complete Version) All",
+  "scaleType": "likert_1_5",
+  "items": [
+    {
+      "id": 1,
+      "text": "Serious, quiet, achieving success through focused dedication and reliability.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "Practical, orderly, realistic, logical, true, and reliable",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "Pay close attention and enjoy everything (work, home, life are all well organized and orderly).",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Responsible.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Make decisions based on established effectiveness and remain steadfast despite obstacles and idle talk.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Value tradition and loyalty.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Traditional thinkers or managers. ISFJ (The Caregiver) is quiet, friendly, responsible, and conscientious. They are firmly committed to fulfilling their obligations. They are thorough, diligent, precise, loyal, considerate, attentive to the small details of those they value, and care about their feelings. They strive to create an orderly and warm work and family environment.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Quiet, kind, responsible, and conscientious.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Act responsibly and with commitment.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "High stability, often a stabilizing force in project work or groups.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "text": "Willing to invest, endure hardships, and strive for precision.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "text": "Interest usually does not lie in technology. Patient with details.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "text": "Loyal, considerate, insightful, and caring about others' feelings.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "text": "Committed to creating an orderly and harmonious work and family environment. INFJ (The Advocate) seeks meaning and connections between thoughts, relationships, and material things. Desires to understand what motivates people, with strong insight into others. Responsible and adheres to personal values. Has a clear vision for better serving the public. Is planned and decisive in the pursuit of goals.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "text": "Success comes from perseverance, creativity, and the intention to achieve.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "text": "Will put in maximum effort at work.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "text": "Silently strong, sincere, and heartfelt care for others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "text": "Respected for adhering to principles.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "text": "Propose a clear vision that benefits the public and is respected and followed by people.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "text": "Pursue the significance and connection of insights, relationships, and material wealth.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "text": "Want to understand what can motivate others and have insight into them.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "text": "Be open and firmly believe in one's values.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "text": "Organized and decisive in fulfilling their vision. INTJINTJ (the Expert type) has innovative ideas and extraordinary drive when realizing their thoughts and achieving their goals. They can quickly perceive the patterns in external matters and form long-term visionary plans. Once they decide to do something, they will start planning and continue until completion. Skeptical and independent, they have very high demands for their own and others' abilities and performance.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "text": "With strong motivation and intention to achieve goals and creativity—stubborn and obstinate.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "text": "Has a grand vision and can quickly identify meaningful models among numerous external events.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "text": "Possesses good ability to plan and complete tasks for the responsibilities undertaken.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "text": "Suspicious, critical, independent, decisive, with high demands for professionalism and performance. ISTP (Adventurer type) is flexible, resilient, a quiet observer until a problem arises, then acts immediately to find practical solutions. Analyzes the principles of how things work, quickly identifies key issues from a large amount of information. Interested in causes and effects, approaches problems logically, values efficiency.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "text": "Calm observer—quiet, leaves room, flexible, and observes and analyzes with unbiased curiosity and unexpected raw humor.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "text": "Interested in exploring the reasons and effects, technical events are about why and how they operate and use logical principles to construct facts, emphasizing efficiency.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "text": "Skilled at grasping the core of problems and finding solutions.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "text": "Analyze the reasons for success and be able to identify the core of actual problems from a large amount of data in real-time. ISFP (Artist type) is quiet, friendly, sensitive, and kind. Enjoys the present. Likes to have their own space and work according to their own schedule. Very loyal to their values and the people they find important, responsible. Dislikes arguments and conflicts. Does not impose their views and values on others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "text": "Shy, peaceful and kind, sensitive, friendly, and acts humbly.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "text": "Happy to avoid arguments and not impose one's views or values on others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "text": "Unintended leader but often a loyal follower.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "text": "Do not rush in doing things, be content with the status quo without the excessive urgency or effort to disrupt it, and not outcome-oriented.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "text": "Likes to have personal space and work according to a self-defined schedule. INFP (Philosopher type) is idealistic, very loyal to their values and the people they find important. Hopes that external life aligns with their inner values. Has a strong curiosity, quickly sees possibilities, and can be a catalyst for realizing ideas. Seeks to understand others and help them realize their potential. Highly adaptable, flexible, and open to acceptance, unless it contradicts their values. 1 Quiet observer, idealistic and loyal to their values and important people.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "text": "Hope the external lifestyle aligns with the internal values.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "text": "Curious and quick to spot opportunities. Often serves as a catalyst for developing ideas.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "text": "Actions will be flexible, adaptable, and resilient unless values are infringed upon.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "text": "Aims to understand and develop the potential of others. Wants to do a lot and focuses entirely on tasks.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "text": "Not too concerned about their circumstances and what they have.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "text": "Adaptable and flexible unless values are threatened. INTP (The Thinker) seeks rational explanations for anything of interest. Prefers theoretical and abstract matters, passionate about thinking rather than social activities. Quiet, introverted, flexible, and highly adaptable. Has an extraordinary ability to focus deeply on problem-solving in areas of interest. Skeptical, sometimes a bit picky, enjoys analysis. Intuitive.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "text": "Quiet, composed, resilient, and adaptable.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "text": "Especially fond of pursuing theories and scientific principles.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "text": "Accustomed to solving problems with logic and analysis—problem solver.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "text": "Most interested in creative affairs and specific work, with little interest in parties and small talk.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "text": "Pursue a career that allows for strong personal interests.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "text": "Pursue logical explanations for matters of interest. ESTPESTP (Challenger type) is flexible, resilient, practical, and results-oriented. Finds theoretical and abstract explanations very uninteresting. Enjoys actively taking action to solve problems. Focused on the present, naturally unpretentious, and enjoys moments with others. Likes material enjoyment and fashion. The most effective way to learn new things is through hands-on experience and practice.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "text": "Skilled at solving problems in real-time on-site—problem solver.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "text": "Enjoys getting things done and takes pleasure in the process.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "text": "Tends to prefer technical matters and sports, connecting with friends.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "text": "Adaptable, tolerant, pragmatic; invests effort in work that will yield quick results.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "text": "I don't like lengthy explanations and theories of concepts.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "text": "Most specialized in practical, handling, decomposing, or combining real matters. ESFP (Performer type) is extroverted, friendly, and receptive. Loves life, humanity, and material enjoyment. Enjoys succeeding with others. Values common sense and practicality at work, making it fun. Flexible, natural, and unpretentious, quickly adapts to anything new. The most effective way to learn new things is to try them with others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "text": "Outgoing, friendly, accepting, and willing to share joy with others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "text": "Enjoys taking action with others and facilitating events, even while learning.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "text": "Be aware of the future development of events and will actively participate.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "text": "Best at interpersonal skills and possesses comprehensive knowledge, very adaptable to others and the environment.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "text": "Lovers of life, people, and material enjoyment. ENFP (Public Relations type) is enthusiastic and imaginative. Believes there are many possibilities in life. Can quickly connect things and information, then confidently solve problems based on their own judgment. Always needs recognition from others and is always ready to appreciate and help others. Flexible, natural, and unpretentious, with a strong ability for improvisation and fluent speech.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "text": "Full of enthusiasm, energetic, smart, and imaginative, sees life as full of opportunities but hopes to gain affirmation and support from others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "text": "Almost able to achieve everything of interest.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "text": "Quickly comes up with strategies for difficult problems and can lend a helping hand to those in need.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "text": "Ability to improve without prior planning or preparation.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "text": "Often able to find reasons to force oneself to achieve a goal.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "text": "Improvisational executor. ENTP (the Inventor type) is quick-witted, intelligent, has the ability to inspire others, is highly alert, and speaks frankly. They are clever and strategic when solving new, challenging problems. They excel at identifying theoretical possibilities and then analyzing them with a strategic perspective. They are good at understanding others. They dislike routine, rarely do the same thing in the same way, and tend to develop new hobbies one after another.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "text": "Quick-witted, smart, and skilled in diverse matters.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "text": "With expertise in motivating partners, agility, and candidness.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "text": "Will argue both sides of an interesting issue.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "text": "Strategic in solving new and challenging problems, but may overlook or become bored with routine tasks and details.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "text": "Diverse interests, easily inclined to shift to new emerging interests.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "text": "Skillfully find logical reasons for what you want.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "text": "Longer in seeing through others, with the intelligence to solve new or challenging problems. ESTJ (Executive) is practical and realistic. Decisive, once determined, will act immediately. Good at organizing projects and people to get things done, and achieving results in the most efficient way possible. Focused on daily details. Has a very clear set of logical standards, systematically follows them, and expects others to do the same. Strong and powerful in implementing plans.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "text": "Pragmatic, realistic, fact-oriented, with business or technical talent.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "text": "Dislikes abstract theories; prefers learning practical knowledge that can be applied immediately.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "text": "Likes to organize and manage activities, focusing on achieving results in the most efficient way.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "text": "Decisive, detail-oriented, and quick to make decisions—an excellent administrator.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "text": "Will ignore others' feelings.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "text": "Likes to be a leader or business manager. ESFJ (The Provider) is warm-hearted, responsible, and cooperative. Hopes for a warm and harmonious environment and decisively executes for it. Enjoys completing tasks accurately and promptly with others. Remains loyal to every detail. Can sense the needs of others in daily life and strives to help as much as possible. Hopes to be recognized and appreciated by others for oneself and one's actions.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "text": "Sincere, talkative, highly cooperative, popular, open-minded—born collaborators and active organizational members.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "text": "Emphasizing harmony and excelling in creating harmony.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "text": "Often do things that benefit others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "text": "Providing encouragement and praise will lead to better work performance.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "text": "Most interested in matters that directly and tangibly affect people's lives.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "text": "Enjoys working with others to complete tasks accurately and on time. ENFJ (Teaching Type) is enthusiastic, considerate of others, empathetic, and responsible. Highly attentive to others' feelings, needs, and motivations. Skilled at recognizing others' potential and eager to help them achieve it. Can be a catalyst for individual or group growth and progress. Loyal, responds positively to both praise and criticism. Friendly, sociable. Able to effectively assist others in groups and has the ability to inspire leadership.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "text": "Enthusiastic, responsive, and responsible -- a leadership style that encourages others.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "text": "Genuinely cares about and actively addresses what others think or desire.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "text": "Can lead group discussions or presentation proposals with ease and skill.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "text": "Sociable, popular, and empathetic.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "text": "Symmetry and criticism are very important.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "text": "Likes to lead others and can help individuals or groups realize their potential. ENTJ (Commander type) is honest, decisive, and has natural leadership abilities. Can quickly identify irrationalities and inefficiencies in company/organization processes and policies, developing and implementing effective and comprehensive systems to solve problems. Good at long-term planning and goal setting. Usually well-informed, well-read, enjoys broadening their knowledge and sharing it with others. Very strong and powerful when expressing their thoughts.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "text": "Honest and decisive activity leader.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "text": "Skilled in developing and implementing extensive systems to solve organizational issues.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "text": "Specializing in meaningful and intelligent conversations, such as public speaking.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "text": "Eager to frequently absorb new knowledge and able to open up information channels.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "text": "Overconfidence can lead to a stronger expression of one's own ideas.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "text": "Enjoys long-term planning and goal setting 1. ISTJ ISTJ types are serious, responsible, and reasonable social stalwarts. They are trustworthy, value commitments, and see words as solemn oaths. ISTJ types work meticulously, are practical, and very realistic. They possess strong concentration, organization, and accuracy. Whatever they do, they are quite orderly and reliable. They have steadfast, thoughtful ideas, and once they embark on what they believe is the best course of action, it is hard for them to change or become frustrated. ISTJ types are particularly quiet and diligent, with a strong memory and judgment for details. They can cite accurate facts to support their views, applying past experiences to current decisions. They value and utilize logical, objective analysis to complete work on time with persistence, always organized and orderly. They value necessary theoretical systems and traditional practices, and are often impatient with those who do not do so. ISTJ types are always very traditional and meticulous. They listen and prefer to state things clearly and accurately. ISTJ types are naturally reserved, even in times of crisis, appearing calm. They always seem responsible and steadfast, but beneath their calm exterior, there may be strong yet rarely expressed reactions. Suitable fields: industrial and commercial sectors, government agencies, finance and banking, government technical fields, medical fields. Suitable professions: auditors, accountants, financial managers, office administration, logistics and supply management, middle managers, public (legal, tax) executives, bank loan officers, cost estimators, insurance actuaries, tax brokers, tax inspectors, mechanical and electrical engineers, computer programmers, database administrators, geologists, meteorologists, legal researchers, lawyers, surgeons, pharmacists, laboratory technicians, dentists, medical researchers, etc.",
+      "options": [
+        {
+          "label": "Not at all",
+          "score": 1
+        },
+        {
+          "label": "Rarely (a little)",
+          "score": 2
+        },
+        {
+          "label": "Sometimes (some)",
+          "score": 3
+        },
+        {
+          "label": "Often (quite)",
+          "score": 4
+        },
+        {
+          "label": "Always (very)",
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "sourceText": "MBTI Career Personality Test_Best Complete Version_Full.txt",
+  "scoringNotes": [
+    "1. Participants in the test must answer questions honestly and independently; only then can valid results be obtained. 2. The 'Personality Analysis Report' shows your personality tendencies, not your knowledge, skills, or experience. 3. The personality type descriptions provided by MBTI are for testers to determine their own personality types; there are no good or bad personality types, only different ones. Each personality trait has its value and strengths, as well as weaknesses and areas to be aware of. Clearly understanding your personality's strengths and weaknesses helps you better leverage your strengths while avoiding the weaknesses in your interactions, improving your relationships with others and making better important decisions.",
+    "2. The \"Personality Analysis Report\" shows your personality tendencies, not your knowledge, skills, or experience. 3. The personality type descriptions provided by MBTI are for testers to determine their own personality types; there are no good or bad personality types, only different ones. Each personality trait has its value and strengths, as well as weaknesses and areas to be mindful of. Clearly understanding your personality's strengths and weaknesses helps you better leverage your strengths while avoiding the disadvantages in your interactions, improving your relationships with others and making better important decisions. 4. This test is divided into four parts, with a total of 93 questions; it takes about 18 minutes. There are no right or wrong answers for all questions, please choose based on your actual situation. Shade the ○ corresponding to your choice of A or B, for example: ●",
+    "5. Scoring Rules 1. Once you have shaded ● correctly, add up the 8 items (E, I, S, N, T, F, J, P) and fill in the total in the box at the bottom of each item. 2. Please double-check your calculations for accuracy, then fill in the total scores in the corresponding boxes below.",
+    "Compare the scores of the four groups: “E-I”, “S-N”, “T-F”, and “J-P”. The type with the higher score in each subgroup indicates your personality type tendency. For example, if your scores are: E (Extraversion) 12 points, I (Introversion) 9 points, then your type tendency is E (Extraversion). 2. Fill in the English letter representing the type with the higher score in the box below. If two types in a group have the same score, use the rules in the table below to determine your type tendency. Tie-breaking rules: If E=I, please fill in I.",
+    "2. Fill in the English letter representing the type with the higher score in the box below. If two types in a group have the same score, use the rules in the table below to determine your type tendency. Tie-breaking rules: If E=I, please fill in I. If S=N, please fill in N.",
+    "If J=P, please fill in P\u0007\u0007\u0007\u0007\u0007If some dimensions have scores that are too close, you can use the following method to convert: \"Extraversion/Introversion\" = (Introversion - Extraversion) / 21 * 10 (positive score for Introversion I, negative score for Extraversion E) \"Sensing/Intuition\" = (Sensing - Intuition) / 26 * 10 (positive score for Sensing S, negative score for Intuition N)",
+    "Flexible and resilient, a quiet observer until problems arise, then acts immediately to find practical solutions. Analyzes the principles of how things work, quickly identifies key issues from a large amount of information. Interested in causes and effects, handles problems logically, values efficiency. 1. Calm observer—quiet, leaves room, flexible, and observes and analyzes with unbiased curiosity and unexpected original humor. 2. Interested in exploring causes and effects, understanding why and how technical events operate, and using logical principles to construct facts, valuing effectiveness.",
+    "Flexible, resilient, practical, result-oriented. Finds theoretical and abstract explanations very uninteresting. Likes to take action to solve problems actively. Focuses on the present, naturally unpretentious, enjoys moments with others. Likes material enjoyment and fashion. The most effective way to learn new things is through personal experience and practice. 1. Good at solving problems in real-time on-site—problem solver. 2. Enjoys getting things done and the process.",
+    "Practical, realistic. Decisive, takes immediate action once a decision is made. Skilled at organizing projects and people to get things done, and aims to achieve results in the most efficient way possible. Focuses on daily details. Has a very clear logical standard, follows it systematically, and hopes others do the same. Strong and powerful in implementing plans. 1. Pragmatic, genuine, fact-oriented, has business or technical talent. 2. Dislikes abstract theories; prefers to learn practical knowledge that can be applied immediately.",
+    "ISFJ types are loyal, dedicated, and compassionate, understanding others' feelings. They are clear-headed and responsible, eager to help when needed. ISFJ types are very practical and prefer calm, humble individuals. They like to utilize a wealth of factual information and have a strong memory for details. They patiently handle tasks through all stages, preferring clarity and precision. ISFJ types have a strong work ethic, so they take responsibility for tasks they know are genuinely useful. They complete tasks accurately and systematically. They hold traditional values and are quite conservative. They make decisions based on practical judgment criteria, enhancing stability through their excellent practical attitude. ISFJ types are calm, humble, diligent, and serious. They are gentle and adaptable, supporting friends and peers. They enjoy assisting others and prefer to help in practical ways. They engage with personal enthusiasm and maintain harmony with others in difficult times. ISFJ types do not like to express personal emotions, but they have strong personal reactions to most situations and events. They care for and protect friends, willing to dedicate themselves to them, and have a sense of service to others, ready to fulfill their responsibilities and obligations. Suitable fields: No obvious field characteristics, healthcare, consumer business, service industry. Suitable professions: Administrative managers, general manager assistants, secretaries, HR managers, project managers, logistics managers, legal assistants, various types of surgeons and doctors, family doctors, dentists, nurses, pharmacists, medical experts, nutritionists, consultants, retail store owners, boutique owners, large mall managers, hotel managers, interior designers, etc.",
+    "INTJ types are perfectionists. They strongly demand personal freedom and capability, while their unwavering beliefs in their original thoughts drive them to achieve their goals. INTJ types think rigorously, logically, and resourcefully, able to foresee the outcomes of new plans. They are hard on themselves and others, often pushing both with equal intensity. They are not easily disturbed by indifference or criticism, and as the most independent of all personality types, INTJ types prefer to act in their own way. When faced with opposing opinions, they are usually skeptical, firm, and resolute. Authority itself cannot compel them; they will only adhere to rules they believe serve their more important goals. INTJ types are natural strategists with unique thoughts, great vision, and dreams. They are inherently theoretical and agile with complex and comprehensive concepts. They are excellent strategic thinkers, often able to clearly see the advantages and disadvantages of any situation. For issues of interest, they are outstanding, visionary, and insightful organizers. If it is their own views and plans, they will invest incredible attention, energy, and enthusiasm. Their determination and perseverance to lead or exceed their high standards lead them to many achievements. Suitable fields: Scientific research, technology application, technical consulting, management consulting, finance, investment, creative industries. Suitable professions: Various scientists, research institute researchers, design engineers, systems analysts, computer programmers, R&D managers, various technical consultants, technical experts, business management consultants, investment experts, legal consultants, medical experts, psychoanalysts, economists, investment banking researchers, securities investment and financial analysts, investment bankers, financial planners, mergers and acquisitions experts, various inventors, architects, editorial writers, designers, artists, etc.",
+    "ISFP individuals are peaceful and sensitive, holding many strong personal ideals and values. They express their deep emotions more through actions than words. ISFPs are humble and reserved, yet they possess great warmth and enthusiasm, often not showing their true selves except with those they know and trust. Because ISFPs dislike direct self-expression, they are often misunderstood. They are patient and flexible, easily getting along with others, rarely dominating or controlling. They are objective, accepting others' behaviors in a pragmatic way. They are good observers of their surroundings but do not seek to uncover motives or meanings. ISFPs live entirely in the present, so their preparations or plans are often minimal; they are good at short-term planning. They enjoy current experiences without moving on to the next goal, feeling relaxed about completing tasks. ISFPs are interested in understanding and feeling things directly from experiences, often possessing artistic talent and aesthetic sense, striving to create a beautiful and secluded environment for themselves. Without a desire to lead, ISFPs are often loyal followers and team members. They appreciate those who take the time to know and understand their inner selves, as they judge everything in life by their personal value standards. They need basic trust and understanding, seeking harmonious relationships and being sensitive to conflicts and disagreements. Suitable fields: crafts, arts, healthcare, business, service industry. Suitable careers: fashion and jewelry designers, decorators, landscape designers, potters, musicians, cartoonists, comic creators, sketch artists, dancers, painters, etc.; visiting doctors, visiting nurses, therapists, dentists, personal health and fitness coaches, etc.; restaurant and entertainment business owners, travel agency salespeople, sports goods and personal therapy product salespeople, etc.",
+    "Personality type: INFP. INFPs view inner harmony as paramount above all else. They are sensitive, idealistic, and loyal, with a strong sense of honor regarding personal values. They have firm personal beliefs and a spirit of dedication to causes they deem valuable. INFPs are interested in possibilities beyond the known, focusing their energy on their dreams and imagination. They are open-minded, curious, and insightful, often possessing excellent long-term vision. In daily matters, they are usually flexible, patient, and adaptable, but they hold steadfast loyalty to their inner values, setting standards that are practically impossible. INFPs have many ideals and loyalties that keep them busy. They are very determined to complete what they choose, often taking on too much but always striving to finish everything. Although they may seem aloof and reserved to the outside world, INFPs care deeply about their inner selves. They are compassionate and understanding, sensitive to others' emotions. They always avoid conflict unless their values are threatened and have no interest in forcing or dominating others. INFPs often prefer to express their feelings through writing rather than verbally. When INFPs persuade others to believe in the importance of their ideas, they can be most convincing. INFPs rarely show intense emotions, often appearing quiet and calm. However, once they get to know you, they become warm and friendly, often avoiding superficial interactions. They value those who take the time to reflect on goals and values. Suitable fields: creative, arts, education, research, consulting. Suitable careers: various artists, illustrators, poets, novelists, architects, designers, literary editors, art directors, journalists, etc.; university teachers (humanities), psychology workers, psychological counseling and consulting personnel, social science researchers, social workers, educational consultants, library managers, translators, etc.",
+    "ENTJ types are great leaders and decision-makers. They can easily see the possibilities in things and are happy to guide others to make their visions a reality. They are flexible thinkers and great long-term planners. Because ENTJ types are organized and analytical, they are usually very good at anything that requires reasoning and intelligence. To be competent in completing tasks, they naturally notice potential flaws in the situations they are in and immediately know how to improve them. They strive to master the entire system rather than simply accepting it as it is. ENTJ types enjoy tackling complex problems that need solving, and they boldly seek to master anything that interests them. ENTJ types value facts above all else and are only convinced through logical reasoning. They have a strong desire to continuously expand their knowledge base, systematically planning and researching new situations. They enjoy delving into complex theoretical issues, striving to master anything they find interesting. They are more interested in the future outcomes of actions rather than the current state of affairs. ENTJ types are enthusiastic and sincere natural leaders who often can control any environment they are in. Because they have foresight and spread their viewpoints to others, they are excellent organizers of the masses. They often live by a fairly strict set of rules and expect others to do the same. Therefore, they tend to be challenging and equally push themselves and others forward. Suitable fields include business, politics, finance, investment, management consulting, and training in specialized areas. Suitable careers include senior executives, general managers, business owners, heads of social organizations, politicians, investment bankers, venture capitalists, stockbrokers, corporate finance managers, financial advisors, economists, business management consultants, corporate strategy consultants, project consultants, specialized trainers, lawyers, judges, intellectual property experts, university teachers, and technology experts."
+  ]
+}

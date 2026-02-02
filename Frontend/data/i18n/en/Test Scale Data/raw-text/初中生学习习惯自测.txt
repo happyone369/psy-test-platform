@@ -1,0 +1,21 @@
+Middle School Study Habits Self-Check
+This test has 16 questions. Each question has three options: A. Yes  B. Sometimes (or not sure)  C. No
+Do you study at fixed times?
+When studying, does the surrounding environment have to be very quiet?
+Do you often consult dictionaries or other reference books?
+Do you have unconscious movements while studying?
+Do you study according to a plan you made yourself?
+Do you often get lost in daydreams while studying?
+After studying, do you tidy up your desk?
+Do you ever study while listening to the radio or watching TV?
+Can you seriously summarize and analyze shortcomings in returned test papers?
+Are you someone who "does not burn incense on ordinary days and crams before exams"?
+Do you think your preview/pre-study is effective?
+Do you avoid putting effort into courses you are not interested in?
+Can you review what you have learned immediately?
+Even if you have questions you do not understand, are you unwilling to go to the teacher's office to ask?
+Even if there is a TV program you like, do you still finish the day's study tasks before watching?
+Do you often waste time because you have no interest in books?
+
+
+Scoring method: For odd-numbered questions, A = 2 points, B = 1 point, C = 0 points; for even-numbered questions, A = 0 points, B = 1 point, C = 2 points. Add up the scores to get the total. A total above 27 indicates very good study habits; 22-26 indicates good study habits; 16-21 indicates average study habits; below 15 indicates many problems in study habits and a need for improvement.

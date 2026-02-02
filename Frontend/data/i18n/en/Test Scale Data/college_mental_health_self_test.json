@@ -1,0 +1,302 @@
+{
+  "id": "college_mental_health_self_test",
+  "title": "College Student Mental Health Self-Test",
+  "scaleType": "likert_0_2",
+  "items": [
+    {
+      "id": 1,
+      "text": "If there is noise around, I can't fall asleep right away."
+    },
+    {
+      "id": 2,
+      "text": "Anger often arises suddenly"
+    },
+    {
+      "id": 3,
+      "text": "What I see in my dreams coincides with my usual thoughts"
+    },
+    {
+      "id": 4,
+      "text": "Accustomed to chatting easily with strangers"
+    },
+    {
+      "id": 5,
+      "text": "Often feeling mentally sluggish"
+    },
+    {
+      "id": 6,
+      "text": "Often wish to change my living environment for the better"
+    },
+    {
+      "id": 7,
+      "text": "Unwilling to break old rules"
+    },
+    {
+      "id": 8,
+      "text": "Just wait a moment, and you'll be anxious to death."
+    },
+    {
+      "id": 9,
+      "text": "Often feel a tightness in the head."
+    },
+    {
+      "id": 10,
+      "text": "Notice small sounds around"
+    },
+    {
+      "id": 11,
+      "text": "Rarely have a sad mood"
+    },
+    {
+      "id": 12,
+      "text": "Often feel uneasy thinking about the future"
+    },
+    {
+      "id": 13,
+      "text": "Often feel troubled when alone"
+    },
+    {
+      "id": 14,
+      "text": "I think I never lie to others"
+    },
+    {
+      "id": 15,
+      "text": "There are often situations where a moment of panic leads to complete failure"
+    },
+    {
+      "id": 16,
+      "text": "Often worried about others' opinions of oneself"
+    },
+    {
+      "id": 17,
+      "text": "Often think that one's actions are controlled by others"
+    },
+    {
+      "id": 18,
+      "text": "Doing things on your own often feels very active and never tiring"
+    },
+    {
+      "id": 19,
+      "text": "Often worried about earthquakes and fires"
+    },
+    {
+      "id": 20,
+      "text": "Hope to live a life different from others"
+    },
+    {
+      "id": 21,
+      "text": "Thinking that I never resent others"
+    },
+    {
+      "id": 22,
+      "text": "After failure, one can be trapped in a state of depression for a long time."
+    },
+    {
+      "id": 23,
+      "text": "Excitement often leads to a state of confusion."
+    },
+    {
+      "id": 24,
+      "text": "Even if something happened recently, it often doesn't matter at all"
+    },
+    {
+      "id": 25,
+      "text": "Often very excited over a small matter"
+    },
+    {
+      "id": 26,
+      "text": "Many times the weather is nice but the mood is not good"
+    },
+    {
+      "id": 27,
+      "text": "At work, I often get very excited over small matters"
+    },
+    {
+      "id": 28,
+      "text": "Do not want others to mention me often"
+    },
+    {
+      "id": 29,
+      "text": "Often brooding over others' criticisms"
+    },
+    {
+      "id": 30,
+      "text": "Often feel pain in a certain part of the body due to a bad mood"
+    },
+    {
+      "id": 31,
+      "text": "Often suddenly forget previous plans"
+    },
+    {
+      "id": 32,
+      "text": "Lack of sleep or continuous work is of no concern"
+    },
+    {
+      "id": 33,
+      "text": "Life without stress, willpower wanes"
+    },
+    {
+      "id": 34,
+      "text": "Works diligently, but sometimes has absurd ideas"
+    },
+    {
+      "id": 35,
+      "text": "Thinks they have never wasted time"
+    },
+    {
+      "id": 36,
+      "text": "It's often a headache to make plans with others"
+    },
+    {
+      "id": 37,
+      "text": "It's often a headache when nothing seems right"
+    },
+    {
+      "id": 38,
+      "text": "The sounds that others often can't hear"
+    },
+    {
+      "id": 39,
+      "text": "Often happy for no reason"
+    },
+    {
+      "id": 40,
+      "text": "Sweating when nervous"
+    },
+    {
+      "id": 41,
+      "text": "Hate today more than the past, often wishing for some change"
+    },
+    {
+      "id": 42,
+      "text": "Thinking one often speaks the truth to others"
+    },
+    {
+      "id": 43,
+      "text": "Often neglecting small matters and making no progress"
+    },
+    {
+      "id": 44,
+      "text": "Facial muscles often twitch when nervous"
+    },
+    {
+      "id": 45,
+      "text": "Sometimes feel that the people around are completely different from oneself"
+    },
+    {
+      "id": 46,
+      "text": "Often forget appointments carelessly"
+    },
+    {
+      "id": 47,
+      "text": "Fond of pondering and reflecting"
+    },
+    {
+      "id": 48,
+      "text": "As soon as someone mentions righteousness and morality, I get furious"
+    },
+    {
+      "id": 49,
+      "text": "I thought I had never been scolded by my parents"
+    },
+    {
+      "id": 50,
+      "text": "Always anxious about time, frequently checking the clock"
+    },
+    {
+      "id": 51,
+      "text": "Although not ill, often feel a heaviness in the heart and chest"
+    },
+    {
+      "id": 52,
+      "text": "Don't like playing with others"
+    },
+    {
+      "id": 53,
+      "text": "Often too excited to sleep, always wanting to do something"
+    },
+    {
+      "id": 54,
+      "text": "Despite being a minor failure, it ultimately falls on my own shortcomings"
+    },
+    {
+      "id": 55,
+      "text": "Often thinking about doing what others are unwilling to do"
+    },
+    {
+      "id": 56,
+      "text": "Accustomed to interacting kindly and amiably with others"
+    },
+    {
+      "id": 57,
+      "text": "When I have to do things in front of others, my heart will start to race"
+    },
+    {
+      "id": 58,
+      "text": "Mood often changes greatly with the atmosphere at the time"
+    },
+    {
+      "id": 59,
+      "text": "Even when significant things happen to oneself, it feels like thinking about someone else's matter"
+    },
+    {
+      "id": 60,
+      "text": "Often very excited due to very small pleasures"
+    },
+    {
+      "id": 61,
+      "text": "When the heart is worried, emotions are often very depressed"
+    },
+    {
+      "id": 62,
+      "text": "Believing that life is corrupt, no matter how hard you try, you won't be happy"
+    },
+    {
+      "id": 63,
+      "text": "Thinking that I have never argued with others"
+    },
+    {
+      "id": 64,
+      "text": "After failing once, I am very worried about doing things again"
+    },
+    {
+      "id": 65,
+      "text": "Often feel a blockage in my throat"
+    },
+    {
+      "id": 66,
+      "text": "Often regard parents and siblings as strangers"
+    },
+    {
+      "id": 67,
+      "text": "Often have pleasant conversations with people met for the first time"
+    },
+    {
+      "id": 68,
+      "text": "Unable to forget past failures"
+    },
+    {
+      "id": 69,
+      "text": "Often furious because things don't progress as imagined"
+    },
+    {
+      "id": 70,
+      "text": "I thought I had never been sick"
+    }
+  ],
+  "needsScoring": true,
+  "scoringNotes": [
+    "This assessment is used to understand the mental health status of college students.",
+    "Please answer based on your recent true feelings.",
+    "Select only one option for each question.",
+    "Option correspondence: Fully compliant 2 points, basically compliant 1 point, non-compliant or unclear 0 points.",
+    "The total score is the sum of the scores for each question.",
+    "The higher the score, the better the mental health level.",
+    "If certain questions score too high, it is advisable to pay attention to the corresponding state.",
+    "The results are for reference only and do not replace professional diagnosis.",
+    "If there are ongoing concerns, professional support can be sought.",
+    "It is recommended to interpret comprehensively based on daily experiences."
+  ],
+  "sourceText": "College Student Mental Health Self-Assessment Form.txt",
+  "needsItems": true
+}

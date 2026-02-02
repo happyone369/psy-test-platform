@@ -1,7 +1,7 @@
 import type { NextRequest } from "next/server"
 import { NextResponse } from "next/server"
+import { locales } from "@/lib/i18n"
 
-const locales = ["zh-CN", "zh-TW", "en"]
 const defaultLocale = "zh-CN"
 
 export function middleware(request: NextRequest) {

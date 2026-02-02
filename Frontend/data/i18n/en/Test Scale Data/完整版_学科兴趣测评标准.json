@@ -1,0 +1,450 @@
+{
+  "id": "Complete Subject Interest Assessment Criteria",
+  "title": "(Complete) Subject Interest Assessment Criteria",
+  "scaleType": "likert-5",
+  "items": [
+    {
+      "id": 1,
+      "text": "Familiar with the geographical overview of the Earth's continents"
+    },
+    {
+      "id": 2,
+      "text": "Frequently consult foreign language dictionaries"
+    },
+    {
+      "id": 3,
+      "text": "Especially love watching historical movies and dramas"
+    },
+    {
+      "id": 4,
+      "text": "Love and numbers deal with each other"
+    },
+    {
+      "id": 5,
+      "text": "Like to care about the relationship between economy and politics"
+    },
+    {
+      "id": 6,
+      "text": "Like to see famous world paintings and calendars"
+    },
+    {
+      "id": 7,
+      "text": "Like to collect good tapes or records"
+    },
+    {
+      "id": 8,
+      "text": "Consciously write a diary"
+    },
+    {
+      "id": 9,
+      "text": "Envy the biologists who use animals for experiments"
+    },
+    {
+      "id": 10,
+      "text": "Read articles and books introducing physicists Newton and Faraday"
+    },
+    {
+      "id": 11,
+      "text": "Familiarize yourself with the record scores of international sports competitions"
+    },
+    {
+      "id": 12,
+      "text": "Try to do some chemistry experiments at home"
+    },
+    {
+      "id": 13,
+      "text": "Read articles about the lives and activities of famous geologists"
+    },
+    {
+      "id": 14,
+      "text": "Pay attention to foreign advertisements and manuals"
+    },
+    {
+      "id": 15,
+      "text": "If organizing a foreign language interest group, be sure to sign up actively"
+    },
+    {
+      "id": 16,
+      "text": "Read interesting math books"
+    },
+    {
+      "id": 17,
+      "text": "Care about current social news"
+    },
+    {
+      "id": 18,
+      "text": "Understand the characteristics of several art styles"
+    },
+    {
+      "id": 19,
+      "text": "Can play a musical instrument"
+    },
+    {
+      "id": 20,
+      "text": "Can't get enough of the world's literary classics"
+    },
+    {
+      "id": 21,
+      "text": "Often observe the growth changes of plants and animals"
+    },
+    {
+      "id": 22,
+      "text": "Concern about new discoveries in physics"
+    },
+    {
+      "id": 23,
+      "text": "Even late-night sports broadcasts are not to be missed"
+    },
+    {
+      "id": 24,
+      "text": "I feel especially happy as soon as the chemistry class starts"
+    },
+    {
+      "id": 25,
+      "text": "Reading books about the culture, economy, and national systems of countries around the world"
+    },
+    {
+      "id": 26,
+      "text": "I like to collect some foreign souvenirs"
+    },
+    {
+      "id": 27,
+      "text": "Often compare historical events with reality"
+    },
+    {
+      "id": 28,
+      "text": "I admire those who have expertise in mathematics"
+    },
+    {
+      "id": 29,
+      "text": "Reading politically themed theoretical literature"
+    },
+    {
+      "id": 30,
+      "text": "Know the names, works, and lives of many world-famous painters"
+    },
+    {
+      "id": 31,
+      "text": "Really enjoy keeping the beat with music"
+    },
+    {
+      "id": 32,
+      "text": "Like to consult dictionaries, encyclopedias, and literary resource indexes"
+    },
+    {
+      "id": 33,
+      "text": "Read books about the lives of famous biologists"
+    },
+    {
+      "id": 34,
+      "text": "Physics is considered to play an important role in the development of modern science and technology"
+    },
+    {
+      "id": 35,
+      "text": "Enjoy participating in certain sports activities and competitions"
+    },
+    {
+      "id": 36,
+      "text": "Often apply chemistry knowledge to daily life"
+    },
+    {
+      "id": 37,
+      "text": "Very interested in nature and the geographical environment of my hometown"
+    },
+    {
+      "id": 38,
+      "text": "Read beginner foreign language novels"
+    },
+    {
+      "id": 39,
+      "text": "Love listening to historical stories on the radio"
+    },
+    {
+      "id": 40,
+      "text": "Love to create mathematical shapes and charts"
+    },
+    {
+      "id": 41,
+      "text": "Willing to discuss different values with others"
+    },
+    {
+      "id": 42,
+      "text": "The drawing you made received praise from the teacher or others"
+    },
+    {
+      "id": 43,
+      "text": "Can read sheet music proficiently"
+    },
+    {
+      "id": 44,
+      "text": "Correcting incorrect pronunciations and typos in others' speech"
+    },
+    {
+      "id": 45,
+      "text": "Familiar with the habits, growth characteristics, and traits of several types of animals and plants"
+    },
+    {
+      "id": 46,
+      "text": "Like to use mechanics knowledge to explain practical problems in life"
+    },
+    {
+      "id": 47,
+      "text": "Hope to receive specialized guidance from a physical education teacher or coach"
+    },
+    {
+      "id": 48,
+      "text": "Want to know the history and trends of the chemistry discipline"
+    },
+    {
+      "id": 49,
+      "text": "Read works or popular science books on geological exploration"
+    },
+    {
+      "id": 50,
+      "text": "Frequently purchase foreign language extracurricular reading materials"
+    },
+    {
+      "id": 51,
+      "text": "Can correctly state the dates of significant historical events"
+    },
+    {
+      "id": 52,
+      "text": "When a task requires mathematical knowledge, interest will arise immediately"
+    },
+    {
+      "id": 53,
+      "text": "Events happening in society will provoke deep reflection and personal insights"
+    },
+    {
+      "id": 54,
+      "text": "Draw comics or other small patterns casually in the notebook at hand"
+    },
+    {
+      "id": 55,
+      "text": "Have favorite songs and tunes"
+    },
+    {
+      "id": 56,
+      "text": "Try writing some stories or poems"
+    },
+    {
+      "id": 57,
+      "text": "Love doing small experiments on dissecting organisms"
+    },
+    {
+      "id": 58,
+      "text": "Value physics lab classes highly"
+    },
+    {
+      "id": 59,
+      "text": "Familiar with the names and specialties of famous athletes in our country"
+    },
+    {
+      "id": 60,
+      "text": "I think working in chemical analysis is very interesting"
+    },
+    {
+      "id": 61,
+      "text": "I am very interested in terrain and landforms while traveling"
+    },
+    {
+      "id": 62,
+      "text": "I love watching foreign original films, believing they help improve foreign language skills."
+    },
+    {
+      "id": 63,
+      "text": "When visiting famous landmarks, I often study those inscriptions and ancient poems carefully, getting lost in them."
+    },
+    {
+      "id": 64,
+      "text": "Once was or really wanted to be a member of the math interest group"
+    },
+    {
+      "id": 65,
+      "text": "Love reading commentary articles about politics in various countries"
+    },
+    {
+      "id": 66,
+      "text": "Love to see art exhibitions"
+    },
+    {
+      "id": 67,
+      "text": "Monotony of tuning instruments"
+    },
+    {
+      "id": 68,
+      "text": "Can correctly analyze synonyms and antonyms"
+    },
+    {
+      "id": 69,
+      "text": "Enjoy collecting some insect and plant specimens"
+    },
+    {
+      "id": 70,
+      "text": "Very willing to participate in the physics knowledge competition"
+    },
+    {
+      "id": 71,
+      "text": "Value daily physical exercise"
+    },
+    {
+      "id": 72,
+      "text": "When encountering a chemistry problem, it must be solved even if it takes a long time."
+    },
+    {
+      "id": 73,
+      "text": "Can correctly explain the impact of Earth's latitude and longitude on time difference."
+    },
+    {
+      "id": 74,
+      "text": "Frequently listen to foreign language broadcasts and lectures"
+    },
+    {
+      "id": 75,
+      "text": "Be concerned about the history of countries around the world"
+    },
+    {
+      "id": 76,
+      "text": "Love solving complex math problems"
+    },
+    {
+      "id": 77,
+      "text": "Interested in philosophical questions"
+    },
+    {
+      "id": 78,
+      "text": "Illustrations and headers for wall newspapers and blackboard newspapers"
+    },
+    {
+      "id": 79,
+      "text": "Familiar with the singing styles of many famous singers"
+    },
+    {
+      "id": 80,
+      "text": "Read poetry collection"
+    },
+    {
+      "id": 81,
+      "text": "Have participated in or want to participate in the biology interest group"
+    },
+    {
+      "id": 82,
+      "text": "If you organize a physical interest group, be sure to sign up actively"
+    },
+    {
+      "id": 83,
+      "text": "Loves wearing sports shirts and pants"
+    },
+    {
+      "id": 84,
+      "text": "I heard a question related to chemistry knowledge, which immediately piqued my interest"
+    },
+    {
+      "id": 85,
+      "text": "I am familiar with the geographical locations of several countries"
+    },
+    {
+      "id": 86,
+      "text": "I wish to meet a few friends who can converse in foreign languages and learn from each other"
+    },
+    {
+      "id": 87,
+      "text": "I enjoy visiting historical museums"
+    },
+    {
+      "id": 88,
+      "text": "The calculation speed is faster than others"
+    },
+    {
+      "id": 89,
+      "text": "In speech, several political terms are often used"
+    },
+    {
+      "id": 90,
+      "text": "Pay attention to others' drawing techniques and skills"
+    },
+    {
+      "id": 91,
+      "text": "Actively participate in cultural and artistic performances"
+    },
+    {
+      "id": 92,
+      "text": "Interested in words and idioms"
+    },
+    {
+      "id": 93,
+      "text": "Actively care about and support ecological protection"
+    },
+    {
+      "id": 94,
+      "text": "Love to install and repair radios, TVs, and other appliances"
+    },
+    {
+      "id": 95,
+      "text": "Proud of my strong physique"
+    },
+    {
+      "id": 96,
+      "text": "The chemistry knowledge competition will actively enroll participants."
+    },
+    {
+      "id": 97,
+      "text": "If organizing various field investigation activities, including geographical investigations, we will actively sign up to participate."
+    },
+    {
+      "id": 98,
+      "text": "Pay attention to the pronunciation and intonation of the foreign language you are learning"
+    },
+    {
+      "id": 99,
+      "text": "Love reading books about history"
+    },
+    {
+      "id": 100,
+      "text": "Very willing to participate in various math competitions"
+    },
+    {
+      "id": 101,
+      "text": "Actively participate in social and collective activities"
+    },
+    {
+      "id": 102,
+      "text": "Sketching for socializing or traveling"
+    },
+    {
+      "id": 103,
+      "text": "Pay attention to watch TV and listen to music programs on the radio"
+    },
+    {
+      "id": 104,
+      "text": "Read articles on literary criticism"
+    },
+    {
+      "id": 105,
+      "text": "Enjoy raising small animals and cultivating plants"
+    },
+    {
+      "id": 106,
+      "text": "In daily life, pay attention to physics knowledge"
+    },
+    {
+      "id": 107,
+      "text": "Often read the sports column in the newspaper"
+    },
+    {
+      "id": 108,
+      "text": "New achievements in chemistry"
+    }
+  ],
+  "sourceText": "Full version_Subject Interest Assessment Criteria.txt",
+  "scoringNotes": [
+    "This assessment is used to understand your interest in 12 subjects.",
+    "There are a total of 108 questions, please answer based on your true feelings.",
+    "Select only one option for each question.",
+    "Options correspond to: A very applicable, B somewhat applicable, C hard to say, D somewhat not applicable, E very not applicable.",
+    "Scoring rules: A=5 points, B=4 points, C=3 points, D=2 points, E=1 point.",
+    "Statistics of total scores by subject based on question numbers (9 questions per subject, total score 45).",
+    "The higher the score, the stronger the interest in the subject."
+  ],
+  "needsItems": true
+}

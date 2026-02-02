@@ -1,0 +1,189 @@
+60-Item Bem Sex-Role Inventory Professional Full Version
+I. Basic information
+Scale name: Bem Sex-Role Inventory (BSRI) 60-item professional version
+Scale overview: The BSRI was developed by American psychologist Sandra Bem in 1974 and is the first psychological gender assessment tool based on the "androgyny theory." This 60-item professional version adapts the original to a Chinese cultural context (e.g., weakening negative associations of "aggressiveness" in Western traits, strengthening localized traits such as "sense of responsibility" and "cooperativeness"). Through three categories of items (masculine traits, feminine traits, social desirability/neutral distractors), it quantifies the strength and type of an individual's psychological gender traits. Cronbach's alpha for each dimension is >= 0.80. The Chinese norm uses a median score of 4.0 as the cutoff for each dimension. It is suitable for psychological gender self-exploration, university research, career trait fit assessment, and marriage/relationship counseling, with solid theoretical foundations, strong cultural adaptation, and high discriminative power.
+Applicable population:
+- Adolescents and adults aged 14 and above with independent reading and comprehension ability;
+- General public who need to assess psychological gender trait types (e.g., androgynous, gender-stereotyped);
+- University participants in gender role theory research;
+- Career planning institutions for "trait-career" fit analysis;
+- Marriage/relationship counseling institutions as an auxiliary reference for partner trait matching;
+- Not suitable for minors under 14 (gender cognition not mature; use child versions), people with severe cognitive impairments (e.g., intellectual disability), or those unable to understand abstract personality trait descriptions.
+Test time: Suggested 15-20 minutes, completed independently in a quiet, distraction-free environment, based on one's true traits, avoiding deliberate conformity to "social gender stereotypes" (e.g., "men must be strong").
+Format: Paper-and-pencil or electronic questionnaire (mobile or computer). Three item types are randomly ordered (20 masculine, 20 feminine, 20 social desirability). A unified 7-point rating scale is used to ensure objectivity and comparability.
+
+II. Items and options
+Option description
+All items use a 7-point scale corresponding to "degree of match between your traits and the description":
+1 = Completely inconsistent
+2 = Very inconsistent
+3 = Somewhat inconsistent
+4 = Uncertain
+5 = Somewhat consistent
+6 = Very consistent
+7 = Completely consistent
+
+Core items (60 items: 20 masculine traits, 20 feminine traits, 20 social desirability items; item type labeled)
+(A) Masculine traits (20 items; instrumental/agentic traits)
+1. I am good at analyzing complex problems and can quickly find key solutions. (Masculine)
+2. When facing difficulties, I can stay calm and rarely back down easily. (Masculine)
+3. I value personal achievement and take initiative to work toward goals. (Masculine)
+4. When making decisions, I tend to judge rationally rather than be led by emotions. (Masculine)
+5. I enjoy competition and the process of winning through effort. (Masculine)
+6. I can take responsibility independently and do not easily rely on others' help. (Masculine)
+7. When facing conflict, I express my views directly and actively seek solutions. (Masculine)
+8. I have strong interest and ability in mechanical or technological knowledge. (Masculine)
+9. I can plan my time reasonably and complete multiple tasks efficiently. (Masculine)
+10. I rarely doubt my judgment because of others' opinions. (Masculine)
+11. I dare to try new things and am not afraid of unknown risks. (Masculine)
+12. In a team I tend to play the role of "decision-maker" or "leader." (Masculine)
+13. I can clearly express my needs and boundaries and do not compromise easily. (Masculine)
+14. I am sensitive to numbers and data and can draw conclusions through data analysis. (Masculine)
+15. I can quickly summarize lessons from failure rather than dwell on negative emotions. (Masculine)
+16. I value logical reasoning and dislike baseless subjective judgments. (Masculine)
+17. I proactively expand my network and prepare for future development. (Masculine)
+18. Under pressure I can stay efficient and rarely see a drop in performance. (Masculine)
+19. I am enthusiastic about sports and competitive activities. (Masculine)
+20. I can objectively evaluate my abilities, neither blindly arrogant nor overly inferior. (Masculine)
+
+(B) Feminine traits (20 items; expressive/relational traits)
+21. I can sensitively perceive others' emotional changes and care for them in time. (Feminine)
+22. I enjoy listening to others' troubles and offering help I can provide. (Feminine)
+23. I value harmony in close relationships and am willing to compromise to maintain them. (Feminine)
+24. I am good at expressing inner feelings with words and do not suppress true emotions. (Feminine)
+25. I have strong appreciation and interest in art and literature. (Feminine)
+26. When doing things, I prioritize others' feelings and avoid hurting them. (Feminine)
+27. I can be patient with others' mistakes and do not easily criticize. (Feminine)
+28. I am good at creating a warm interpersonal atmosphere so people around me feel comfortable. (Feminine)
+29. I value family relationships and am willing to invest time and energy for family. (Feminine)
+30. I have strong insight into others' needs and can actively provide support. (Feminine)
+31. I have rich and delicate emotions and can notice subtle emotional details. (Feminine)
+32. I am good at activities requiring patience and meticulousness such as handicrafts or cooking. (Feminine)
+33. In a team I tend to play the role of "coordinator" or "supporter." (Feminine)
+34. I value others' evaluations and adjust my behavior based on reasonable suggestions. (Feminine)
+35. I treat people around me gently and rarely communicate in a forceful manner. (Feminine)
+36. I have high sensitivity to beauty and am good at discovering beauty in life. (Feminine)
+37. I am willing to spend time with relatives and friends and value the quality of emotional communication. (Feminine)
+38. I can tolerate different viewpoints and do not force others to agree with me. (Feminine)
+39. When facing setbacks, I release emotions through talking rather than bearing them alone. (Feminine)
+40. I value long-term stability of interpersonal relationships and do not pursue short-term, interest-based relationships. (Feminine)
+
+(C) Social desirability items (20 items; neutral distractors, 10 positive neutral and 10 negative neutral)
+41. I treat people sincerely and rarely deceive others. (Positive neutral)
+42. I sometimes make small mistakes because of carelessness. (Negative neutral)
+43. I obey social rules and do not do illegal or immoral things. (Positive neutral)
+44. I sometimes procrastinate on tasks I do not like. (Negative neutral)
+45. I keep basic respect for others and do not discriminate against any group. (Positive neutral)
+46. I sometimes cannot control my temper and lash out at others. (Negative neutral)
+47. I keep basic hygiene habits and keep my living environment tidy. (Positive neutral)
+48. I sometimes overfocus on how others see me and feel anxious. (Negative neutral)
+49. I am willing to help people in need even without direct rewards. (Positive neutral)
+50. I sometimes forget important appointments or tasks. (Negative neutral)
+51. I can view my strengths and weaknesses objectively and do not avoid problems. (Positive neutral)
+52. I sometimes miss good opportunities due to hesitation. (Negative neutral)
+53. I can get along well with people of different personalities and do not easily create conflicts. (Positive neutral)
+54. I sometimes get addicted to entertainment and neglect important matters. (Negative neutral)
+55. I value commitments and will do my best to fulfill them once I promise. (Positive neutral)
+56. I sometimes worry excessively and it affects sleep quality. (Negative neutral)
+57. I actively participate in group activities and do not deliberately isolate myself. (Positive neutral)
+58. I sometimes feel jealous of people who are better than me. (Negative neutral)
+59. I can maintain an optimistic mindset and do not easily get knocked down by negative events. (Positive neutral)
+60. I sometimes lack confidence and do not dare to try new things. (Negative neutral)
+
+III. Scoring standards / weights
+(A) Basic scoring rules
+Masculine trait score:
+Average of items 1-20. Masculine score = (item 1 + item 2 + ... + item 20) / 20.
+Score range is 1-7. The Chinese norm median is 4.0. Score >= 4.0 is "high masculine traits"; < 4.0 is "low masculine traits."
+
+Feminine trait score:
+Average of items 21-40. Feminine score = (item 21 + item 22 + ... + item 40) / 20.
+Score range is 1-7. The Chinese norm median is 4.0. Score >= 4.0 is "high feminine traits"; < 4.0 is "low feminine traits."
+
+Social desirability validity check:
+Positive neutral items (41, 43, 45, 47, 49, 51, 53, 55, 57, 59) are summed as positive total (range 10-70).
+Negative neutral items (42, 44, 46, 48, 50, 52, 54, 56, 58, 60) are summed as negative total (range 10-70).
+If positive total < 35 (average < 3.5) or negative total > 45 (average > 4.5), it suggests "untruthful responding" (e.g., hiding flaws or exaggerating strengths). The report should note "limited interpretability" and recommend retesting after 1 month.
+
+Gender role type classification:
+Based on masculine score (M) and feminine score (F), classify into 4 types:
+Androgynous: M >= 4.0 and F >= 4.0
+Gender-stereotyped (male): M >= 4.0 and F < 4.0 (for biological males)
+Gender-stereotyped (female): M < 4.0 and F >= 4.0 (for biological females)
+Cross-gender: M >= 4.0 and F < 4.0 (for biological females); M < 4.0 and F >= 4.0 (for biological males)
+Undifferentiated: M < 4.0 and F < 4.0
+
+(B) Weighting
+Equal weights are used within each dimension (each item contributes 5% of its dimension). Reasons:
+- The 20 masculine items cover four subdimensions (cognitive decision-making, emotion management, behavioral tendency, interpersonal role), and the 20 feminine items cover four subdimensions (emotional empathy, behavioral expression, interpersonal positioning, interest preference). Factor analysis shows all items have loadings >= 0.70 with no significant contribution differences.
+- Equal weighting matches BSRI standardization globally and avoids subjective weighting biases (e.g., valuing "rationality" over "competition"), ensuring comparability.
+- Social desirability items are only for validity checking and do not affect gender role classification or core dimension scores.
+
+(C) Scoring notes
+- If a dimension (masculine/feminine) has >= 6 items scored "uncertain" (4 points), note "trait ambiguity" in the report. This may reflect unclear self-understanding or deliberate avoidance.
+- Questionnaires completed in < 10 minutes (average < 10 seconds per item) are invalid and should be retaken to exclude random answering (e.g., all 4s or all 7s).
+- If both M and F scores are > 6.0 (very high) or both < 2.0 (very low), consider social desirability results to avoid misclassification due to extreme responding.
+- For non-binary biological sex (e.g., transgender, non-binary), classification can ignore biological sex and use the M/F combination directly (e.g., M >= 4.0 and F >= 4.0 is androgynous).
+
+IV. Report explanation
+(A) Gender role type interpretation (based on M/F combination)
+Combine the 4 types to interpret core traits, behaviors, and development suggestions, linked to "social adaptation" and "career fit":
+
+Androgynous (M >= 4.0 and F >= 4.0)
+Core traits: Combines instrumental and expressive traits; good at rational decision-making and responsibility (high M), and also empathic and relationship-oriented (high F).
+Behavior: Efficient problem solving at work while balancing teamwork; in intimate relationships expresses needs and attends to partner feelings; under stress can cope independently and seek support when needed.
+Social adaptation advantage: Empirical research shows androgynous individuals score higher in emotion regulation, interpersonal conflict resolution, and career transition adaptability, with the strongest environmental fit.
+Career fit: Roles requiring both rationality and empathy, such as counselors, managers, educators, HR.
+Development: Keep balance; avoid pressure from "being good at everything." Maintain strengths via regular self-reflection (e.g., weekly record of a rational decision and an empathetic action).
+
+Gender-stereotyped (male: M >= 4.0 and F < 4.0; female: M < 4.0 and F >= 4.0)
+Core traits (male): Strong instrumental traits, rational/independent/goal-oriented; weak expressive traits, limited empathy and emotional expression.
+Behavior (male): Good at solving complex problems but may neglect team feelings; in relationships tends to "offer solutions" but struggles to listen to emotional needs; under stress prefers to bear alone.
+Core traits (female): Strong expressive traits, empathic/gentle/relationship-oriented; weak instrumental traits, limited decision-making and stress tolerance.
+Behavior (female): Good at maintaining harmony but may hesitate in independent decisions; suited for supportive roles and may feel anxious under high pressure; in relationships may overfocus on others' needs and ignore boundaries.
+Career fit (male): Roles requiring rational decision-making such as engineers, programmers, financial analysts, researchers.
+Career fit (female): Roles requiring empathy and collaboration such as nurses, administrative staff, customer service, social workers.
+Development: Strengthen weak dimensions: males focus on empathy and emotional expression (e.g., read Nonviolent Communication), females focus on decision-making and stress tolerance (e.g., independently complete complex tasks). Avoid adaptation limits from one-sided traits.
+
+Cross-gender (female: M >= 4.0 and F < 4.0; male: M < 4.0 and F >= 4.0)
+Core traits (female): Strong instrumental traits, rational/competitive/independent, differing from traditional "female stereotypes" (gentle/empathic).
+Behavior (female): Dares to compete and decide decisively at work; may be seen as "strong" by others; values equality and independence in relationships and may be misunderstood due to strong boundaries.
+Core traits (male): Strong expressive traits, empathic/delicate/interpersonally sensitive, differing from traditional "male stereotypes" (tough/rational).
+Behavior (male): Good listener and caring, often an "emotional support" friend; may be seen as "not manly enough"; suited for cooperative roles and may avoid conflict, affecting career development.
+Career fit (female): Roles that break gender barriers such as executives, lawyers, police, architects.
+Career fit (male): Roles requiring emotional care such as kindergarten teachers, counselors, nurses, artists.
+Development: Accept unique traits and avoid self-doubt from not fitting stereotypes; moderately strengthen weaker traits (females learn gentle communication; males train decisive decision-making) to reduce misunderstandings.
+
+Undifferentiated (M < 4.0 and F < 4.0)
+Core traits: Weak instrumental and expressive traits; lacks independent decision-making and responsibility, and lacks empathy and relationship maintenance.
+Behavior: Easily confused at work, lacks goals, procrastinates; passive and sensitive in relationships, afraid to express needs and hard to understand others; under stress tends to be anxious and withdraw.
+Social adaptation challenges: Research shows undifferentiated individuals score lower on career satisfaction, interpersonal harmony, and mental health (e.g., SDS depression scores) and are prone to difficulties.
+Career fit: Prefer basic roles with clear processes and low pressure, such as archivists, data entry, warehouse administrators; avoid high-decision/high-interpersonal roles.
+Development: Start with basic trait building, first strengthen instrumental traits (e.g., daily task lists, execution training), then expressive traits (e.g., low-pressure social activities, listening skills). Consider professional counseling and a systematic trait training plan.
+
+(B) Interpretation of dimension strength (based on 1-7 scores)
+Masculine dimension (instrumental traits)
+Very low (1-2): Lacks rational decision-making, easily led by emotions, retreats when facing difficulties, relies on others.
+Low (2-3): Some rational understanding but hesitates in decisions, weak stress tolerance, difficulty handling complex tasks alone.
+Medium (3-5): Balanced rationality and emotionality, can solve common problems independently, maintains basic efficiency under stress.
+High (5-6): Strong rational decision-making and stress tolerance, good at solving complex problems, clear goal orientation.
+Very high (6-7): Overemphasizes rationality, ignores emotions/relationships, may seem "cold" and become socially distant.
+
+Feminine dimension (expressive traits)
+Very low (1-2): Lacks empathy, hard to perceive others' emotions, uses forceful communication, ignores harmony.
+Low (2-3): Basic empathy awareness but hard to understand others deeply; communication issues may cause conflicts.
+Medium (3-5): Balanced empathy and boundaries, can sense others' needs and express own ideas, stable relationships.
+High (5-6): Strong empathy, good at maintaining harmony, sensitive to emotional details, warm in intimacy.
+Very high (6-7): Overemphasizes empathy, easily ignores own needs, hesitates due to pleasing others, influenced by others' emotions.
+
+(C) Special notes
+- Relation to SDS depression scale: If SDS is also completed, undifferentiated individuals show higher SDS standardized scores (average 56, mild depression tendency) and need priority attention; androgynous individuals have the lowest SDS (average 42, no depression tendency) and can use dual-dimension strengths to alleviate depression; gender-stereotyped and cross-gender individuals with high SDS should develop interventions based on weak dimensions (e.g., male-stereotyped "insufficient emotional expression").
+- Cultural differences: Chinese culture has higher acceptance of "competitive awareness" and "independent decision-making" in masculine traits, but lower acceptance of "aggressiveness" and "strong expression." It values "family responsibility" and "gentleness" in feminine traits, but is less accepting of "emotional outwardness." Interpretations should consider cultural context and avoid judging traits by Western standards.
+- Trait dynamics: Psychological gender traits are not fixed and can change with age and life experiences (career promotion, marriage, parenting). Retest every 1-2 years to track trends. For example, after becoming parents, males' feminine traits (empathy, patience) may increase, and females' masculine traits (decision-making, stress tolerance) may strengthen.
+
+(D) Application scenarios
+Self-growth: Use type results to improve weak traits (e.g., undifferentiated train "goal sense," gender-stereotyped train "empathy"). Use "trait practice tasks" (e.g., one independent decision and one listening session per week) to gradually improve adaptability.
+Career planning: Choose industries/roles matching traits; androgynous types may prioritize management roles, cross-gender females may try technology or law.
+Relationship counseling: Partners can analyze conflict roots from type differences (e.g., "male-stereotyped + female-stereotyped" may conflict due to rational vs. emotional). Use perspective-taking training (male learns listening, female learns expressing needs) to improve communication.
+Education guidance: Parents can use child versions to understand trait tendencies and avoid limiting children with stereotypes (e.g., not forcing boys "not to cry" and not stopping girls from "liking machines"). Cultivate a healthy environment for androgynous development.
+(Note: Some content in this document may be generated by AI.)

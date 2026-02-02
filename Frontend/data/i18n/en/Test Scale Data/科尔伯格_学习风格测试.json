@@ -1,0 +1,69 @@
+{
+  "id": "Kolberg_Learning Style Test",
+  "title": "Kolberg: Learning Style Test",
+  "scaleType": "unknown",
+  "items": [
+    {
+      "id": 1,
+      "text": "During my learning process: A. I like to engage my emotional experiences B. I like to think C. I like to learn by doing D. I like to watch and listen"
+    },
+    {
+      "id": 2,
+      "text": "I feel the best time to study is: A. When I listen and observe carefully B. When I use logical thinking C. When I trust my instincts and experiences D. When I work hard to finish things"
+    },
+    {
+      "id": 3,
+      "text": "During my learning process: A. I like reasoning B. I am responsible C. I am quiet and calm D. I have strong emotional reactions"
+    },
+    {
+      "id": 4,
+      "text": "How do I learn: A. Emotional experience B. Practice C. Observation D. Reflection"
+    },
+    {
+      "id": 5,
+      "text": "When I learn: A. I take an open attitude towards new experiences B. I observe problems from multiple angles C. I like to analyze things, breaking the whole into parts D. I enjoy experimenting"
+    },
+    {
+      "id": 6,
+      "text": "When I am learning: A, enjoy observing B, active and lively C, value intuition D, emphasize logical thinking"
+    },
+    {
+      "id": 7,
+      "text": "Through what means will I learn best: A, observation B, interpersonal interaction C, reasonable theory D, opportunities for experimentation and practice"
+    },
+    {
+      "id": 8,
+      "text": "When I study: A. I like to see my learning results B. I like concepts and theories C. I tend to prepare thoroughly before taking action D. I like to be fully engaged in learning"
+    },
+    {
+      "id": 9,
+      "text": "When do I learn best: A. When I rely on observation B. When I rely on intuition C. When I try to do it myself D. When I think"
+    },
+    {
+      "id": 10,
+      "text": "I am learning: A. a calm and reserved person B. a person who is open to acceptance C. a responsible person D. a rational person"
+    },
+    {
+      "id": 11,
+      "text": "When I study: A. I enjoy immersing myself B. I like to observe C. I like to evaluate things D. I enjoy taking positive action"
+    },
+    {
+      "id": 12,
+      "text": "When can I achieve the ideal learning effect: A. When thinking and analyzing B. When open-minded and receptive C. When attentive and meticulous D. When applying what I've learned"
+    },
+    {
+      "id": 13,
+      "text": "Proactive experimentation: Testing theories, influencing others or events through processes and practical methods. Based on a four-stage scale, learning styles can be distributed into four quadrants: Divergers, Assimilators, Convergers, and Accommodators. The characteristics of each learning style are explained as follows: Divergers: Prefer reflective observation and concrete experiences, have strong imagination and creativity, excel in brainstorming, and due to more observation and less action, need images or holistic concepts to aid learning, enjoy open-ended tasks and self-assessment activities, and dislike peer interaction learning. For talent development, it is recommended to adopt: internal mentoring, learning on the job, public courses, MBA or university courses, multimedia courses, etc.; for training formats, it is recommended to adopt: experiments, demonstrations, practice, interviews, observations, group discussions. Assimilators: Prefer reflective observation and abstract concepts, have the ability to establish theoretical frameworks through inductive reasoning, can assimilate completely different findings and provide a complete explanation, prefer learning with a clear direction but lack practical value judgment on people and things. For talent development, it is recommended to adopt: public courses, MBA or university courses, reading books, online learning or multimedia courses, etc.; for training formats, it is recommended: group discussions, presentations, literature materials. Convergers: Prefer proactive experimentation and abstract concepts, excel in problem-solving, acquire knowledge through hypotheses and deductive reasoning, believe in single answers, universal knowledge, and practical value, thus emphasizing expert-style learning and well-structured knowledge. For talent development, it is recommended to adopt: reading books, online learning or multimedia courses, MBA or university courses, learning on the job, etc.; for training formats, it is recommended: presentations, literature materials, group designs to solve problems. Accommodators: Prefer proactive experimentation and concrete experiences, enjoy completing plans or tasks to gain new experiences, prefer taking risks, often use intuition and trial-and-error methods to handle problems, easily adapt to new environments, do not need structure or authority, and require more interactive learning. For talent development, it is recommended to adopt: learning on the job, internal mentoring, etc.; for training formats, it is recommended: group designs to solve problems, experiments, demonstrations, practice, interviews, observations, etc."
+    }
+  ],
+  "sourceText": "Kolb_Learning_Style_Test.txt",
+  "scoringNotes": [
+    "There are 12 questions below, each with four answer options: A, B, C, and D. Each option is neither right nor wrong; it simply reflects your learning preferences and tendencies. Please base your answers on your recent learning situation (within the last two weeks) and score each option according to how closely it matches your actual situation, filling in the corresponding positions on the answer sheet. The scoring method is as follows: ① Most closely matches your situation: score 4 points; ② Relatively matches your situation: score 3 points;",
+    "Please note: identical scores cannot be given. If you understand the scoring criteria, please complete the following question: (1) During my learning process:",
+    "If you understand the scoring criteria, please complete the following question: (1) During my learning process: A. Enjoy engaging my emotional experiences  B. Enjoy thinking  C. Enjoy learning by doing  D. Enjoy watching and listening",
+    "3. Scoring and Explanation Individual question scoring: Based on the degree of alignment with one's own situation, scores are given for options A, B, C, and D in each question, with 12 questions being the same. The scores for the same question item across all questions are summed to obtain a total score (Note: There are a total of 12 questions, summing the scores for 12 A options; summing the scores for 12 B options; summing the scores for 12 C options; summing the scores for 12 D options, resulting in 4 total scores.)",
+    "Individual question scoring: Based on the degree of alignment with one's own situation, scores are given for options A, B, C, and D in each question, with 12 questions being the same. The scores for the same question item across all questions are summed to obtain a total score (Note: There are a total of 12 questions, summing the scores for 12 A options; summing the scores for 12 B options; summing the scores for 12 C options; summing the scores for 12 D options, resulting in 4 total scores.) Then, based on the ranking of the 4 total scores, it reflects which learning style has an advantage.",
+    "The scores of the same question item for all questions are summed to get a total score (Note: There are a total of 12 questions, with scores for 12 A options summed; scores for 12 B options summed; scores for 12 C options summed; scores for 12 D options summed, resulting in 4 total scores.) Then, based on the ranking of the 4 total scores, it can reflect which learning style has an advantage. Four explanations."
+  ],
+  "needsOptions": true
+}

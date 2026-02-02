@@ -1,0 +1,78 @@
+Hamilton Anxiety Scale (HAMA)
+
+Name:                 Gender:      Age:      Marital status:      Education:
+Occupation:           Case No.:                 Clinical diagnosis:
+Assessment date:      Year      Month      Day   No.      Total score:
+Assessing doctor:
+
+No.  Item
+None  Mild  Moderate  Severe  Very severe
+1
+Anxious mood
+Worry, apprehension; feeling that the worst is about to happen; easily irritated.
+0 1 2 3 4
+2
+Tension
+Tension, easy fatigue, inability to relax, emotional reactivity, easy crying, trembling, feeling uneasy.
+0 1 2 3 4
+3
+Fears
+Fear of darkness, strangers, being alone, animals, riding vehicles or traveling, and crowded places.
+0 1 2 3 4
+4
+Insomnia
+Difficulty falling asleep, easy to wake, shallow sleep, many dreams, night terrors, tired after waking.
+0 1 2 3 4
+5
+Cognitive function
+Also called memory/attention impairment: poor concentration, poor memory.
+0 1 2 3 4
+6
+Depressed mood
+Loss of interest, lack of pleasure in previous hobbies, depression, early waking, worse in daytime, better at night.
+0 1 2 3 4
+7
+Somatic anxiety (muscular system)
+Muscle soreness, stiff movements, muscle twitching, limb twitching, teeth chattering, trembling voice.
+0 1 2 3 4
+8
+Somatic anxiety (sensory system)
+Blurred vision, chills/feverishness, weakness, tingling all over.
+0 1 2 3 4
+9
+Cardiovascular symptoms
+Tachycardia, palpitations, chest pain, pulsation in vessels, faintness, missed beats.
+0 1 2 3 4
+10
+Respiratory symptoms
+Chest tightness, feeling of suffocation, sighing, shortness of breath.
+0 1 2 3 4
+11
+Gastrointestinal symptoms
+Difficulty swallowing, belching, indigestion (post-meal abdominal pain, bloating, nausea, fullness), intestinal movements, bowel sounds, diarrhea, weight loss, constipation.
+0 1 2 3 4
+12
+Genitourinary symptoms
+Frequent urination, urgency, amenorrhea, loss of sexual interest, premature ejaculation, impotence.
+0 1 2 3 4
+13
+Autonomic nervous system symptoms
+Dry mouth, flushing, pallor, easy sweating, goosebumps, tension headache, hair standing on end.
+0 1 2 3 4
+14
+Behavior during interview
+General behavior: nervous, unable to relax, uneasy, biting nails, clenching fists, fiddling with a handkerchief, facial twitching, restlessness, foot tapping, trembling hands, frowning, stiff expression, high muscle tone, sighing-type breathing, pale complexion.
+Physiological signs: swallowing, hiccups, rapid heart rate at rest, rapid breathing (over 20/min), hyperactive tendon reflexes, tremor, dilated pupils, eyelid twitching, easy sweating, protruding eyes.
+0 1 2 3 4
+
+[Items and rating standards]
+The Hamilton Anxiety Scale (HAMA) was developed by Hamilton in 1959. It is one of the commonly used scales in clinical psychiatry and includes 14 items. All items use a 0-4 five-level rating system, with standards: (0) no symptoms; (1) mild; (2) moderate; (3) severe; (4) very severe.
+Total score: reflects severity. According to nationwide collaboration data, total score >29 may indicate severe anxiety; >21 indicates definite obvious anxiety; >14 indicates definite anxiety; >7 indicates possible anxiety; if <6, the patient has no anxiety symptoms. The general cutoff for the 14 items is 14.
+Factor analysis: HAMA has two major factors: (1) somatic anxiety, composed of 7 items: muscular system, sensory system, cardiovascular symptoms, respiratory symptoms, gastrointestinal symptoms, genitourinary symptoms, and autonomic nervous system symptoms; (2) psychic anxiety, composed of 7 items: anxious mood, tension, fears, insomnia, cognitive function, depressed mood, and behavior during interview. Factor analysis can reflect the patient's psychopathological characteristics and the treatment outcome of symptom clusters.
+
+[Rating notes]
+Two trained doctors should conduct a joint assessment, using interview and observation. After the examination, the two raters score independently. One assessment takes about 10-15 minutes.
+Time window: at enrollment, rate the current situation or the week before enrollment; after 2-6 weeks of treatment, rate again in the same way to compare changes before and after treatment.
+Mainly used to assess the severity of anxiety symptoms in neurosis and other patients.
+In HAMA, except for item 14 which requires observation, all items are scored based on the patient's verbal report, with special emphasis on the examinee's subjective experience. This is the medical view of the scale's developer. Because patients only seek treatment when they have a subjective sense of illness, this can be used as a standard of improvement.
+HAMA has no work-specific scoring standard, but can generally be rated as: (1) mild symptoms; (2) definite symptoms but no impact on life and activities; (3) severe symptoms requiring additional treatment or already affecting life and activities; (4) very severe symptoms, seriously affecting life.

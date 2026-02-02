@@ -1,0 +1,457 @@
+{
+  "id": "yale_brown_ocd",
+  "title": "Yale-Brown Obsessive-Compulsive Scale (Items)",
+  "scaleType": "likert_0_4",
+  "items": [
+    {
+      "id": 1,
+      "text": "The time or frequency of forced thinking each day",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "No compulsive thoughts at all (If you choose this option, questions 2, 3, 4, and 5 will also be marked as 0, and you can directly answer question 6)"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Mild (less than 1 hour), or occasional (no more than 8 times/day)"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate (1-3 hours), or often (more than 8 times/day, but most of the day without compulsive thoughts)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Severe (3-8 hours), or very high frequency (more than 8 times/day, and most of the day has intrusive thoughts)"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Extremely heavy (over 8 hours), or almost constantly present"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "text": "The interference of obsessive thoughts on any aspect of academics, work, socializing, or daily activities (please consider things you avoid or do less because of obsessive thoughts)",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "Unhindered"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Slight (slightly obstructive, but overall performance is not significantly affected)"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate (does obstruct, but is still manageable)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Severe (one or more of the above functions are severely impaired)"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Extreme (one or more of the above functions are lost)"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "text": "The distress or trouble caused by intrusive thoughts",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "None"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Mild"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate (manageable)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Severe"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Very severe (constantly feeling like a wreck)"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "text": "Struggling against intrusive thoughts",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "No need to struggle"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Basically can compete with it"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Sometimes can compete with it"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Often yield"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Fully yield"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "text": "Control over intrusive thoughts",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "Completely in control"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Mostly controllable"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderately controllable"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Rarely controllable"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Completely uncontrollable"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "text": "Time or frequency of compulsive behaviors per day",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "No compulsive behaviors at all (if this option is selected, questions 7, 8, 9, and 10 will also be marked as 0)"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Mild (less than 1 hour), or occasional (no more than 8 times/day)"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate (1-3 hours), or often (more than 8 times/day, but most of the day without compulsive behavior)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Severe (3-8 hours), or very high frequency (more than 8 times/day, and most of the day with compulsive behavior)"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Extremely heavy (more than 8 hours), or almost constant"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "text": "Compulsive behavior interferes with any aspect of academics, work, socializing, or daily activities (please consider things you avoid or do less because of compulsive behavior)",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "Unhindered"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Slight (slightly obstructive, but overall performance is not significantly affected)"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate (does obstruct, but is still manageable)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Severe (one or more of the above functions are severely impaired)"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Extreme (one or more of the above functions are lost)"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "text": "Anxiety level when compulsive behavior is stopped",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "No anxiety"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Mild"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate (still manageable)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Severe"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Extreme"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "text": "Countering coercive behavior",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "No need to resist"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Basically can compete with it"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Sometimes can compete with it"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Often yield"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Fully yield"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "text": "Control over compulsive behavior (Recall situations that control compulsive behavior to answer this question)",
+      "options": [
+        {
+          "label": "0",
+          "score": 0,
+          "text": "Fully in control"
+        },
+        {
+          "label": "1",
+          "score": 1,
+          "text": "Mostly in control (can stop compulsive behavior with a little attention)"
+        },
+        {
+          "label": "2",
+          "score": 2,
+          "text": "Moderate control (note that it can be controlled but with difficulty)"
+        },
+        {
+          "label": "3",
+          "score": 3,
+          "text": "Weak control (can only endure for a short time, but ultimately must complete the compulsive behavior)"
+        },
+        {
+          "label": "4",
+          "score": 4,
+          "text": "Completely uncontrollable (not even able to endure for a short time)"
+        }
+      ]
+    }
+  ],
+  "scoringNotes": [
+    "Part A of obsessive thoughts: Questions 1-5; Part B of compulsive behaviors: Questions 6-10; Sum A and B, C is the total score."
+  ],
+  "scoringReference": {
+    "summary": "Results grading and recommendations based on the rating reference table",
+    "rawText": [
+      "YALR-BROWN Compulsion Scale",
+      "Dimension",
+      "Score",
+      "Result",
+      "Suggestion 1",
+      "Suggestion 2",
+      "Suggestion 3",
+      "Diagnosis Result",
+      "Total Suggestions",
+      "Suggestion",
+      "Summary",
+      "Compulsive thinking",
+      "0-5",
+      "No forced thinking",
+      "Maintain mental hygiene: Mental hygiene refers to ensuring the healthy functioning of the brain by maintaining good behaviors and thoughts in various aspects such as physical health, mental health, and daily routines during cognitive activities. If you have good cognitive habits, please continue to maintain them! If you have unhealthy cognitive behaviors such as staying up late, excessive exhaustion, or working intensely while unwell, please pay attention to your mental hygiene.",
+      "Maintain the correct way of thinking: Part of the reason for obsessive thinking is due to errors in thinking patterns or the focus on events, leading to excessive attention or reinforcement in the wrong areas. The absence of obsessive thinking indicates that your thinking in this regard is correct. Please continue to maintain it!",
+      "Focus on mental health: From the perspective of psychological counseling, obsessive thinking is also a manifestation of a lack of security. I hope you can continue to maintain and strengthen your focus on your mental health, keeping a good mindset and thinking.",
+      "No coercion",
+      "Total score of two items (thinking and behavior) is less than 6 points",
+      "Your measurement results show that you do not have any compulsions, whether in behavior or thought. This is a great outcome, proving that you excel at accepting yourself and getting along well with yourself in daily life. Excellent! We will provide you with some suggestions to help you maintain your good state:",
+      "Summary presentation of two-dimensional suggestions based on scoring criteria (first provide a qualitative assessment of the dimensional results, then present the corresponding suggestions)",
+      "In summary, your current habits in this regard are good; all you need to do is to continue maintaining and growing. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We are pleased to see your results and sincerely hope the above suggestions inspire you, looking forward to seeing a better you!",
+      "6~9",
+      "Mild obsessive thinking",
+      "Finding the root of your thoughts: You can trace the source of your obsessive thoughts by recalling and logically analyzing the events, people, and environment that influenced the onset of your obsessive thinking. By clarifying the reasons behind it, you can identify the issues that cause you insecurity and address them, which can effectively alleviate the motivation for your obsessive thoughts.",
+      "Debate of consciousness: After finding and correcting the root of thought, there may be some resistance. At this point, one can debate their own thinking. Through self-refutation, one will realize what they care about and misunderstand from their own values and main perspectives. After clarifying these aspects, self-reinforcement and improvement can be made.",
+      "Observational learning, practicing others' perspectives: In events or thought patterns of compulsive thinking, one can consider how others think and respond to the same events through perspective-taking, and reflect on why others do not share the same compulsive thoughts. Through observational learning, understand others, gain richer perspectives, and different ways of viewing problems, gradually letting go of the habit of compulsive thinking, thus acquiring new ways of thinking.",
+      "Mild compulsion",
+      "Total score of 6-15 points for two items (or one item score is 0, and the other is 6-9 points)",
+      "Your measurement results indicate that you have mild compulsions, and you need to pay a little attention to your compulsive thoughts and behaviors. Of course, this is just a mild symptom and does not mean you have any abnormal psychological issues. With a little attention, you will overcome them. Here are some suggestions for your compulsions:",
+      "In summary, although you have mild compulsions, they will not have a significant impact. You just need to pay a little attention to achieve a better version of yourself. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We hope the suggestions we provide are helpful to you, and we are glad to grow together with you!",
+      "10~14",
+      "Moderate obsessive thinking",
+      "Self-observation and monitoring of thoughts: When you realize that your obsessive thoughts are problematic, you need to recognize that you can actively take control of your thinking and enhance your awareness of observing your own thoughts. By observing your consciousness from a 'bystander' perspective, you will find that you can also detach from this way of thinking, viewing thoughts as a choice rather than something you must passively accept.",
+      "Training the brain for correct thinking: When you become aware of issues in your thinking patterns, you can consciously train your brain's way of thinking. For example, when you have thoughts like 'I must do this,' you can ask yourself, why do I need to view the problem from an absolutist perspective? Is there anything in this world that is absolute or eternal? At the same time, seek and reinforce correct thinking patterns, such as: 'I shouldn't make decisions too absolutely; I can gather more information before making a decision.' Finding and training suitable thinking patterns helps actively eliminate inappropriate obsessive thoughts.",
+      "Cognitive correction: Find the root cause of your compulsive thoughts, namely the underlying values. For example, are you adhering to beliefs like 'I cannot be unpopular' or 'I cannot be worthless'? Identifying the deep-seated reasons and consciously correcting them is an effective way to alleviate your compulsive thoughts.",
+      "Moderate compulsion",
+      "Total score of 16-25 points (or one item score is 0, and the other is 10-14 points)",
+      "Your measurement results indicate that you have moderate compulsions. You need to pay attention to your compulsive thoughts and behaviors! But rest assured, this does not mean you have psychological abnormalities. You can make some improvements to alleviate the impact of compulsions on your life. Here are some suggestions for you:",
+      "In summary, you have a certain degree of compulsion, but it's not serious; some compulsive thoughts and behavioral habits may cause some distress in your life. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We hope our suggestions can provide you with some direction, and we look forward to seeing your improvement results. We sincerely wish you to achieve a better version of yourself!",
+      "15~",
+      "Severe obsessive thinking",
+      "Seek treatment from a professional psychologist: Your obsessive thinking is quite severe, and it is recommended that you seek treatment from a professional psychologist, especially one who specializes in OCD. Medication treatment combined with appropriate cognitive behavioral correction may be very effective.",
+      "Maintain mental hygiene: In the process of improving obsessive thinking, it is important to focus on the health of the mental processes and methods. For example, adjust your daily routine, ensure a healthy diet, use appropriate mental methods, and learn to actively release stress to keep your mental and psychological states at a normal and appropriate level.",
+      "Cognitive correction (recognizing the fear of consequences): Excessive obsession may stem from deep-seated fears, forming rigid erroneous thinking based on fear. You can identify where your deep-seated fears come from, rather than simply suppressing your thoughts. Realizing the content of fear and breaking through it can fundamentally solve the problem of obsessive thinking.",
+      "Severe Compulsion",
+      "Total score above 25 (or one item score is 0, the other item above 15)",
+      "Your measurement results show that you have severe obsession, which may have seriously affected your daily life and should not be underestimated! Here are some suggestions for your obsessive thoughts and behaviors:",
+      "In summary, you currently have a relatively severe level of obsession, and these thoughts and behavioral habits may have seriously impacted your life. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We hope you can overcome your inner demons and strive for growth; we look forward to seeing a better you ahead!",
+      "Compulsive behavior",
+      "Non-compulsive behavior",
+      "Maintain the correct way of thinking: Part of the reason for compulsive behavior is due to errors in thinking or focus on events, leading to excessive attention or reinforcement in the wrong areas. The absence of compulsive thinking indicates that your thinking in this regard is correct. Please keep it up!",
+      "Focus on mental health: From the perspective of psychological counseling, compulsive behavior is also a manifestation of a lack of security. I hope you can continue to maintain and strengthen your focus on your mental health, keeping a good mindset and way of thinking.",
+      "The highlighted text starts with the overlapping in front",
+      "Mild compulsive behavior",
+      "Self-help tips: You can help yourself by self-observation, calming down through deep breathing or meditation, finding alternative behaviors, etc., to improve your behavior.",
+      "Set small goals: After recognizing your compulsive behaviors, you can set small and achievable goals to gradually increase the level of improvement, establishing healthier new behaviors to replace the original ones. You can seek help from others in this process and set some small rewards to motivate yourself to improve gradually.",
+      "Exposure exercises: Gradually expose yourself to environments that trigger compulsive behaviors within your currently acceptable limits, and progressively strengthen the degree of behavioral change over time. During the exposure exercises, you can use some reward or punishment methods to motivate yourself to keep going.",
+      "Moderate compulsive behavior",
+      "Seeking social support: Facing forced changes alone can be somewhat difficult, and the lengthy process can lead to fatigue. At this time, seeking help and support from family or friends, such as supervision and emotional relief, can help you stay on the path to improving compulsive behaviors longer.",
+      "Compulsive behavior log: You can document the time, context, and triggers of compulsive behaviors in writing to present your situation more concretely and allow for comparison. By establishing a compulsive behavior log, you can better understand the patterns of behavior and the underlying reasons.",
+      "Time limit for compulsive behavior: During the improvement process, you can set a time limit for compulsive behavior instead of cutting it off completely, gradually reducing this time to promote gradual recovery, which helps establish an acceptance process for your mind and is more conducive to lasting change.",
+      "Severe compulsive behavior",
+      "Assessment of Obsessive Behavior Severity: You need to conduct a more in-depth assessment of obsessive behavior severity to understand specific behavioral characteristics and impacts, providing more detailed directions for your personalized improvement. In this process, you can seek help from doctors and psychological counselors.",
+      "Continuous Monitoring and Adjustment: You need to continuously monitor and adjust the treatment plan to ensure its effectiveness in coping with and alleviating severe obsessive behavior."
+    ],
+    "notes": [
+      "YALR-BROWN Compulsion Scale",
+      "Dimension",
+      "Score",
+      "Result",
+      "Suggestion 1",
+      "Suggestion 2",
+      "Suggestion 3",
+      "Diagnosis Result",
+      "Total Suggestions",
+      "Suggestion",
+      "Summary",
+      "Compulsive thinking",
+      "0-5",
+      "No forced thinking",
+      "Maintain mental hygiene: Mental hygiene refers to ensuring the healthy functioning of the brain by maintaining good behaviors and thoughts in various aspects such as physical health, mental health, and daily routines during cognitive activities. If you have good cognitive habits, please continue to maintain them! If you have unhealthy cognitive behaviors such as staying up late, excessive exhaustion, or working intensely while unwell, please pay attention to your mental hygiene.",
+      "Maintain the correct way of thinking: Part of the reason for obsessive thinking is due to errors in thinking patterns or the focus on events, leading to excessive attention or reinforcement in the wrong areas. The absence of obsessive thinking indicates that your thinking in this regard is correct. Please continue to maintain it!",
+      "Focus on mental health: From the perspective of psychological counseling, obsessive thinking is also a manifestation of a lack of security. I hope you can continue to maintain and strengthen your focus on your mental health, keeping a good mindset and thinking.",
+      "No coercion",
+      "Total score of two items (thinking and behavior) is less than 6 points",
+      "Your measurement results show that you do not have any compulsions, whether in behavior or thought. This is a great outcome, proving that you excel at accepting yourself and getting along well with yourself in daily life. Excellent! We will provide you with some suggestions to help you maintain your good state:",
+      "Summary presentation of two-dimensional suggestions based on scoring criteria (first provide a qualitative assessment of the dimensional results, then present the corresponding suggestions)",
+      "In summary, your current habits in this regard are good; all you need to do is to continue maintaining and growing. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We are pleased to see your results and sincerely hope the above suggestions inspire you, looking forward to seeing a better you!",
+      "6~9",
+      "Mild obsessive thinking",
+      "Finding the root of your thoughts: You can trace the source of your obsessive thoughts by recalling and logically analyzing the events, people, and environment that influenced the onset of your obsessive thinking. By clarifying the reasons behind it, you can identify the issues that cause you insecurity and address them, which can effectively alleviate the motivation for your obsessive thoughts.",
+      "Debate of consciousness: After finding and correcting the root of thought, there may be some resistance. At this point, one can debate their own thinking. Through self-refutation, one will realize what they care about and misunderstand from their own values and main perspectives. After clarifying these aspects, self-reinforcement and improvement can be made.",
+      "Observational learning, practicing others' perspectives: In events or thought patterns of compulsive thinking, one can consider how others think and respond to the same events through perspective-taking, and reflect on why others do not share the same compulsive thoughts. Through observational learning, understand others, gain richer perspectives, and different ways of viewing problems, gradually letting go of the habit of compulsive thinking, thus acquiring new ways of thinking.",
+      "Mild compulsion",
+      "Total score of 6-15 points for two items (or one item score is 0, and the other is 6-9 points)",
+      "Your measurement results indicate that you have mild compulsions, and you need to pay a little attention to your compulsive thoughts and behaviors. Of course, this is just a mild symptom and does not mean you have any abnormal psychological issues. With a little attention, you will overcome them. Here are some suggestions for your compulsions:",
+      "In summary, although you have mild compulsions, they will not have a significant impact. You just need to pay a little attention to achieve a better version of yourself. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We hope the suggestions we provide are helpful to you, and we are glad to grow together with you!",
+      "10~14",
+      "Moderate obsessive thinking",
+      "Self-observation and monitoring of thoughts: When you realize that your obsessive thoughts are problematic, you need to recognize that you can actively take control of your thinking and enhance your awareness of observing your own thoughts. By observing your consciousness from a 'bystander' perspective, you will find that you can also detach from this way of thinking, viewing thoughts as a choice rather than something you must passively accept.",
+      "Training the brain for correct thinking: When you become aware of issues in your thinking patterns, you can consciously train your brain's way of thinking. For example, when you have thoughts like 'I must do this,' you can ask yourself, why do I need to view the problem from an absolutist perspective? Is there anything in this world that is absolute or eternal? At the same time, seek and reinforce correct thinking patterns, such as: 'I shouldn't make decisions too absolutely; I can gather more information before making a decision.' Finding and training suitable thinking patterns helps actively eliminate inappropriate obsessive thoughts.",
+      "Cognitive correction: Find the root cause of your compulsive thoughts, namely the underlying values. For example, are you adhering to beliefs like 'I cannot be unpopular' or 'I cannot be worthless'? Identifying the deep-seated reasons and consciously correcting them is an effective way to alleviate your compulsive thoughts.",
+      "Moderate compulsion",
+      "Total score of 16-25 points (or one item score is 0, and the other is 10-14 points)",
+      "Your measurement results indicate that you have moderate compulsions. You need to pay attention to your compulsive thoughts and behaviors! But rest assured, this does not mean you have psychological abnormalities. You can make some improvements to alleviate the impact of compulsions on your life. Here are some suggestions for you:",
+      "In summary, you have a certain degree of compulsion, but it's not serious; some compulsive thoughts and behavioral habits may cause some distress in your life. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We hope our suggestions can provide you with some direction, and we look forward to seeing your improvement results. We sincerely wish you to achieve a better version of yourself!",
+      "15~",
+      "Severe obsessive thinking",
+      "Seek treatment from a professional psychologist: Your obsessive thinking is quite severe, and it is recommended that you seek treatment from a professional psychologist, especially one who specializes in OCD. Medication treatment combined with appropriate cognitive behavioral correction may be very effective.",
+      "Maintain mental hygiene: In the process of improving obsessive thinking, it is important to focus on the health of the mental processes and methods. For example, adjust your daily routine, ensure a healthy diet, use appropriate mental methods, and learn to actively release stress to keep your mental and psychological states at a normal and appropriate level.",
+      "Cognitive correction (recognizing the fear of consequences): Excessive obsession may stem from deep-seated fears, forming rigid erroneous thinking based on fear. You can identify where your deep-seated fears come from, rather than simply suppressing your thoughts. Realizing the content of fear and breaking through it can fundamentally solve the problem of obsessive thinking.",
+      "Severe Compulsion",
+      "Total score above 25 (or one item score is 0, the other item above 15)",
+      "Your measurement results show that you have severe obsession, which may have seriously affected your daily life and should not be underestimated! Here are some suggestions for your obsessive thoughts and behaviors:",
+      "In summary, you currently have a relatively severe level of obsession, and these thoughts and behavioral habits may have seriously impacted your life. The Yale-Brown Obsessive Compulsive Scale (Y-BOCS) is widely used in research and practice both domestically and internationally, and its results have authoritative reference significance. We hope you can overcome your inner demons and strive for growth; we look forward to seeing a better you ahead!",
+      "Compulsive behavior",
+      "Non-compulsive behavior",
+      "Maintain the correct way of thinking: Part of the reason for compulsive behavior is due to errors in thinking or focus on events, leading to excessive attention or reinforcement in the wrong areas. The absence of compulsive thinking indicates that your thinking in this regard is correct. Please keep it up!",
+      "Focus on mental health: From the perspective of psychological counseling, compulsive behavior is also a manifestation of a lack of security. I hope you can continue to maintain and strengthen your focus on your mental health, keeping a good mindset and way of thinking.",
+      "The highlighted text starts with the overlapping in front",
+      "Mild compulsive behavior",
+      "Self-help tips: You can help yourself by self-observation, calming down through deep breathing or meditation, finding alternative behaviors, etc., to improve your behavior.",
+      "Set small goals: After recognizing your compulsive behaviors, you can set small and achievable goals to gradually increase the level of improvement, establishing healthier new behaviors to replace the original ones. You can seek help from others in this process and set some small rewards to motivate yourself to improve gradually.",
+      "Exposure exercises: Gradually expose yourself to environments that trigger compulsive behaviors within your currently acceptable limits, and progressively strengthen the degree of behavioral change over time. During the exposure exercises, you can use some reward or punishment methods to motivate yourself to keep going.",
+      "Moderate compulsive behavior",
+      "Seeking social support: Facing forced changes alone can be somewhat difficult, and the lengthy process can lead to fatigue. At this time, seeking help and support from family or friends, such as supervision and emotional relief, can help you stay on the path to improving compulsive behaviors longer.",
+      "Compulsive behavior log: You can document the time, context, and triggers of compulsive behaviors in writing to present your situation more concretely and allow for comparison. By establishing a compulsive behavior log, you can better understand the patterns of behavior and the underlying reasons.",
+      "Time limit for compulsive behavior: During the improvement process, you can set a time limit for compulsive behavior instead of cutting it off completely, gradually reducing this time to promote gradual recovery, which helps establish an acceptance process for your mind and is more conducive to lasting change.",
+      "Severe compulsive behavior",
+      "Assessment of Obsessive Behavior Severity: You need to conduct a more in-depth assessment of obsessive behavior severity to understand specific behavioral characteristics and impacts, providing more detailed directions for your personalized improvement. In this process, you can seek help from doctors and psychological counselors.",
+      "Continuous Monitoring and Adjustment: You need to continuously monitor and adjust the treatment plan to ensure its effectiveness in coping with and alleviating severe obsessive behavior."
+    ]
+  }
+}

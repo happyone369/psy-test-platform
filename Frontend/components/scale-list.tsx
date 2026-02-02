@@ -1,23 +1,37 @@
 "use client"
 
-import { useState } from "react"
+import { useMemo, useState } from "react"
 import Link from "next/link"
-import { useParams } from "next/navigation"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Badge } from "@/components/ui/badge"
 import { Users, Clock, FileText } from "lucide-react"
-import subjectsData from "@/data/subjects-data.json"
+import { useI18n } from "@/lib/i18n-context"
 
-export function ScaleList() {
-  const [selectedCategory, setSelectedCategory] = useState("全部")
-  const params = useParams()
-  const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
-  const { scales, categories } = subjectsData
+interface ScaleListProps {
+  locale: string
+  scales: Array<{
+    id: string
+    name: string
+    total_items: number
+    expect_finish_time: number
+    category: string
+  }>
+  categories: string[]
+}
 
-  const filteredScales =
-    selectedCategory === "全部" ? scales : scales.filter((scale) => scale.category === selectedCategory)
+export function ScaleList({ locale, scales, categories }: ScaleListProps) {
+  const { t } = useI18n()
+  const allCategoryValue = "all"
+  const [selectedCategory, setSelectedCategory] = useState(allCategoryValue)
+
+  const filteredScales = useMemo(() => {
+    if (selectedCategory === allCategoryValue) {
+      return scales
+    }
+    return scales.filter((scale) => scale.category === selectedCategory)
+  }, [allCategoryValue, scales, selectedCategory])
 
   // 虚拟完成人数
   const totalCompletions = 9998
@@ -28,21 +42,20 @@ export function ScaleList() {
         <CardHeader className="pb-4">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <CardTitle className="text-xl font-medium text-foreground">心理量表清单</CardTitle>
+              <CardTitle className="text-xl font-medium text-foreground">{t("心理量表清单")}</CardTitle>
               <div className="mt-2 flex items-center gap-2 text-sm text-muted-foreground">
                 <Users className="h-4 w-4" />
                 <span>
-                  已有{" "}
-                  <span className="font-medium text-[var(--primary-text)]">{totalCompletions.toLocaleString()}</span>{" "}
-                  人完成测评
+                  {t("已有 {{count}} 人完成测评", { count: totalCompletions.toLocaleString() })}
                 </span>
               </div>
             </div>
             <Select value={selectedCategory} onValueChange={setSelectedCategory}>
               <SelectTrigger className="w-full sm:w-[180px] rounded-lg">
-                <SelectValue placeholder="选择分类" />
+                <SelectValue placeholder={t("选择分类")} />
               </SelectTrigger>
               <SelectContent>
+                <SelectItem value={allCategoryValue}>{t("全部")}</SelectItem>
                 {categories.map((category) => (
                   <SelectItem key={category} value={category}>
                     {category}
@@ -58,10 +71,10 @@ export function ScaleList() {
             <Table>
               <TableHeader>
                 <TableRow className="hover:bg-transparent">
-                  <TableHead className="font-medium">量表名称</TableHead>
-                  <TableHead className="font-medium text-center w-24">题目数</TableHead>
-                  <TableHead className="font-medium text-center w-32">预计时间</TableHead>
-                  <TableHead className="font-medium text-center w-24">分类</TableHead>
+                  <TableHead className="font-medium">{t("量表名称")}</TableHead>
+                  <TableHead className="font-medium text-center w-24">{t("题目数")}</TableHead>
+                  <TableHead className="font-medium text-center w-32">{t("预计时间")}</TableHead>
+                  <TableHead className="font-medium text-center w-24">{t("分类")}</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -84,7 +97,7 @@ export function ScaleList() {
                     <TableCell className="text-center">
                       <div className="flex items-center justify-center gap-1 text-muted-foreground">
                         <Clock className="h-4 w-4" />
-                        <span>{scale.expect_finish_time} 分钟</span>
+                        <span>{t("{{count}} 分钟", { count: scale.expect_finish_time })}</span>
                       </div>
                     </TableCell>
                     <TableCell className="text-center">
@@ -115,11 +128,11 @@ export function ScaleList() {
                 <div className="flex items-center gap-4 text-sm text-muted-foreground">
                   <div className="flex items-center gap-1">
                     <FileText className="h-3.5 w-3.5" />
-                    <span>{scale.total_items} 题</span>
+                    <span>{t("{{count}} 题", { count: scale.total_items })}</span>
                   </div>
                   <div className="flex items-center gap-1">
                     <Clock className="h-3.5 w-3.5" />
-                    <span>{scale.expect_finish_time} 分钟</span>
+                    <span>{t("{{count}} 分钟", { count: scale.expect_finish_time })}</span>
                   </div>
                 </div>
               </Link>
@@ -127,7 +140,7 @@ export function ScaleList() {
           </div>
 
           {filteredScales.length === 0 && (
-            <div className="py-12 text-center text-muted-foreground">暂无该分类的量表</div>
+            <div className="py-12 text-center text-muted-foreground">{t("暂无该分类的量表")}</div>
           )}
         </CardContent>
       </Card>

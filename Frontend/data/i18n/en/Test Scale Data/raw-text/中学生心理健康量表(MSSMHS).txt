@@ -1,0 +1,183 @@
+Questionnaire No.: 0061
+Xinyu Psychological Assessment System
+    -- "Middle School Students Mental Health Scale"
+Section 1. Items
+No.
+
+Name
+
+Gender
+
+Age
+
+Education
+
+Organization
+
+Instructions: The following are questions about your recent psychological state. Please read each item carefully and choose according to your actual situation. There are no right or wrong answers. Please respond quickly and do not overthink each item.
+Options: A None  B Mild  C Moderate  D Somewhat severe  E Severe
+
+1. I do not like to participate in extracurricular activities at school. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+2. My mood is sometimes good and sometimes bad. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+3. I must check my homework repeatedly. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+4. I feel that people are unfriendly to me and do not like me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+5. I feel distressed. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+6. I feel nervous or easily become nervous. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+7. My motivation to study goes up and down. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+8. I feel I am not adapted to my current school life. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+9. I dislike the current social climate. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+10. To ensure correctness, I must do things very slowly. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+11. My ideas are always different from others. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+12. I always worry whether my clothes are neat. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+13. I cry easily. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+14. I feel there is no hope for the future. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+15. I feel restless and unable to settle down. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+16. I often blame myself. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+17. When others look at me or talk about me, I feel uneasy. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+18. I feel others do not understand me and do not sympathize with me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+19. I often lose my temper and cannot control it even when I want to. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+20. I feel others want to take advantage of me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+21. I yell or throw things. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+22. I keep thinking about unnecessary things. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+23. I must wash my hands repeatedly or count repeatedly. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+24. I often feel that someone is talking about me behind my back. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+25. I often argue or quibble with others. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+26. I feel that most people are not trustworthy. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+27. My enthusiasm for doing homework goes up and down. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+28. When classmates score higher than me, I feel upset. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+29. I do not adapt to the teacher's teaching methods. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+30. Teachers are unfair to me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+31. I feel the study burden is heavy. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+32. I am sometimes warm and sometimes cold toward classmates. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+33. In class, I always worry that the teacher will call on me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+34. I suddenly feel afraid for no reason. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+35. I am sometimes close to teachers and sometimes distant. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+36. When I hear there is an exam, I feel nervous inside. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+37. When other classmates dress better and have more money, I feel uncomfortable. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+38. I hate doing homework. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+39. My home environment interferes with doing homework. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+40. I hate going to school. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+41. I do not like the class atmosphere. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+42. My parents are unfair to me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+43. I feel irritated. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+44. I often feel listless and cannot get motivated. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+45. My feelings are easily hurt by others. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+46. I feel uneasy inside. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+47. Other people's evaluations of my performance are inappropriate. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+48. I know worrying is useless, but I am always afraid of doing poorly on exams. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+49. I always feel others are against me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+50. I am easily excited and troubled. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+51. When I am with the opposite sex, I feel shy and uneasy. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+52. I have impulses to hurt others or hit people. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+53. I am sometimes warm and sometimes cold toward my parents. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+54. I am not convinced when classmates stronger than me outperform me. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+55. I hate exams. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+56. I always feel there is something on my mind. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+57. I often have suicidal thoughts. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+58. I have thoughts of throwing things. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+59. I demand others to be perfect. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+60. Classmates score higher than me, but their ability is not stronger than mine. A None  B Mild  C Moderate  D Somewhat severe  E Severe
+
+Note: Do not write or draw on the questionnaire. Please answer on the answer sheet. After finishing, please send or fax the answer sheet to: 027--, and we will submit a professional assessment report within 1--3 working days.
+
+
+Section 2. Introduction and scoring
+Middle School Students Mental Health Scale (MSSMHS)
+The Middle School Students Mental Health Scale (MSSMHS) was compiled by the well-known psychologist Professor Wang Jisheng and can be used to assess the mental health of middle school students.
+The scale has 10 subscales that measure:
+(1) Obsessive symptoms, such as fear of exams and repeated corrections of homework;
+(2) Paranoia, such as believing others have bad intentions and that evaluations are unjust;
+(3) Hostility, such as bad temper and impulses to argue and throw things;
+(4) Interpersonal tension and sensitivity, such as lack of friendly feelings and satisfaction in relationships, or feeling unable to gain understanding and support;
+(5) Depression, such as loss of confidence in the future and lack of interest;
+(6) Anxiety, such as tension, restlessness, and irritability;
+(7) Study pressure, such as feeling heavy study burdens, school refusal, and fear of exams;
+(8) Poor adaptation, such as not adapting to school life;
+(9) Emotional imbalance, such as ups and downs in interest in learning and emotions toward teachers and classmates;
+(10) Psychological imbalance, such as feeling treated unfairly and often feeling unconvinced.
+The scale has a total of 60 items. The respondent performs a self-assessment based on their recent psychological state. It uses a 5-point rating for each item. One assessment takes about 20 minutes.
+
+Mental health is very important in student development. It not only constrains students' physical health, but also plays an important role in personality and intelligence development. At the same time, mental health level is an important factor affecting academic performance.
+
+The scale consists of 10 subscales:
+
+(1) Obsessive symptoms: reflects repeated checking of homework, repeated counting, thinking about unnecessary things, and fear of poor exam results.
+
+(2) Paranoia: reflects feeling others take advantage of you, talk about you behind your back, distrust most people, feel evaluations are inappropriate, and feel others are against you.
+
+(3) Hostility: reflects inability to control temper, frequent arguments, being easily excited, and impulses to throw things.
+
+(4) Interpersonal tension and sensitivity: reflects feeling misunderstood, feeling others are unfriendly, being easily hurt, demanding perfection from others, and feeling uneasy with the opposite sex.
+
+(5) Depression: reflects feeling life is monotonous, having no future, crying easily, blaming yourself, and feeling listless.
+
+(6) Anxiety: reflects feeling nervous, restless, afraid for no reason, irritable, and uneasy.
+
+(7) Study pressure: reflects feeling heavy study burden, fear of being called on by teachers, hating homework, hating school, and fearing and hating exams.
+
+(8) Poor adaptation: reflects not adapting to school life, unwillingness to participate in extracurricular activities, not adapting to teaching methods, and not adapting to the study environment at home.
+
+(9) Emotional imbalance: reflects unstable emotions, changing attitudes toward teachers, classmates, and parents, and unstable academic performance.
+
+(10) Psychological imbalance: reflects feeling teachers and parents are unfair, and feeling upset and unconvinced when classmates perform better.
+
+Professor Wang Jisheng once administered the scale to a large sample (20,000 participants). Results show the correlations between the 60 items and the total score were within a range, indicating good item discrimination; test-retest reliability across the 10 subscales was within a range, internal consistency within a range, and split-half reliability within a range; correlations between subscales and the total scale were within a range, indicating good content validity.
+
+Notes during administration:
+1. Respondents should answer truthfully. There are no right or wrong answers. Respond quickly without overthinking.
+2. Apply confidentiality so respondents can answer without concerns.
+
+Scoring standard:
+Factor evaluation:
+After completing the scale, evaluate the factor scores of the 10 factors to preliminarily judge which factors show symptoms of mental health problems.
+
+2 points -- points indicates mild problems for that factor.
+
+3 points -- points indicates moderate symptoms for that factor.
+
+4 points -- points indicates relatively severe symptoms for that factor.
+
+If 5 points, this factor indicates severe psychological symptoms.
+
+Treatment recommendations:
+If a factor shows mild problems, they can be improved and resolved through self-psychological adjustment.
+
+If a factor score exceeds 3 points but does not exceed 4 points, self-adjustment can still be used to gradually reduce and eliminate symptoms. If self-adjustment has lasted more than one month without improvement, it is best to consult a psychologist.
+
+If a factor score exceeds 4 points, perform self-adjustment. Test again after one week using the China Middle School Students Mental Health Scale. If the factor score remains above 4 points, please consult a psychologist.
+
+Total score evaluation:
+The China Middle School Students Mental Health Scale evaluates mental health not only by the 10 factor scores but also by the overall mean score. The overall mean is calculated by summing the scores of all 60 items and dividing by 60. The resulting score is the total mean mental health score.
+
+Use the total mean to evaluate middle school students' mental health status:
+
+2 points -- points indicates mild mental health problems.
+
+3 points -- points indicates moderate mental health problems.
+
+4 points -- points indicates relatively severe mental health problems.
+
+If 5 points, indicates very severe mental health problems.
+
+Treatment recommendation:
+If the respondent's overall mean mental health score is above 2 points, they should consult a psychologist.
+
+Items included in each factor:
+1) Obsessive symptoms: items 3, 10, 12, 22, 23, 48 (6 items).
+2) Paranoia: items 11, 20, 24, 26, 47, 49 (6 items).
+3) Hostility: items 19, 21, 25, 50, 52, 58 (6 items).
+4) Interpersonal tension and sensitivity: items 4, 17, 18, 45, 51, 59 (6 items).
+5) Depression: items 5, 13, 14, 16, 44, 57 (6 items).
+6) Anxiety: items 6, 15, 34, 43, 46, 56 (6 items).
+7) Study pressure: items 31, 33, 36, 38, 40, 55 (6 items).
+8) Poor adaptation: items 1, 8, 9, 29, 39, 41 (6 items).
+9) Emotional imbalance: items 2, 7, 27, 32, 35, 53 (6 items).
+10) Psychological imbalance: items 28, 30, 37, 42, 54, 60 (6 items).
+Options A None  B Mild  C Moderate  D Somewhat severe  E Severe are scored as 1, 2, 3, 4, 5 points respectively.
+
+Section 3. Interpretation and norms (with cutoffs)
+According to the cutoffs, first provide the total score evaluation, for example: score: 2 points, indicating mild mental health problems.
+Then provide evaluations for the 10 factor scores, for example:
+Obsessive symptoms: refers to repeated checking of homework, repeated counting, thinking about unnecessary things, and fear of poor exam results.
+    Your score for this factor: 2 points, indicating mild problems for this factor.
+Other factors follow the same pattern.

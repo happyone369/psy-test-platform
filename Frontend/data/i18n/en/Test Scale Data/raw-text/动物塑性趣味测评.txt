@@ -1,0 +1,158 @@
+Animal Plasticity Fun Assessment (Entertainment Version)
+Animal Plasticity Fun Personality Assessment
+Section 1. Basic Information
+Scale name: Animal Plasticity Fun Personality Assessment
+Overview: This assessment focuses on "animal figure sculpting preferences." By choosing different animal sculpting styles, scenes, and details, it fun-links personality traits and behavioral tendencies. The results are for entertainment only and have no professional psychological assessment validity.
+Applicable population: Ages 12 and above, general users interested in animal imagery and fun personality tests.
+Estimated time: 5-8 minutes
+Number of items: 10 (single choice)
+Core dimensions: Creativity tendency, Social style, Emotional expression, Decision pattern, Life attitude
+Section 2. Items and Options
+
+Item No.
+Item text
+Option A
+Option B
+Option C
+Option D
+1
+If you were to sculpt a rabbit with clay, which feature would you decide first?
+Round body and ears (soft lines)
+Sharp facial contours (sharp lines)
+Fluffy tail (exaggerated detail)
+Simple limbs (minimalist shape)
+2
+When choosing a "habitat scene" for the animal, which would you pick?
+Grassland surrounded by flowers (bright colors)
+Rock-stacked cave (rugged style)
+Sky with floating clouds (dreamy abstract)
+Wood-built cabin (practical and neat)
+3
+When adding "decorative elements" to a fox, which would you choose?
+Bow (cute style)
+Leather collar (cool style)
+Feather cape (flowing style)
+No decoration (minimal style)
+4
+When sculpting a bear, how would you design its pose?
+Hugging a honey jar (dynamic interaction)
+Sitting upright and gazing (static and steady)
+Waving to greet (lively and outgoing)
+Curled up sleeping (quiet and reserved)
+5
+For the animal's "main color tone," which do you prefer?
+Warm orange / pink (soft warm)
+Deep black / navy (calm cool)
+Rainbow gradient (colorful and bright)
+Off-white / light gray (light and neutral)
+6
+If the animal has a "companion," you would design it as?
+Many small animals surrounding it (lively group)
+Only one close companion (two-person rapport)
+Animal with plants (natural solitude)
+No companion (independently comfortable)
+7
+When sculpting a deer, which part would you emphasize?
+Slender antlers (distinctive marker)
+Lively eyes (emotional expression)
+Slim legs (elegant form)
+Overall proportions (balanced harmony)
+8
+If you find that you are short on clay while sculpting, you would?
+Simplify secondary parts and keep core features (flexible adjustment)
+Redistribute the clay to keep each part complete (rigorous planning)
+Add other materials as substitutes (creative solution)
+Abandon the current shape and switch to a simple animal (cut losses in time)
+9
+After finishing the sculpture, how would you "display" it?
+Place it in a prominent spot at home (happy to share)
+Put it in a storage box to keep (low-key cherishing)
+Give it to a friend as a gift (value connection)
+Place it casually on the table (easygoing)
+10
+Looking back at the sculpting process, which part did you enjoy most?
+The creative concept stage (enjoy innovation)
+The hands-on detail stage (focused and practical)
+The proportion adjustment stage (pursue perfection)
+The final finishing stage (enjoy the result)
+Section 3. Scoring Standard / Weights
+Dimension mapping rules: Each item has 4 options that map to 5 dimensions: Creativity tendency (C), Social style (S), Emotional expression (E), Decision pattern (D), Life attitude (L). Each option maps to 1 dimension and earns 1 point. The mapping is as follows:
+
+Item No.
+Option A dimension
+Option B dimension
+Option C dimension
+Option D dimension
+1
+E (gentle emotions)
+D (decisive decisions)
+C (exaggerated creativity)
+L (simple lifestyle)
+2
+C (vivid creativity)
+L (rugged lifestyle)
+E (dreamy emotions)
+D (practical decisions)
+3
+E (cute emotions)
+S (cool social style)
+C (flowing creativity)
+L (simple lifestyle)
+4
+S (interactive social style)
+L (steady lifestyle)
+E (lively emotions)
+D (reserved decisions)
+5
+E (warm emotions)
+S (steady social style)
+C (colorful creativity)
+L (light lifestyle)
+6
+S (lively social style)
+E (intimate emotions)
+L (solitary lifestyle)
+D (independent decisions)
+7
+C (unique creativity)
+E (emotional expression)
+S (elegant social style)
+D (balanced decisions)
+8
+D (flexible decisions)
+L (rigorous lifestyle)
+C (creative solutions)
+S (cut-losses social style)
+9
+S (sharing social style)
+L (cherishing lifestyle)
+E (emotional connection)
+D (easygoing decisions)
+10
+C (innovative creativity)
+L (practical lifestyle)
+E (perfect emotions)
+D (result-oriented decisions)
+Score calculation formula:
+Each dimension score = total count of selections for that dimension across 10 items (each item gives 1 point to only 1 dimension). Total dimension score range: 0-10.
+Total score = sum of the 5 dimension scores (total score range 0-50).
+Section 4. Report Description
+Dimension interpretation (sorted by score; the highest score is the "dominant trait"):
+Creativity tendency (C) high (7-10): [Creative Talent] You are good at thinking beyond conventions, curious about new things, and enjoy expressing yourself in unique ways. You are suited for creative activities like crafts and design.
+Creativity tendency (C) low (0-3): [Practical and Steady] You prefer to follow existing rules, value practicality, act in an orderly way, and do not like overly complex creative expression.
+Social style (S) high (7-10): [Socially Active] You enjoy interaction, are good at proactively building connections, and can energize groups. You are the "atmosphere booster" among friends.
+Social style (S) low (0-3): [Low-Key and Reserved] You prefer solitude or small-group socializing, dislike overly lively settings, and value depth over breadth in relationships.
+Emotional expression (E) high (7-10): [Expressive Emotions] You are good at conveying your emotions, naturally show joy, anger, sadness, and happiness, and let people clearly sense your state. Your emotional expression is direct and sincere.
+Emotional expression (E) low (0-3): [Emotionally Reserved] You tend to hide some emotions and do not easily reveal inner thoughts. You are calm and steady, and prefer to convey feelings through actions rather than words.
+Decision pattern (D) high (7-10): [Decisive and Flexible] You do not hesitate when making choices, can quickly adjust strategies based on reality, and solve problems flexibly without being rigid.
+Decision pattern (D) low (0-3): [Cautious and Planned] Before making decisions, you fully consider possibilities, like to plan ahead, and pursue stability. You do not like risk or last-minute plan changes.
+Life attitude (L) high (7-10): [Positive and Enjoying Life] You love life, focus on small details and small joys, gain happiness from daily life, and feel passionate about life.
+Life attitude (L) low (0-3): [Minimal and Practical] Your attitude toward life is simple. You do not pursue excessive decoration, value practicality and efficiency, and like a simple, orderly pace of life.
+Total score range interpretation:
+40-50: [Vibrant and Diverse] Your traits are rich and diverse. You show positive performance in creativity, socializing, emotions, and more. You are passionate about life, adaptable, and good at showing your strengths in different settings.
+30-39: [Balanced and Coordinated] Your dimensions are relatively balanced without obvious weaknesses. You can balance creativity and practicality, socializing and solitude, and maintain a stable state that feels reliable and comfortable.
+20-29: [Distinctive Traits] You have 1-2 standout dominant traits (such as strong creativity or social activity), with average performance in other dimensions. Your character is distinctive and leaves a strong impression, and you are suited to using strengths in areas you excel.
+10-19: [Reserved and Stable] Your personality is more reserved, with steady performance across dimensions. You do not like to show off, focus on stability in what you do, and maintain a good state in familiar environments. You are suited to contexts requiring patience and attention to detail.
+0-9: [Simple and Focused] Your traits are relatively simple. You focus on core needs, do not pursue excessive external display, and have high focus. You can invest more energy in a single goal and are suited to activities requiring deep concentration.
+Warning level: This assessment is for entertainment and has no "warning level" setting. All results are for fun interpretation and do not involve psychological assessment or health risk prompts. Please do not over-interpret or use it as the basis for self-understanding.
+(Note: Parts of this document may be AI-generated.)
