@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import { usePathname, useParams, useRouter, useSearchParams } from "next/navigation"
+import { usePathname, useParams, useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { ThemeToggle } from "@/components/theme-toggle"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
@@ -12,14 +12,13 @@ export function Navbar() {
   const pathname = usePathname()
   const params = useParams()
   const router = useRouter()
-  const searchParams = useSearchParams()
   const locale = typeof params?.locale === "string" ? params.locale : "zh-CN"
 
   const showAboutLink = pathname === `/${locale}` || pathname === `/${locale}/`
 
   const handleLocaleChange = (value: string) => {
     const basePath = pathname.replace(/^\/(zh-CN|zh-TW|en)/, "") || "/"
-    const query = searchParams?.toString()
+    const query = typeof window !== "undefined" ? window.location.search.replace(/^\?/, "") : ""
     const nextPath = `/${value}${basePath}${query ? `?${query}` : ""}`
     router.push(nextPath)
   }
